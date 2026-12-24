@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explained</title>
+<meta name="claude:search" content="Explained, une encyclopédie d'objets du quotidien en 3D interactive : serrure, cafetière italienne, chasse d'eau et fermeture éclair. On fait tourner l'objet, on le coupe en deux, on l'éclate en pièces, on déroule son mécanisme étape par étape et on lit comment il marche, sources à l'appui. Un second rendu montre les vraies matières : laiton, acier, porcelaine, tissu. Style dessin technique : papier quadrillé, trait à l'encre, tranches hachurées, noms des pièces au bout d'un filet. Mode jour, nuit ou système.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=National+Park:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · Explained (famille Voices) · planche de dessin technique · signature : l'objet dessiné à l'encre, coupé et hachuré, qui marche encore */
+/* Critique : la colonne de texte reste sage à côté du dessin ; c'est voulu, elle se lit. */
+:root{--obj:#8fb0ff;--rouge:#d9341a;--titre:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--corps:"National Park","Golos Text",system-ui,sans-serif;--sortie:cubic-bezier(.23,1,.32,1);
+color-scheme:light;--nuit:0;--page:#fff;--encre:#1b1c20;--doux:#565962;--trait:#cfd2d8;--maille:#eceef1;--maille2:#dcdfe4;--lavis:var(--obj);--surlavis:#1b1c20}
+@media(prefers-color-scheme:dark){:root:not([data-mode]):not([data-theme=light]){color-scheme:dark;--nuit:1;--page:#191a1d;--encre:#eceae4;--doux:#a9aab0;--trait:#43454c;--maille:#212226;--maille2:#2b2d32;--rouge:#ff6a4d}}
+:root:not([data-mode])[data-theme=dark],:root[data-mode=dark]{color-scheme:dark;--nuit:1;--page:#191a1d;--encre:#eceae4;--doux:#a9aab0;--trait:#43454c;--maille:#212226;--maille2:#2b2d32;--rouge:#ff6a4d}
+*{box-sizing:border-box;margin:0;min-width:0}[hidden]{display:none!important}
+html,body{overflow-x:clip}body{background:var(--page);color:var(--encre);font:400 17px/1.6 var(--corps)}
+h1,h2,h3{font-family:var(--titre);font-weight:800;line-height:1;overflow-wrap:break-word;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:start}ul,ol{list-style:none;padding:0}
+:focus-visible{outline:2px solid var(--rouge);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.barre{display:flex;align-items:stretch;gap:0 24px;padding:0 20px;background:var(--page);border-bottom:1.5px solid var(--encre)}
+.barre>a{font:800 36px/1 var(--titre);color:inherit;text-decoration:none;align-self:center;padding:14px 0}
+#onglets{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:auto;border-left:1px solid var(--trait)}
+#onglets a{flex:none;display:grid;place-items:center;min-height:48px;color:inherit;text-decoration:none;font-weight:500;font-size:16px;padding:0 18px;border-right:1px solid var(--trait)}
+#onglets a[aria-current]{background:var(--lavis);color:var(--surlavis)}
+#theme{display:flex;gap:2px;flex:none;align-self:center}
+#theme button{font-size:15px;line-height:44px;padding:0 8px;color:var(--doux)}#theme [aria-pressed=true]{color:var(--encre);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--rouge)}
+@media(max-width:1080px){.barre{flex-wrap:wrap;justify-content:space-between;gap:0 8px;padding:0 16px}.barre>a{padding:8px 0}#onglets{order:3;margin:0 -16px;width:calc(100% + 32px);border-top:1px solid var(--trait);border-left:0}}
+</style>
+<header class="barre"><a href="#serrure">Explained</a>
+<nav id="onglets" aria-label="Objets"></nav>
+<div id="theme" role="group" aria-label="Thème"><button data-m="light">Jour</button><button data-m="dark">Nuit</button><button data-m="">Système</button></div></header>
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px)}
+@media(min-width:1001px){.barre{position:sticky;top:0;z-index:5;height:70px;flex-wrap:nowrap}}
+#scene{position:sticky;top:70px;height:calc(100vh - 70px);height:calc(100svh - 70px);overflow:hidden;border-right:1.5px solid var(--encre);
+background:linear-gradient(var(--maille2) 1px,transparent 1px) -1px -1px/100px 100px,linear-gradient(90deg,var(--maille2) 1px,transparent 1px) -1px -1px/100px 100px,linear-gradient(var(--maille) 1px,transparent 1px) -1px -1px/20px 20px,linear-gradient(90deg,var(--maille) 1px,transparent 1px) -1px -1px/20px 20px,var(--page)}
+#toile{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#toile:focus-visible{outline-offset:-4px}#toile:active{cursor:grabbing}
+#fils{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#fils polyline{fill:none;stroke:var(--encre);stroke-width:1}#fils circle{fill:var(--encre)}
+#noms-couche button{position:absolute;left:0;top:0;font-weight:500;font-size:16px;line-height:23px;padding:0 3px;white-space:nowrap;background:var(--page);color:var(--encre)}
+#noms-couche button::after{content:"";position:absolute;inset:-6px 0 -10px}
+#noms-couche [aria-pressed=true]{color:var(--rouge);font-weight:700}
+.haut{position:absolute;top:0;left:0;right:20px;display:flex;justify-content:space-between;align-items:start;gap:12px;pointer-events:none}
+.cartouche{background:var(--page);border:solid var(--encre);border-width:0 1.5px 1.5px 0;max-width:min(430px,82%)}
+#legende{font:800 31px/1.05 var(--titre);padding:12px 18px 11px 20px}
+.cartouche div{display:flex;border-top:1px solid var(--encre);font-size:14px;line-height:28px}.cartouche span{padding:0 14px;flex:1 0 auto;border-left:1px solid var(--encre)}.cartouche span:first-child{border:0;padding-left:20px}
+.haut button{pointer-events:auto;margin-top:16px}
+.outils{position:absolute;left:0;right:0;bottom:0;background:var(--page);border-top:1.5px solid var(--encre)}
+.rang{display:flex;border-bottom:1px solid var(--encre)}
+.b{font-weight:500;font-size:16px;line-height:44px;padding:0 16px;color:var(--encre);background:var(--page);white-space:nowrap}
+.rang .b{flex:1 0 auto;text-align:center;border-left:1px solid var(--encre)}.rang .b:first-child{border:0}.haut .b{border:1px solid var(--encre);line-height:36px}
+.b:active{color:var(--rouge)}.b[aria-pressed=true]{background:var(--lavis);color:var(--surlavis)}
+.piste{display:flex;align-items:center;padding-right:22px;gap:20px}
+#lire{width:68px;height:64px;flex:none;display:grid;place-items:center;border-right:1px solid var(--encre);color:var(--rouge)}#lire svg{width:26px;height:26px;fill:currentColor;transition:transform .14s var(--sortie)}#lire:active svg{transform:scale(.9)}
+#lire[data-joue=true] .p,#lire[data-joue=false] .s{display:none}
+.regle{position:relative;flex:1;height:64px;background:linear-gradient(90deg,var(--encre) 1px,transparent 1px) 9px 100%/calc((100% - 19px)/10) 16px repeat-x,linear-gradient(90deg,var(--doux) 1px,transparent 1px) 9px 100%/calc((100% - 19px)/50) 9px repeat-x}
+#reperes{position:absolute;inset:0 9px;pointer-events:none}#reperes i{position:absolute;top:26px;width:9px;height:9px;margin-left:-4.5px;border:1.5px solid var(--encre);background:var(--page);transform:rotate(45deg)}
+#temps{appearance:none;-webkit-appearance:none;width:100%;height:64px;background:none;cursor:pointer;margin:0;position:relative}
+#temps::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--rouge) var(--v,0%),var(--encre) var(--v,0%))}
+#temps::-moz-range-track{height:2px;background:linear-gradient(90deg,var(--rouge) var(--v,0%),var(--encre) var(--v,0%))}
+#temps::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:44px;margin-top:-21px;background:linear-gradient(90deg,transparent 8px,var(--rouge) 8px 10px,transparent 10px),linear-gradient(var(--rouge),var(--rouge)) 50% 0/14px 14px no-repeat;border:0}
+#temps::-moz-range-thumb{width:18px;height:44px;background:linear-gradient(90deg,transparent 8px,var(--rouge) 8px 10px,transparent 10px),linear-gradient(var(--rouge),var(--rouge)) 50% 0/14px 14px no-repeat;border:0;border-radius:0}
+#carte{position:absolute;right:20px;top:72px;width:min(290px,calc(100% - 40px));background:var(--page);border:1.5px solid var(--rouge);padding:12px 44px 14px 16px;font-size:16px;line-height:1.45}
+#carte b{font:800 26px/1.1 var(--titre);color:var(--rouge)}#carte button{position:absolute;right:0;top:0;width:44px;height:44px;display:grid;place-items:center}
+#panne,#attente{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:40px;font-weight:500}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}#scene{top:0;height:min(66svh,660px);z-index:2;border-right:0;border-bottom:1.5px solid var(--encre)}.haut{right:16px}#legende,.cartouche span:first-child{padding-left:16px}}
+@media(max-width:620px){#legende{font-size:25px;padding-block:9px 8px}.cartouche div{font-size:13px;line-height:24px}.cartouche span{padding:0 10px}.b{font-size:15px;padding:0 10px;line-height:42px}.rang{overflow-x:auto;scrollbar-width:none}.piste{gap:12px;padding-right:12px}#lire{width:58px;height:56px}.regle,#temps{height:56px}#reperes i{top:22px}#carte{top:92px;right:12px;font-size:15px;width:min(250px,72%)}#recentrer{display:none}}
+</style>
+<main>
+<div id="scene">
+  <canvas id="toile" tabindex="0" role="img" aria-label="Modèle 3D de l'objet. Glisser pour tourner, flèches gauche et droite au clavier."></canvas>
+  <svg id="fils" aria-hidden="true"></svg><div id="noms-couche"></div>
+  <p id="attente">Assemblage des pièces…</p><p id="panne" hidden>Ton navigateur n'affiche pas la 3D. Le texte, lui, est complet.</p>
+  <div class="haut"><div class="cartouche"><p id="legende"></p><div><span id="planche"></span><span id="vue">Vue en coupe</span><span>Sans échelle</span></div></div><button class="b" id="recentrer">Recentrer</button></div>
+  <div id="carte" hidden><b></b><p></p><button aria-label="Fermer"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2.5"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+  <div class="outils"><div class="rang"><button class="b" id="coupe">En coupe</button><button class="b" id="eclate">Vue éclatée</button><button class="b" id="matiere">Matières</button><button class="b" id="noms">Noms</button><button class="b" id="option" hidden></button></div>
+  <div class="piste"><button id="lire" data-joue="false" aria-label="Lancer le mécanisme"><svg viewBox="0 0 24 24"><path class="p" d="M6 3l15 9-15 9z"/><path class="s" d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button><div class="regle"><div id="reperes"></div><input id="temps" type="range" min="0" max="1000" step="1" value="0" aria-label="Avancement du mécanisme"></div></div></div>
+</div>
+<style>
+.lire{padding:40px 40px 0;display:flex;flex-direction:column}
+h1{font-size:clamp(48px,5vw,68px);line-height:.95}#question{font-weight:700;font-size:21px;line-height:1.35;margin-top:14px}#court{margin-top:12px}
+h2{font-size:34px;margin:44px 0 14px}h3{font-size:27px;line-height:1.08;margin:32px 0 8px}
+#etapes{counter-reset:e;border-top:1.5px solid var(--encre)}#etapes li{counter-increment:e;border-bottom:1px solid var(--trait)}
+#etapes button,#pieces button{width:100%;display:grid;padding:14px 12px;gap:2px}
+#etapes button{grid-template-columns:36px minmax(0,1fr)}#etapes button::before{content:counter(e);font:800 34px/1 var(--titre);grid-row:1/3}
+#etapes b,#pieces b{font-weight:700}#etapes span,#pieces span{font-size:16px;line-height:1.5;color:var(--doux)}
+#etapes [aria-current]{background:var(--lavis);color:var(--surlavis)}#etapes [aria-current] span{color:var(--surlavis)}
+#pieces{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px;border-top:1.5px solid var(--encre)}#pieces li{border-bottom:1px solid var(--trait)}#pieces button{padding:12px 8px;align-content:start;height:100%}#pieces span{font-size:15px}
+#pieces [aria-pressed=true]{color:var(--rouge)}
+@media(hover:hover){#etapes button:not([aria-current]):hover,#pieces button:not([aria-pressed=true]):hover{background:var(--maille)}}
+#sources{font-size:15px;line-height:1.45;display:grid;gap:8px}#sources a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+.note{font-size:15px;line-height:1.45;color:var(--doux);margin-top:16px}
+#suite{margin:52px -40px 0;padding:30px 40px 40px;background:var(--c);color:#16141a;text-decoration:none;border-top:1.5px solid var(--encre);display:grid;gap:6px}#suite small{font-size:15px;font-weight:500}#suite b{font:800 46px/.95 var(--titre)}#suite span{font-weight:500}
+@media(max-width:1000px){.lire{padding:30px 24px 0}#suite{margin-inline:-24px;padding-inline:24px}.lire p{max-width:680px}}
+@media(max-width:420px){.lire{padding-inline:18px}#suite{margin-inline:-18px;padding-inline:18px}#pieces{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="lire">
+  <h1 id="titre">Explained</h1><p id="question"></p><p id="court"></p>
+  <h2>Étape par étape</h2><ol id="etapes"></ol>
+  <div id="texte"></div>
+  <h2>Les pièces</h2><ul id="pieces"></ul>
+  <h2>Sources</h2><ul id="sources"></ul>
+  <p class="note">Modèles simplifiés pour montrer le mécanisme : couleurs et proportions sont adaptées.</p>
+  <a id="suite" href="#serrure"><small>Objet suivant</small><b></b><span></span></a>
+</article>
+</main>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

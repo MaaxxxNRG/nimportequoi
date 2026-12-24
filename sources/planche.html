@@ -1,0 +1,9 @@
+<div id="scene">
+  <canvas id="toile" tabindex="0" role="img" aria-label="Modèle 3D de l'objet. Glisser pour tourner, flèches gauche et droite au clavier."></canvas>
+  <svg id="fils" aria-hidden="true"></svg><div id="noms-couche"></div>
+  <p id="attente">Assemblage des pièces…</p><p id="panne" hidden>Ton navigateur n'affiche pas la 3D. Le texte, lui, est complet.</p>
+  <div class="haut"><div class="cartouche"><p id="legende"></p><div><span id="planche"></span><span id="vue3d">Vue en coupe</span><span>Sans échelle</span></div></div><button class="bt" id="recentrer">Recentrer</button></div>
+  <div id="carte" hidden><b></b><p></p><button aria-label="Fermer"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2.5"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+  <div class="outils"><div class="rang"><button class="bt" id="coupe">En coupe</button><button class="bt" id="eclate">Vue éclatée</button><button class="bt" id="matiere">Matières</button><button class="bt" id="noms">Noms</button><button class="bt" id="option" hidden></button></div>
+  <div class="piste"><button id="lire" data-joue="false" aria-label="Lancer le mécanisme"><svg viewBox="0 0 24 24"><path class="p" d="M6 3l15 9-15 9z"/><path class="s" d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button><div class="regle"><div id="reperes"></div><input id="temps" type="range" min="0" max="1000" step="1" value="0" aria-label="Avancement du mécanisme"></div></div></div>
+</div>
