@@ -197,6 +197,7 @@ background:linear-gradient(var(--maille2) 1px,transparent 1px) -1px -1px/100px 1
 #toile{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#toile:focus-visible{outline-offset:-4px}#toile:active{cursor:grabbing}
 #fils{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#fils polyline{fill:none;stroke:var(--encre);stroke-width:1}#fils circle{fill:var(--encre)}
 #noms-couche button{position:absolute;left:0;top:0;font-weight:500;font-size:16px;line-height:23px;padding:0 3px;white-space:nowrap;background:var(--page);color:var(--encre)}
+#noms-couche.petit button{font-size:13px;line-height:19px}
 #noms-couche button::after{content:"";position:absolute;inset:-6px 0 -10px}
 #noms-couche [aria-pressed=true]{color:var(--rouge);font-weight:700}
 .haut{position:absolute;top:0;left:0;right:20px;display:flex;justify-content:space-between;align-items:start;gap:12px;pointer-events:none}

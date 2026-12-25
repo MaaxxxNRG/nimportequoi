@@ -142,11 +142,12 @@ function allumer(id) {
   sale = true;
 }
 $('carte').querySelector('button').onclick = () => allumer(null);
-const V = new T.Vector3();
+const V = new T.Vector3(); let petit = false;
 function placerNoms() {
   const large = W > 620, cotes = { g: [], d: [] };
+  if ($('noms-couche').classList.toggle('petit', !large) !== petit) { petit = !large; Object.values(tags).forEach(g => { g.w = 0; }); }
   Object.entries(tags).forEach(([id, g]) => {
-    const on = noms && g.p.m.visible && (large || id === choisi) && !(g.p.cache && coupeC > .5) && !(coupeC < .5 && eclateC < .3 && M.dedans.includes(id));
+    const on = noms && g.p.m.visible && !(g.p.cache && coupeC > .5) && !(coupeC < .5 && eclateC < .3 && M.dedans.includes(id));
     g.b.hidden = !on; g.l.style.display = g.c.style.display = on ? '' : 'none'; if (!on) return;
     g.p.ancre.getWorldPosition(V).project(cam); g.x = (V.x + 1) / 2 * W; g.y = (1 - V.y) / 2 * H; g.b.setAttribute('aria-pressed', id === choisi);
     if (g.x < -20 || g.x > W + 20 || g.y < 20 || g.y > H - 100) { g.b.hidden = true; g.l.style.display = g.c.style.display = 'none'; return; }
@@ -154,11 +155,11 @@ function placerNoms() {
   });
   const carte = $('carte').hidden ? 0 : $('carte').offsetTop + $('carte').offsetHeight + 24;
   for (const k in cotes) {
-    const L = cotes[k].sort((a, b) => a.y - b.y), pas = 36, haut = k === 'd' && carte ? carte : large ? 130 : 96, bas = H - 160; let y = haut;
+    const L = cotes[k].sort((a, b) => a.y - b.y), pas = large ? 36 : 27, haut = k === 'd' && carte ? carte : large ? 130 : 96, bas = H - 160; let y = haut;
     L.forEach(g => { g.ty = Math.max(y, clamp(g.y, haut, bas)); y = g.ty + pas; });
     let lim = bas; for (let i = L.length - 1; i >= 0; i--) { L[i].ty = Math.min(L[i].ty, lim); lim = L[i].ty - pas; }
     L.forEach(g => {
-      const w = g.w ||= g.b.offsetWidth, bx = k === 'g' ? 16 : W - 16 - w, fx = k === 'g' ? bx + w : bx, s = k === 'g' ? 14 : -14;
+      const w = g.w ||= g.b.offsetWidth, m = large ? 16 : 6, bx = k === 'g' ? m : W - m - w, fx = k === 'g' ? bx + w : bx, s = k === 'g' ? 14 : -14;
       g.b.style.transform = `translate(${bx}px,${g.ty - 24}px)`; g.l.setAttribute('points', `${k === 'g' ? bx : bx + w},${g.ty} ${fx + s},${g.ty} ${g.x},${g.y}`); g.c.setAttribute('cx', g.x); g.c.setAttribute('cy', g.y);
     });
   }
