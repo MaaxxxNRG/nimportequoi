@@ -16,7 +16,7 @@ Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et de
 - `slug` : 5 à 9 mots, sans accents, avec les mots cherchés. Ne change jamais ensuite.
 - `sujet`, un mot parmi : Économie, Travail, Logement, Politique, Monde, Société, Éducation, Transports, Santé, Technologie, Sciences→Physique, Environnement, Histoire, Culture, Cinéma, Musique, Sport, Gastronomie.
 - `titre` (110 signes au plus), `seo` (62 au plus, mots cherchés au début), `desc` (160 au plus), `chapo` (2 à 4 phrases).
-- `tendance` {recherche, volume, releve}.
+- `tendance` {recherche, volume, releve}. Si Google Trends n'a pas pu être ouvert : `volume` et `releve` à null, la note de bas d'article le dit d'elle-même.
 - `photo` {auteur, licence, page, alt, legende}, et le fichier dans `photos/<slug>.jpg`.
 - `infographie`, facultative, {type, haut, …, alt, avant}. `avant` = l'intertitre exact devant lequel elle se place. Types : `etiquette` (gros, haut, bas : un numéro barré), `points` (total, partie, haut, bas), `barres` (haut, lignes [[nom, avant en %, après en %]], 5 au plus), `mot` (gros, haut, bas : un chiffre fort).
 - `essentiel` : 3 ou 4 phrases qui se suffisent.
