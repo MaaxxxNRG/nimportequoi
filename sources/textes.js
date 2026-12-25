@@ -1,6 +1,40 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'tire-bouchon', date: '2026-12-25', nom: 'Le tire-bouchon à bras', couleur: '#b98cff', duree: 12,
+  question: "Pourquoi lève-t-il les bras quand on le visse ?",
+  court: "La tige du milieu est couverte d'anneaux, comme une pile de petites assiettes. Deux roues dentées, au bout des bras, s'y accrochent. Tu visses, la tige descend et les bras montent. Tu appuies sur les bras, la tige remonte et le bouchon la suit.",
+  etapes: [
+    { t: 0, titre: "On coiffe la bouteille", txt: "La cloche se pose sur le goulot et place la mèche pile au-dessus du bouchon. Les deux bras pendent de chaque côté." },
+    { t: .28, titre: "La mèche se visse, les bras montent", txt: "La mèche s'enfonce et entraîne la tige vers le bas. Ses anneaux font tourner les deux pignons, et les bras se lèvent tout seuls." },
+    { t: .55, titre: "Les bras sont en l'air", txt: "La mèche est au fond du bouchon, sans le traverser. Regarde les pignons : leurs dents sont prises entre les anneaux de la tige, qui a pu tourner sans jamais les quitter.", vue: { c: [0, 2.6, 0], z: .5, d: [.3, .12, 1] } },
+    { t: .77, titre: "On appuie, le bouchon sort", txt: "Le trajet s'inverse. Tes mains font un long chemin vers le bas, la tige un petit chemin vers le haut. Ce que tu perds en distance, tu le gagnes en force." },
+    { t: 1, titre: "Il a fini son salut", txt: "Les bras sont revenus en bas et le bouchon est monté dans la cloche. S'il est long, il en reste un peu dans le goulot : un dernier coup de poignet suffit." },
+  ],
+  texte: [
+    ["Une crémaillère qui a le droit de tourner", "Une crémaillère, c'est une règle à dents qu'une roue dentée fait avancer. Avec des dents droites, la tige serait bloquée : impossible de la visser. Ici, les dents font tout le tour. La tige peut donc tourner sur elle-même et rester en prise avec les pignons."],
+    ["Des bras contre un bouchon têtu", "Un bouchon serré demande une bonne quarantaine de kilos de traction, selon un guide australien du vin. Chaque bras est un levier : ta main est loin de l'axe, les dents en sont tout près. Et comme la cloche s'appuie sur le goulot, tu pousses vers le bas au lieu de tirer la bouteille entre tes genoux."],
+    ["Une idée de 1888", "Le Britannique Heeley fait breveter un tire-bouchon à double levier en 1888. Domenico Rosati, né en Italie, obtient un brevet américain pour sa version à crémaillère et pignons en 1930. En France, on le surnomme parfois « Charles de Gaulle », à cause des bras levés."],
+  ],
+  pieces: {
+    poignee: ["Poignée", "On la tourne pour visser. Le trou au milieu sert souvent de décapsuleur."],
+    tige: ["Tige à anneaux", "La pièce maligne. Ses dents font tout le tour, alors elle tourne et coulisse à la fois."],
+    pignons: ["Pignons", "Deux roues dentées, prises dans les anneaux. Elles changent une rotation en montée."],
+    bras: ["Bras", "Deux longs leviers, d'un seul bloc avec les pignons. Plus ils sont longs, moins tu forces."],
+    axes: ["Axes", "Les bras pivotent autour. Ils encaissent tout l'effort et le passent à la cloche."],
+    meche: ["Mèche", "La vis en spirale, qu'on appelle aussi le ver. Elle s'ancre dans le liège."],
+    cloche: ["Cloche", "Elle centre la mèche et s'appuie sur le goulot pendant qu'on extrait le bouchon."],
+    bouchon: ["Bouchon", "Du liège comprimé, qui pousse contre le verre. C'est ce frottement qu'il faut vaincre."],
+    goulot: ["Goulot", "Le col de la bouteille. Il sert de point d'appui à tout le reste."],
+  },
+  sources: [
+    ["CooksInfo, Corkscrews", "https://www.cooksinfo.com/corkscrews"],
+    ["Nicks, The Principles of Corkscrew Design", "https://www.nicks.com.au/info/vintage-school/vintage-school-3-8-761439"],
+    ["Wikipédia (en), Corkscrew", "https://en.wikipedia.org/wiki/Corkscrew"],
+    ["Limonadier, Tire-bouchon Charles de Gaulle : origine et histoire", "https://limonadier.co/en/blogs/la-revue-du-vin-et-champagne/tire-bouchon-charles-de-gaulle-origine"],
+  ],
+},
+{
   id: 'stylo', date: '2026-12-24', nom: 'Le stylo à clic', couleur: '#ffd84a', duree: 12,
   question: "Pourquoi le même clic fait-il sortir puis rentrer la mine ?",
   court: "Le bouton ne pousse pas la mine directement. Il appuie sur une petite came qui tourne un peu à chaque clic. Une fois sur deux, elle se bloque en bas. La fois d'après, elle retombe en face d'une rainure et le ressort renvoie tout en haut.",
