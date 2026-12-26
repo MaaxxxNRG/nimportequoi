@@ -1,6 +1,465 @@
 {
  "actus": [
   {
+   "date": "2026-12-26",
+   "heure": "07:30",
+   "slug": "titres-restaurant-2027-courses-supermarche-loi-promulguee",
+   "sujet": "Travail",
+   "titre": "Titres-restaurant : la loi est parue, vous pourrez encore payer vos courses en 2027",
+   "seo": "Titres-restaurant 2027 : les courses restent autorisées",
+   "desc": "La loi sur les titres-restaurant est parue le 24 décembre 2026. Courses au supermarché, plafond, dimanche, fin du papier : ce qui change en 2027 et en 2028.",
+   "chapo": "Les titres-restaurant continueront de payer les pâtes, le riz et la farine après le 31 décembre. La loi qui le permet est parue au Journal officiel jeudi 24 décembre 2026, une semaine avant la fin de l'autorisation en cours. Elle prépare aussi un vrai changement pour 2028 : deux plafonds, un pour le restaurant, un pour les courses.",
+   "tendance": {
+    "recherche": "titres-restaurant",
+    "volume": null,
+    "releve": null
+   },
+   "essentiel": [
+    "La loi du 23 décembre 2026 prolonge jusqu'au 31 décembre 2027 le droit de payer ses courses alimentaires en titres-restaurant.",
+    "À partir du 1er janvier 2028, ce droit devient permanent.",
+    "Le plafond reste de 25 € par jour en 2027. En 2028, celui des restaurants sera de 20 à 50 % plus élevé que celui des magasins.",
+    "Les titres papier ne seront plus émis à partir du 1er janvier 2028."
+   ],
+   "corps": [
+    "## Peut-on encore payer ses courses en titres-restaurant en 2027 ?",
+    "Oui. Vous pourrez payer vos courses alimentaires en titres-restaurant pendant toute l'année 2027, y compris les produits à cuisiner. L'autorisation temporaire, qui devait s'arrêter le 31 décembre 2026, est repoussée d'un an par la loi n° 2026-1238, résumée par [Vie publique](https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026).",
+    "À l'origine, ces titres servaient à payer un repas prêt à manger, le midi, les jours travaillés. En août 2022, en pleine poussée des prix, le Parlement a ouvert une exception pour les aliments qu'il faut cuisiner. Elle a été prolongée plusieurs fois. Sans nouveau vote, le paquet de riz serait sorti de la liste dans quelques jours.",
+    "Environ six millions de salariés utilisent ces titres, rappelle [l'AFP, reprise par Boursorama](https://www.boursorama.com/actualite-economique/actualites/titres-restaurant-au-supermarche-la-loi-qui-perennise-le-dispositif-promulguee-4310aff3bbbb77fe837e40c2c1f03b3b). Pour eux, rien à faire : ni demande à remplir, ni carte à changer.",
+    "## Que change la loi, et à quelle date ?",
+    "Presque rien ne bouge pour les salariés le 1er janvier 2027. Le gros de la réforme arrive le 1er janvier 2028 : courses autorisées sans date de fin, double plafond, usage le dimanche pour tous et disparition du papier. Les règles qui visent les commerçants et les émetteurs démarrent plus tôt.",
+    {
+     "table": [
+      [
+       "Règle",
+       "En 2027",
+       "À partir de 2028"
+      ],
+      [
+       "Courses alimentaires",
+       "Autorisées, par prolongation",
+       "Autorisées sans date de fin"
+      ],
+      [
+       "Plafond par jour",
+       "25 € partout",
+       "Deux plafonds, montants à venir"
+      ],
+      [
+       "Dimanche et jours fériés",
+       "Seulement si vous travaillez ce jour-là",
+       "Pour tout le monde"
+      ],
+      [
+       "Titres papier",
+       "Encore possibles",
+       "Plus de nouveaux titres papier"
+      ]
+     ],
+     "legende": "Les règles pour les salariés, d'après Vie publique, Service-public et le Bulletin des communes"
+    },
+    "## Quel est le plafond des titres-restaurant ?",
+    "Le plafond est de 25 € par jour, au restaurant comme au supermarché, selon [Service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F21059?lang=en). Il n'a pas changé depuis octobre 2022 et la loi n'y touche pas pour 2027. Au-delà, il faut compléter avec un autre moyen de paiement.",
+    "En 2028, il y aura deux limites. Celle des restaurants sera supérieure de 20 à 50 % à celle des commerces alimentaires. Un exemple pour comprendre, avec des chiffres fictifs : si le plafond était de 20 € en magasin, il serait compris entre 24 et 30 € au restaurant. Les vrais montants seront fixés par décret. Ce système est prévu jusqu'à la fin de 2032.",
+    "## Pourquoi créer deux plafonds ?",
+    "L'idée est de ramener une partie des repas vers les restaurants, qui ont perdu du terrain. Ils ne captaient plus que 34,3 % des dépenses en titres-restaurant au premier trimestre 2026, contre 46,5 % à la fin de 2022. Ces chiffres de la Commission nationale des titres-restaurant sont cités par la profession et repris par [La Tribune de l'hôtellerie](https://latribunedelhotellerie.com/reforme-titres-restaurant-adoption-definitive-double-plafond-2028/).",
+    "Le Groupement des hôtelleries et restaurations de France, qui réclamait cette mesure, y voit une « victoire pour l'hospitalité française ». La grande distribution est contre. Pour la Fédération du commerce et de la distribution, deux plafonds risquent de « compliquer la vie des salariés ».",
+    "Au Parlement, le compromis est passé sans aucune voix contre le 14 décembre : 344 voix pour au Sénat, 220 voix pour et 76 abstentions à l'Assemblée nationale. Le texte venait du député Christophe Naegelen, du groupe Liot.",
+    "## Que peut-on acheter avec un titre-restaurant ?",
+    "Vous pouvez acheter des aliments prêts à manger et des produits qui servent à préparer un repas, comme les pâtes, le riz ou la farine. L'alcool et tout ce qui ne se mange pas, comme la lessive, restent exclus. Chaque magasin établit sa liste, donc un même produit peut passer dans une enseigne et pas dans une autre.",
+    "Si votre panier est mélangé, seule la partie autorisée peut être payée en titres. Pour 2028, un décret dira quelles catégories d'aliments seront écartées.",
+    "## Jusqu'à quand utiliser ses titres-restaurant 2026 ?",
+    "Vos titres de 2026 restent valables jusqu'au 28 février 2027. La règle habituelle s'applique : l'année d'émission, plus janvier et février de l'année suivante. Il faut finir ceux de 2026 avant de toucher à ceux de 2027.",
+    "S'il vous reste des titres papier après cette date, vous pouvez demander leur échange à votre employeur dans la première quinzaine de mars, indique le [Bulletin des communes](https://bulletindescommunes.net/titres-restaurant-2027/). Pour une carte, la marche à suivre dépend de l'émetteur : regardez votre application ou demandez aux ressources humaines.",
+    "## Qu'est-ce qui change pour les commerçants et les employeurs ?",
+    "Les commerçants risquent une amende à partir du 1er mars 2027 s'ils acceptent, pour des produits interdits, des titres émis à partir de 2027. Elle peut atteindre 15 000 €, ou le double de la valeur des titres concernés si ce montant est plus élevé, détaille [TPE Actu](https://tpeactu.fr/2026/12/25/titres-restaurant-amende-commercants-mars-2027/). Le droit d'accepter les titres peut être suspendu, puis retiré en cas de récidive.",
+    "Côté employeurs, dès le 1er janvier 2027, les émetteurs n'auront plus le droit d'offrir des remises pour décrocher un contrat. La part payée par l'entreprise reste la même : entre 50 et 60 % de la valeur du titre. Les émetteurs devront aussi dire chaque année aux commerçants combien ils leur prennent en commissions et en frais.",
+    "Dernière nouveauté : les salariés pourront donner leurs titres à une association d'aide alimentaire habilitée.",
+    "## Ce qu'on ne sait pas encore",
+    {
+     "liste": [
+      "Le montant exact des deux plafonds de 2028, qui dépend d'un décret.",
+      "La liste des aliments qui seront exclus à partir de 2028.",
+      "Le niveau d'un éventuel plafond sur les commissions payées par les commerçants, que la loi permet sans l'imposer.",
+      "Le nouveau seuil d'exonération de la part employeur pour 2027. Il était de 7,32 € par titre en 2026 et nous n'avons pas trouvé de chiffre officiel plus récent."
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Mon employeur doit-il me donner des titres-restaurant ?",
+     "La loi du 23 décembre ne crée aucune obligation de ce genre. Elle change la façon dont les titres sont utilisés et vendus. Pour savoir si vous y avez droit, regardez votre contrat ou votre accord d'entreprise."
+    ],
+    [
+     "Ma carte va-t-elle fonctionner dès le 1er janvier 2027 ?",
+     "Oui pour les produits alimentaires, dans la limite de 25 € par jour. La prolongation prend la suite de l'autorisation précédente, sans coupure."
+    ],
+    [
+     "Que deviennent mes titres si je quitte l'entreprise ?",
+     "Vous rendez à l'employeur ceux que vous n'avez pas utilisés. Il vous rembourse la part que vous aviez payée."
+    ],
+    [
+     "Le commerçant doit-il rendre la monnaie ?",
+     "Non, pas sur un titre papier. Avec une carte ou une application, la question ne se pose pas : vous êtes débité au centime près."
+    ]
+   ],
+   "sources": [
+    [
+     "Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+     "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026",
+     "Vie publique, décembre 2026"
+    ],
+    [
+     "Titres-restaurant : règles d'obtention et d'utilisation",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F21059?lang=en",
+     "Service-public.gouv.fr"
+    ],
+    [
+     "Titres-restaurant au supermarché : la loi qui pérennise le dispositif promulguée",
+     "https://www.boursorama.com/actualite-economique/actualites/titres-restaurant-au-supermarche-la-loi-qui-perennise-le-dispositif-promulguee-4310aff3bbbb77fe837e40c2c1f03b3b",
+     "AFP, via Boursorama, 24 décembre 2026"
+    ],
+    [
+     "Réforme titres-restaurant adoptée : double plafond en 2028",
+     "https://latribunedelhotellerie.com/reforme-titres-restaurant-adoption-definitive-double-plafond-2028/",
+     "La Tribune de l'hôtellerie, décembre 2026"
+    ],
+    [
+     "Titres-restaurant 2027 : la réforme définitivement adoptée",
+     "https://bulletindescommunes.net/titres-restaurant-2027/",
+     "Bulletin des communes, décembre 2026"
+    ],
+    [
+     "Titres-restaurant : jusqu'à 15 000 euros d'amende pour les commerçants dès mars 2027",
+     "https://tpeactu.fr/2026/12/25/titres-restaurant-amende-commercants-mars-2027/",
+     "TPE Actu, 25 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Maria Lin Kim",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/apples-and-bananas-in-brown-cardboard-box-8RaUEd8zD-U",
+    "alt": "Deux sacs en papier remplis de pommes, de bananes et d'un chou, posés sur un parquet",
+    "legende": "Des courses à cuisiner : les titres-restaurant les paieront encore en 2027. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "mot",
+    "gros": "25 €",
+    "haut": "Titres-restaurant : le plafond par jour",
+    "bas": "Inchangé en 2027, en magasin comme au restaurant",
+    "alt": "Le plafond des titres-restaurant reste de 25 euros par jour en 2027, en magasin comme au restaurant",
+    "avant": "Quel est le plafond des titres-restaurant ?"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "07:30",
+   "slug": "stationnement-passage-pieton-5-metres-1er-janvier-2027",
+   "sujet": "Transports",
+   "titre": "Stationnement avant un passage piéton : dès le 1er janvier, même une place tracée peut coûter 135 €",
+   "seo": "Stationnement passage piéton : la règle des 5 mètres en 2027",
+   "desc": "Au 1er janvier 2027, se garer moins de 5 mètres avant un passage piéton sera interdit même sur une place encore peinte. Amende, exceptions, villes en retard.",
+   "chapo": "Plus que cinq jours pour les mairies. Le 31 décembre 2026, toutes les places de stationnement situées dans les cinq mètres qui précèdent un passage piéton doivent avoir disparu. Et dès le 1er janvier 2027, l'interdiction vaudra aussi sur les cases que la commune n'a pas eu le temps d'effacer. Voici comment éviter la mauvaise surprise.",
+   "tendance": {
+    "recherche": "stationnement passage piéton",
+    "volume": null,
+    "releve": null
+   },
+   "essentiel": [
+    "Les communes ont jusqu'au 31 décembre 2026 pour supprimer les places situées moins de 5 mètres avant un passage piéton.",
+    "Dès le 1er janvier 2027, l'interdiction vise aussi les places encore peintes au sol, selon le ministère des Transports.",
+    "L'amende est de 135 €, sans retrait de point.",
+    "Les vélos et les trottinettes gardent le droit d'y stationner sur des emplacements prévus pour eux."
+   ],
+   "corps": [
+    "## Qu'est-ce qui change pour le stationnement près d'un passage piéton ?",
+    "À partir du 1er janvier 2027, il sera interdit de garer sa voiture dans les cinq mètres avant un passage piéton, même sur une place encore tracée. Le ministère des Transports l'a écrit noir sur blanc dans une [réponse au sénateur Thomas Dossus](https://nosparlementaires.fr/question/SEQ251206889), publiée le 18 juin 2026.",
+    "La distance n'a rien de nouveau. Le Code de la route interdit déjà de s'arrêter là, avec une exception de taille : les emplacements marqués au sol. Si la mairie avait peint une case, vous étiez en règle. C'est cette exception qui tombe.",
+    "La consigne donnée aux communes date, elle, de la loi d'orientation des mobilités du 24 décembre 2019. Elle s'appliquait tout de suite à chaque chantier de voirie. Pour le reste des rues, les maires avaient sept ans, a rappelé le ministère au [député Jean-Didier Berger](https://questions.assemblee-nationale.fr/q17/17-9402QE.htm). Le délai expire jeudi.",
+    "## Comment mesurer les 5 mètres ?",
+    "Les cinq mètres se comptent avant le passage piéton, dans le sens de la circulation. Concrètement, c'est le bout de rue que vous longez juste avant d'atteindre les bandes blanches. L'espace situé après le passage n'est pas visé par cette règle.",
+    "Cinq mètres, c'est à peu près la longueur d'une grande voiture. Un bon repère : si une berline ne rentre pas entre votre pare-chocs avant et la première bande, avancez votre recherche. Dans une rue à double sens, chaque côté a donc sa zone interdite, placée de part et d'autre du passage.",
+    "## Quelle amende risque-t-on ?",
+    "L'amende est de 135 €, car ce stationnement est classé « très gênant ». Elle passe à 375 € si vous tardez à payer. Aucun point n'est retiré du permis, mais la voiture peut partir à la fourrière si le conducteur est absent ou refuse de la déplacer, précise [Service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34212?lang=fr).",
+    {
+     "table": [
+      [
+       "Situation",
+       "Jusqu'au 31 décembre 2026",
+       "Dès le 1er janvier 2027"
+      ],
+      [
+       "Moins de 5 m avant, sans marquage",
+       "Interdit, 135 €",
+       "Interdit, 135 €"
+      ],
+      [
+       "Moins de 5 m avant, sur une place tracée",
+       "Autorisé",
+       "Interdit, 135 €"
+      ],
+      [
+       "Vélo ou trottinette sur un emplacement prévu",
+       "Autorisé",
+       "Autorisé"
+      ],
+      [
+       "Après le passage piéton",
+       "Non visé par cette règle",
+       "Non visé par cette règle"
+      ]
+     ],
+     "legende": "Ce que change l'échéance, d'après Service-public et la réponse du ministère des Transports du 18 juin 2026"
+    },
+    "## Pourquoi supprimer ces places de parking ?",
+    "Une voiture garée juste avant un passage piéton cache la personne qui s'apprête à traverser. L'automobiliste la découvre au dernier moment, et elle ne le voit pas arriver non plus. Le problème est pire pour un enfant, plus petit que le capot, et devant un utilitaire.",
+    "Le sujet reste brûlant. En 2025, 503 piétons ont été tués dans l'Hexagone et en Corse, soit 47 de plus qu'en 2024, selon le [bilan de l'Observatoire de la sécurité routière](https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2026-06/Accidentalit%C3%A9_Routi%C3%A8re_2025_v7.pdf). Un peu plus de la moitié avaient 65 ans ou plus, et près des deux tiers sont morts en agglomération.",
+    "Ces chiffres portent sur tous les accidents de piétons. Le bilan que nous avons consulté ne dit pas combien se sont produits sur un passage protégé, ni combien sont dus à une voiture mal garée.",
+    "## Quelles villes sont en retard ?",
+    "Toutes les communes ne seront pas prêtes. Paris et Montpellier sont en retard, tandis que Lille dit avoir presque fini, d'après des reportages de Franceinfo résumés par [12 Actu](https://www.12actu.com/2026/12/11/passages-pietons-les-places-de-stationnement-juste-avant-doivent-disparaitre-dici-le-31-decembre). À Montpellier, 800 places sont concernées et aucun chantier n'était lancé mi-décembre, selon France 2, cité par [NosParlementaires](https://nosparlementaires.fr/actualites/stationnement-passage-pieton-5-metres-interdit-1er-janvier).",
+    "Dans la capitale, il restait environ 3 000 places à supprimer en novembre, selon [Demotivateur](https://www.demotivateur.fr/vie-pratique/paris-doit-encore-supprimer-environ-3-000-places-de-stationnement-avant-le-31-d-eacute-cembre-la-r-egrave-gle-des-5-m-egrave-tres-devant-les-passages-pi-eacute-tons-arrive-agrave-eacute-ch-eacute-ance-51228). Lyon a commencé plus tôt : 1 600 emplacements y avaient déjà été transformés à la fin de 2025.",
+    "Les petites communes s'y mettent aussi. À Montagnac, dans l'Hérault, les agents municipaux ont dû traiter 25 places. La solution la moins chère, une croix jaune au sol, revient à 80 €. Un massif de fleurs coûte 1 500 €.",
+    "## Que faire si la place est encore dessinée ?",
+    "Ne vous fiez plus à la peinture. Si la case se trouve à moins de cinq mètres avant les bandes blanches, le plus sûr est d'aller plus loin, même si aucun panneau ne l'indique. Le ministère demande aux communes d'effacer le marquage et de revoir leurs arrêtés, mais l'interdiction ne dépend pas de l'avancée des travaux.",
+    "Si vous recevez une amende sur une place encore tracée, prenez des photos de l'emplacement avant qu'il ne change. Vous pourrez les joindre à une contestation. Personne ne peut garantir qu'elle aboutira : cet article informe, il ne remplace pas un conseil juridique.",
+    "## Que deviennent les places supprimées ?",
+    "L'espace libéré peut accueillir des arceaux à vélos ou un stationnement pour trottinettes, qui ne bouchent pas la vue. C'est la seule exception écrite dans la loi. Les places réservées aux motos n'en font pas partie.",
+    "Les terrasses de café ne sont pas interdites à cet endroit, d'après le ministère. Il pose une condition : elles ne doivent pas faire écran entre les piétons et les véhicules.",
+    "## Ce qu'on ne sait pas encore",
+    {
+     "liste": [
+      "Combien de places ont été supprimées dans tout le pays : nous n'avons trouvé aucun bilan national.",
+      "Si les policiers et les agents municipaux verbaliseront dès les premiers jours sur les places encore peintes.",
+      "Comment les tribunaux traiteront les contestations d'automobilistes garés sur une case que la mairie n'avait pas effacée.",
+      "Ce que risque une commune en retard : la loi ne prévoit pas de sanction particulière."
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "La règle vaut-elle aussi pour un arrêt de deux minutes ?",
+     "Oui. Dans cette zone, l'arrêt est traité comme le stationnement, même avec les feux de détresse. Mieux vaut déposer votre passager un peu plus loin."
+    ],
+    [
+     "Et si je me gare juste après le passage piéton ?",
+     "La règle des cinq mètres ne vise que l'amont. Se garer sur les bandes elles-mêmes reste interdit, et les autres règles de la rue continuent de s'appliquer."
+    ],
+    [
+     "Une carte de stationnement pour personne handicapée change-t-elle quelque chose ?",
+     "L'exception prévue par la loi ne cite que les vélos et les engins de déplacement personnel. Demandez à votre mairie où ont été déplacées les places adaptées."
+    ],
+    [
+     "Les places supprimées seront-elles recréées ailleurs ?",
+     "Rien n'y oblige les communes dans les textes que nous avons consultés. C'est donc une décision locale, à suivre auprès de votre mairie."
+    ]
+   ],
+   "sources": [
+    [
+     "Application de la loi LOM au stationnement près des passages piétons, réponse à Thomas Dossus",
+     "https://nosparlementaires.fr/question/SEQ251206889",
+     "Ministère des Transports, réponse du 18 juin 2026, via NosParlementaires"
+    ],
+    [
+     "Question n° 9402 : application de l'article L. 118-5-1 du code de la voirie routière",
+     "https://questions.assemblee-nationale.fr/q17/17-9402QE.htm",
+     "Assemblée nationale, réponse du 9 septembre 2025"
+    ],
+    [
+     "Amende pour stationnement interdit",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212?lang=fr",
+     "Service-public.gouv.fr"
+    ],
+    [
+     "L'accidentalité routière en France : principaux résultats 2025",
+     "https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2026-06/Accidentalit%C3%A9_Routi%C3%A8re_2025_v7.pdf",
+     "Observatoire national interministériel de la sécurité routière, juin 2026"
+    ],
+    [
+     "Stationnement passage piéton : 5 mètres interdits au 1er janvier",
+     "https://nosparlementaires.fr/actualites/stationnement-passage-pieton-5-metres-interdit-1er-janvier",
+     "NosParlementaires, décembre 2026"
+    ],
+    [
+     "Passages piétons : les places juste avant doivent disparaître",
+     "https://www.12actu.com/2026/12/11/passages-pietons-les-places-de-stationnement-juste-avant-doivent-disparaitre-dici-le-31-decembre",
+     "12 Actu, 11 décembre 2026"
+    ],
+    [
+     "Paris doit encore supprimer environ 3 000 places",
+     "https://www.demotivateur.fr/vie-pratique/paris-doit-encore-supprimer-environ-3-000-places-de-stationnement-avant-le-31-d-eacute-cembre-la-r-egrave-gle-des-5-m-egrave-tres-devant-les-passages-pi-eacute-tons-arrive-agrave-eacute-ch-eacute-ance-51228",
+     "Demotivateur, 11 novembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Bastien Nvs",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-cross-walk-in-front-of-a-large-building-fVUG8c1ljMs",
+    "alt": "Un passage piéton devant une brasserie à l'angle de deux rues parisiennes",
+    "legende": "Un passage piéton à Paris, où la vue est dégagée. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "mot",
+    "gros": "5 mètres",
+    "haut": "La zone interdite aux voitures",
+    "bas": "Avant chaque passage piéton : 135 € d'amende",
+    "alt": "Il est interdit de garer une voiture dans les 5 mètres avant un passage piéton, sous peine de 135 euros d'amende",
+    "avant": "Comment mesurer les 5 mètres ?"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "07:30",
+   "slug": "revendre-cadeaux-noel-2026-annonces-impots-retour",
+   "sujet": "Économie",
+   "titre": "Revendre ses cadeaux de Noël : déjà 330 000 annonces sur eBay, et ce que dit le fisc",
+   "seo": "Revendre ses cadeaux de Noël : annonces, impôts et retours",
+   "desc": "eBay comptait près de 330 000 nouvelles annonces le 25 décembre 2026 à 7 heures. Qui revend, pourquoi, faut-il payer des impôts et peut-on rendre un cadeau ?",
+   "chapo": "Le papier cadeau n'était pas encore ramassé. Vendredi 25 décembre 2026, à 7 heures du matin, eBay comptait déjà près de 330 000 nouvelles annonces. Revendre un cadeau de Noël n'étonne plus grand monde, et l'argent récupéré sert de plus en plus à payer les factures. Avant de poster la vôtre, voici ce qu'il faut savoir sur les impôts et les retours.",
+   "tendance": {
+    "recherche": "revendre cadeaux de Noël",
+    "volume": null,
+    "releve": null
+   },
+   "essentiel": [
+    "eBay avait enregistré près de 330 000 nouvelles annonces le 25 décembre 2026 à 7 heures.",
+    "Selon une étude Kantar pour eBay, 46 % des 16-64 ans ont déjà revendu ou réoffert un cadeau qui ne leur allait pas.",
+    "Vendre un objet personnel dont on ne veut plus n'est en principe pas imposable.",
+    "Un cadeau acheté en ligne peut être renvoyé dans les 14 jours après la livraison. En magasin, c'est l'enseigne qui décide."
+   ],
+   "corps": [
+    "## Combien de cadeaux de Noël sont revendus en 2026 ?",
+    "Près de 330 000 annonces avaient été mises en ligne sur eBay le 25 décembre à 7 heures, rapporte [l'AFP](https://www.boursedirect.fr/fr/actualites/categorie/economie/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne-afp-82ad834362ae129a67a5c8007620a0ea7058c5f5). À Noël, la plateforme voit arriver quatre fois plus de nouvelles annonces que le reste de l'année, selon sa directrice générale en France, Sarah Tayeb. Elle renforce ses équipes de 30 à 40 %.",
+    "La vague ne fait que commencer. Easy Cash, Leboncoin et Vinted attendent ensemble près d'un million d'annonces entre Noël et le jour de l'An, d'après RTL, cité par [6Médias](https://actu.orange.fr/france/presses-par-la-crise-du-pouvoir-d-achat-les-francais-commencent-a-revendre-leur-cadeau-de-noel-l-express-via-6medias-CNT000002uj7ao.html).",
+    "Ces chiffres viennent des plateformes. Une nouvelle annonce n'est pas forcément un cadeau reçu la veille, et une annonce n'est pas une vente. Ils montrent un élan, pas un compte exact.",
+    "## Qui revend ses cadeaux de Noël ?",
+    "Presque un adulte sur deux l'a déjà fait. Une étude Kantar réalisée pour eBay estime que 46 % des 16-64 ans, soit environ 20 millions de personnes, ont déjà revendu ou réoffert un cadeau qui ne leur convenait pas, relaie [Europe 1](https://www.europe1.fr/societe/lego-parfums-jouets-les-cadeaux-de-noel-envahissent-les-plateformes-de-revente-1263796). C'est un cumul sur toute une vie, pas le chiffre de cette année.",
+    "L'âge change tout. Plus de 60 % des 16-34 ans revendent en ligne, contre 25 % des 55-64 ans. De son côté, Vinted avance que 19 % des personnes qui reçoivent un cadeau non désiré choisissent de le revendre. Les autres le gardent, le donnent ou l'oublient dans un placard.",
+    "Les vêtements sont les premiers à repartir. Les livres, les jeux vidéo et les jouets suivent souvent le même chemin.",
+    "## Pourquoi revendre un cadeau ?",
+    "L'argent sert d'abord à souffler. Parmi les personnes qui comptent revendre, 39 % veulent mettre la somme de côté et 37 % s'en serviront pour payer les factures d'après Noël. Un an plus tôt, elles n'étaient que 27 % à citer les factures. Se faire plaisir n'est plus la raison principale.",
+    {
+     "table": [
+      [
+       "Ce que feront les vendeurs de l'argent",
+       "2025",
+       "2026"
+      ],
+      [
+       "Payer les factures d'après Noël",
+       "27 %",
+       "37 %"
+      ],
+      [
+       "Mettre de côté",
+       "Non communiqué",
+       "39 %"
+      ]
+     ],
+     "legende": "Part des personnes qui envisagent de revendre un cadeau, étude Kantar pour eBay citée par l'AFP"
+    },
+    "Le climat s'y prête. L'Insee prévoit une hausse des prix autour de 3 % jusqu'en février 2027, après un pic à 3,4 % en octobre 2026.",
+    "## Faut-il payer des impôts quand on revend un cadeau ?",
+    "Non, dans la plupart des cas. Vendre un objet personnel dont on ne veut plus n'est en principe pas imposable, indique le [ministère de l'Économie](https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/economie-collaborative-comment-declarer-vos-revenus). Vous n'avez donc rien à déclarer pour un pull trop petit ou un jeu en double.",
+    "Il existe des exceptions :",
+    {
+     "liste": [
+      "Les bijoux, les montres et les objets d'art ou de collection vendus plus de 5 000 € sont taxés.",
+      "L'or, l'argent et le platine sont taxés dès le premier euro.",
+      "Acheter ou fabriquer des objets pour les revendre est une activité. Là, les revenus se déclarent."
+     ]
+    },
+    "Pour les objets de valeur, le taux est de 6 % au-dessus de 5 000 €, et de 11 % pour les métaux précieux, plus 0,5 % de contribution sociale, d'après [la fiche de Bercy](https://www.economie.gouv.fr/particuliers/vente-objet-precieux-fiscalite-taxe).",
+    "## Que transmettent Vinted, eBay ou Leboncoin au fisc ?",
+    "Les plateformes signalent vos ventes à l'administration si vous atteignez 30 opérations ou dépassez 2 000 € dans l'année. Ce seuil déclenche un envoi d'informations. Il ne crée pas d'impôt à lui seul.",
+    "Le ministère donne un exemple parlant : 32 ventes de vêtements d'enfant, pour 160 € en tout, sont bien transmises, mais elles ne sont pas imposables. La plateforme vous envoie un récapitulatif en janvier. Gardez-le, et vérifiez au printemps ce qui apparaît sur votre déclaration.",
+    "## Peut-on rendre un cadeau plutôt que le revendre ?",
+    "Oui, s'il a été acheté à distance. L'acheteur a 14 jours pour changer d'avis, à compter du lendemain de la livraison et sans donner de raison, rappelle [Service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485?). Si le dernier jour tombe un week-end ou un jour férié, le délai va jusqu'au jour ouvré suivant.",
+    "Un exemple : pour un colis reçu le samedi 12 décembre, le délai se termine le samedi 26. Il est donc repoussé au lundi 28 décembre. Les frais de renvoi sont en général à la charge de l'acheteur, et c'est lui qui est remboursé. Certains produits ne se rendent pas, comme les objets personnalisés ou les CD et logiciels déballés.",
+    "En magasin, la loi ne prévoit aucun droit de changer d'avis. L'échange et le remboursement dépendent de l'enseigne, souligne l'[Institut national de la consommation](https://inc-conso.fr/content/cadeaux-de-noel-non-reception-et-retour). Regardez le ticket : si le magasin a promis un échange, il doit tenir parole. Et si l'objet est défectueux, le vendeur doit le réparer ou le remplacer.",
+    "## Comment revendre un cadeau sans vexer ?",
+    "Vérifiez d'abord qu'aucune carte ni petit mot ne traîne dans la boîte. Évitez la photo où l'on reconnaît le salon familial. Si vous préférez réoffrir l'objet, notez qui vous l'a donné : cela évite de le rendre à la même personne l'an prochain.",
+    "Pour le prix, regardez les annonces déjà en ligne pour le même objet. Avec autant de vendeurs au même moment, les cadeaux les plus courants risquent d'être en concurrence.",
+    "## Ce qu'on ne sait pas encore",
+    {
+     "liste": [
+      "Combien de ces annonces aboutiront à une vente, et à quel prix.",
+      "La part des vrais cadeaux de Noël parmi les nouvelles annonces du 25 décembre.",
+      "Le détail de l'étude Kantar : nous n'avons eu accès qu'aux résultats repris par la presse. Elle a été commandée par eBay, qui a un intérêt dans le sujet."
+     ]
+    }
+   ],
+   "faq": [
+    [
+     "Je dépasse 30 ventes dans l'année : vais-je être imposé ?",
+     "Pas automatiquement. Ce nombre fait seulement partir vos données vers l'administration. Si vous vendez vos propres affaires, la règle de base reste l'absence d'impôt."
+    ],
+    [
+     "Peut-on revendre un cadeau encore sous garantie ?",
+     "Oui. Gardez la facture ou le ticket si vous l'avez : l'acheteur pourra s'en servir pour prouver la date d'achat en cas de panne."
+    ],
+    [
+     "Le vendeur peut-il m'imposer un avoir ?",
+     "Pour un achat en ligne annulé à temps, non : c'est un remboursement. En magasin, pour un simple changement d'avis, l'enseigne peut proposer un avoir."
+    ],
+    [
+     "Qui doit demander le retour, moi ou la personne qui m'a offert le cadeau ?",
+     "C'est l'acheteur qui a passé la commande. Demandez-lui de lancer le retour depuis son compte."
+    ]
+   ],
+   "sources": [
+    [
+     "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
+     "https://www.boursedirect.fr/fr/actualites/categorie/economie/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-d-achat-en-berne-afp-82ad834362ae129a67a5c8007620a0ea7058c5f5",
+     "AFP, via Bourse Direct, 25 décembre 2026"
+    ],
+    [
+     "Les cadeaux de Noël envahissent les plateformes de revente",
+     "https://www.europe1.fr/societe/lego-parfums-jouets-les-cadeaux-de-noel-envahissent-les-plateformes-de-revente-1263796",
+     "Europe 1 avec AFP, 25 décembre 2026"
+    ],
+    [
+     "Les Français commencent à revendre leur cadeau de Noël",
+     "https://actu.orange.fr/france/presses-par-la-crise-du-pouvoir-d-achat-les-francais-commencent-a-revendre-leur-cadeau-de-noel-l-express-via-6medias-CNT000002uj7ao.html",
+     "6Médias et L'Express, via Orange, 25 décembre 2026"
+    ],
+    [
+     "Économie collaborative : comment déclarer vos revenus ?",
+     "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/economie-collaborative-comment-declarer-vos-revenus",
+     "Ministère de l'Économie"
+    ],
+    [
+     "Vente d'objets précieux : quelle fiscalité ?",
+     "https://www.economie.gouv.fr/particuliers/vente-objet-precieux-fiscalite-taxe",
+     "Ministère de l'Économie"
+    ],
+    [
+     "Achat à distance : droit de rétractation du consommateur",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485?",
+     "Service-public.gouv.fr"
+    ],
+    [
+     "Cadeaux de Noël : non-réception et retour",
+     "https://inc-conso.fr/content/cadeaux-de-noel-non-reception-et-retour",
+     "Institut national de la consommation"
+    ]
+   ],
+   "photo": {
+    "auteur": "Juliana Malta",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/gift-box-lot-YwutubGmzSU",
+    "alt": "Des mains nouent un ruban rouge et blanc sur un cadeau en papier kraft, au milieu d'autres paquets",
+    "legende": "Emballé, déballé, parfois remis en vente. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "points",
+    "total": 100,
+    "partie": 46,
+    "haut": "46 personnes sur 100",
+    "bas": "ont déjà revendu ou réoffert un cadeau (16-64 ans)",
+    "alt": "46 % des 16-64 ans ont déjà revendu ou réoffert un cadeau, selon une étude Kantar pour eBay",
+    "avant": "Qui revend ses cadeaux de Noël ?"
+   }
+  },
+  {
    "date": "2026-12-25",
    "heure": "07:22",
    "slug": "grippe-epidemie-france-noel-urgences-pic",
