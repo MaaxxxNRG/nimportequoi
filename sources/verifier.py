@@ -36,13 +36,16 @@ for a in A:
     if s in vus: faute('adresse en double :', s)
     vus.add(s)
     if a['date'] != der: continue
-    t = json.dumps([a['chapo'], a['essentiel'], a['corps'], a['faq']], ensure_ascii=False); n = len(re.sub(r'\(https?:[^)]*\)', '', t).split())
-    if n < 900: faute(s, ': trop court,', n, 'mots (900 au moins)')
+    t = json.dumps([a['chapo'], a['essentiel'], a['corps'], a.get('faq', [])], ensure_ascii=False); n = len(re.sub(r'\((?:https?|nq):[^)]*\)', '', t).split())
+    if n < 650: faute(s, ': trop court,', n, 'mots (650 au moins)')
+    ex, it = re.findall(r'\]\(https', t), re.findall(r'\]\(nq:', t); H = [b for b in a['corps'] if isinstance(b, str) and b.startswith('## ')]
+    if not 1 <= len(ex) <= 2: faute(s, ': il faut un ou deux liens externes dans le texte, il y en a', len(ex))
+    if len(it) > 3 or (not it and not a.get('sans_lien')): faute(s, ': un à trois liens internes [texte](nq:page.html), ou sans_lien avec la raison si rien n\'est pertinent')
+    if sum(h.rstrip().endswith('?') for h in H) > 1: faute(s, ': un seul intertitre en question au plus')
     for k, m in (('seo', 62), ('desc', 160), ('titre', 110)):
         if len(a[k]) > m: faute(s, ':', k, len(a[k]), 'signes, maximum', m)
     if len(a['sources']) < 3 or any(not x[1].startswith('https://') for x in a['sources']): faute(s, ': il faut au moins 3 sources en https')
-    if len(a['faq']) < 3 or len(a['essentiel']) < 3: faute(s, ": l'essentiel et la FAQ demandent 3 entrées au moins")
-    if not any(isinstance(b, str) and b.startswith("## Ce qu'on ne sait pas") for b in a['corps']): faute(s, ": il manque « Ce qu'on ne sait pas encore »")
+    if len(a['essentiel']) < 3: faute(s, ": l'essentiel demande 3 entrées au moins")
     if any(not a.get('photo', {}).get(k) for k in ('auteur', 'licence', 'page', 'alt', 'legende')): faute(s, ': photo sans crédit complet')
     if '—' in t or '–' in t: faute(s, ': tiret long dans le texte')
     f = os.path.join(I, 'img', 'actu', s + '.webp')

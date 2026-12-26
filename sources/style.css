@@ -249,3 +249,4 @@ h2{font-size:34px;margin:44px 0 14px}h3{font-size:27px;line-height:1.08;margin:3
 @media(min-width:761px) and (max-width:1240px){.nav .large{gap:10px}#nav{gap:0;margin-left:-8px}#nav a{padding:0 8px;gap:6px;font-size:16px}}
 @media(min-width:1001px) and (max-width:1120px){.nav .hasard{font-size:0;gap:0}}
 .fils header>a{margin-left:auto}
+.fil .quand{display:block!important}.fil .quand a,.bandeau .fil .quand a{display:inline!important;opacity:1;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px}
