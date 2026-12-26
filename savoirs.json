@@ -6,6 +6,7 @@
       "date": "2026-11-15",
       "domaine": "Zoologie",
       "titre": "Le poulpe a trois cœurs, et l'un d'eux s'arrête quand il nage",
+      "seo": "Pourquoi le poulpe a trois cœurs et le sang bleu",
       "chapo": "Du sang bleu et trois pompes au lieu d'une : l'anatomie du poulpe a l'air extravagante. Elle répond en fait à un problème très concret, respirer et bouger sous l'eau.",
       "chiffre": {
         "valeur": "3",
@@ -67,6 +68,7 @@
       "date": "2026-11-16",
       "domaine": "Géographie",
       "titre": "Le point Nemo, l'endroit le plus isolé de la planète",
+      "seo": "Point Nemo : l'endroit le plus isolé du monde",
       "chapo": "Au milieu du Pacifique Sud, un point d'océan se trouve plus loin de toute terre que n'importe quel autre. Quand la Station spatiale internationale passe au-dessus, les humains les plus proches sont des astronautes.",
       "chiffre": {
         "valeur": "2 688 km",
@@ -125,6 +127,7 @@
       "date": "2026-11-17",
       "domaine": "Informatique",
       "titre": "Le premier « bug » informatique était un vrai insecte, mais le mot existait déjà",
+      "seo": "D'où vient le mot « bug » ? Le vrai insecte de l'histoire",
       "chapo": "En 1947, des ingénieurs de Harvard retrouvent un papillon de nuit coincé dans leur calculateur et le collent dans leur journal de bord. L'histoire est vraie. Elle n'explique pourtant pas l'origine du mot.",
       "chiffre": {
         "valeur": "1947",
@@ -185,6 +188,7 @@
       "date": "2026-11-18",
       "domaine": "Langue française",
       "titre": "« Nénuphar » s'est longtemps écrit « nénufar », et c'est toujours correct",
+      "seo": "Nénuphar ou nénufar : quelle est la bonne orthographe ?",
       "chapo": "Le « ph » de nénuphar a l'air savant et grec. Il a pourtant été plaqué tardivement sur un mot venu de Perse, et l'Académie française donne aujourd'hui « nénufar » en premier.",
       "chiffre": {
         "valeur": "1935",
@@ -244,6 +248,7 @@
       "date": "2026-11-19",
       "domaine": "Mathématiques",
       "titre": "À 23 personnes, il y a plus d'une chance sur deux que deux soient nées le même jour",
+      "seo": "Paradoxe des anniversaires : pourquoi 23 personnes suffisent",
       "chapo": "C'est le paradoxe des anniversaires. Il n'a rien d'un vrai paradoxe : il montre surtout que notre intuition compte mal les paires.",
       "chiffre": {
         "valeur": "50,7 %",
@@ -307,6 +312,7 @@
       "date": "2026-11-20",
       "domaine": "Histoire",
       "titre": "En 1582, dix jours ont disparu du calendrier",
+      "seo": "1582 : pourquoi dix jours ont disparu du calendrier",
       "chapo": "Les Romains qui se sont couchés le jeudi 4 octobre 1582 se sont réveillés le vendredi 15. Personne n'a perdu dix jours de vie : c'est le calendrier qu'on a remis à l'heure.",
       "chiffre": {
         "valeur": "10",
@@ -370,6 +376,7 @@
       "date": "2026-11-21",
       "domaine": "Psychologie",
       "titre": "L'effet Dunning-Kruger existe, mais pas sous la forme qui circule partout",
+      "seo": "Effet Dunning-Kruger : ce que l'étude dit vraiment",
       "chapo": "« Les incompétents ne savent pas qu'ils sont incompétents. » La formule a fait le tour d'Internet. L'étude d'origine, et les débats qu'elle a suscités, sont plus nuancés.",
       "chiffre": {
         "valeur": "1999",
@@ -433,6 +440,7 @@
       "date": "2026-11-22",
       "domaine": "Botanique",
       "titre": "Une fleur qui « entend » les abeilles sucre son nectar en trois minutes",
+      "seo": "Les fleurs entendent-elles les abeilles ? Ce que dit l'étude",
       "chapo": "Sans oreilles ni cerveau, l'onagre des plages réagit au bourdonnement de ses pollinisateurs. Une découverte israélienne qui a ouvert un champ de recherche encore très débattu : l'acoustique des plantes.",
       "chiffre": {
         "valeur": "+20 %",
@@ -496,6 +504,7 @@
       "date": "2026-11-23",
       "domaine": "Corps humain",
       "titre": "La « carte de la langue » est un mythe né d'un graphique mal lu",
+      "seo": "Carte de la langue : d'où vient le mythe des zones du goût",
       "chapo": "Le sucré sur la pointe, l'amer au fond : ce schéma des manuels scolaires vient d'une erreur de lecture des années 1940. Toute la langue perçoit toutes les saveurs.",
       "chiffre": {
         "valeur": "1901",
@@ -550,6 +559,7 @@
       "date": "2026-11-24",
       "domaine": "Astronomie",
       "titre": "La Lune s'éloigne de la Terre de 3,8 centimètres chaque année",
+      "seo": "Pourquoi la Lune s'éloigne de la Terre de 3,8 cm par an",
       "chapo": "Depuis 1969, des miroirs déposés sur la Lune renvoient des tirs de laser vers la Terre. Ils ont révélé que notre satellite prend lentement le large, et que nos journées s'allongent en retour.",
       "chiffre": {
         "valeur": "3,8 cm",
@@ -609,6 +619,7 @@
       "date": "2026-11-25",
       "domaine": "Musique",
       "titre": "Le frisson musical : le cerveau libère de la dopamine avant même le passage attendu",
+      "seo": "Frisson musical : pourquoi la musique donne des frissons",
       "chapo": "Ce petit frisson qui parcourt le dos au moment d'un refrain adoré a été traqué au scanner. Il mobilise le même circuit de la récompense que la nourriture ou l'argent, et il commence dès l'attente.",
       "chiffre": {
         "valeur": "15 s",
@@ -668,6 +679,7 @@
       "date": "2026-11-26",
       "domaine": "Physique",
       "titre": "Pourquoi un spaghetti sec ne se casse presque jamais en deux morceaux",
+      "seo": "Pourquoi un spaghetti ne se casse presque jamais en deux",
       "chapo": "Pliez un spaghetti cru jusqu'à la rupture : il vole presque toujours en trois éclats ou plus. Deux équipes de physiciens ont mis vingt ans d'images ultrarapides et d'équations sur cette énigme de cuisine qui avait intrigué Richard Feynman.",
       "chiffre": {
         "valeur": "250°",
@@ -720,6 +732,7 @@
       "date": "2026-11-27",
       "domaine": "Chimie",
       "titre": "Si l'oignon fait pleurer, c'est à cause d'une enzyme découverte seulement en 2002",
+      "seo": "Pourquoi l'oignon fait pleurer : l'enzyme responsable",
       "chapo": "Pendant des décennies, les chimistes ont cru que le gaz lacrymogène de l'oignon se formait tout seul. Une équipe japonaise a montré qu'il faut une enzyme dédiée, et des physiciens de Cornell ont depuis filmé le jet de gouttelettes que libère chaque coup de couteau.",
       "chiffre": {
         "valeur": "2002",
@@ -777,6 +790,7 @@
       "date": "2026-11-28",
       "domaine": "Archéologie",
       "titre": "Le plus vieux papyrus écrit raconte le chantier de la Grande Pyramide",
+      "seo": "Le plus vieux papyrus écrit raconte la Grande Pyramide",
       "chapo": "Il y a environ 4 500 ans, un inspecteur nommé Merer a tenu le journal de bord de son équipe de bateliers. Retrouvé en 2013 au bord de la mer Rouge, ce document décrit de l'intérieur l'acheminement des pierres de la pyramide de Khéops.",
       "chiffre": {
         "valeur": "4 500 ans",
@@ -833,6 +847,7 @@
       "date": "2026-11-29",
       "domaine": "Cinéma",
       "titre": "L'effet Koulechov : un même visage semble triste ou affamé selon l'image voisine",
+      "seo": "Effet Koulechov : définition et expérience",
       "chapo": "Au début du cinéma soviétique, un jeune réalisateur aurait montré qu'un visage impassible change d'émotion selon le plan qu'on monte à côté. Un siècle plus tard, les chercheurs ont remis l'expérience à l'épreuve, et la réponse est plus nuancée que la légende.",
       "chiffre": {
         "valeur": "137",
@@ -885,6 +900,7 @@
       "date": "2026-11-30",
       "domaine": "Économie",
       "titre": "Une tasse vaut soudain deux fois plus cher dès qu'elle vous appartient",
+      "seo": "Effet de dotation : pourquoi on surestime ce qu'on possède",
       "chapo": "Donnez une tasse à des étudiants : ils refusent de la revendre au prix que d'autres étudiants sont prêts à payer. Baptisé « effet de dotation », ce petit paradoxe a ébranlé la théorie économique classique, avant que de nouvelles expériences n'en nuancent la portée.",
       "chiffre": {
         "valeur": "× 2",
@@ -942,6 +958,7 @@
       "date": "2026-12-01",
       "domaine": "Zoologie",
       "titre": "Les corneilles reconnaissent votre visage et apprennent aux autres à vous éviter",
+      "seo": "Les corneilles reconnaissent-elles les visages humains ?",
       "chapo": "À Seattle, des chercheurs masqués ont capturé quelques corneilles. Des années plus tard, des oiseaux qui n'avaient jamais été attrapés criaient encore contre ce masque précis, et eux seulement.",
       "chiffre": {
         "valeur": "66 %",
@@ -1001,6 +1018,7 @@
       "date": "2026-12-02",
       "domaine": "Linguistique",
       "titre": "« Hein ? » : le petit mot qu'on retrouve presque à l'identique dans 31 langues",
+      "seo": "« Hein ? » : le mot qu'on retrouve dans 31 langues",
       "chapo": "Des linguistes ont comparé des conversations enregistrées sur cinq continents : partout, pour faire répéter quelqu'un, on lâche la même syllabe brève et interrogative. Et selon eux, c'est un vrai mot.",
       "chiffre": {
         "valeur": "1,4 min",
@@ -1058,6 +1076,7 @@
       "date": "2026-12-03",
       "domaine": "Sport",
       "titre": "La « main chaude » des basketteurs, longtemps jugée illusoire, existerait bel et bien",
+      "seo": "La main chaude au basket existe-t-elle vraiment ?",
       "chapo": "Pendant trente ans, la science a affirmé que les séries de paniers n'étaient qu'un mirage statistique. En 2018, deux économistes ont découvert que c'était le calcul qui se trompait.",
       "chiffre": {
         "valeur": "+13 points",
@@ -1115,6 +1134,7 @@
       "date": "2026-12-04",
       "domaine": "Géologie",
       "titre": "Les diamants ne viennent pas du charbon : la plupart précèdent les premières plantes",
+      "seo": "D'où viennent les diamants ? Pas du charbon",
       "chapo": "On imagine un morceau de charbon écrasé pendant des millénaires jusqu'à devenir pierre précieuse. Les géologues racontent une tout autre histoire, qui se joue à plus de 150 kilomètres sous nos pieds.",
       "chiffre": {
         "valeur": "3,3 milliards d'années",
@@ -1172,6 +1192,7 @@
       "date": "2026-12-05",
       "domaine": "Architecture",
       "titre": "Le béton romain se répare seul grâce à des grains de chaux pris pour des défauts",
+      "seo": "Béton romain : pourquoi il se répare tout seul",
       "chapo": "Le Panthéon et les jetées romaines tiennent debout depuis deux mille ans. Le secret tient à de petits grumeaux blancs que les archéologues jugeaient négligés, et à une recette plus brûlante qu'on ne le croyait.",
       "chiffre": {
         "valeur": "2 semaines",
@@ -1232,6 +1253,7 @@
       "date": "2026-12-06",
       "domaine": "Histoire",
       "titre": "Les Vikings n'ont jamais porté de casque à cornes : l'image date de 1876",
+      "seo": "Les Vikings portaient-ils des casques à cornes ?",
       "chapo": "Aucun casque viking à cornes n'a jamais été retrouvé. Les historiens ont reconstitué la naissance de ce cliché : un costumier d'opéra, des savants du XIXe siècle et des casques bien plus anciens, attribués au mauvais peuple.",
       "chiffre": {
         "valeur": "1876",
@@ -1289,6 +1311,7 @@
       "date": "2026-12-07",
       "domaine": "Physique",
       "titre": "Pourquoi une goutte de café sèche en anneau, et pas une goutte de whisky",
+      "seo": "Pourquoi une goutte de café sèche en anneau",
       "chapo": "La tache de café, plus foncée sur son pourtour, a résisté aux explications jusqu'en 1997. Sa physique sert aujourd'hui à mieux imprimer, peindre et analyser des gouttes de sang.",
       "chiffre": {
         "valeur": "90 %",
@@ -1347,6 +1370,7 @@
       "date": "2026-12-08",
       "domaine": "Gastronomie",
       "titre": "Le pain ne rassit pas parce qu'il sèche, mais parce que son amidon recristallise",
+      "seo": "Pourquoi le pain rassit : le rôle de l'amidon",
       "chapo": "Une baguette enfermée dans un sac étanche durcit quand même en un jour ou deux. Les chimistes des céréales ont montré que le coupable est l'amidon de la mie, qui se range peu à peu en cristaux, et qu'un passage au four peut défaire ce travail.",
       "chiffre": {
         "valeur": "60 °C",
@@ -1409,6 +1433,7 @@
       "date": "2026-12-09",
       "domaine": "Médecine",
       "titre": "Un placebo peut soulager même quand le patient sait que c'est un placebo",
+      "seo": "Effet placebo : marche-t-il même quand on le sait ?",
       "chapo": "On croyait que le placebo ne marchait qu'à condition de tromper le malade. Depuis 2010, des essais où l'on tend ouvertement une boîte marquée « placebo » montrent que l'effet ne disparaît pas forcément.",
       "chiffre": {
         "valeur": "59 %",
@@ -1471,6 +1496,7 @@
       "date": "2026-12-10",
       "domaine": "Écologie",
       "titre": "Les loups ont-ils vraiment fait renaître Yellowstone ? Vingt ans de recherche nuancent la légende",
+      "seo": "Loups de Yellowstone : ont-ils vraiment sauvé le parc ?",
       "chapo": "Le retour des loups en 1995 aurait fait reverdir les berges et changé le cours des rivières. Les études de terrain racontent une histoire plus lente, plus compliquée et toujours débattue.",
       "chiffre": {
         "valeur": "1 500 %",
@@ -1528,6 +1554,7 @@
       "date": "2026-12-11",
       "domaine": "Art",
       "titre": "L'« effet Mona Lisa » existe, mais la Joconde ne vous suit pas des yeux",
+      "seo": "La Joconde vous suit-elle des yeux ? L'effet Mona Lisa",
       "chapo": "Partout dans la salle, on croirait que son regard nous accompagne. Des psychologues ont mesuré où il se pose vraiment : légèrement à côté de nous.",
       "chiffre": {
         "valeur": "15,4°",
@@ -1588,6 +1615,7 @@
       "date": "2026-12-12",
       "domaine": "Sociologie",
       "titre": "Les « six degrés de séparation » : ce que l'expérience de Milgram a vraiment mesuré",
+      "seo": "Six degrés de séparation : ce que Milgram a mesuré",
       "chapo": "Une simple lettre confiée à des inconnus du Nebraska devait atteindre un agent de change de Boston. Ce que racontent vraiment les chiffres de cette expérience célèbre, et ce que les données de Facebook ont montré cinquante ans plus tard.",
       "chiffre": {
         "valeur": "5,2",
@@ -1647,6 +1675,7 @@
       "date": "2026-12-13",
       "domaine": "Mathématiques",
       "titre": "Pourquoi tant de nombres commencent par 1 : la loi de Benford démasque les chiffres inventés",
+      "seo": "Loi de Benford : pourquoi tant de nombres commencent par 1",
       "chapo": "Dans les longueurs des fleuves, les populations des villes ou les comptes d'une entreprise, le chiffre 1 ouvre près d'un nombre sur trois. Cette bizarrerie statistique, remarquée dès 1881, sert aujourd'hui à repérer des données truquées, avec des limites que la recherche a bien cernées.",
       "chiffre": {
         "valeur": "30,1 %",
@@ -1704,6 +1733,7 @@
       "date": "2026-12-14",
       "domaine": "Biologie",
       "titre": "Doigts fripés dans le bain : un réflexe nerveux, pas une simple éponge",
+      "seo": "Pourquoi les doigts se fripent dans l'eau",
       "chapo": "Après un long bain, le bout des doigts se plisse. On a longtemps cru que la peau gonflait d'eau comme une éponge ; la recherche montre que c'est le système nerveux qui commande ces rides, et se demande encore à quoi elles servent.",
       "chiffre": {
         "valeur": "12 %",
@@ -1761,6 +1791,7 @@
       "date": "2026-12-15",
       "domaine": "Zoologie",
       "titre": "Les éléphants s'appellent par leur « prénom », sans imiter la voix de l'autre",
+      "seo": "Les éléphants s'appellent-ils par un prénom ?",
       "chapo": "En analysant des centaines de grondements enregistrés au Kenya, une équipe a montré que les éléphants d'Afrique désignent chaque congénère par un appel qui lui est propre. Un procédé qu'on croyait réservé au langage humain.",
       "chiffre": {
         "valeur": "27,5 %",
@@ -1820,6 +1851,7 @@
       "date": "2026-12-16",
       "domaine": "Psychologie",
       "titre": "L'« effet Mozart » ne rend pas plus intelligent : ce que trente ans d'études ont montré",
+      "seo": "Effet Mozart : la musique rend-elle plus intelligent ?",
       "chapo": "En 1993, une page de Nature laissait croire qu'écouter Mozart faisait gagner des points de QI. Les études suivantes ont trouvé un effet bien réel, mais minuscule, passager et qui n'a presque rien à voir avec Mozart.",
       "chiffre": {
         "valeur": "8 à 9 points",
@@ -1877,6 +1909,7 @@
       "date": "2026-12-17",
       "domaine": "Technologie",
       "titre": "Le clavier QWERTY n'a pas été conçu pour ralentir les dactylos : il est né du télégraphe",
+      "seo": "Pourquoi le clavier est en QWERTY : la vraie origine",
       "chapo": "On raconte que les lettres du clavier ont été mélangées pour empêcher les machines à écrire de se coincer. Des chercheurs de Kyoto ont refait l'histoire : la disposition est née de bricolages successifs, pensés d'abord pour des télégraphistes.",
       "chiffre": {
         "valeur": "1868",
@@ -1934,6 +1967,7 @@
       "date": "2026-12-18",
       "domaine": "Botanique",
       "titre": "Les arbres s'entraident-ils vraiment par un « Internet » souterrain de champignons ?",
+      "seo": "Les arbres communiquent-ils par les champignons ?",
       "chapo": "L'idée d'une forêt solidaire, où de vieux « arbres mères » nourriraient leurs petits par des réseaux de champignons, a conquis le grand public. Depuis 2023, plusieurs équipes de chercheurs rappellent que les preuves de terrain sont bien plus minces que la légende.",
       "chiffre": {
         "valeur": "47",
@@ -1991,6 +2025,7 @@
       "date": "2026-12-19",
       "domaine": "Chimie",
       "titre": "L'odeur de la pluie doit beaucoup à la géosmine, une molécule de bactéries du sol",
+      "seo": "D'où vient l'odeur de la pluie ? La géosmine expliquée",
       "chapo": "Ce parfum de terre mouillée a un nom, le pétrichor, et une signature chimique que notre nez repère à l'état de traces. Elle est fabriquée par des bactéries qui s'en servent pour voyager.",
       "chiffre": {
         "valeur": "4 à 10 ng/L",
@@ -2049,6 +2084,7 @@
       "date": "2026-12-20",
       "domaine": "Astronomie",
       "titre": "La pleine Lune paraît énorme à l'horizon, mais c'est votre cerveau qui la grossit",
+      "seo": "Pourquoi la Lune paraît plus grosse à l'horizon",
       "chapo": "Au ras des toits, la Lune semble immense ; une heure plus tard, elle a l'air d'une pièce de monnaie. Les appareils photo, eux, la voient exactement de la même taille. Depuis l'Antiquité, savants et psychologues cherchent à comprendre ce tour que nous joue la vision.",
       "chiffre": {
         "valeur": "1,4 à 1,6 fois",
@@ -2106,6 +2142,7 @@
       "date": "2026-12-21",
       "domaine": "Linguistique",
       "titre": "Bouba ou kiki ? Même des poussins nés la veille associent sons et formes",
+      "seo": "Effet bouba-kiki : l'expérience refaite sur des poussins",
       "chapo": "Montrez une forme ronde et une forme hérissée : presque tout le monde appelle la première « bouba » et la seconde « kiki ». En 2026, des poussins d'un jour ont fait le même choix.",
       "chiffre": {
         "valeur": "72 %",
@@ -2163,6 +2200,7 @@
       "date": "2026-12-22",
       "domaine": "Éducation",
       "titre": "Pourquoi on comprend un peu mieux un texte imprimé que le même texte sur écran",
+      "seo": "Lire sur papier ou sur écran : que comprend-on le mieux ?",
       "chapo": "Des dizaines d'études le confirment : à contenu identique, la lecture sur papier garde un léger avantage pour comprendre un texte informatif. Et l'habitude des écrans ne le fait pas disparaître.",
       "chiffre": {
         "valeur": "171 055",
@@ -2223,6 +2261,7 @@
       "date": "2026-12-23",
       "domaine": "Zoologie",
       "titre": "En hiver, les yeux des rennes virent de l'or au bleu profond",
+      "seo": "Pourquoi les yeux des rennes changent de couleur en hiver",
       "chapo": "Au fond de l'œil du renne, un miroir change de couleur avec les saisons. Doré en été, il devient bleu pendant la nuit polaire, et cette métamorphose rend l'animal bien plus sensible à la pénombre.",
       "chiffre": {
         "valeur": "× 1 000",
@@ -2280,6 +2319,7 @@
       "date": "2026-12-24",
       "domaine": "Physique",
       "titre": "Si la glace glisse, ce n'est pas parce que le poids du patineur la fait fondre",
+      "seo": "Pourquoi la glace glisse : l'idée reçue sur la pression",
       "chapo": "L'explication par la pression s'enseigne depuis plus d'un siècle. Les mesures la contredisent, et les physiciens débattent encore de ce qui la remplace.",
       "chiffre": {
         "valeur": "−7 °C",
@@ -2337,6 +2377,7 @@
       "date": "2026-12-25",
       "domaine": "Économie",
       "titre": "Les cadeaux de Noël détruisent-ils de la valeur ? Trente ans de querelle entre économistes",
+      "seo": "Cadeaux de Noël : un gaspillage, selon les économistes ?",
       "chapo": "Un pull payé 50 euros, mais qui n'en vaut que 40 aux yeux de celui qui le reçoit : où sont passés les 10 euros ? En 1993, un économiste a pris la question au sérieux, et ses collègues se disputent encore sur la réponse.",
       "chiffre": {
         "valeur": "10 à 33 %",
@@ -2394,6 +2435,7 @@
       "date": "2026-12-26",
       "domaine": "Musique",
       "titre": "À l'aveugle, les violonistes ne reconnaissent pas un Stradivarius et préfèrent souvent un violon neuf",
+      "seo": "Stradivarius : sonne-t-il mieux qu'un violon neuf ?",
       "chapo": "Un Stradivarius peut valoir des millions d'euros, et sa sonorité passe pour inégalable. Des chercheurs ont pourtant caché l'identité des instruments à des musiciens d'élite, puis à leur public : la légende en est sortie bousculée.",
       "chiffre": {
         "valeur": "3 sur 17",
@@ -2450,6 +2492,7 @@
       "date": "2026-12-27",
       "domaine": "Histoire",
       "titre": "Nos ancêtres dormaient-ils en deux fois ? Le « premier sommeil » divise encore les historiens",
+      "seo": "Sommeil en deux fois : nos ancêtres dormaient-ils ainsi ?",
       "chapo": "Se coucher, se réveiller vers minuit, bavarder ou prier, puis se rendormir jusqu'à l'aube : cette nuit coupée en deux aurait été banale en Europe avant la révolution industrielle. L'idée a conquis le monde, mais des chercheurs la contestent.",
       "chiffre": {
         "valeur": "2 000",
@@ -2507,6 +2550,7 @@
       "date": "2026-12-28",
       "domaine": "Géologie",
       "titre": "L'Everest grandit encore, et une rivière voisine l'aide peut-être à se hisser",
+      "seo": "L'Everest grandit-il encore ? Le rôle d'une rivière",
       "chapo": "Il y a environ 89 000 ans, une rivière de l'Himalaya en aurait « avalé » une autre. En creusant une gorge géante, elle a allégé la croûte terrestre, et le toit du monde se serait soulevé de quelques dizaines de mètres.",
       "chiffre": {
         "valeur": "15 à 50 m",
@@ -2564,6 +2608,7 @@
       "date": "2026-12-29",
       "domaine": "Corps humain",
       "titre": "Pourquoi les doigts craquent : une bulle filmée en IRM a relancé un vieux débat",
+      "seo": "Pourquoi les doigts craquent : ce que l'IRM a montré",
       "chapo": "Le « crac » des articulations intrigue les scientifiques depuis 1947. Une bulle qui naît, une bulle qui éclate ? L'IRM, l'échographie et les équations ont fini par rapprocher les deux camps, et rassurer sur l'arthrose.",
       "chiffre": {
         "valeur": "20 minutes",
@@ -2621,6 +2666,7 @@
       "date": "2026-12-30",
       "domaine": "Météorologie",
       "titre": "La forme d'un flocon de neige trahit la température du nuage où il est né",
+      "seo": "Pourquoi les flocons de neige ont des formes différentes",
       "chapo": "Étoile, plaquette, aiguille ou colonne : la silhouette d'un cristal de neige dépend de quelques degrés près des conditions de sa naissance. Depuis le premier flocon fabriqué en laboratoire en 1936, les physiciens lisent ces « lettres du ciel », sans avoir encore tout déchiffré.",
       "chiffre": {
         "valeur": "−15 °C",
@@ -2678,6 +2724,7 @@
       "date": "2026-12-31",
       "domaine": "Métrologie",
       "titre": "La Terre tourne de travers, et l'heure mondiale va bientôt cesser de la suivre",
+      "seo": "Seconde intercalaire : pourquoi elle va disparaître",
       "chapo": "Depuis 1972, on glisse parfois une seconde en plus un 30 juin ou un 31 décembre pour garder nos horloges atomiques en phase avec la rotation de la Terre. En octobre 2026, les métrologues ont voté la fin de ce bricolage : à partir du 20 mai 2027, l'heure mondiale ne suivra plus la planète seconde par seconde.",
       "chiffre": {
         "valeur": "27",
@@ -2738,6 +2785,7 @@
       "date": "2027-01-01",
       "domaine": "Psychologie",
       "titre": "Les bonnes résolutions marchent mieux qu'on ne le croit, surtout formulées en positif",
+      "seo": "Bonnes résolutions : est-ce que ça marche vraiment ?",
       "chapo": "On les dit condamnées à mourir avant février. Pourtant, les chercheurs qui ont suivi des milliers de « résolveurs » trouvent qu'une bonne partie tient le cap, et que la façon de formuler l'objectif pèse lourd.",
       "chiffre": {
         "valeur": "58,9 %",

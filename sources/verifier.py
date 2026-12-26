@@ -4,16 +4,32 @@ I = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(I, 'site'); P =
 faute = lambda *a: P.append(' '.join(map(str, a)))
 connus = set(json.load(open(os.path.join(S, 'atelier', 'empreintes.json')))) | {'atelier/empreintes.json'}
 pages = [os.path.relpath(f, S) for f in glob.glob(S + '/**/*.html', recursive=True)]
+titres = {}
 for p in pages:
     h = open(os.path.join(S, p), encoding='utf-8').read()
     if len(re.findall(r'<h1[ >]', h)) != 1: faute('pas un seul h1 :', p)
     if re.search(r'\bundefined\b|\[object Object\]|NaN', re.sub(r'<script.*?</script>', '', h, flags=re.S)): faute('valeur vide affichée :', p)
+    tt = html.unescape(re.search(r'<title>(.*?)</title>', h, re.S)[1]); titres.setdefault(tt, []).append(p)
+    if len(tt) > 66 and not p.startswith('chiffres/'): faute('titre de page trop long (62 signes au plus dans seo) :', p, len(tt))
+    if p != 'recherche.html' and p != '404.html' and not re.search(r'property="og:image"', h): faute('pas d\'image de partage :', p)
+    m = re.search(r'og:image" content="[^"]*/(partage/[^"]+)"', h)
+    if m and m[1] not in connus: faute('image de partage absente :', p, m[1])
+    if p == '404.html': continue
     for u in re.findall(r'(?:href|src)="([^"]+)"', h):
         u = html.unescape(u)
         if re.match(r'[a-z]+:|#|//', u): continue
         c = os.path.normpath(os.path.join(os.path.dirname(p), u))
         if c not in connus: faute('lien cassé :', p, '->', u)
     for j in re.findall(r'ld\+json">(.*?)</script>', h, re.S): json.loads(j)
+for t, L in titres.items():
+    if len(L) > 1: faute('même titre de page :', t, L)
+for s in json.load(open(os.path.join(I, 'savoirs.json'), encoding='utf-8'))['savoirs']:
+    if not 20 <= len(s.get('seo', '')) <= 62: faute('savoir', s['n'], ': il manque seo, le titre court pour Google (20 à 62 signes, les mots que les gens tapent)')
+for b in re.findall(r"\n  id: '([^']+)'(.*?)\n  question:", open(os.path.join(I, 'textes.js'), encoding='utf-8').read(), re.S):
+    if 'seo:' not in b[1]: faute('objet', b[0], ': il manque seo avant question, du type « Comment marche un briquet ? Le mécanisme en 3D »')
+U = json.load(open(os.path.join(I, 'chiffres-urls.json'))) if os.path.exists(os.path.join(I, 'chiffres-urls.json')) else {}
+der_c = max(re.findall(r'"?date"?:\s*"(\d{4}-\d\d-\d\d)"', open(os.path.join(I, 'data.js'), encoding='utf-8').read()) or [''])
+if der_c and der_c not in U: faute('chiffres-urls.json ne connaît pas le chiffre du', der_c, ': recopie chiffre/urls.json du dépôt datactu')
 A = json.load(open(os.path.join(I, 'actus.json'), encoding='utf-8'))['actus']; der = A[0]['date']; vus = set()
 for a in A:
     s = a['slug']

@@ -38,11 +38,14 @@ def mot(g, d):
     ecrit(g, M, 128, d['haut'], W - 2 * M, 84); f = tient(d['gros'], W - 2 * M, 430); g.text((M, 352), d['gros'], font=f, fill=ENCRE, anchor='lm'); ecrit(g, M, 610, d['bas'], W - 2 * M, 84)
 from PIL import ImageOps
 def garder(im, f):  # Pour la Une : 1280 x 720, assez grand pour Google Actualités et Discover
-    ImageOps.fit(ImageOps.exif_transpose(im).convert('RGB'), (1280, 720), Image.LANCZOS).save(f, quality=84); print(f)
+    im = ImageOps.fit(ImageOps.exif_transpose(im).convert('RGB'), (1280, 720), Image.LANCZOS); im.save(f, quality=84); print(f)
+    petite(im, f)
+def petite(im, f): im.resize((480, 270), Image.LANCZOS).save(f[:-5] + '-p.webp', quality=78)  # la même en petit, pour les listes et le téléphone
 for a in json.load(open(os.path.join(I, 'actus.json'), encoding='utf-8'))['actus']:
     if len(sys.argv) > 1 and sys.argv[1] != a['slug']: continue
     une, info = os.path.join(D, a['slug'] + '.webp'), os.path.join(D, a['slug'] + '-info.webp'); force = len(sys.argv) > 1
     src = next((x for e in ('jpg', 'jpeg', 'png', 'webp') if os.path.exists(x := os.path.join(I, 'photos', a['slug'] + '.' + e))), None)
     if src and (force or not os.path.exists(une)): garder(Image.open(src), une)
+    if os.path.exists(une) and not os.path.exists(une[:-5] + '-p.webp'): petite(Image.open(une).convert('RGB'), une)
     if a.get('infographie') and src and (force or not os.path.exists(info)):
         im = Image.new('RGB', (W, H), ROSE); globals()[a['infographie']['type']](ImageDraw.Draw(im), a['infographie']); im.save(info, quality=90); print(info)

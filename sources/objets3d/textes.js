@@ -2,6 +2,7 @@
 export const FICHES = [
 {
   id: 'cadenas-code', date: '2026-12-26', nom: 'Le cadenas à code', couleur: '#ff8a80', duree: 13,
+  seo: "Comment marche un cadenas à code ? Le mécanisme en 3D",
   question: "Comment sait-il que tu as le bon code ?",
   court: "Il ne sait rien du tout. Derrière chaque molette se cache un disque avec une seule fente. L'anse porte des ergots qui butent contre ces disques. Quand toutes les fentes sont en face, les ergots passent et l'anse remonte.",
   etapes: [
@@ -33,6 +34,7 @@ export const FICHES = [
 },
 {
   id: 'tire-bouchon', date: '2026-12-25', nom: 'Le tire-bouchon à bras', couleur: '#b98cff', duree: 12,
+  seo: "Comment marche un tire-bouchon à bras ? Vue en 3D",
   question: "Pourquoi lève-t-il les bras quand on le visse ?",
   court: "La tige du milieu est couverte d'anneaux, comme une pile de petites assiettes. Deux roues dentées, au bout des bras, s'y accrochent. Tu visses, la tige descend et les bras montent. Tu appuies sur les bras, la tige remonte et le bouchon la suit.",
   etapes: [
@@ -67,6 +69,7 @@ export const FICHES = [
 },
 {
   id: 'stylo', date: '2026-12-24', nom: 'Le stylo à clic', couleur: '#ffd84a', duree: 12,
+  seo: "Comment marche un stylo à clic ? Le mécanisme en 3D",
   question: "Pourquoi le même clic fait-il sortir puis rentrer la mine ?",
   court: "Le bouton ne pousse pas la mine directement. Il appuie sur une petite came qui tourne un peu à chaque clic. Une fois sur deux, elle se bloque en bas. La fois d'après, elle retombe en face d'une rainure et le ressort renvoie tout en haut.",
   etapes: [
@@ -101,6 +104,7 @@ export const FICHES = [
 },
 {
   id: 'serrure', nom: 'La serrure', couleur: '#8fb0ff', duree: 11,
+  seo: "Comment marche une serrure ? Le mécanisme en 3D",
   question: "Comment un bout de métal dentelé reconnaît-il sa porte ?",
   court: "Cinq petites piles de goupilles bloquent le cylindre. La bonne clé les soulève toutes à la hauteur exacte où elles se séparent en deux. Le cylindre est libre, il tourne.",
   option: { nom: 'Mauvaise clé', aide: 'Glisse une clé taillée autrement et regarde la ligne rouge.' },
@@ -133,6 +137,7 @@ export const FICHES = [
 },
 {
   id: 'cafetiere', nom: 'La cafetière italienne', couleur: '#ff7a4d', duree: 14,
+  seo: "Comment marche une cafetière italienne ? Vue en 3D",
   question: "Comment l'eau fait-elle pour monter toute seule ?",
   court: "En chauffant, l'air et la vapeur coincés dans la chaudière poussent sur l'eau. Sa seule sortie est un tube qui plonge au fond. Elle le remonte, traverse le café et ressort en haut.",
   etapes: [
@@ -164,6 +169,7 @@ export const FICHES = [
 },
 {
   id: 'chasse-eau', nom: "La chasse d'eau", couleur: '#ffd23d', duree: 13,
+  seo: "Comment marche une chasse d'eau ? Le mécanisme en 3D",
   question: "Comment sait-elle quand s'arrêter de couler ?",
   court: "Le bouton soulève un bouchon au fond du réservoir et l'eau tombe d'un coup dans la cuvette. Un flotteur descend avec le niveau, ouvre le robinet, puis le referme en remontant. Pas d'électricité, pas de moteur.",
   option: { nom: 'Petit bouton (3 L)', aide: "Le réservoir ne se vide qu'en partie." },
@@ -202,6 +208,7 @@ export const FICHES = [
 },
 {
   id: 'fermeture-eclair', nom: 'La fermeture éclair', couleur: '#ff9ecb', duree: 9,
+  seo: "Comment marche une fermeture éclair ? Vue en 3D",
   question: "Pourquoi ça tient quand on tire dessus ?",
   court: "Chaque dent porte une bosse d'un côté et un creux de l'autre. Le curseur courbe les deux rangées pour les emboîter une par une. Une fois droites, elles se retiennent mutuellement.",
   etapes: [

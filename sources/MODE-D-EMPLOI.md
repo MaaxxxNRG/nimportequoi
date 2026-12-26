@@ -3,7 +3,7 @@
 Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et des fichiers de données.
 
 ## 1. Préparer le dossier
-`atelier/atelier.json` contient `construire.mjs`, `mini.mjs`, `textes.js`, `planche.html`, `style.css`, `site.js`, `couvertures.py`, `vignette.py`, `verifier.py`, `titre.ttf` et ce fichier. À déplier dans un dossier vide. À côté, il faut aussi `actus.json`, `data.js`, `podcast.js`, `podcast-infos.js`, `savoirs.json` et `empreintes.json` (= `atelier/empreintes.json`, l'état du site en ligne).
+`atelier/atelier.json` contient `construire.mjs`, `mini.mjs`, `textes.js`, `planche.html`, `style.css`, `site.js`, `couvertures.py`, `vignette.py`, `verifier.py`, `partage.py`, `chiffres-urls.json`, `titre.ttf` et ce fichier. À déplier dans un dossier vide. À côté, il faut aussi `actus.json`, `data.js`, `podcast.js`, `podcast-infos.js`, `savoirs.json` et `empreintes.json` (= `atelier/empreintes.json`, l'état du site en ligne).
 
 ## 2. Commandes
 - `python3 couvertures.py` : photos de Une et infographies (demande Pillow).
@@ -26,3 +26,16 @@ Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et de
 
 ## 4. L'adresse publique
 Elle est écrite en haut de `construire.mjs` (`BASE`) : adresses canoniques, robots.txt, sitemap.xml, plan Google Actualités (sitemap-actus.xml, 48 heures) et flux RSS en dépendent. Le jour où le site change de domaine, changer cette seule ligne.
+
+Attention : hébergé dans un sous-dossier de github.io, `robots.txt` n'est pas lu par Google (il ne compte qu'à la racine d'un domaine). Les plans du site se déclarent dans la Search Console.
+
+## 5. Référencement : ce qu'il faut remplir chaque jour
+- **Savoir** : ajouter `seo` juste après `titre`, le titre court pour Google (20 à 62 signes) avec les mots que les gens tapent, souvent une question : « Pourquoi les doigts se fripent dans l'eau ». Le `titre` affiché reste libre.
+- **Objet Explained** : ajouter `seo: "Comment marche un … ? Le mécanisme en 3D",` juste avant `question` dans la fiche de `textes.js`.
+- **Datactu** : copier `chiffre/urls.json` du dépôt datactu sous le nom `chiffres-urls.json`, en même temps que `podcast.js`. Les pages « chiffres » désignent ainsi leur original sur datactu.fr (canonical) et restent hors du plan du site, pour que les deux sites ne se concurrencent pas.
+- Une adresse de page ne change jamais. `maj` ne sert qu'à une vraie correction.
+- Dans le dépôt, `sources/` contient aussi `partage.py` et `chiffres-urls.json` : copie-les avec les autres sources.
+Tout le reste est automatique : descriptions, données structurées, fil d'Ariane, images de partage (`partage.py`, lancé par `construire.mjs`), plan du site, page 404, llms.txt.
+
+## 6. Fichiers réservés à GitHub
+`partage/`, `404.html` et `llms.txt` sont dans `site/` mais pas dans `a-publier.json` : c'est normal, ils partent seulement dans le dépôt, avec le reste de `site/`. Seules les nouvelles images de partage sont fabriquées ; ne supprime pas celles du dépôt.
