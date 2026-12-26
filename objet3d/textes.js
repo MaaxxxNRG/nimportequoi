@@ -1,6 +1,37 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'cadenas-code', date: '2026-12-26', nom: 'Le cadenas à code', couleur: '#ff8a80', duree: 13,
+  question: "Comment sait-il que tu as le bon code ?",
+  court: "Il ne sait rien du tout. Derrière chaque molette se cache un disque avec une seule fente. L'anse porte des ergots qui butent contre ces disques. Quand toutes les fentes sont en face, les ergots passent et l'anse remonte.",
+  etapes: [
+    { t: 0, titre: "Le code est brouillé", txt: "Les trois fentes regardent chacune ailleurs. Sous chaque disque bleu, un ergot orange touche le métal plein. Tu peux tirer sur l'anse, elle ne bouge pas." },
+    { t: .3, titre: "Une fente est en place, ça ne suffit pas", txt: "La première molette est sur le bon chiffre et sa fente fait face à l'ergot du haut. Les deux autres disques bloquent encore. Un seul suffit à tout retenir.", vue: { c: [0, .3, 0], z: .64, d: [.25, .5, 1] } },
+    { t: .59, titre: "Les trois fentes s'alignent", txt: "Dernier chiffre trouvé. Les fentes forment un couloir vertical, juste au-dessus des ergots. Personne n'a vérifié ton code : la voie est simplement libre.", vue: { c: [0, .1, 0], z: .64, d: [.25, .5, 1] } },
+    { t: .77, titre: "L'anse saute", txt: "Le ressort pousse par en dessous. Chaque ergot traverse la fente de son disque et la petite jambe sort de son trou." },
+    { t: 1, titre: "Elle pivote, c'est ouvert", txt: "Les ergots sont maintenant entre deux disques, là où rien ne les gêne. L'anse peut tourner. Pour refermer, tu fais le chemin inverse et tu brouilles les molettes." },
+  ],
+  texte: [
+    ["Un « et » en métal", "Le cadenas s'ouvre si la première molette est bonne, et la deuxième, et la troisième. Les ergots tiennent tous à la même tige : il faut donc que tous passent en même temps. C'est de la logique, sans électronique."],
+    ["Mille codes, pas un de plus", "Trois molettes de dix chiffres donnent 10 × 10 × 10, soit 1 000 combinaisons. À deux secondes l'essai, on en fait le tour en un peu plus d'une demi-heure. Une quatrième molette multiplie ce temps par dix. Pour une valise, ça décourage les curieux. Pour un vélo, c'est autre chose."],
+    ["Une très vieille idée", "Une serrure à combinaison de l'époque romaine a été retrouvée dans une tombe du Céramique, à Athènes. En 1206, l'ingénieur Al-Jazari en décrit une dans son livre sur les machines. Le principe des disques à aligner n'a presque pas bougé depuis."],
+  ],
+  pieces: {
+    anse: ["Anse", "L'arceau en acier. Sa grande jambe traverse tout le cadenas, la petite se loge dans un trou."],
+    ergots: ["Ergots", "Trois petites butées fixées à la grande jambe. Il y en a une par molette."],
+    disques: ["Disques fendus", "Les pièces malignes. Du métal plein partout, sauf une fente, calée sur ton chiffre."],
+    molettes: ["Molettes", "Ce que tu tournes du bout du doigt. Chacune entraîne son disque."],
+    chiffres: ["Chiffres", "Ils ne servent qu'à toi. Le mécanisme, lui, ne connaît que la position de la fente."],
+    ressort: ["Ressort", "Comprimé sous la grande jambe, il soulève l'anse dès que la voie est libre."],
+    boitier: ["Boîtier", "Il tient les molettes en place et retient la petite jambe tant que l'anse est basse."],
+  },
+  sources: [
+    ["Wikipédia (en), Combination lock", "https://en.wikipedia.org/wiki/Combination_lock"],
+    ["HowStuffWorks, How Combination Locks Work", "https://home.howstuffworks.com/combination-lock.htm"],
+    ["Google Patents, US548757A : Permutation-padlock (1895)", "https://patents.google.com/patent/US548757/en"],
+  ],
+},
+{
   id: 'tire-bouchon', date: '2026-12-25', nom: 'Le tire-bouchon à bras', couleur: '#b98cff', duree: 12,
   question: "Pourquoi lève-t-il les bras quand on le visse ?",
   court: "La tige du milieu est couverte d'anneaux, comme une pile de petites assiettes. Deux roues dentées, au bout des bras, s'y accrochent. Tu visses, la tige descend et les bras montent. Tu appuies sur les bras, la tige remonte et le bouchon la suit.",
