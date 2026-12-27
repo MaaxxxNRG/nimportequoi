@@ -2837,6 +2837,64 @@
           "url": "https://doi.org/10.1002/ejsp.674"
         }
       ]
+    },
+    {
+      "n": 49,
+      "date": "2027-01-02",
+      "domaine": "Zoologie",
+      "titre": "Comment un chat lâché sur le dos se retourne sans appui, une énigme depuis 1894",
+      "seo": "Pourquoi le chat retombe sur ses pattes",
+      "chapo": "Il tombe sur le dos, ne s'appuie sur rien et atterrit pourtant sur ses quatre pattes. Photographiée en 1894, la pirouette du chat a longtemps semblé défier les lois de la physique. Une étude parue en 2026 regarde enfin du côté de sa colonne vertébrale.",
+      "chiffre": {
+        "valeur": "47°",
+        "legende": "l'angle sur lequel la partie thoracique de la colonne d'un chat se tord presque sans résistance, mesuré en 2026 sur cinq colonnes"
+      },
+      "court": "En 1894, le physiologiste Étienne-Jules Marey photographie un chat en pleine chute, à douze images par seconde. L'animal part sur le dos, sans tourner, et arrive sur ses pattes. Comment, sans rien pour s'appuyer ? La physique interdit à un corps rigide de se mettre à tourner tout seul. Mais un chat n'est pas rigide. En 1969, Thomas Kane et M. P. Scher l'ont décrit comme deux cylindres articulés au milieu. En se pliant dans le bon ordre, les deux moitiés font pivoter l'ensemble, alors que la rotation totale reste nulle à chaque instant. Restait à comprendre l'anatomie. En 2026, une équipe japonaise a tordu cinq colonnes vertébrales de chats morts. La partie située derrière les épaules se vrille très facilement, le bas du dos beaucoup moins. Dans les chutes filmées de deux chats vivants, lâchés d'un mètre au-dessus d'un coussin, l'avant du corps finit de tourner avant l'arrière. L'échantillon est minuscule et les auteurs restent prudents : d'autres explications sont possibles. Le chat combine peut-être plusieurs techniques.",
+      "detaille": [
+        "L'expérience se déroule en 1894. Étienne-Jules Marey, physiologiste français et pionnier de la chronophotographie, fait lâcher un chat, le dos vers le sol. Son appareil prend douze images par seconde. Sur la série, l'animal tombe d'abord sans tourner, puis se tord, et touche le sol sur ses quatre pattes. Les clichés paraissent dans les Comptes rendus de l'Académie des sciences, et la revue britannique Nature en publie un résumé la même année.",
+        "Beaucoup pensaient alors que le chat trichait en poussant sur la main de celui qui le lâche. Les images montrent le contraire : au départ, il n'a aucune rotation. Le problème devient sérieux, car la physique est formelle. Un corps qui ne tourne pas et ne s'appuie sur rien garde une quantité de rotation nulle, ce que les physiciens appellent le moment cinétique. Une planche lâchée à plat ne se retournera jamais seule.",
+        "La solution tient en un mot : souplesse. Un chat peut changer de forme en tombant. Si une moitié du corps tourne dans un sens pendant que l'autre tourne un peu dans l'autre, le total reste nul. Avec des pattes avant repliées et des pattes arrière tendues, l'avant tourne beaucoup et l'arrière très peu, comme un patineur qui accélère en ramenant les bras. Puis les rôles s'inversent. À la fin, tout le corps a pivoté, sans que le total des rotations ait jamais quitté zéro. Le chat n'a rien volé à la physique, il a seulement changé de forme.",
+        "En 1969, Thomas Kane et M. P. Scher en ont donné une version mathématique dans l'International Journal of Solids and Structures. Leur chat se réduit à deux cylindres identiques, reliés au milieu du dos. Il ne se vrille pas : il se plie vers l'avant, sur un côté, un peu en arrière, puis de l'autre côté. Avec des proportions mesurées sur un vrai chat, le calcul aboutit à un demi-tour complet. Superposés aux photographies d'une chute publiées par le magazine Life, les cylindres suivent la silhouette de l'animal.",
+        "Cette équation décrit le mouvement, pas les os. En 2026, l'équipe de Yasuo Higurashi, de l'université de Yamaguchi, au Japon, s'est penchée sur la colonne vertébrale. Elle a prélevé celle de cinq chats morts, dont les corps avaient été donnés, et a tordu séparément la partie thoracique, qui porte les côtes, et la partie lombaire, dans le bas du dos. La première tourne environ trois fois plus que la seconde. Elle possède même une zone de 47 degrés où elle n'oppose presque aucune résistance. La partie lombaire n'en a pas.",
+        "Les chercheurs ont aussi filmé deux chats vivants, lâchés huit fois chacun d'environ un mètre au-dessus d'un coussin. L'avant du corps termine sa rotation en premier. L'arrière suit, avec un retard de 94 millisecondes chez l'un et de 72 chez l'autre. Pour une chute d'environ un tiers de seconde, c'est beaucoup. Le chat semble donc se retourner en deux temps : d'abord l'avant, plus léger et plus souple, puis l'arrière.",
+        "Prudence toutefois. Cinq colonnes et deux animaux, c'est peu, et les essais portaient sur des os et des ligaments, sans muscles actifs. Les auteurs écrivent eux-mêmes que d'autres explications restent possibles. Et inutile de tester à la maison : un chat ne retombe pas toujours bien, et une chute peut le blesser. Comme pour [la glace, dont on cherche encore à expliquer le glissement](nq:savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html), une question très simple occupe les scientifiques depuis plus d'un siècle."
+      ],
+      "analyse": [
+        "## Un chat devant l'Académie des sciences",
+        "Le chat qui retombe sur ses pattes a intrigué des savants illustres. Au XIXe siècle, le physicien James Clerk Maxwell s'en amuse dans une lettre à sa femme : on raconte à Cambridge qu'il jetait des chats par les fenêtres. Il se défend en expliquant qu'il voulait seulement savoir à quelle vitesse l'animal se retourne. George Stokes s'y intéresse aussi. Mais il faut attendre Étienne-Jules Marey pour disposer d'une preuve. Sa chronophotographie décompose les gestes trop rapides pour l'œil. En 1894, elle établit deux faits : le chat ne tourne pas au moment où on le lâche, et il se retourne en l'air. Marey y voit l'effet de l'inertie du corps de l'animal, dont une moitié sert de point d'appui à l'autre. L'idée est bonne. Beaucoup de physiciens continuent pourtant de croire à une poussée sur la main de l'expérimentateur.",
+        "## Pourquoi une planche ne peut pas en faire autant",
+        "Le nœud de l'affaire est une loi de conservation. Tant que rien ne pousse un objet de travers, son moment cinétique, c'est-à-dire sa quantité de rotation, ne change pas. S'il vaut zéro au départ, il vaut zéro à l'arrivée. Pour une planche, cela signifie qu'elle ne tourne pas du tout. Pour un corps déformable, la conclusion est différente. Ce qui doit rester nul, c'est la somme des rotations de toutes les parties, chacune comptée selon sa masse et l'éloignement de cette masse par rapport à l'axe. Une moitié ramassée tourne facilement, une moitié étalée résiste. En jouant sur cette différence, puis en l'inversant, on gagne un peu d'angle à chaque cycle. En 2008, les physiciens Emil Putterman et Oren Raz, du Technion, en Israël, ont poussé la simplification à l'extrême avec un « chat carré » : quatre masses reliées par des tiges. Il ne ressemble à aucun félin, reconnaissent-ils, mais il tourne sans élan. Le résultat ne dépend que de la suite des formes adoptées, et non de la vitesse d'exécution. L'ordre compte aussi : les mêmes gestes, enchaînés autrement, donnent une autre rotation.",
+        "## Deux cylindres qui ne se vrillent pas",
+        "Quand Thomas Kane et M. P. Scher publient leur modèle en 1969, avec une aide de la Nasa, plusieurs explications circulent déjà. Une théorie de 1935, due aux Néerlandais Rademaker et ter Braak, imagine deux cylindres qui se plient l'un par rapport à l'autre. Elle a un défaut : elle oblige le chat à se cambrer vers l'arrière autant qu'il se courbe vers l'avant, ce que les photographies démentent. Kane et Scher corrigent ce point. Dans leur solution, le dos se plie de 116 degrés vers l'avant et de 25 degrés seulement vers l'arrière. Ils utilisent un rapport d'inertie mesuré sur le corps d'un chat mort, découpé en quatorze segments. Les poses calculées se superposent bien aux images. Le principe intéressait aussi l'exploration spatiale : un astronaute en apesanteur se trouve dans la même situation que le chat, sans rien sur quoi pousser. Le modèle montre que la manœuvre est possible sans violer aucune loi. Il ne prouve pas que chaque chat procède ainsi, d'autant qu'il suppose un tronc qui ne se tord jamais.",
+        "## Ce que révèle la colonne vertébrale",
+        "C'est sur ce point que l'étude de 2026, parue dans The Anatomical Record, apporte du neuf. Yasuo Higurashi et ses collègues ont isolé les parties thoracique et lombaire de cinq colonnes, en conservant disques et ligaments. Une machine a ensuite tordu chaque segment jusqu'à la rupture. Résultat : la partie thoracique est environ un tiers moins raide que la partie lombaire et tourne trois fois plus loin. Sa zone sans résistance atteint 47 degrés. La différence se retrouve chez les cinq animaux. Elle colle avec les images : l'avant du tronc, deux fois moins lourd que l'arrière, pivote d'abord, puis le bas du dos, plus rigide, entraîne le reste. Les auteurs rapprochent cette séquence du modèle des pattes rentrées et sorties, dans lequel le chat étend ses membres arrière pendant que l'avant tourne, avant de faire l'inverse.",
+        "## Un débat qui n'est pas clos",
+        "Faut-il en conclure que l'énigme est résolue, comme l'ont écrit plusieurs sites ? Non. L'échantillon est réduit, les cages thoraciques ont dû être coupées pour l'expérience et un os isolé ne dit rien du travail des muscles. Seuls deux chats ont été filmés, dans des conditions douces, toujours depuis la même hauteur. Rien ne garantit qu'un animal surpris, ou tombant de plus haut, s'y prenne de la même façon. Les chercheurs signalent toutefois qu'une étude de 1998 sur des chats anesthésiés avait trouvé une souplesse comparable. Le physicien Gregory Gbur, auteur d'un livre sur le sujet, pense que l'animal mélange plusieurs stratégies à la fois. Quant à la queue, elle peut aider, mais elle n'est pas indispensable : des chats qui en sont privés se retournent aussi. Il faut enfin savoir où est le bas. C'est le rôle de l'oreille interne et de la vue. Le réflexe apparaît vers trois ou quatre semaines et se perfectionne entre six et neuf semaines.",
+        "## Ce qu'il faut retenir",
+        "Un chat ne triche ni avec la physique ni avec la main qui le lâche. Il se retourne parce que son corps est souple : ses deux moitiés tournent l'une par rapport à l'autre, et la rotation totale reste nulle. Les photographies de Marey l'ont suggéré en 1894, les équations de Kane et Scher l'ont montré possible en 1969. Les mesures de 2026 indiquent où se loge cette souplesse, dans la partie de la colonne qui porte les côtes. La part exacte de chaque geste reste discutée. La question dépasse les chats : elle concerne aussi tout objet articulé qui doit s'orienter sans appui, du robot agile au petit satellite."
+      ],
+      "sources": [
+        {
+          "titre": "A dynamical explanation of the falling cat phenomenon",
+          "media": "Kane et Scher, 1969, International Journal of Solids and Structures",
+          "url": "https://doi.org/10.1016/0020-7683(69)90086-9"
+        },
+        {
+          "titre": "Torsional flexibility of the thoracic spine is superior to that of the lumbar spine in cats: Implications for the falling cat problem",
+          "media": "Higurashi et al., 2026, The Anatomical Record",
+          "url": "https://doi.org/10.1002/ar.70165"
+        },
+        {
+          "titre": "The Square Cat",
+          "media": "Putterman et Raz, 2008, arXiv",
+          "url": "https://arxiv.org/abs/0801.0926"
+        },
+        {
+          "titre": "Photographs of a Falling Cat (1894)",
+          "media": "The Public Domain Review",
+          "url": "https://publicdomainreview.org/collection/photographs-of-a-falling-cat-1894"
+        }
+      ]
     }
   ]
 }

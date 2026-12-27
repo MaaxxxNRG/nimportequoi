@@ -67,6 +67,7 @@ Auteur : Max, journaliste. À propos et contact : https://maaxxxnrg.github.io/ni
 
 ## Explained
 
+- [Comment marche un flacon pompe ? Le mécanisme en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-flacon-pompe.html): Deux billes font la circulation. Quand tu appuies, celle du bas bouche le tube et le savon n'a qu'une sortie : le bec.
 - [Comment marche un cadenas à code ? Le mécanisme en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-cadenas-a-code.html): Il ne sait rien du tout. Derrière chaque molette se cache un disque avec une seule fente. L'anse porte des ergots qui butent contre ces disques.
 - [Comment marche un tire-bouchon à bras ? Vue en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-tire-bouchon-a-bras.html): La tige du milieu est couverte d'anneaux, comme une pile de petites assiettes. Deux roues dentées, au bout des bras, s'y accrochent.
 - [Comment marche un stylo à clic ? Le mécanisme en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-stylo-a-clic.html): Le bouton ne pousse pas la mine directement. Il appuie sur une petite came qui tourne un peu à chaque clic. Une fois sur deux, elle se bloque en bas.
