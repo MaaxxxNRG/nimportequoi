@@ -1,6 +1,344 @@
 {
  "actus": [
   {
+   "date": "2026-12-27",
+   "heure": "07:28",
+   "slug": "livret-a-taux-fevrier-2027-hausse-inflation",
+   "sujet": "Économie",
+   "titre": "Livret A : après une année de retraits records, le taux pourrait remonter à 2,5 % en février",
+   "seo": "Taux du Livret A 2027 : vers 2,5 % au 1er février",
+   "desc": "Le taux du Livret A pourrait passer de 1,7 % à environ 2,5 % le 1er février 2027. Calcul, gains pour 10 000 €, plafond, LEP : ce qui est acquis ou non.",
+   "chapo": "Le Livret A pourrait rapporter autour de 2,5 % à partir du 1er février 2027, contre 1,7 % aujourd'hui, selon le gouverneur de la Banque de France. Cette hausse arrive après onze mois de retraits sans précédent. Elle ne suffira pas forcément à rattraper les prix.",
+   "tendance": {
+    "recherche": "taux livret a 2027",
+    "volume": "plus de 2 000 recherches",
+    "releve": "27 décembre 2026, 7 h 15"
+   },
+   "essentiel": [
+    "Le taux du Livret A pourrait passer de 1,7 % à environ 2,5 % le 1er février 2027, selon le gouverneur de la Banque de France.",
+    "La décision n'est pas prise : il manque encore l'inflation de décembre, et le ministre de l'Économie aura le dernier mot en janvier.",
+    "Pour 10 000 € placés toute une année, le gain serait d'environ 80 €.",
+    "Les épargnants ont retiré 10,13 milliards d'euros de plus qu'ils n'en ont déposé entre janvier et novembre 2026, un record."
+   ],
+   "corps": [
+    "Plus de dix milliards d'euros ont quitté le Livret A. De janvier à novembre 2026, les retraits ont dépassé les dépôts de 10,13 milliards, d'après les chiffres de la Caisse des dépôts repris par le Cercle de l'Épargne. C'est 540 millions de plus que lors de l'année noire de 2015, jusqu'ici la pire à la même date.",
+    "Le 18 décembre, sur Franceinfo, le gouverneur de la Banque de France a donné aux épargnants une raison de rester. « On est plutôt sur une augmentation du taux autour de 2,5 % », a déclaré Emmanuel Moulin, dans des propos [rapportés par l'AFP](https://www.boursorama.com/actualite-economique/actualites/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france-4087a06b276aea5b9cca5244fb40d468).",
+    "## L'inflation et la BCE poussent le taux vers le haut",
+    "Le taux du Livret A est révisé chaque 1er février et chaque 1er août. La formule tient en une moyenne de deux chiffres, observés sur les six mois précédents : la hausse des prix hors tabac et l'€STR, le taux auquel les banques de la zone euro se prêtent de l'argent d'un jour à l'autre. Le résultat est arrondi au dixième le plus proche.",
+    "Or les deux ont grimpé. L'inflation a culminé à 3,4 % en octobre, avant de revenir à 2,8 % en novembre, selon l'Insee. L'énergie y a sa part : [le prix repère du gaz a pris 57 % en un an](nq:chiffres/prix-du-gaz-57-en-un-an.html). De son côté, la Banque centrale européenne a relevé son taux de dépôt à 2,75 % le 17 décembre, en invoquant un choc énergétique plus durable que prévu.",
+    "Le [Cercle de l'Épargne](https://cercledelepargne.com/livret-a-une-nouvelle-decollecte-en-novembre) retient, pour le second semestre, une inflation moyenne de 2,787 % et un €STR moyen de 2,345 %. Ce sont des estimations. Leur moyenne donne 2,57 %, donc 2,6 % une fois arrondie. À ce stade, tout se joue sur un dixième de point.",
+    "## Environ 80 euros de plus pour 10 000 euros placés",
+    "Pour un épargnant, l'écart est visible sans être spectaculaire. Le livret reste exonéré d'impôt et de prélèvements sociaux : le taux affiché est bien celui que l'on touche.",
+    {
+     "table": [
+      [
+       "Somme placée un an",
+       "À 1,7 % (aujourd'hui)",
+       "À 2,5 %",
+       "À 2,6 %"
+      ],
+      [
+       "5 000 €",
+       "85 €",
+       "125 €",
+       "130 €"
+      ],
+      [
+       "10 000 €",
+       "170 €",
+       "250 €",
+       "260 €"
+      ],
+      [
+       "22 950 € (plafond)",
+       "390 €",
+       "574 €",
+       "597 €"
+      ]
+     ],
+     "legende": "Intérêts pour une somme qui ne bouge pas pendant douze mois, calculs de la rédaction, arrondis à l'euro"
+    },
+    "Ces sommes supposent un taux inchangé pendant un an. En pratique, il sera de nouveau révisé le 1er août. Et le mois de janvier 2027 sera encore payé à 1,7 %.",
+    "Reste la comparaison avec les prix. Un livret à 2,5 % ne compense pas une inflation de 2,8 %, le niveau de novembre. L'Insee prévoit une hausse des prix proche de 3 % jusqu'en février, puis un recul à 2,5 % en juin. D'ici là, l'argent qui dort continuera de perdre un peu de sa valeur, moins vite qu'avec le taux actuel.",
+    "## Le LEP suivrait, le LDDS aussi",
+    "Le livret de développement durable et solidaire, le LDDS, a toujours le même taux que le Livret A. Le livret d'épargne populaire, réservé aux revenus modestes, doit rapporter au moins un demi-point de plus. Il passerait donc de 2,5 % à 3 ou 3,1 %. C'est le seul des trois à avoir reçu plus d'argent qu'il n'en a perdu en novembre : 150 millions d'euros.",
+    "Pour le Livret A, novembre a été le troisième mois de retraits nets d'affilée, avec 590 millions d'euros. Le directeur du Cercle de l'Épargne, Philippe Crevel, cite le solde de l'impôt sur le revenu, qui « a pu s'ajouter aux premiers achats de Noël ». Pour échapper à une année record, il faudrait environ un milliard d'euros de dépôts nets en décembre.",
+    "## Un plafond relevé, et un gouverneur qui n'en veut pas",
+    "Le taux n'est pas seul à bouger. Le 3 novembre, le Premier ministre Sébastien Lecornu a annoncé que le plafond, bloqué à 22 950 € depuis 2013, serait porté entre 25 000 et 30 000 € le 1er février. Matignon veut financer ainsi le logement social, les réseaux d'électricité et d'eau, et les travaux dans les lycées. Le montant exact n'a pas été fixé.",
+    "Emmanuel Moulin n'y est pas favorable. Il estime que les Français épargnent déjà beaucoup et que cet argent doit aussi aller aux entreprises et à l'innovation. À l'opposé, le député Jean-René Cazeneuve, qui préside la commission de surveillance de la Caisse des dépôts, défend un plafond de 28 000 ou 30 000 €. Il compte neuf millions de livrets déjà pleins, sur 58 millions.",
+    "## Une décision attendue à la mi-janvier",
+    "Il manque une pièce au calcul : l'inflation de décembre, dont l'Insee doit donner une première estimation début janvier. Le gouverneur transmettra ensuite sa recommandation au ministre de l'Économie, Roland Lescure, qui tranche. Tous deux peuvent s'écarter de la formule en cas de circonstances exceptionnelles.",
+    "D'ici au réveillon, un détail compte davantage que ce dixième de point. Les intérêts se calculent par quinzaine entière : retirer 5 000 € le 31 décembre, plutôt que le 1er janvier, fait perdre 3,54 €."
+   ],
+   "sources": [
+    [
+     "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France",
+     "https://www.boursorama.com/actualite-economique/actualites/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france-4087a06b276aea5b9cca5244fb40d468",
+     "AFP, via Boursorama, 18 décembre 2026"
+    ],
+    [
+     "Livret A : une nouvelle décollecte en novembre",
+     "https://cercledelepargne.com/livret-a-une-nouvelle-decollecte-en-novembre",
+     "Cercle de l'Épargne, décembre 2026"
+    ],
+    [
+     "Nouveau taux du Livret A : le scénario de la Banque de France",
+     "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027",
+     "MoneyVox avec AFP, 18 décembre 2026"
+    ],
+    [
+     "Livret A : vers une remontée du taux à 2,5 % en 2027",
+     "https://www.mysweetimmo.com/2026/12/25/livret-a-taux-fevrier-2027/",
+     "MySweetImmo, 25 décembre 2026"
+    ],
+    [
+     "Plafond du Livret A : Lecornu annonce une hausse entre 25 000 et 30 000 euros",
+     "https://www.toutsurmesfinances.com/actualites/a/plafond-du-livret-a-lecornu-annonce-une-hausse-entre-25-000-et-30-000-euros-en-fevrier-2027",
+     "ToutSurMesFinances, 3 novembre 2026"
+    ],
+    [
+     "Livret A : hausse attendue au 1er février 2027",
+     "https://labanque.org/actualites/livret-a-hausse-taux-attendue",
+     "LaBanque.org, 5 décembre 2026"
+    ],
+    [
+     "Livret A : le taux pourrait remonter à 2,60 % en 2027",
+     "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-decembre/livret-a-le-taux-pourrait-remonter-a-2-60-en-2027.html",
+     "Meilleurtaux Placement, 14 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Mathieu Stern",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/miniature-person-sitting-on-stack-of-coins-reading-newspaper-1zO4O3Z0UJA",
+    "alt": "Une figurine assise sur une pile de pièces en euros, en train de lire le journal",
+    "legende": "Le taux du Livret A doit être fixé en janvier pour une application le 1er février. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "etiquette",
+    "gros": "1,7 %",
+    "haut": "Livret A : le taux actuel",
+    "bas": "Vers 2,5 % au 1er février 2027",
+    "alt": "Le taux du Livret A, de 1,7 % aujourd'hui, pourrait passer à environ 2,5 % le 1er février 2027",
+    "avant": "Environ 80 euros de plus pour 10 000 euros placés"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "07:28",
+   "slug": "melenchon-gouverneur-banque-de-france-revocation-loi",
+   "sujet": "Politique",
+   "titre": "Mélenchon veut le départ du gouverneur de la Banque de France : ce que la loi permet à un président",
+   "seo": "Mélenchon et le gouverneur de la Banque de France : la loi",
+   "desc": "Jean-Luc Mélenchon demandera au gouverneur de la Banque de France de partir s'il est élu en 2027. La loi n'autorise une révocation que dans deux cas précis.",
+   "chapo": "S'il est élu en 2027, Jean-Luc Mélenchon demandera à Emmanuel Moulin de quitter la Banque de France. Le candidat de La France insoumise l'a annoncé le 21 décembre dans un entretien au Grand Continent. Un président peut le demander, mais la loi ne lui permet pas de l'imposer seul.",
+   "tendance": {
+    "recherche": "mélenchon",
+    "volume": "plus de 20 000 recherches",
+    "releve": "27 décembre 2026, 7 h 15"
+   },
+   "essentiel": [
+    "Jean-Luc Mélenchon reproche au gouverneur de la Banque de France d'avoir manqué à son devoir de réserve en commentant la campagne.",
+    "Le mandat d'Emmanuel Moulin, entré en fonctions en juin 2026, court jusqu'en juin 2032.",
+    "La loi ne prévoit une révocation que pour incapacité ou faute grave, à la demande du conseil général de la Banque de France.",
+    "Un gouverneur révoqué peut saisir la Cour de justice de l'Union européenne, qui a déjà annulé une décision de ce type en 2019."
+   ],
+   "corps": [
+    "« Nous lui demanderons de s'en aller, car il a commis une faute. » La phrase de Jean-Luc Mélenchon vise Emmanuel Moulin, gouverneur de la Banque de France depuis juin. Elle figure dans un [entretien au Grand Continent](https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/) publié le 21 décembre, à quelques mois de l'élection présidentielle.",
+    "Le candidat de La France insoumise accuse le gouverneur d'être sorti de son devoir de réserve en commentant la campagne électorale. La Banque de France n'a pas souhaité réagir, d'après BFMTV. Elle a renvoyé vers les textes de loi.",
+    "## Deux motifs de révocation, et pas un de plus",
+    "Ces textes sont brefs. Le gouverneur est nommé en Conseil des ministres pour six ans, renouvelables une fois. L'article L. 142-8 du Code monétaire et financier, [reproduit par la Banque de France](https://banque-France.fr/system/files/2023-08/banque_de_france_espace_declarants_code-monetaire-et-financier-statut-banque-de-france.pdf), n'admet un départ forcé que dans deux cas : s'il devient incapable d'exercer ses fonctions, ou s'il commet une faute grave.",
+    "L'initiative ne vient pas de l'Élysée. Il faut une demande motivée du conseil général, l'instance qui administre la Banque de France, votée à la majorité de ses membres, sans compter l'intéressé. Ce conseil réunit onze personnes ayant le droit de vote, selon BFMTV. Une partie est nommée par l'exécutif, une autre par les présidents de l'Assemblée nationale et du Sénat. Un siège revient à un élu du personnel.",
+    {
+     "table": [
+      [
+       "Situation",
+       "Ce que prévoient les textes"
+      ],
+      [
+       "Le président change",
+       "Sans effet sur le mandat du gouverneur"
+      ],
+      [
+       "Le gouverneur démissionne",
+       "Possible à tout moment, de son plein gré"
+      ],
+      [
+       "Il est incapable d'exercer",
+       "Révocation possible, à la demande du conseil général"
+      ],
+      [
+       "Il commet une faute grave",
+       "Révocation possible, à la demande du conseil général"
+      ],
+      [
+       "Il conteste sa révocation",
+       "Recours devant la Cour de justice de l'Union européenne"
+      ]
+     ],
+     "legende": "D'après le Code monétaire et financier et les statuts du Système européen de banques centrales"
+    },
+    "Rien n'interdit donc à un président de demander à un gouverneur de partir. Rien n'oblige celui-ci à accepter. Aucune révocation n'a eu lieu depuis la réforme de 1993, qui a rendu la Banque de France indépendante, rappelle BFMTV.",
+    "## Un désaccord né en septembre sur la dette",
+    "La querelle remonte à la rentrée. Jean-Luc Mélenchon propose alors d'effacer la part de la dette de l'État que détient la Banque de France pour le compte de la Banque centrale européenne. Elle représentait 469 milliards d'euros au 31 mai, soit environ 18 % de la dette souveraine, d'après le site de vérification De Facto. Il y voit un simple « jeu d'écriture ».",
+    "Le 11 septembre, sur RTL, Emmanuel Moulin juge l'idée « illégale, dangereuse et inutile ». Elle serait selon lui contraire aux traités, ferait monter les taux d'intérêt et ne réduirait pas le déficit. Le coordinateur de La France insoumise, Manuel Bompard, répond que rien dans les traités ne l'interdit et que rien ne garantit une hausse des taux.",
+    "Les spécialistes sont partagés eux aussi. L'économiste Jézabel Couppey-Soubeyran, de l'université Paris 1, estime l'opération techniquement possible, mais politiquement difficile. Le juriste Francesco Martucci, de Paris-Panthéon-Assas, la croit impossible au regard du droit européen.",
+    "## Un devoir de réserve, deux lectures",
+    "Pour Jean-Luc Mélenchon, le gouverneur n'a pas à donner son avis sur un programme en pleine campagne. Il rappelle aussi son parcours : avant sa nomination, Emmanuel Moulin a été secrétaire général de l'Élysée, d'avril 2025 à mai 2026, auprès d'Emmanuel Macron. Le candidat le présente comme un artisan de la politique économique du chef de l'État.",
+    "Le gouverneur, lui, dit ne pas commenter les programmes et s'en tenir à son mandat, une position défendue sur France Inter avant l'entretien du 21 décembre. Sa nomination avait déjà été critiquée dans un autre camp, par Marine Le Pen, du Rassemblement national.",
+    "Reste à savoir si une prise de parole peut constituer une « faute grave ». Le code ne définit pas l'expression. Il protège en revanche l'institution : la Banque de France ne peut recevoir d'instructions ni du gouvernement ni de quiconque dans ses missions européennes.",
+    "## Le précédent letton de 2019",
+    "Un juge européen s'est déjà penché sur la question. En février 2018, les autorités lettones interdisent au gouverneur de leur banque centrale, Ilmārs Rimšēvičs, d'exercer ses fonctions, dans une enquête pour corruption. Il saisit la Cour de justice de l'Union européenne, tout comme la BCE. Le 26 février 2019, la Cour annule la mesure : la Lettonie n'avait pas apporté d'indices suffisants d'une faute grave. C'était la première affaire de ce genre. L'arrêt ne tranchait pas l'enquête pénale.",
+    "La Banque de France a aussi un rôle plus quotidien : c'est son gouverneur qui propose le taux du Livret A, [attendu en hausse au 1er février](nq:actus/livret-a-taux-fevrier-2027-hausse-inflation.html). Le mandat d'Emmanuel Moulin, lui, court jusqu'en juin 2032. À cette date, le président élu au printemps prochain aura, sauf départ anticipé, terminé son quinquennat."
+   ],
+   "sources": [
+    [
+     "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+     "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+     "Le Grand Continent, 21 décembre 2026"
+    ],
+    [
+     "Code monétaire et financier, statut de la Banque de France",
+     "https://banque-France.fr/system/files/2023-08/banque_de_france_espace_declarants_code-monetaire-et-financier-statut-banque-de-france.pdf",
+     "Banque de France"
+    ],
+    [
+     "Mélenchon veut destituer le gouverneur de la Banque de France, mais le droit l'en empêche",
+     "https://fr.headtopics.com/news/melenchon-veut-destituer-le-gouverneur-de-la-banque-de-91046351",
+     "BFMTV, via Head Topics, 26 décembre 2026"
+    ],
+    [
+     "Banque de France : un président peut-il révoquer le gouverneur ?",
+     "https://www.politiquematin.fr/banque-france-revocation-gouverneur-mandat-president",
+     "PolitiqueMatin, 26 décembre 2026"
+    ],
+    [
+     "« Il faut arrêter la dérive » : Mélenchon demandera au gouverneur de « s'en aller »",
+     "https://actu.orange.fr/politique/il-faut-arreter-la-derive-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller-s-il-est-elu-en-2027-l-express-via-6medias-CNT000002uiHSA.html",
+     "L'Express avec 6Médias, via Orange, 23 décembre 2026"
+    ],
+    [
+     "Effacer la dette serait « illégale, dangereuse et inutile »",
+     "https://senhumanite.com/2026/09/11/a-la-une/effacer-la-dette-serait-illegale-dangereuse-et-inutile-selon-le-gouverneur-de-la-banque-de-france/",
+     "AFP, via Sen Humanité, 11 septembre 2026"
+    ],
+    [
+     "Annuler une partie de la dette de la France ? La proposition de LFI face aux obstacles",
+     "https://defacto-observatoire.fr/Medias/Factuel/Fact-checks/Annuler-une-partie-de-la-dette-de-la-France-La-proposition-de-LFI-face-aux-obstacles-juridiques-et-politiques/",
+     "AFP Factuel, via De Facto, 2026"
+    ],
+    [
+     "Arrêt dans les affaires jointes C-202/18 et C-238/18, communiqué n° 18/19",
+     "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-02/cp190018fr.pdf",
+     "Cour de justice de l'Union européenne, 26 février 2019"
+    ]
+   ],
+   "photo": {
+    "auteur": "Ibrahim Boran",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/euro-banknotes-in-various-denominations-kkACMU0GYko",
+    "alt": "Des billets de 20, 100 et 200 euros posés en vrac",
+    "legende": "La Banque de France fait partie du Système européen de banques centrales, qui gère l'euro. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "mot",
+    "gros": "6 ans",
+    "haut": "Le mandat du gouverneur",
+    "bas": "Celui d'Emmanuel Moulin finit en juin 2032",
+    "alt": "Le gouverneur de la Banque de France est nommé pour six ans ; le mandat d'Emmanuel Moulin s'achève en juin 2032",
+    "avant": "Deux motifs de révocation, et pas un de plus"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "07:28",
+   "slug": "loup-ille-et-vilaine-saulnieres-brebis-premiere-attaque",
+   "sujet": "Environnement",
+   "titre": "Loup en Ille-et-Vilaine : à Saulnières, des brebis tuées et une première attaque à confirmer",
+   "seo": "Loup en Ille-et-Vilaine : une première attaque suspectée",
+   "desc": "Des brebis ont été retrouvées mortes à Saulnières, au sud de Rennes. L'attaque d'un loup, une première en Ille-et-Vilaine, reste à confirmer par l'OFB.",
+   "chapo": "Des brebis ont été tuées à Saulnières, au sud de Rennes, dans la nuit du 21 au 22 décembre. Les services de l'État n'excluent pas un loup. Si l'Office français de la biodiversité le confirme, ce serait une première en Ille-et-Vilaine, où l'animal n'avait jusqu'ici été que filmé ou aperçu.",
+   "tendance": {
+    "recherche": "loup saulnières",
+    "volume": "plus de 5 000 recherches",
+    "releve": "27 décembre 2026, 7 h 15"
+   },
+   "essentiel": [
+    "Des brebis ont été tuées à Saulnières, en Ille-et-Vilaine, dans la nuit du 21 au 22 décembre 2026.",
+    "La piste du loup n'est pas exclue par les services de l'État, mais elle n'est pas confirmée.",
+    "Un loup avait été filmé dans le même département, à Saint-Ganton, le 16 octobre.",
+    "L'Hexagone compterait entre 1 200 et 1 500 loups, selon la dernière estimation de l'Office français de la biodiversité."
+   ],
+   "corps": [
+    "« J'ai retrouvé mes brebis et ânes très éloignés, ce n'était pas normal », raconte à Ouest-France Christophe Bitauld, arboriculteur et éleveur au lieu-dit La Motte, à Saulnières. Un mouton était mort. L'éleveur estime qu'environ 25 kilos de viande ont été mangés.",
+    "Le bilan varie selon les récits. Ouest-France parle d'un mouton mort, France 3 Bretagne de deux brebis tuées, en citant le maire de la commune. Pour ce dernier, l'auteur est probablement un loup. L'Office français de la biodiversité, l'OFB, doit se prononcer en début de semaine.",
+    "## « Non exclu » ne veut pas dire « coupable »",
+    "D'après la préfecture, les premières constatations n'écartent pas la piste du loup. La formule est codifiée. Après une attaque, des agents examinent les carcasses et les alentours, puis classent le dossier. « Loup non exclu » signifie que rien ne permet d'éliminer l'animal, sans que sa présence soit démontrée. Ce classement sert de base à l'indemnisation des éleveurs.",
+    "Dans le Morbihan voisin, 22 constats de dommages avaient été dressés entre janvier et la mi-novembre. La moitié ont reçu cette mention, selon la préfecture du département.",
+    "## Un loup filmé deux mois plus tôt à Saint-Ganton",
+    "L'hypothèse ne sort pas de nulle part. Le 16 octobre, un animal est filmé à Saint-Ganton, dans le sud de l'Ille-et-Vilaine. Les spécialistes de l'OFB, qui reçoivent la vidéo le 4 novembre, y identifient formellement un loup. À ce moment-là, aucun dégât ne lui est attribué dans le département. La précédente présence confirmée datait du 10 février 2025, à Bédée.",
+    "La préfecture évoquait alors l'individu repéré depuis l'été dans le Morbihan, sans certitude. Côté morbihannais, les premiers indices remontent au 17 juin, à Réminiac et Monteneuf. Des photographies confirment un loup à Tréal le 5 juillet. Rien n'indique à ce stade que l'animal de Saint-Ganton et celui de Saulnières, si loup il y a, soient le même.",
+    "L'automne est la saison des départs. De jeunes loups quittent leur meute et peuvent parcourir plusieurs centaines de kilomètres à la recherche d'un territoire. Un passage ne prouve donc pas une installation.",
+    "## L'est du Morbihan n'est plus épargné",
+    "Le loup est revenu dans la région en 2022, d'abord du côté des monts d'Arrée. Les premiers cas du Morbihan se concentraient autour de Gourin, dans le nord-ouest du département. Dans l'est, il n'y avait pas de loup avant cette année. Fin octobre, deux moutons ont été tués à Guer, là encore avec un loup « non exclu ».",
+    "À l'échelle du pays, l'animal progresse. L'OFB estimait en décembre la population entre 1 200 et 1 500 individus à la sortie de l'hiver 2025-2026, soit 1 360 en moyenne, [25 % de plus en un an](https://www.ouest-france.fr/societe/animaux/loup/le-nombre-de-loups-en-hausse-de-25-pourcent-sur-un-an-avec-une-population-estimee-en-moyenne-a-1-360-individus-aa38c13e-f485-11f1-af69-3079f260c458). Une hausse qui « nous surprend », a reconnu le préfet référent, Jean-Paul Celet. Il ajoute que le nombre d'attaques, lui, est resté stable. En 2025, 4 386 attaques où le loup n'était pas exclu ont fait 12 495 victimes dans les troupeaux.",
+    "## Éleveurs et naturalistes s'opposent sur les tirs",
+    "Ces chiffres alimentent un vieux conflit. La Fédération nationale ovine y voit un échec de la politique menée et réclame l'application immédiate d'un plafond de tirs de 23 % de la population, annoncé en octobre par la ministre de l'Agriculture, Annie Genevard. En 2026, la limite était de 227 loups. Elle pourrait monter à 285 en 2027, soit 21 %. Jean-David Abel, de France Nature Environnement, met en garde contre une surinterprétation de l'estimation et une « surenchère » sur les tirs.",
+    "Le débat porte aussi sur ce que le prédateur change à la nature. Sur ce point, la recherche est plus prudente que les légendes : [à Yellowstone, l'effet des loups sur la végétation divise encore les écologues](nq:savoirs/les-loups-ont-ils-vraiment-fait-renaitre-yellowstone.html).",
+    "## Clôtures et chiens : une aide qui dépend de la commune",
+    "Pour les éleveurs, l'essentiel se joue sur une carte. L'État classe les communes en cercles, selon le risque. Toute l'Ille-et-Vilaine se trouve au niveau 3, celui d'une arrivée possible du loup. Certaines communes passeront au niveau 2 en 2027, avait annoncé la préfecture dès novembre. Ce rang ouvre davantage d'aides aux éleveurs de moutons et de chèvres, mais il les engage aussi : à partir de la deuxième attaque, l'indemnisation dépend des protections mises en place.",
+    "En attendant, la [chambre d'agriculture de Bretagne](https://bretagne.chambres-agriculture.fr/detail-dossier/le-loup-en-bretagne) conseille de rentrer les bêtes la nuit. En cas d'attaque, il faut prévenir la direction départementale des territoires et de la mer (02 90 02 31 72 en Ille-et-Vilaine), couvrir les cadavres d'une bâche et éviter de piétiner les alentours. Le constat de l'OFB doit intervenir dans les 48 heures."
+   ],
+   "sources": [
+    [
+     "Un cadavre de mouton découvert chez un agriculteur en Ille-et-Vilaine : l'attaque d'un loup soupçonnée",
+     "https://www.ouest-france.fr/societe/animaux/loup/un-cadavre-de-mouton-decouvert-chez-un-agriculteur-en-ille-et-vilaine-lattaque-dun-loup-soupconnee-aa4ef086-0069-11f2-8655-5e6c9321deed",
+     "Ouest-France, 25 décembre 2026"
+    ],
+    [
+     "Brebis tuées à Saulnières (résumé de l'article de France 3 Bretagne)",
+     "https://www.titrespresse.com/34211352603/brebis-saulnieres-ille",
+     "France 3 Bretagne, via TitresPresse, 26 décembre 2026"
+    ],
+    [
+     "Un loup filmé à Saint-Ganton : sa présence confirmée par les autorités",
+     "https://www.rennes-infos-autrement.fr/un-loup-filme-a-saint-ganton-sa-presence-confirmee-par-les-autorites/",
+     "Rennes Infos Autrement, 14 novembre 2026"
+    ],
+    [
+     "La présence du loup confirmée dans l'est du Morbihan après des dommages",
+     "https://www.ouest-france.fr/societe/animaux/loup/sa-responsabilite-ne-peut-etre-exclue-la-presence-du-loup-confirmee-dans-lest-du-morbihan-apres-des-dommages-8c8bbf58-e335-11f1-a3b1-0c6de532ce7d",
+     "Ouest-France, 18 novembre 2026"
+    ],
+    [
+     "Le nombre de loups en hausse de 25 % sur un an",
+     "https://www.ouest-france.fr/societe/animaux/loup/le-nombre-de-loups-en-hausse-de-25-pourcent-sur-un-an-avec-une-population-estimee-en-moyenne-a-1-360-individus-aa38c13e-f485-11f1-af69-3079f260c458",
+     "Ouest-France, 10 décembre 2026"
+    ],
+    [
+     "Loup et protection des troupeaux en Bretagne",
+     "https://bretagne.chambres-agriculture.fr/detail-dossier/le-loup-en-bretagne",
+     "Chambre d'agriculture de Bretagne, septembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Milo Weiler",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/white-and-black-wolf-in-tilt-shift-lens-1AIYdIb3O5M",
+    "alt": "Un loup gris de profil, dans une lumière d'hiver",
+    "legende": "Un loup gris. La présence de l'animal à Saulnières reste à confirmer. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "points",
+    "total": 22,
+    "partie": 11,
+    "haut": "22 constats dans le Morbihan",
+    "bas": "11 où le loup n'est pas exclu, de janvier à mi-novembre",
+    "alt": "Sur 22 constats de dommages dressés dans le Morbihan de janvier à la mi-novembre 2026, 11 ont été classés loup non exclu",
+    "avant": "« Non exclu » ne veut pas dire « coupable »"
+   }
+  },
+  {
    "date": "2026-12-26",
    "heure": "07:30",
    "slug": "titres-restaurant-2027-courses-supermarche-loi-promulguee",
