@@ -1,6 +1,41 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'flacon-pompe', date: '2026-12-27', nom: 'Le flacon pompe', couleur: '#6fd3b5', duree: 11,
+  seo: "Comment marche un flacon pompe ? Le mécanisme en 3D",
+  question: "Pourquoi le savon ne redescend-il jamais dans le flacon ?",
+  court: "Deux billes font la circulation. Quand tu appuies, celle du bas bouche le tube et le savon n'a qu'une sortie : le bec. Quand tu lâches, le ressort remonte le piston, la bille du haut ferme à son tour et la pompe aspire la dose suivante.",
+  etapes: [
+    { t: 0, titre: "La dose attend déjà", txt: "La pompe a servi hier, elle est donc pleine. Le ressort tient la tête en l'air et les deux billes jaunes sont posées sur leur siège. Rien ne coule." },
+    { t: .22, titre: "Tu appuies, la bille du bas ferme", txt: "Le piston orange descend et serre le savon dans la chambre. La pression plaque la bille du bas sur le trou du tube. Le savon soulève alors celle du haut et file dans la tige creuse.", vue: { c: [0, .1, 0], z: .42, d: [.3, .14, 1] } },
+    { t: .38, titre: "La noisette sort du bec", txt: "Le piston est au bout de sa course. Tout ce qu'il a chassé de la chambre se retrouve dehors. Le ressort est tassé, il n'attend que ton signal." },
+    { t: .63, titre: "Tu lâches, la pompe boit", txt: "Le ressort repousse le piston et la chambre s'agrandit. La pression y baisse : la bille du haut retombe et ferme, celle du bas se soulève. Le savon monte dans le tube.", vue: { c: [0, .1, 0], z: .42, d: [.3, .14, 1] } },
+    { t: 1, titre: "Prête à recommencer", txt: "Les billes sont de nouveau assises et la chambre est pleine. La dose que tu viens de charger sortira au prochain coup." },
+  ],
+  texte: [
+    ["Deux portes, jamais ouvertes ensemble", "Une bille posée sur un trou laisse passer dans un sens et bloque dans l'autre. On appelle ça un clapet anti-retour. Il en faut deux, un avant la chambre et un après. Quand l'un s'ouvre, l'autre se ferme, et le savon ne peut qu'avancer."],
+    ["C'est l'air qui pousse", "La pompe ne tire pas le savon à elle. Elle fait baisser la pression dans la chambre, et l'air du flacon, resté à la pression normale, appuie sur le savon et le fait monter dans le tube. C'est la même histoire qu'avec une paille."],
+    ["Pourquoi un flacon neuf fait pschit dans le vide", "Au premier usage, la chambre ne contient que de l'air. Il faut quelques coups pour le chasser : on dit qu'on amorce la pompe. Ensuite, chaque pression donne à peu près la même dose, de 0,5 à 4 millilitres selon le modèle. À la fin du flacon, le tube aspire de nouveau de l'air, et tu recommences à pomper pour rien."],
+  ],
+  pieces: {
+    tete: ["Tête et bec", "Là où tu appuies. Le conduit du bec prolonge la tige creuse."],
+    piston: ["Piston", "Il coulisse dans la chambre comme dans une seringue. Sa tige est un tuyau."],
+    clapet: ["Bille du haut", "Elle s'ouvre quand tu appuies et se ferme quand tu lâches. L'air ne peut pas revenir par le bec."],
+    ressort: ["Ressort", "C'est lui qui fait remonter la tête, et donc qui remplit la pompe."],
+    bille: ["Bille du bas", "La gardienne du tube. Elle fait exactement l'inverse de sa voisine du dessus."],
+    cylindre: ["Chambre", "Un petit cylindre qui contient une dose. Le fond en entonnoir sert de siège à la bille."],
+    bague: ["Bague", "Elle se visse sur le goulot et tient toute la pompe en place."],
+    tube: ["Tube plongeur", "Il va chercher le savon tout au fond. Trop court, il en laisserait beaucoup."],
+    savon: ["Savon", "Il ne bouge que quand une bille lui ouvre la porte."],
+    flacon: ["Flacon", "Un simple réservoir. Toute la mécanique tient sous le bouchon."],
+  },
+  sources: [
+    ["O.Berk, What's inside a lotion pump and how does it work?", "https://www.oberk.com/packaging-crash-course/whats-inside-a-lotion-pump"],
+    ["Engineer Fix, How Does a Soap Dispenser Work?", "https://engineerfix.com/how-does-a-soap-dispenser-work/"],
+    ["Bottlestore, How Do Soap Dispenser Pumps Work?", "https://blog.bottlestore.com/how-do-soap-dispenser-pumps-work/"],
+  ],
+},
+{
   id: 'cadenas-code', date: '2026-12-26', nom: 'Le cadenas à code', couleur: '#ff8a80', duree: 13,
   seo: "Comment marche un cadenas à code ? Le mécanisme en 3D",
   question: "Comment sait-il que tu as le bon code ?",
