@@ -2895,6 +2895,65 @@
           "url": "https://publicdomainreview.org/collection/photographs-of-a-falling-cat-1894"
         }
       ]
+    },
+    {
+      "n": 50,
+      "date": "2027-01-03",
+      "domaine": "Mathématiques",
+      "titre": "Couper un gâteau sans faire de jaloux : les mathématiciens ont cherché soixante-dix ans",
+      "seo": "Partager un gâteau équitablement : la solution des maths",
+      "chapo": "À deux, un enfant connaît la solution : l'un coupe, l'autre choisit. À trois, l'affaire se complique. Et pour un nombre quelconque de convives, il a fallu attendre 2016 pour disposer d'une méthode qui finit à coup sûr, sur le papier du moins.",
+      "chiffre": {
+        "valeur": "5 coups",
+        "legende": "de couteau au plus pour partager un gâteau entre trois personnes sans qu'aucune n'envie la part d'une autre, avec la méthode de Selfridge et Conway"
+      },
+      "court": "Pour partager un gâteau à deux, la recette est ancienne : l'un coupe, l'autre choisit. Le premier a intérêt à faire deux parts qui se valent à ses yeux, le second prend celle qu'il préfère, et personne n'envie son voisin. À trois, la méthode ne marche plus. Vers 1960, John Selfridge et John Conway trouvent, chacun de leur côté, une solution en cinq coups de couteau au plus : on coupe, on rogne la plus belle part, on choisit, puis on partage les rognures. Pour un nombre quelconque de convives, Steven Brams et Alan Taylor publient une méthode en 1995, mais rien ne garantit combien de temps elle dure. En 2016, Haris Aziz et Simon Mackenzie en décrivent enfin une dont le nombre d'étapes est limité. La limite est si grande qu'elle dépasse l'imagination, même pour deux personnes. Le problème n'a rien d'une plaisanterie : il éclaire le partage d'un loyer, d'un héritage ou de la puissance d'un ordinateur. Des chercheurs ont aussi testé ces recettes sur de vraies personnes, avec des résultats encourageants et quelques tricheurs maladroits.",
+      "detaille": [
+        "Ce dimanche d'Épiphanie, des galettes vont être coupées dans toute la France, sous des regards attentifs. Qui aura la plus grosse part ? Qui aura le plus de frangipane ? Le problème amuse à table. Il occupe aussi des mathématiciens depuis les années 1940, sous un nom très sérieux : le partage du gâteau.",
+        "Tout commence en Pologne occupée. Hugo Steinhaus, qui se cache des nazis, réfléchit avec Bronisław Knaster et Stefan Banach à une définition de l'équité. Le gâteau est une image. Il représente n'importe quel bien que l'on peut découper et que chacun juge à sa façon. L'un aime la croûte, l'autre la garniture. Comme pour [les cadeaux de Noël, dont la valeur dépend de celui qui les reçoit](nq:savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html), il n'existe pas de prix unique.",
+        "À deux, la solution est connue de tous : l'un coupe, l'autre choisit. Celui qui coupe fait deux parts égales selon ses goûts, donc les deux lui conviennent. L'autre prend sa préférée. Aucun ne voudrait échanger. Les mathématiciens parlent d'un partage « sans envie ». Attention, cela ne veut pas dire que les morceaux ont la même taille : si l'un adore les bords et l'autre le centre, deux parts très différentes peuvent faire deux heureux.",
+        "À trois, les choses se gâtent. On peut assez facilement donner à chacun au moins un tiers du gâteau à ses propres yeux. Mais cela n'empêche pas la jalousie : je peux avoir mon tiers et trouver que ma voisine a reçu la moitié. Vers 1960, John Selfridge et John Conway règlent le cas. La première personne coupe trois parts égales pour elle. La deuxième rogne la plus belle, jusqu'à ce qu'elle vaille la suivante. La troisième choisit d'abord, puis la deuxième, puis la première. Les rognures sont ensuite partagées selon une règle voisine. Cinq coups de couteau suffisent.",
+        "Au-delà de trois, le problème résiste longtemps. En 1995, Steven Brams et Alan Taylor publient une méthode valable pour n'importe quel nombre de convives. Elle s'arrête toujours, mais personne ne peut dire à l'avance au bout de combien d'étapes. Avec des goûts bien tordus, on peut la faire durer autant qu'on veut. Entre-temps, la galette aura refroidi.",
+        "La réponse arrive en 2016. Haris Aziz et Simon Mackenzie, en Australie, décrivent une méthode sans envie dont le nombre d'étapes a un plafond, qui ne dépend que du nombre de personnes. Ce plafond est vertigineux. Même pour deux convives, il s'écrit avec tellement de chiffres que le compte de ces chiffres en a lui-même près de 20 000. La méthode apporte une garantie théorique, et personne ne songe à l'appliquer à table.",
+        "Et dans la vraie vie ? Maria Kyropoulou, Josué Ortega et Erel Segal-Halevi ont fait jouer 247 personnes, surtout des étudiants, en Angleterre et en Allemagne. La règle « l'un coupe, l'autre choisit » laisse très peu d'envieux : dans 4 à 7 % des partages. La méthode à trois fait un peu moins bien, entre 16 et 29 %. Beaucoup de joueurs essaient de ruser, et environ sept sur dix tentent au moins une fois une ruse qui ne peut que leur coûter.",
+        "Pour la galette, la tradition a sa propre solution : un enfant sous la table désigne à qui va chaque part. Les morceaux restent inégaux, mais tout le monde a la même chance d'avoir le bon. Et la fève, elle, ne se coupe pas."
+      ],
+      "analyse": [
+        "## Un jeu d'enfant né sous l'Occupation",
+        "Partager équitablement est un vieux problème : l'informaticien Ariel Procaccia, dans une synthèse parue en 2013 dans Communications of the ACM, le fait remonter au jugement de Salomon. Son étude mathématique commence dans la Pologne des années 1940, avec Hugo Steinhaus, Bronisław Knaster et Stefan Banach. Steinhaus en publie les bases en 1948 dans la revue Econometrica. Son apport est d'avoir montré qu'une notion aussi floue que l'équité peut se définir avec précision. Le gâteau devient un segment que l'on découpe. Chaque participant attribue une valeur à chaque morceau, selon ses goûts, et ces valeurs s'additionnent. La question est alors de trouver une procédure, faite de questions et de coups de couteau, qui aboutisse à un bon partage sans que personne ait à dévoiler toutes ses préférences.",
+        "## Avoir son compte ne suffit pas",
+        "Encore faut-il s'entendre sur ce qu'est un bon partage. Première définition : chacun des n convives estime avoir reçu au moins un énième du gâteau. On dit que le partage est proportionnel. En 1961, Lester Dubins et Edwin Spanier proposent une méthode simple. Un couteau glisse au-dessus du gâteau, et le premier qui juge que la part à gauche vaut un énième crie « stop » et l'emporte. En 1984, Shimon Even et Azaria Paz font beaucoup plus vite, en séparant les joueurs en deux groupes à chaque étape. Pour 1 000 personnes, il faut environ 10 000 questions au lieu de 500 000. Mais ces méthodes laissent place à la jalousie. Celui qui crie « stop » en premier a son tiers, et peut découvrir ensuite qu'un autre a reçu une part qui, à ses yeux, vaut le double. D'où une exigence plus forte, formulée en 1958 par George Gamow et Marvin Stern : que personne ne préfère la part d'un autre à la sienne. À deux, les deux définitions se confondent. À partir de trois, l'absence d'envie devient bien plus difficile à obtenir.",
+        "## L'astuce des rognures",
+        "La solution à trois, trouvée vers 1960 par John Selfridge et John Conway, tient en deux temps. Alice coupe trois parts qu'elle juge égales. Bruno rogne la meilleure pour la ramener au niveau de la deuxième, et met les rognures de côté. Chloé choisit en premier, elle n'envie donc personne. Bruno passe ensuite, avec une obligation : prendre la part rognée si Chloé l'a laissée. Comme il a créé deux parts à égalité, il lui en reste toujours une bonne. Alice reçoit une part intacte, qui vaut pour elle au moins autant que les autres. Restent les rognures. Celui de Bruno ou de Chloé qui n'a pas pris la part rognée les divise en trois. L'autre choisit d'abord, puis Alice, puis le diviseur. Alice passe après quelqu'un, mais elle n'a aucune raison de l'envier : même avec toutes les rognures, la part entamée ne ferait que redevenir égale à la sienne. Au total, cinq coups de couteau au plus : deux, un, puis deux.",
+        "## Une méthode sans fin prévisible, puis un plafond absurde",
+        "Étendre cette idée à quatre personnes ou plus a pris des décennies. Steven Brams et Alan Taylor publient leur procédure en 1995 dans The American Mathematical Monthly. Elle fonctionne pour tout nombre de convives et s'arrête toujours. Son défaut est que sa durée dépend des goûts de chacun, sans limite fixée d'avance. Existait-il une méthode au nombre d'étapes borné ? La question est restée ouverte une vingtaine d'années. On savait depuis 2009, grâce à Procaccia, que l'absence d'envie coûte au moins de l'ordre du carré du nombre de convives, plus que la simple proportionnalité. On savait aussi, depuis un résultat de Walter Stromquist en 2008, que c'est impossible si chacun doit recevoir un seul morceau d'un seul tenant, même à trois. En 2016, Haris Aziz et Simon Mackenzie répondent oui pour le cas général, où une part peut être faite de plusieurs morceaux. Leur plafond est une tour de six puissances empilées. Pour deux personnes, écrit Procaccia en 2020, le nombre de chiffres de ce plafond a lui-même près de 20 000 chiffres. Entre le minimum prouvé et ce maximum, l'écart reste immense, et l'on ignore s'il existe une méthode à la fois sans envie et rapide.",
+        "## Ce que font les vrais mangeurs de gâteau",
+        "Ces théorèmes supposent des joueurs honnêtes, ou du moins prudents. Maria Kyropoulou, Josué Ortega et Erel Segal-Halevi ont voulu voir ce qu'il en est, dans une étude publiée en 2022. À l'université d'Essex, 133 participants ont joué contre des programmes ; à Mannheim et Heidelberg, 114 autres ont joué entre eux. Les méthodes conçues pour éviter l'envie en produisent effectivement moins. À trois, celle de Selfridge et Conway laisse de l'envie dans 16 à 29 % des partages, contre 19 à 64 % pour les méthodes seulement proportionnelles. Presque toutes les procédures sont manipulées, parfois dans plus de 80 % des cas, et souvent mal. Avec l'expérience, les joueurs rusent davantage, mais l'envie recule. Les auteurs sont prudents : face à des humains, l'écart entre méthodes est faible et perd sa solidité statistique quand on raisonne par séance. Le gâteau était une ligne sur un écran, les goûts étaient imposés et les joueurs surtout étudiants.",
+        "## Ce qu'il faut retenir",
+        "Un partage peut être juste au sens où chacun a son compte, et rendre quand même jaloux. À deux, couper puis choisir règle les deux problèmes. À trois, cinq coups de couteau suffisent. Pour davantage de convives, une méthode garantie existe depuis 2016, mais elle est inutilisable en cuisine. Ces travaux servent ailleurs, pour attribuer des chambres et répartir un loyer entre colocataires, des biens lors d'un divorce ou la puissance de machines partagées."
+      ],
+      "sources": [
+        {
+          "titre": "A Discrete and Bounded Envy-Free Cake Cutting Protocol for Any Number of Agents",
+          "media": "Aziz et Mackenzie, 2016, IEEE FOCS (version arXiv)",
+          "url": "https://arxiv.org/abs/1604.03655v10"
+        },
+        {
+          "titre": "Fair cake-cutting in practice",
+          "media": "Kyropoulou, Ortega et Segal-Halevi, 2022, Games and Economic Behavior (version arXiv)",
+          "url": "https://www.arxiv.org/pdf/1810.08243"
+        },
+        {
+          "titre": "Cake Cutting: Not Just Child's Play",
+          "media": "Procaccia, 2013, Communications of the ACM",
+          "url": "https://ranger.uta.edu/~weems/NOTES6319/PAPERSONE/procaccia.2.pdf"
+        },
+        {
+          "titre": "Technical Perspective : la borne du partage sans envie",
+          "media": "Procaccia, 2020, Communications of the ACM",
+          "url": "https://procaccia.info/wp-content/uploads/2020/03/perspective.pdf"
+        }
+      ]
     }
   ]
 }

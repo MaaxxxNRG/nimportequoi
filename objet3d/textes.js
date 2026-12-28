@@ -1,6 +1,43 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'robinet-thermostatique', date: '2026-12-28', nom: 'Le robinet thermostatique', couleur: '#ffb52e', duree: 14,
+  seo: "Comment marche un robinet thermostatique ? Vue en 3D",
+  question: "Pourquoi le mettre sur 5 ne chauffe-t-il pas plus vite ?",
+  court: "Parce que le chiffre règle l'arrivée, pas la vitesse. Dans la tête, une matière gonfle quand la pièce se réchauffe et pousse une tige qui ferme l'eau. Tant qu'il fait froid, le robinet est grand ouvert, sur 3 comme sur 5. Sur 5, il se ferme seulement plus tard.",
+  etapes: [
+    { t: 0, titre: "Il fait froid, l'eau passe", txt: "17 degrés dans la pièce, le robinet est sur 3. La cire jaune est tassée dans sa capsule. Le ressort tient le clapet bleu en l'air et l'eau chaude file vers le radiateur." },
+    { t: .24, titre: "La cire gonfle, la tige descend", txt: "L'air se réchauffe, la cire prend de la place. Elle n'a qu'une issue : le petit puits du bas. Elle y chasse le poussoir, qui appuie sur la tige du clapet. Le passage rétrécit.", vue: { c: [0, .85, 0], z: .72, d: [.3, .14, 1] } },
+    { t: .4, titre: "20 degrés, c'est fermé", txt: "Le clapet est posé sur son siège. L'eau chaude ne passe plus et le radiateur tiédit. Personne n'a touché à rien, et il n'y a pas de pile." },
+    { t: .59, titre: "Tu tournes sur 5", txt: "La molette est vissée : en tournant, elle monte et emporte la capsule. Le poussoir s'éloigne et le ressort rouvre tout. Regarde bien : le passage est aussi grand qu'au début sur 3, pas davantage.", vue: { c: [0, .85, 0], z: .72, d: [.3, .14, 1] } },
+    { t: 1, titre: "Il ferme aussi, mais à 26 degrés", txt: "La cire doit gonfler bien plus pour rattraper la distance. Le robinet finit par se fermer, dans une pièce devenue étouffante. Pour arriver à 20 degrés, le 5 ne servait à rien. Il a surtout ajouté six degrés de trop." },
+  ],
+  texte: [
+    ["Un chiffre pour dire stop", "Les chiffres ne sont pas des vitesses. Chacun correspond à une température d'arrêt. Sur beaucoup de modèles, le 3 vaut environ 20 degrés. Le 5 tourne autour de 26 ou 28 selon la marque. Tant que la pièce est loin du but, l'eau coule pareil sur l'un et sur l'autre."],
+    ["De la cire, un liquide ou un gaz", "Notre modèle est à la cire. D'autres têtes contiennent un liquide, un gel ou un gaz enfermé dans un petit soufflet. L'idée est la même : la matière gonfle à la chaleur, se rétracte au froid, et ce minuscule mouvement suffit à commander l'eau. Dans la vraie vie, la course est bien plus petite qu'ici : on l'a agrandie pour que tu la voies."],
+    ["Ne lui mets pas de rideau", "La tête mesure l'air qui l'entoure. Cachée derrière un rideau, elle a chaud toute seule et ferme trop tôt, pendant que toi, tu grelottes. Pour les pièces à vivre, le repère officiel est de 19 degrés."],
+  ],
+  pieces: {
+    molette: ["Molette", "Ce que tu tournes. Elle est vissée, donc elle monte ou descend un peu. Le chiffre choisi se place au-dessus du repère rouge."],
+    capsule: ["Capsule", "Une petite boîte étanche avec un seul point faible : le puits du bas."],
+    cire: ["Cire", "Le thermomètre et le moteur à la fois. Elle gonfle quand la pièce se réchauffe."],
+    poussoir: ["Poussoir", "Il coulisse dans le puits et transmet la poussée de la cire."],
+    embase: ["Embase", "Elle fixe la tête sur le corps du robinet et porte le repère de réglage."],
+    ressort: ["Ressort", "Il soulève le clapet dès que le poussoir le laisse faire. Sans lui, le robinet ne se rouvrirait pas."],
+    clapet: ["Clapet", "Le bouchon. Posé sur son siège, il arrête l'eau. Soulevé, il la laisse passer."],
+    corps: ["Corps", "La partie en métal reliée aux tuyaux. L'eau y entre par le bas et sort sur le côté."],
+    eau: ["Eau chaude", "Elle vient de la chaudière. Elle ne va au radiateur que si le clapet est levé."],
+    thermometre: ["Thermomètre", "Il n'est pas dans ton robinet. On l'a posé là pour que tu suives la température de la pièce."],
+  },
+  sources: [
+    ["PHPI, Inside a thermostatic radiator valve", "https://phpionline.co.uk/feature-articles/inside-a-thermostatic-radiator-valve/"],
+    ["Danfoss, The inner workings of the thermostatic radiator valve", "https://danfoss.com/en/about-danfoss/news/dhs/the-inner-workings-of-the-thermostatic-radiator-valve"],
+    ["Province de Liège, Les vannes thermostatiques", "https://www.provincedeliege.be:443/sites/default/files/media/8610/vannes2.pdf"],
+    ["Selectra, Robinet thermostatique : les chiffres de 1 à 5", "https://selectra.info/energie/actualites/marche/robinet-thermostatique-chiffres-1-a-5"],
+    ["Wikipédia (en), Thermostatic radiator valve", "https://en.wikipedia.org/wiki/Thermostatic_radiator_valve"],
+  ],
+},
+{
   id: 'flacon-pompe', date: '2026-12-27', nom: 'Le flacon pompe', couleur: '#6fd3b5', duree: 11,
   seo: "Comment marche un flacon pompe ? Le mécanisme en 3D",
   question: "Pourquoi le savon ne redescend-il jamais dans le flacon ?",
