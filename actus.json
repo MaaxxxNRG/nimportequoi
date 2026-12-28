@@ -1,6 +1,308 @@
 {
  "actus": [
   {
+   "date": "2026-12-28",
+   "heure": "07:25",
+   "slug": "forfait-hospitalier-urgences-hausse-1er-fevrier-2027",
+   "sujet": "Santé",
+   "titre": "Hôpital : la journée passerait à 26,50 € en février, et les malades chroniques paieraient plus aux urgences",
+   "seo": "Forfait hospitalier 2027 : vers 26,50 € au 1er février",
+   "desc": "Forfait journalier à 26,50 €, urgences à 28,50 € : cinq hausses sont prévues au 1er février 2027. Montants, exonérations, mutuelles et critiques.",
+   "chapo": "Le gouvernement prépare cinq hausses des sommes laissées à la charge des patients à l'hôpital, pour le 1er février 2027. Une journée d'hospitalisation passerait de 23 à 26,50 euros, un passage aux urgences de 23 à 28,50 euros. L'Assurance maladie a rendu un avis défavorable, qui n'oblige à rien.",
+   "tendance": {
+    "recherche": "forfait journalier hospitalier",
+    "volume": "plus de 500 recherches",
+    "releve": "28 décembre 2026, 7 h 15"
+   },
+   "essentiel": [
+    "Le forfait journalier hospitalier passerait de 23 à 26,50 euros le 1er février 2027, d'après les projets de textes transmis à l'Assurance maladie.",
+    "Un passage aux urgences sans hospitalisation coûterait 28,50 euros, ou 15,46 euros pour les patients en affection de longue durée.",
+    "La commission compétente de l'Assurance maladie a donné un avis défavorable le 22 décembre, mais il n'est que consultatif.",
+    "Les mutuelles remboursent en général ces forfaits ; 3,4 % des habitants n'en avaient pas en 2023."
+   ],
+   "corps": [
+    "Cinq euros et cinquante centimes. C'est ce que chaque passage aux urgences coûterait en plus dès février, au tarif normal comme au tarif réduit. Pour la plupart des patients, l'addition grimperait de 24 %. Pour ceux qui souffrent d'une affection de longue durée, un diabète ou un cancer par exemple, elle bondirait de 55 %, de 9,96 à 15,46 euros.",
+    "Ces montants figurent dans un projet d'arrêté et un projet de décret que le gouvernement a transmis à la Caisse nationale d'assurance maladie, la Cnam, par un courrier du 18 décembre. Leur contenu a été rendu public cinq jours plus tard. Rien n'est encore paru au Journal officiel : d'ici là, les tarifs actuels s'appliquent.",
+    "## Trois jours d'hôpital, 79,50 euros",
+    "Le forfait journalier est la participation du patient aux frais d'hébergement : le lit, les repas, le ménage. Il est dû pour chaque jour d'hospitalisation, celui de la sortie compris. À 26,50 euros au lieu de 23, un séjour facturé trois jours reviendrait à 79,50 euros, contre 69 aujourd'hui. En psychiatrie, le tarif passerait de 17 à 18,50 euros.",
+    {
+     "table": [
+      [
+       "Ce que paie le patient",
+       "Début 2026",
+       "Aujourd'hui",
+       "Projet au 1er février 2027"
+      ],
+      [
+       "Journée d'hôpital",
+       "20 €",
+       "23 €",
+       "26,50 €"
+      ],
+      [
+       "Journée en psychiatrie",
+       "15 €",
+       "17 €",
+       "18,50 €"
+      ],
+      [
+       "Passage aux urgences",
+       "19,61 €",
+       "23 €",
+       "28,50 €"
+      ],
+      [
+       "Urgences, tarif réduit",
+       "8,49 €",
+       "9,96 €",
+       "15,46 €"
+      ],
+      [
+       "Acte lourd (120 € et plus)",
+       "24 €",
+       "32 €",
+       "36 €"
+      ]
+     ],
+     "legende": "Montants en vigueur et montants envisagés, d'après Caducee.net et Egora avec l'AFP"
+    },
+    "Le tableau montre surtout la vitesse du mouvement. Une première série de hausses date de mars et avril 2026. Si la seconde est confirmée, la journée d'hôpital aura pris 32,5 % en moins d'un an, et le tarif réduit des urgences 82 %.",
+    "## « Passage en force », accuse la CGT",
+    "La commission de la Cnam chargée d'examiner ces textes s'est réunie le mardi 22 décembre, dans le cadre d'une procédure d'urgence. Toutes les organisations présentes ont voté contre, sauf deux qui n'ont pas pris part au vote, rapporte [Egora](https://www.egora.fr/actus-pro/hopitaux/hausse-des-forfaits-hospitaliers-en-2027-les-syndicats-deplorent-un-passage-en). Le gouvernement peut passer outre.",
+    "La CGT dénonce un « passage en force » en pleine période de congés. L'Unsa juge ces hausses « tout simplement inacceptables » et craint de les retrouver dans le prix des complémentaires santé. La Fnath, qui défend les accidentés du travail et les personnes handicapées, demande elle aussi l'abandon du projet.",
+    "En face, l'argument est budgétaire. Le document présenté à la Cnam explique que la mesure « permettra un transfert » de dépenses vers les complémentaires. Au 24 décembre, le site spécialisé Caducee.net disait n'avoir trouvé aucune justification publique du ministère de la Santé.",
+    "## Les mutuelles en première ligne",
+    "La plupart des patients ne verront pas la différence sur leur compte en sortant de l'hôpital. Les contrats dits responsables, de loin les plus répandus, remboursent le forfait journalier sans limite de durée. Le forfait urgences est lui aussi remboursé en totalité par les complémentaires, selon [la fiche officielle de Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F165?lang=fr). Pour la participation sur les actes lourds, tout dépend du contrat.",
+    "Restent ceux qui n'ont pas de complémentaire : 3,4 % de la population en 2023, soit environ 2,3 millions de personnes, d'après la Drees, le service statistique des ministères sociaux. Eux paieront plein tarif, sauf exonération.",
+    "Aux urgences, la note s'ajoute à l'attente. La moitié des patients y passait [plus de 3 h 10 en 2023, soit 55 minutes de plus en dix ans](nq:chiffres/urgences-55-minutes-en-dix-ans.html). Et la période est chargée : avant Noël, [les passages pour grippe y ont bondi de 32 % en une semaine](nq:actus/grippe-epidemie-france-noel-urgences-pic.html).",
+    "## Un autre forfait, voté, attend son prix",
+    "Ces cinq hausses passent par de simples textes réglementaires. Le budget de la Sécurité sociale pour 2027, lui, a été adopté définitivement le 18 décembre, après le recours au 49.3 et le rejet de deux motions de censure. Il contient une nouveauté : un forfait journalier pour les soins sans nuit sur place, comme une opération en ambulatoire.",
+    "Son montant n'est pas connu. Un arrêté doit le fixer, et un décret préciser sa date d'entrée en vigueur, prévue au plus tard le 1er janvier 2028, ainsi que les cas où il sera réduit ou supprimé. Fereuze Aziza, de France Assos Santé, y voit « un nouveau moyen de faire payer les patients ».",
+    "## Qui échappe à la facture",
+    "Le forfait journalier n'est pas demandé aux bénéficiaires de la Complémentaire santé solidaire, ni pour une hospitalisation liée à un accident du travail ou à une maladie professionnelle, ni pour certains séjours de maternité. En revanche, une affection de longue durée ne suffit pas à en être dispensé. Les femmes enceintes couvertes par l'assurance maternité et les nouveau-nés de moins d'un mois ne paient pas le forfait urgences.",
+    "Personne ne doit renoncer à appeler le 15 ou à se rendre aux urgences pour une question de tarif : les soins y sont donnés avant toute facture. Quant à la date du 1er février, elle tient désormais à une signature et à quelques lignes au Journal officiel."
+   ],
+   "infographie": {
+    "type": "etiquette",
+    "gros": "23 €",
+    "haut": "Une journée à l'hôpital, aujourd'hui",
+    "bas": "26,50 € en projet au 1er février 2027",
+    "alt": "Le forfait journalier hospitalier, de 23 euros aujourd'hui, passerait à 26,50 euros le 1er février 2027",
+    "avant": "Trois jours d'hôpital, 79,50 euros"
+   },
+   "sources": [
+    [
+     "Hausse des forfaits hospitaliers en 2027 : les syndicats déplorent un « passage en force » du Gouvernement",
+     "https://www.egora.fr/actus-pro/hopitaux/hausse-des-forfaits-hospitaliers-en-2027-les-syndicats-deplorent-un-passage-en",
+     "Egora avec AFP, 23 décembre 2026"
+    ],
+    [
+     "Forfaits hospitaliers et urgences : cinq hausses envisagées au 1er février 2027",
+     "https://www.caducee.net/actualite-medicale/17039/forfaits-hospitaliers-et-urgences-cinq-hausses-envisagees-au-1er-fevrier-2027.html",
+     "Caducee.net, 24 décembre 2026"
+    ],
+    [
+     "Nouvelle hausse en vue des frais hospitaliers dès février 2027",
+     "https://actu.orange.fr/france/hospitalisation-urgences-nouvelle-hausse-en-vue-des-frais-hospitaliers-des-fevrier-2027-l-express-via-6medias-CNT000002uiLt0.html",
+     "6Médias, via Orange Actualités, 23 décembre 2026"
+    ],
+    [
+     "Ticket modérateur, forfait et franchises",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F165?lang=fr",
+     "Service-Public, vérifié le 1er octobre 2026"
+    ],
+    [
+     "Le budget de la Sécurité sociale définitivement adopté",
+     "https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions",
+     "LCP, 18 décembre 2026"
+    ],
+    [
+     "Un nouveau forfait journalier bientôt facturé aux patients pris en charge en ambulatoire",
+     "https://www.concourspluripro.fr/exercice-pluriprofessionnel/coordination/plfss-2027-un-nouveau-forfait-journalier-bientot-facture",
+     "Concours pluripro, 17 novembre 2026"
+    ],
+    [
+     "Opération sans nuit à l'hôpital : un nouveau forfait à payer confirmé",
+     "https://www.jechange.fr/assurance/mutuelle-sante/news/operation-sans-nuit-hopital-forfait-confirme-mutuelle-rembourser",
+     "JeChange, 17 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Tasha Kostyuk",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8",
+    "alt": "Un couloir d'hôpital vide et clair, avec des sièges verts et un portemanteau blanc",
+    "legende": "Le forfait journalier est dû pour chaque jour d'hospitalisation. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "07:25",
+   "slug": "licenciement-video-maison-patron-messenger-cour-appel-lyon",
+   "sujet": "Travail",
+   "titre": "Il avait filmé la maison de son patron pendant un dîner : la cour d'appel de Lyon annule son licenciement",
+   "seo": "Licencié pour avoir filmé chez son patron : ce que dit la cour",
+   "desc": "Un cadre licencié pour avoir filmé la maison de son patron obtient 34 359 € devant la cour d'appel de Lyon. L'employeur avait lu ses messages privés.",
+   "chapo": "Un cadre licencié pour faute grave après avoir envoyé à des collègues des vidéos de la maison de son patron a obtenu gain de cause. Le 16 décembre 2026, la cour d'appel de Lyon a annulé son licenciement et condamné l'entreprise à lui verser 34 359,44 euros. Son employeur avait découvert les images en lisant sa messagerie privée.",
+   "tendance": {
+    "recherche": "employeur",
+    "volume": "plus de 200 recherches",
+    "releve": "28 décembre 2026, 7 h 15"
+   },
+   "essentiel": [
+    "La cour d'appel de Lyon a annulé, le 16 décembre 2026, le licenciement pour faute grave d'un cadre qui avait filmé la maison de son patron lors d'un dîner.",
+    "L'entreprise doit lui verser 34 359,44 euros, hors intérêts et frais de justice.",
+    "Les vidéos avaient été envoyées à un petit groupe de collègues sur Messenger, et l'employeur les avait trouvées sur un téléphone de prêt.",
+    "Une conversation privée, qui n'est pas destinée à être publique, ne peut pas en principe justifier un licenciement disciplinaire."
+   ],
+   "corps": [
+    "Tout part d'une invitation à dîner. Le patron d'une entreprise alimentaire de l'agglomération lyonnaise reçoit chez lui l'un de ses cadres. Pendant la soirée, le salarié sort son téléphone, filme les lieux et envoie trois vidéos à quelques collègues, dans un groupe Messenger. Sur l'une d'elles, des enfants apparaissent brièvement.",
+    "Le dirigeant découvre ces images par un autre chemin. Le cadre s'est fait voler son téléphone. L'entreprise lui en prête un autre pendant trois jours. Il y ouvre sa messagerie personnelle, puis rend l'appareil en oubliant de se déconnecter. L'employeur lit le groupe, tombe sur les vidéos et licencie son salarié pour faute grave, le motif le plus lourd de conséquences : ni préavis, ni indemnité de licenciement.",
+    "## Un geste maladroit, mais pas une faute",
+    "En 2023, le conseil de prud'hommes avait donné raison à l'entreprise. La cour d'appel de Lyon a jugé l'inverse le 16 décembre 2026, dans un arrêt rapporté par le site Actu.fr et [analysé par le cabinet Kohen Avocats](https://kohenavocats.com/licencie-avoir-filme-patron-maison-collegue-contester-faute-grave-annuler-licenciement/).",
+    "D'après cette analyse, les juges ne félicitent pas le vidéaste. Ils qualifient l'envoi de maladroit. Mais ils retiennent que les images étaient réservées à un petit cercle, que le salarié voulait montrer qu'il était bien vu de son employeur, et qu'aucune malveillance n'est établie. L'intimité du dirigeant a pu en souffrir. Cela ne suffit pas à faire du geste un manquement à l'obligation de loyauté envers l'entreprise.",
+    "Les autres reproches faits au salarié venaient de la même messagerie. Ils sont tombés avec les vidéos.",
+    "## 34 359 euros, dont 500 pour la vie privée",
+    "La société doit verser 34 359,44 euros au total, sans compter les intérêts et les frais de justice. La somme comprend l'indemnisation du licenciement annulé, le préavis et l'indemnité de licenciement. L'atteinte à la vie privée du salarié, dont les échanges avaient été lus, pèse peu dans ce total : 500 euros. Selon le cabinet, les messages consultés portaient surtout sur le travail.",
+    "Le mot « annulé » a son importance. Un licenciement sans motif valable ouvre droit à une indemnité plafonnée selon l'ancienneté. Quand il est nul, parce qu'il viole une liberté fondamentale comme le respect de la vie privée, ce plafond saute. Le Code du travail prévoit alors au moins six mois de salaire pour le salarié qui ne retourne pas dans l'entreprise.",
+    "## Un compte Facebook resté ouvert avait déjà fait jurisprudence",
+    "L'affaire lyonnaise ressemble beaucoup à une autre, tranchée au sommet de la justice civile. Un salarié en congé avait laissé son compte Facebook ouvert sur son ordinateur de bureau. Son remplaçant y avait lu une conversation Messenger qui le visait, avec des allusions à son orientation sexuelle, et l'avait transmise à la direction. Le salarié avait été licencié pour faute grave.",
+    "Le 22 décembre 2023, l'assemblée plénière de la Cour de cassation, sa formation la plus solennelle, a donné tort à l'employeur. Il s'agissait d'« une conversation privée qui n'avait pas vocation à être rendue publique », rappelle [le site spécialisé LégiSocial](https://www.legisocial.fr/actualites-sociales/6425-licenciement-faute-ne-fonde-conversation-privee-facebook.html). Un fait tiré de la vie personnelle ne peut fonder une sanction que s'il constitue aussi un manquement aux obligations du contrat de travail.",
+    "La règle vaut même quand l'outil appartient à l'entreprise. En septembre 2024, la chambre sociale a refusé qu'un salarié soit puni pour des messages personnels échangés grâce à un outil fourni pour le travail, relève encore le cabinet.",
+    "## Filmer chez quelqu'un reste risqué",
+    "La décision ne donne pas pour autant un droit de filmer partout. Le Code pénal punit d'un an de prison et de 45 000 euros d'amende le fait de capter, sans son accord, l'image d'une personne dans un lieu privé. Photographier ses collègues à leur insu sur le lieu de travail a déjà été jugé suffisant pour justifier un licenciement.",
+    "La frontière reste aussi disputée quand le salarié vise son supérieur. Dans une décision du 9 décembre 2026, une semaine avant l'arrêt de Lyon, la Cour de cassation a admis que des faits étrangers au travail peuvent être déloyaux s'ils visent un supérieur ou exploitent des documents de l'entreprise, selon la même analyse. À Lyon, c'est l'absence d'intention de nuire qui a pesé.",
+    "Pour un salarié, la leçon la plus simple tient en un geste : fermer ses comptes personnels avant de rendre un ordinateur ou un téléphone. Celui qui veut contester un licenciement dispose de douze mois pour saisir les prud'hommes.",
+    "L'entreprise, elle, peut encore se tourner vers la Cour de cassation. On ignore pour l'instant si elle compte le faire."
+   ],
+   "sans_lien": "Aucune page du site ne traite du droit du travail, de la vie privée ou des messageries personnelles : un lien serait artificiel.",
+   "infographie": {
+    "type": "mot",
+    "gros": "34 359 €",
+    "haut": "Ce que l'entreprise doit verser",
+    "bas": "Dont 500 € pour l'atteinte à la vie privée",
+    "alt": "L'entreprise doit verser 34 359 euros au salarié, dont 500 euros pour l'atteinte à sa vie privée",
+    "avant": "34 359 euros, dont 500 pour la vie privée"
+   },
+   "sources": [
+    [
+     "Licencié pour avoir filmé son patron, sa maison ou un collègue : contester la faute grave",
+     "https://kohenavocats.com/licencie-avoir-filme-patron-maison-collegue-contester-faute-grave-annuler-licenciement/",
+     "Kohen Avocats, analyse de l'arrêt RG 23/03084, décembre 2026"
+    ],
+    [
+     "Licencié après avoir filmé la maison de son patron lors d'un dîner, un salarié obtient plus de 34 000 euros à Lyon",
+     "https://www.beloud.com/news/154374261",
+     "Actu.fr, résumé par Beloud, décembre 2026"
+    ],
+    [
+     "Licencié après avoir filmé la maison de son patron lors d'un dîner",
+     "https://fr.headtopics.com/news/licencie-apres-avoir-filme-la-maison-de-son-patron-lors-91075240",
+     "Actu.fr, repris par Head Topics, décembre 2026"
+    ],
+    [
+     "Le licenciement pour faute ne se fonde pas sur une conversation privée Facebook",
+     "https://www.legisocial.fr/actualites-sociales/6425-licenciement-faute-ne-fonde-conversation-privee-facebook.html",
+     "LégiSocial, sur l'arrêt n° 21-11.330 du 22 décembre 2023"
+    ]
+   ],
+   "photo": {
+    "auteur": "Jakub Żerdzicki",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-person-taking-a-picture-of-a-living-room-xs5q4uPiBhA",
+    "alt": "Une main tient un téléphone qui filme un salon au canapé jaune",
+    "legende": "Les vidéos avaient été envoyées à un petit groupe de collègues. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "07:25",
+   "slug": "meteo-nouvel-an-2027-neige-gresil-vague-de-froid",
+   "sujet": "Environnement",
+   "titre": "Météo du Nouvel An : du grésil, peut-être des flocons, mais pas de vague de froid comme en 1997",
+   "seo": "Météo du Nouvel An 2027 : neige, grésil ou vague de froid ?",
+   "desc": "Air polaire, orages et grésil sont attendus pour la Saint-Sylvestre 2026. Neige en plaine incertaine, et pas de vague de froid : la dernière date de 2018.",
+   "chapo": "De l'air polaire doit gagner la France à partir du mercredi 30 décembre, avec des orages, du grésil et quelques flocons possibles pour la Saint-Sylvestre. Les prévisionnistes n'annoncent pourtant pas de vague de froid. Il y a trente ans, c'en était une vraie : la mer gelait devant Dunkerque.",
+   "tendance": {
+    "recherche": "vague de froid",
+    "volume": "plus de 500 recherches",
+    "releve": "28 décembre 2026, 7 h 15"
+   },
+   "essentiel": [
+    "Une masse d'air polaire doit s'installer entre le 30 et le 31 décembre 2026, avec des averses de grésil et des orages près des côtes.",
+    "La neige en plaine reste incertaine pour le Nouvel An, et aurait du mal à tenir au sol.",
+    "Ces prévisions ne correspondent pas à une vague de froid, qui suppose au moins trois jours très froids à l'échelle du pays.",
+    "La dernière vague de froid en France remonte à la fin février 2018, selon Meteo-Paris."
+   ],
+   "corps": [
+    "Le 1er janvier 1997, Paris n'a pas dépassé 8 degrés sous zéro au meilleur de l'après-midi. Au large de Dunkerque et de Malo-les-Bains, la mer du Nord s'est couverte de glace, et des promeneurs ont marché dessus. Trente ans après, les images de cette « banquise » circulent de nouveau, au moment où beaucoup de Français cherchent « vague de froid » sur Google.",
+    "Le réveillon qui vient n'aura pas grand-chose à voir. De l'air froid arrive bien, mais il restera surtout en altitude. Au sol, le thermomètre devrait afficher 2 à 4 °C sous les averses, d'après Meteored, l'éditeur du site Tameteo.",
+    "## Des orages en plein hiver sur la côte atlantique",
+    "Le changement de temps commence mercredi 30 décembre, avec une perturbation venue de l'Atlantique. Dans la nuit du Nouvel An, il pourrait faire près de −35 °C à 5 500 mètres d'altitude, écrit [Guillaume Séchet, de Meteo-Paris](https://www.meteo-paris.com/actualites/orages-hivernaux-gresil-et-neige-changement-de-temps-pour-le-nouvel-an). Cet air glacial au-dessus d'un air bien plus doux rend l'atmosphère instable : les nuages gonflent, puis crèvent en averses brutales.",
+    "Jeudi 31 décembre, des orages sont possibles de la Bretagne aux côtes aquitaines, avec du grésil et des rafales de 70 à 90 km/h sur la façade atlantique. Ailleurs dans la moitié nord, le vent pourrait souffler autour de 60 km/h. Le pourtour méditerranéen resterait à l'écart des averses.",
+    "Le grésil n'a pas besoin de gel pour tomber. Ces petits grains blancs peuvent couvrir une route en quelques minutes, même avec une température positive. C'est le principal piège de la soirée pour ceux qui rentreront tard.",
+    "## Un réveillon blanc ? Les modèles se contredisent",
+    "La neige est attendue en montagne, parfois abondante et à basse altitude. En plaine, personne ne s'avance. Le modèle européen voit quelques giboulées neigeuses près de la Manche. Le modèle américain imagine de rares averses sur les collines du Pas-de-Calais jeudi matin. Le britannique n'en voit aucune ce jour-là.",
+    "Même en cas de flocons, « vous n'allez pas devoir déblayer 10 centimètres de neige », prévient Anthony Kaczmarek, [de Meteored](https://www.tameteo.com/actualites/previsions/un-risque-de-neige-en-plaine-des-la-saint-sylvestre-en-france-vraiment-voici-les-previsions-meteo-froid-humidite-giboulees.html). Avec un sol au-dessus de zéro, la tenue serait très difficile, voire impossible.",
+    "Il faudra aussi surveiller le week-end. Samedi 2 janvier, une perturbation plus active pourrait traverser le pays et donner de la neige en plaine dans le Nord-Est et le Centre, avant un éventuel redoux. À cette distance, sa trajectoire reste incertaine.",
+    "## Trois jours sous 0,9 °C, sinon ce n'est qu'un coup de froid",
+    "Dans le langage courant, trois matins de gel font une vague de froid. Pour Météo-France, il faut davantage. Les prévisionnistes suivent un indicateur national, la moyenne des températures relevées dans trente stations, jour et nuit confondus. Il doit descendre sous −2 °C au moins une journée, et ne pas dépasser 0,9 °C pendant au moins trois jours de suite.",
+    "Selon Meteo-Paris, la dernière vague à remplir ces conditions date de la fin février 2018. Elle a été brève : du 26 au 28, avec un creux à −3,2 °C. La précédente, en février 2012, avait duré onze jours et gelé une partie de la Loire. Depuis 1947, 46 épisodes ont été recensés, en majorité avant 1971.",
+    "Le réchauffement réduit les réserves d'air froid, explique le site. La géographie fait le reste : la France est presque entourée de mers, qui adoucissent les vents. Pour geler longtemps, le pays a besoin d'un courant continental, venu de l'est, installé pendant plusieurs jours. Celui de cette semaine arrive du nord-ouest, par l'océan.",
+    "## En janvier 1997, douze jours sans dégel à Lille",
+    "C'est ce courant d'est qui avait figé la France il y a trente ans. L'épisode a duré du 23 décembre 1996 au 17 janvier 1997, retrace Météo Consult. Il a fait −23 °C à Troyes, −12,4 °C à Angers, −12,1 °C à Lyon. À Lille, la température est restée négative douze jours d'affilée. Des plaques de glace se sont accumulées sur la Loire, près de Saint-Mathurin.",
+    "Un froid plus modeste suffit pourtant à compliquer la vie. En 2025, [11,5 % des habitants vivaient dans un ménage incapable, faute d'argent, de bien chauffer son logement](nq:chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html), deux fois plus qu'en Allemagne. Et le [prix repère du gaz a pris 57 % en un an](nq:chiffres/prix-du-gaz-57-en-un-an.html).",
+    "Avant de prendre la route jeudi soir, mieux vaut consulter la carte de vigilance de Météo-France, mise à jour au moins deux fois par jour. D'ici là, rien n'est figé : selon Meteored, les scénarios changent encore plusieurs fois par jour."
+   ],
+   "infographie": {
+    "type": "mot",
+    "gros": "2018",
+    "haut": "La dernière vague de froid en France",
+    "bas": "Trois jours, du 26 au 28 février",
+    "alt": "La dernière vague de froid en France date de 2018 et a duré trois jours, du 26 au 28 février",
+    "avant": "Trois jours sous 0,9 °C, sinon ce n'est qu'un coup de froid"
+   },
+   "sources": [
+    [
+     "Orages, grésil et neige pour le Nouvel An",
+     "https://www.meteo-paris.com/actualites/orages-hivernaux-gresil-et-neige-changement-de-temps-pour-le-nouvel-an",
+     "Meteo-Paris, 27 décembre 2026"
+    ],
+    [
+     "Un risque de neige en plaine dès la Saint-Sylvestre en France, vraiment ?",
+     "https://www.tameteo.com/actualites/previsions/un-risque-de-neige-en-plaine-des-la-saint-sylvestre-en-france-vraiment-voici-les-previsions-meteo-froid-humidite-giboulees.html",
+     "Meteored, Tameteo, 27 décembre 2026"
+    ],
+    [
+     "Il y a 30 ans : une vague de froid historique s'abattait sur la France",
+     "https://www.meteoconsult.fr/actualites-meteo/2026-12-27/95533-il-y-a-30-ans-une-vague-de-froid-historique-s-abattait-sur-la-france-la-mer-du-nord-gelait-a-dunkerque",
+     "Météo Consult, 27 décembre 2026"
+    ],
+    [
+     "Pourquoi les vagues de froid sont-elles devenues si rares en France ?",
+     "https://www.meteo-paris.com/actualites/pourquoi-les-vagues-de-froid-sont-elles-devenues-si-rares-en-france",
+     "Meteo-Paris, 15 décembre 2026"
+    ],
+    [
+     "À quand remonte la dernière vague de froid en France ?",
+     "https://www.meteo-paris.com/actualites/a-quand-remonte-la-derniere-vague-de-froid-en-france",
+     "Meteo-Paris"
+    ],
+    [
+     "Météo : une semaine de Nouvel An froide et hivernale",
+     "https://meteofrance.com/actualites-et-dossiers/actualites/meteo-une-semaine-de-nouvel-froide-et-hivernale",
+     "Météo-France, 31 décembre 2025, pour la définition d'une vague de froid"
+    ]
+   ],
+   "photo": {
+    "auteur": "Sergej",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-gravel-path-with-scattered-snow-patches-vlIeNPyV0Ww",
+    "alt": "Des paquets de neige épars sur un chemin de gravier, entre deux bandes de neige",
+    "legende": "En plaine, la neige aurait du mal à tenir au sol. Photo d'illustration."
+   }
+  },
+  {
    "date": "2026-12-27",
    "heure": "07:28",
    "slug": "livret-a-taux-fevrier-2027-hausse-inflation",
