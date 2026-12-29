@@ -112,3 +112,4 @@ Tout est fabriqué par construire.mjs (fonction accueil) et style.css : il n'y a
 - Fond crème, une couleur par format. Max tient à la section « L'actu des derniers jours » et à ce nom. Pas de sous-texte ni de barre sous « À rattraper ».
 - Datactu sur l'accueil : barres avec valeurs pour les types bars et parts, avec en rouge la ligne égale au grand chiffre (ig.big), sinon la plus haute ; pour les autres types, le grand chiffre et le petit graphique.
 - Le choix Jour / Nuit / Système est dans le bas de page. Sous 900 px, le menu s'ouvre avec le bouton « Menu ».
+- style.css et site.js sont aussi écrits sous un nom avec empreinte (style-xxxxxxxx.css), que les pages appellent. Envoyer ces fichiers avec les pages, et laisser les anciens en place : une page encore en cache en a besoin.

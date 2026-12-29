@@ -34,6 +34,8 @@ const ico = t => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICON
 const themeDe = s => THEMES.find(t => t.sujets.includes(s)) || THEMES[2];
 
 /* ── Tous les contenus ── */
+/* Le style et le script portent un nom lié à leur contenu : un navigateur ne peut plus mélanger une page neuve et un vieux style */
+const NOMME = f => f.replace('.', '-' + createHash('sha256').update(readFileSync(new URL('./' + f, import.meta.url))).digest('hex').slice(0, 8) + '.'), CSS = NOMME('style.css'), JS = NOMME('site.js');
 const lire = f => readFileSync(new URL('./' + f, import.meta.url), 'utf8');
 const F = { window: {}, console: { warn() {} } }; createContext(F); for (const f of ['data.js', 'podcast.js', 'podcast-infos.js']) runInContext(lire(f), F);
 const window = F.window, info = n => (window.EP_INFO || {})[n] || {};
@@ -249,13 +251,13 @@ ${chemin !== 'index.html' ? '' : `<meta name="claude:search" content="N'importe 
 ${ici && chemin !== '404.html' ? `<link rel="canonical" href="${canon}"><meta property="og:url" content="${canon}"><link rel="alternate" type="application/rss+xml" title="N'importe quoi, l'actualité" href="${BASE}/flux.xml">\n` : ''}${im ? `<meta property="og:image" content="${im[0]}"><meta property="og:image:width" content="${im[1]}"><meta property="og:image:height" content="${im[2]}"><meta property="og:image:alt" content="${esc(im[3])}">\n` : ''}${x?.date ? `<meta property="article:published_time" content="${stamp(x.date, x.d.heure || '07:30')}">\n` : ''}${ld}<script>try{var m=localStorage.getItem('nq-theme');if(m)document.documentElement.dataset.mode=m}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Big+Shoulders+Display:wght@800&family=Gloock&family=Golos+Text:wght@400..700${x?.type === 'savoir' ? '&family=Literata:opsz,wght@7..72,400..700' : ''}${x?.type === 'objet' ? '&family=National+Park:wght@400..700' : ''}&display=swap" rel="stylesheet">
-<link href="${P}style.css" rel="stylesheet">
+<link href="${P}${CSS}" rel="stylesheet">
 </head>
 <body data-racine="${P}"${actif === 'chiffre' && !x ? ' class="nu"' : ''}>
 <header class="nav"><div class="large"><a class="logo" href="${P}index.html">N'importe quoi</a><div id="volet"><nav id="nav" aria-label="Formats"><a href="${P}index.html"${actif === 'une' ? ' aria-current="page"' : ''}>Aujourd'hui</a>${Object.entries(FORMATS).map(([t, f]) => `<a class="f-${t}" href="${uFormat(t)}"${actif === t ? ' aria-current="page"' : ''}>${ico(t)}<span class="long">${f[1]}</span><span class="bref" aria-hidden="true">${f[2]}</span></a>`).join('')}</nav>${auHasard("Lire n'importe quoi")}</div><a class="loupe" href="${P}recherche.html" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg></a><button id="menu" aria-expanded="false" aria-controls="volet">Menu</button></div></header>
 <main id="vue">${vue()}</main>
 <footer><div class="large"><div><p class="grosse">On parle de tout. Jamais sans sources.</p><div id="theme" role="group" aria-label="Affichage"><button data-m="light">Jour</button><button data-m="dark">Nuit</button><button data-m="">Système</button></div></div><div><b>Formats</b><ul><li><a href="${uFormat('actu')}">Actualité</a></li><li><a href="${uFormat('episode')}">Le podcast</a></li><li><a href="${uFormat('chiffre')}">Datactu</a></li><li><a href="${uFormat('savoir')}">Un savoir par jour</a></li><li><a href="${uFormat('objet')}">Explained</a></li><li><a href="${P}a-propos.html">À propos</a></li><li><a href="${P}mentions-legales.html">Mentions légales</a></li></ul></div><div><b>Écouter</b><ul><li><a href="https://open.spotify.com/show/3IyTiTmLybOb2QWcEpgfv9">Spotify</a></li><li><a href="https://podcasts.apple.com/fr/podcast/n-importe-quoi/id6846535528">Apple Podcasts</a></li><li><a href="https://smartlink.ausha.co/n-importe-quoi">Toutes les plateformes</a></li></ul></div><div><b>Suivre</b><ul><li><a href="https://www.instagram.com/dataactu/">Instagram</a></li><li><a href="https://www.tiktok.com/@datactu">TikTok</a></li><li><a href="https://www.youtube.com/@npquoipodcast">YouTube</a></li></ul></div></div></footer>
-<script src="${P}pages.js"></script><script src="${P}site.js"></script>${actif === 'chiffre' ? `<script src="${P}graphique.js"></script>` : ''}${x?.type === 'objet' ? `
+<script src="${P}pages.js"></script><script src="${P}${JS}"></script>${actif === 'chiffre' ? `<script src="${P}graphique.js"></script>` : ''}${x?.type === 'objet' ? `
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script><script type="module" src="${P}objet3d/app.js"></script>` : ''}
 </body>
 </html>
@@ -299,6 +301,7 @@ if (BASE) {
 /* Le carnet d'adresses pour écrire des liens internes : une page par ligne, reliées ou non */
 writeFileSync(new URL('./pages-du-site.txt', import.meta.url), TOUT.map(x => `${x.page} | ${FORMATS[x.type][1]} | ${x.theme.nom} | ${x.type === 'objet' ? x.d.nom : x.titre} | ${RELIES.get(x.page).size} lien(s)`).join('\n') + '\n');
 writeFileSync(new URL('pages.js', S), 'window.PAGES=' + JSON.stringify(TOUT.map(x => x.page)) + ';\n');
+for (const [f, n] of [['style.css', CSS], ['site.js', JS]]) cpSync(new URL('./' + f, import.meta.url), new URL(n, S));
 for (const f of ['style.css', 'site.js', 'graphique.js', 'geo.js', 'data.js', 'podcast.js', 'podcast-infos.js', 'savoirs.json', 'actus.json']) if (existsSync(new URL('./' + f, import.meta.url))) cpSync(new URL('./' + f, import.meta.url), new URL(f, S));
 if (existsSync(new URL('./icones/', import.meta.url))) cpSync(new URL('./icones/', import.meta.url), new URL('icones/', S), { recursive: true });
 if (existsSync(new URL('./img/', import.meta.url))) cpSync(new URL('./img/', import.meta.url), new URL('img/', S), { recursive: true });
