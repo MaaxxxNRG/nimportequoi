@@ -15,7 +15,7 @@ Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et de
 ## 3. Un article d'actualité (premier de la liste `actus` dans actus.json, les plus récents d'abord)
 - `date` AAAA-MM-JJ, `heure` HH:MM (heure de Paris réelle de mise en ligne), `maj` "AAAA-MM-JJ HH:MM" seulement après une vraie correction.
 - `slug` : 5 à 9 mots, sans accents, avec les mots cherchés. Ne change jamais ensuite.
-- `sujet`, un mot parmi : Économie, Travail, Logement, Politique, Monde, Société, Éducation, Transports, Santé, Technologie, Sciences→Physique, Environnement, Histoire, Culture, Cinéma, Musique, Sport, Gastronomie.
+- `sujet`, un mot parmi : Économie, Emploi, Logement, Politique, Monde, Société, Éducation, Transports, Santé, Technologie, Sciences→Physique, Environnement, Histoire, Culture, Cinéma, Musique, Sport, Gastronomie.
 - `titre` (110 signes au plus, une phrase complète), `seo` (62 au plus, mots cherchés au début), `desc` (70 à 160, une ou deux phrases entières), `chapo` (2 à 4 phrases).
 - `tendance` {recherche, volume, releve}. Si Google Trends n'a pas pu être ouvert : `volume` et `releve` à null, la note de bas d'article le dit d'elle-même.
 - `photo` {auteur, licence, page, alt, legende}, et le fichier dans `photos/<slug>.jpg`.
@@ -25,6 +25,12 @@ Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et de
 - `sources` : [titre, adresse https, média et date], 3 au moins, toutes ouvertes. Elles ne s'affichent plus en bas de page : elles servent à contrôler l'article. Le texte, lui, nomme ses sources.
 - `sans_lien` : seulement si aucun lien interne n'est pertinent, avec la raison en une phrase.
 - Plus de `faq` ni de section « Ce qu'on ne sait pas encore » (demande de Max, 26 décembre 2026).
+
+### Les rubriques Logement et Emploi (demande de Max, 29 décembre 2026)
+Dix sujets : Économie, Logement, Emploi, Politique, Société, Santé, Sciences, Nature, Histoire, Culture. Une page n'en a qu'un.
+- **Logement** : prix, loyers, DPE, chauffage du logement, propriétaires et locataires, équipement de la maison (serrure, chasse d'eau, robinet de radiateur…). **Emploi** : salaires, chômage, temps et droit du travail, recrutement, avantages des salariés. Un prix de l'énergie, une épargne ou un achat restent en Économie.
+- Actu : `sujet` = Logement ou Emploi. Savoir : `domaine` peut être Logement ou Emploi si c'est vraiment le sujet.
+- Chiffre Datactu, épisode, objet Explained, ou savoir dont le domaine est autre : ajoute la page dans `themes.json`, par exemple "objets/la-serrure.html": "logement". Pose-toi la question pour chaque nouvelle page. Valeurs : economie, logement, emploi, politique, societe, sante, sciences, nature, histoire, culture.
 
 ## 4. L'adresse publique
 Elle est écrite en haut de `construire.mjs` (`BASE`) : adresses canoniques, robots.txt, sitemap.xml, plan Google Actualités (sitemap-actus.xml, 48 heures) et flux RSS en dépendent. Le jour où le site change de domaine, changer cette seule ligne.

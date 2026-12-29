@@ -63,6 +63,9 @@ for p, L in EN.items():
         if len(e) > 2 and html.escape(e[2]).replace('&#x27;', "'")[:20] not in re.sub(r'<[^>]+>', '', open(os.path.join(S, p), encoding='utf-8').read()).replace('\u00a0', ' '): faute('encarts.json : paragraphe introuvable :', p, '->', e[2])
 for p in sorted(p for p in pages if re.match(r'(actus|savoirs|objets|chiffres|podcast)/', p) and f'"datePublished":"{der}' in open(os.path.join(S, p), encoding='utf-8').read()):
     if p not in EN: faute('encarts.json : pas d\'encart pour cette page du jour (section 8, ou [] si rien n\'est pertinent) :', p)
+TH = json.load(open(os.path.join(I, 'themes.json'), encoding='utf-8')) if os.path.exists(os.path.join(I, 'themes.json')) else {}
+for p, t in TH.items():
+    if f'themes/{t}.html' not in connus: faute('themes.json : rubrique inconnue :', p, '->', t)
 n = sum(a['date'] == der for a in A)
 if not 1 <= n <= 9: faute('entre 1 et 9 articles par jour (3 par édition au plus), il y en a', n, 'à la date', der)
 for a, b in zip(A, A[1:]):

@@ -302,3 +302,5 @@ footer{background:#ff5a1f;color:#121110;border-top:0;margin-top:72px}footer .lar
 @media(hover:hover){.enc>a:hover b{color:var(--mot)}}.enc>a:focus-visible{outline:3px solid var(--mot);outline-offset:3px}
 @media(max-width:560px){.enc>a{grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding:12px}.enc b{font-size:25px}.enc .te{padding-right:0}}
 .lecture .enc>a{grid-template-columns:110px minmax(0,1fr);gap:16px}
+/* Dix sujets : cinq par ligne sur ordinateur */
+@media(min-width:1001px){.themes{grid-template-columns:repeat(5,minmax(0,1fr))}}

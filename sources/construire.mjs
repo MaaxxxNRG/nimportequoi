@@ -23,7 +23,7 @@ const quand = d => `<time datetime="${d}" data-d>${jour(d)}</time>`;
 
 /* ── Les rubriques : un thème de lecteur, quel que soit le format ── */
 const THEMES = [
-  ['economie', 'Économie', 'Économie Travail Logement'], ['politique', 'Politique', 'Politique Monde'], ['societe', 'Société', 'Société Éducation Sociologie Transports'],
+  ['economie', 'Économie', 'Économie'], ['logement', 'Logement', 'Logement Immobilier Habitat'], ['emploi', 'Emploi', 'Emploi Travail'], ['politique', 'Politique', 'Politique Monde'], ['societe', 'Société', 'Société Éducation Sociologie Transports'],
   ['sante', 'Santé', 'Santé Médecine Corps_humain Psychologie'], ['sciences', 'Sciences', 'Mathématiques Physique Chimie Astronomie Informatique Technologie Biologie Objet'],
   ['nature', 'Nature', 'Zoologie Botanique Géologie Écologie Environnement Géographie'], ['histoire', 'Histoire', 'Histoire Archéologie'], ['culture', 'Culture', 'Culture Cinéma Musique Art Architecture Langue_française Linguistique Gastronomie Sport'],
 ].map(([id, nom, l]) => ({ id, nom, sujets: l.split(' ').map(x => x.replace('_', ' ')) }));
@@ -31,7 +31,7 @@ const ICONE = { actu: '<path d="M13.8 1.5 4.2 13.6h6.2L8.900 22.500 19.800 9.400
 // dossier, nom, nom court (menu du téléphone), ce que c'est
 const FORMATS = { actu: ['actus', 'Actualité', 'Actu', "Ce que la France cherche aujourd'hui"], episode: ['podcast', 'Le podcast', 'Podcast', "Une question, une enquête"], chiffre: ['chiffres', 'Datactu', 'Datactu', 'Le chiffre du jour'], savoir: ['savoirs', 'Un savoir par jour', 'Savoir', 'Le savoir du jour'], objet: ['objets', 'Explained', 'Explained', "L'objet du jour"] };
 const ico = t => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONE[t]}</svg>`;
-const themeDe = s => THEMES.find(t => t.sujets.includes(s)) || THEMES[2];
+const themeDe = s => THEMES.find(t => t.sujets.includes(s)) || THEMES.find(t => t.id === 'societe');
 
 /* ── Tous les contenus ── */
 /* Le style et le script portent un nom lié à leur contenu : un navigateur ne peut plus mélanger une page neuve et un vieux style */
@@ -53,6 +53,9 @@ const TOUT = [
   ...FICHES.filter(o => !(o.date > AUJ)).map(o => f('objet', 'objet-' + o.id, o.date || '', 'Objet', o.question, o.court, o)),
 ].sort((a, b) => b.date.localeCompare(a.date));
 for (const x of TOUT) if (TOUT.some(y => y !== x && y.page === x.page)) x.page = x.page.replace('.html', '-' + (x.date || x.id) + '.html');
+/* themes.json : {"chiffres/xxx.html": "logement"} range une page ailleurs que dans la rubrique de son sujet (un objet, un chiffre ou un épisode sur le logement ou l'emploi) */
+const RANGE = existsSync(new URL('./themes.json', import.meta.url)) ? JSON.parse(lire('themes.json')) : {};
+for (const x of TOUT) x.theme = THEMES.find(t => t.id === RANGE[x.page]) || x.theme;
 let P = ''; // chemin vers la racine depuis la page en cours
 const url = x => P + x.page, uFormat = t => P + FORMATS[t][0] + '.html', uTheme = t => `${P}themes/${t.id}.html`;
 const de = (t, n = 99, sauf = []) => TOUT.filter(x => x.type === t && !sauf.includes(x)).slice(0, n);
@@ -258,7 +261,7 @@ function habiller({ titre, desc, vue, actif = '', x, chemin, liste, cache, nom }
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${t}</title>
-${chemin !== 'index.html' ? '' : `<meta name="claude:search" content="N'importe quoi, un média en ligne : à la une, des articles d'actualité matin, midi et fin d'après-midi, choisis avec Google Trends, le dernier épisode du podcast d'enquête, puis Datactu (le chiffre du jour), Un savoir par jour et Explained (des objets à manipuler en 3D). Rubriques par thème (économie, politique, société, santé, sciences, nature, histoire, culture), une page par article avec ses sources, recherche. Illustrations tirées des données, titres condensés, un orange vif, mode jour, nuit ou système.">\n`}<meta name="description" content="${d}">
+${chemin !== 'index.html' ? '' : `<meta name="claude:search" content="N'importe quoi, un média en ligne : à la une, des articles d'actualité matin, midi et fin d'après-midi, choisis avec Google Trends, le dernier épisode du podcast d'enquête, puis Datactu (le chiffre du jour), Un savoir par jour et Explained (des objets à manipuler en 3D). Rubriques par thème (économie, logement, emploi, politique, société, santé, sciences, nature, histoire, culture), une page par article avec ses sources, recherche. Illustrations tirées des données, titres condensés, un orange vif, mode jour, nuit ou système.">\n`}<meta name="description" content="${d}">
 <meta property="og:title" content="${esc(x ? (x.type === 'objet' ? titre : x.titre) : brut)}"><meta property="og:description" content="${d}"><meta property="og:type" content="${x ? 'article' : 'website'}"><meta property="og:site_name" content="N'importe quoi"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${P}icones/icone-48.png" sizes="48x48" type="image/png"><link rel="icon" href="${P}icones/icone.svg" sizes="any" type="image/svg+xml"><link rel="apple-touch-icon" href="${P}icones/icone-180.png"><link rel="manifest" href="${P}icones/site.webmanifest">
 <meta name="robots" content="${cache ? 'noindex, follow' : 'max-image-preview:large, max-snippet:-1'}">
@@ -289,7 +292,9 @@ ecrire('mentions-legales.html', { titre: 'Mentions légales', desc: "Éditeur, h
 for (const x of TOUT) ecrire(x.page, { titre: x.d.seo || x.titre, desc: x.d.desc || (x.type === 'episode' ? x.chapo + ' ' + x.d.summary : x.type === 'chiffre' ? x.titre.replace(/[.?!]?$/, m => m || '.') + ' ' + x.chapo : x.type === 'objet' ? x.titre + ' ' + x.chapo : x.chapo), vue: () => article(x), actif: x.type, x });
 for (const [t, f] of Object.entries(FORMATS)) { const L = de(t), p = t === 'episode'; ecrire(f[0] + '.html', { titre: { actu: "Actualité du jour : ce que la France cherche", episode: "Podcast N'importe quoi : tous les épisodes", chiffre: 'Datactu : le chiffre du jour, en graphique', savoir: 'Un savoir par jour : culture générale sourcée', objet: 'Explained : comment marchent les objets, en 3D' }[t], nom: f[1], liste: L, desc: { actu: "L'actualité que la France cherche sur Google, matin, midi et soir : les faits, les chiffres, ce qu'on ne sait pas encore, et toutes les sources.", episode: "Jeux vidéo, Père Noël, tricot, Netflix : " + window.SHOW.pitch[0].toLowerCase() + window.SHOW.pitch.slice(1) + ' Un nouvel épisode le lundi et le jeudi.', chiffre: "Chaque jour, un chiffre tiré de données publiques (Insee, Eurostat, ministères) : un graphique à explorer, l'explication et les sources.", savoir: "Chaque jour, un savoir de culture générale tiré de travaux de recherche, à lire en une, trois ou cinq minutes. Sciences, histoire, langue, animaux.", objet: 'Des objets du quotidien décortiqués en 3D, pièce par pièce, pour comprendre comment ils marchent.' }[t], actif: t, vue: () => t === 'chiffre' ? filChiffres(L) : t === 'savoir' ? filSavoirs(L) : rubrique(f[1], p ? window.SHOW.pitch : { actu: "Les sujets que la France cherche le plus, expliqués et sourcés, matin, midi et soir.", savoir: 'Chaque jour, un savoir de culture générale tiré de travaux de recherche.', objet: "Les objets du quotidien, décortiqués pour comprendre ce qu'ils ont dans le ventre." }[t], L) + (p ? `<p class="plats seuls"><span>S'abonner</span>${plats()}</p>` : '') }); }
 const SUJETS = {
-  economie: ['prix, salaires et logement', "Prix, salaires, logement, travail : l'économie du quotidien expliquée avec des chiffres officiels, des enquêtes et leurs sources."],
+  economie: ['prix, épargne et consommation', "Prix, épargne, soldes, énergie : l'économie du quotidien expliquée avec des chiffres officiels, des enquêtes et leurs sources."],
+  logement: ['prix, DPE et chauffage', "Prix de l'immobilier, diagnostic énergétique, chauffage, objets de la maison : le logement expliqué avec des chiffres officiels et leurs sources."],
+  emploi: ['salaires, chômage et droit du travail', "Smic, chômage, temps de travail, licenciement, titres-restaurant : l'emploi raconté avec des chiffres officiels, des décisions de justice et leurs sources."],
   politique: ['votes, budgets et monde', "Votes, budgets, relations internationales : des faits et des chiffres vérifiés sur la politique, sans parti pris et avec toutes les sources."],
   societe: ['transports, école et vie quotidienne', "Transports, école, famille, habitudes : ce que les chiffres et la recherche disent de la vie en société, sources à l'appui."],
   sante: ['corps, maladies et cerveau', "Grippe, hôpital, cerveau, corps humain : des articles de santé et de psychologie sourcés, à lire sans jargon. Ils ne remplacent pas un avis médical."],
@@ -333,7 +338,7 @@ if (BASE) {
 }
 
 /* ── L'atelier : tout ce qu'il faut pour refaire le site ailleurs, et l'empreinte de chaque fichier pour ne renvoyer que ce qui a changé ── */
-const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'encarts.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
+const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'encarts.json', 'themes.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
 writeFileSync(new URL('atelier/atelier.json', S), JSON.stringify(Object.fromEntries(sources.map(f => [f, readFileSync(ici(f)).toString('base64')]))));
 const sha = u => createHash('sha256').update(readFileSync(u)).digest('hex'), parcours = d => readdirSync(new URL(d, S), { withFileTypes: true }).flatMap(e => e.isDirectory() ? parcours(d + e.name + '/') : [d + e.name]);
 const EMP = 'atelier/empreintes.json', avant = existsSync(ici('empreintes.json')) ? JSON.parse(readFileSync(ici('empreintes.json'))) : {}, main = Object.fromEntries(parcours('./').map(f => f.slice(2)).filter(f => f !== EMP).sort().map(f => [f, sha(new URL(f, S))]));
