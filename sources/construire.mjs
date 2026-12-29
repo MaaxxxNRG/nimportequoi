@@ -71,7 +71,7 @@ function image(x) {
   return `<span class="img ob"><img src="${P}img/${esc(d.id)}.webp" alt="" width="1800" height="1200" loading="lazy"></span>`;
 }
 const meta = x => x.type === 'episode' ? `${x.d.dur}, ${(info(x.d.n).sources || []).length} sources` : x.type === 'objet' ? 'À manipuler en 3D' : quand(x.date);
-const rub = x => `<span class="rub"><span class="puce f-${x.type}">${ico(x.type)}</span>${x.type === 'episode' ? 'Podcast' : FORMATS[x.type][1]}${x.type === 'objet' ? '' : `<i>${x.theme.nom}</i>`}</span>`;
+const rub = x => `<span class="rub"><span class="puce f-${x.type}">${ico(x.type)}</span>${x.type === 'savoir' ? `<span class="l">${FORMATS.savoir[1]}</span><span class="c" aria-hidden="true">Savoir</span>` : x.type === 'episode' ? 'Podcast' : FORMATS[x.type][1]}${x.type === 'objet' ? '' : `<i>${x.theme.nom}</i>`}</span>`;
 const PAR = () => `Par <a rel="author" href="${P}a-propos.html">Max</a>`;
 /* Une seule forme d'article, quatre tailles */
 const art = (x, t = 'm', o = {}) => `<article class="a ${t}"><a href="${url(x)}">${o.sans ? '' : image(x)}<span class="txt">${rub(x)}<h3>${tit(x.titre)}</h3>${o.chapo ? `<p>${esc(x.chapo)}</p>` : ''}<small>${meta(x)}</small></span></a></article>`;
@@ -90,7 +90,7 @@ function panneau(x) {
 const minutes = d => Math.max(1, Math.round(JSON.stringify([d.chapo, d.essentiel, d.corps, d.faq || '']).split(/\s+/).length / 220));
 function bandeActus() {
   const L = de('actu'), J = L.filter(x => x.date === L[0].date).slice(0, 3); if (!J.length) return '';
-  return `<section class="fils f-actu" aria-labelledby="s-actu"><header><h2 id="s-actu"><a href="${uFormat('actu')}">${ico('actu')}Actualité</a></h2>${J[0].date === AUJ ? '' : `<p>${quand(J[0].date)}</p>`}<a href="${uFormat('actu')}">Toutes les actus</a></header><ul>${J.map(x => `<li><a href="${url(x)}"><img src="${P}img/actu/${x.d.slug}-p.webp" alt="" width="480" height="270"${x === J[0] ? ' fetchpriority="high"' : ''}><span><b>${tit(x.titre)}</b><small>${x.theme.nom}, ${minutes(x.d)} min de lecture</small></span></a></li>`).join('')}</ul></section>`;
+  return `<section class="fils f-actu" aria-labelledby="s-actu"><header><h2 id="s-actu"><a href="${uFormat('actu')}">${ico('actu')}Actualité</a></h2>${J[0].date === AUJ ? '' : `<p>${quand(J[0].date)}</p>`}<a href="${uFormat('actu')}">Toutes les actus</a></header><ul>${J.map(x => `<li><a href="${url(x)}"><img src="${P}img/actu/${x.d.slug}-p.webp" alt="" width="480" height="270"${x === J[0] ? ' fetchpriority="high"' : ''}><span><b>${tit(x.titre)}</b><small>${x.theme.nom}, ${minutes(x.d)} min</small></span></a></li>`).join('')}</ul></section>`;
 }
 function accueil() {
   const [ep, ...eps] = de('episode'), O = de('objet'), o = O[0], une = [ep, de('chiffre')[0], de('savoir')[0], o].filter(Boolean);
