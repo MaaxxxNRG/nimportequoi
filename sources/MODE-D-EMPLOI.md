@@ -108,8 +108,15 @@ Max a trouvé des titres et des intertitres où il manquait des mots. Rien ne pa
 
 ## 13. Le design de l'accueil (29 décembre 2026)
 Tout est fabriqué par construire.mjs (fonction accueil) et style.css : il n'y a rien à faire à la main chaque matin, et rien à changer sans demande de Max.
-- Ordre de la page : bandeau du dernier épisode, « L'actu du [date] » (les 3 articles du jour), Datactu + Explained + Un savoir par jour, « L'actu des derniers jours » (les 6 actus d'avant, 4 sur téléphone), « À rattraper » (3 jours), Le podcast, Explained, Choisir un sujet.
+- Ordre de la page : bandeau du dernier épisode, « L'actu du [date] » (les 3 articles les plus récents du jour), Datactu + Explained + Un savoir par jour, « L'actu des derniers jours » (les actus d'avant : 6, ou 9 quand la journée compte plus d'une édition ; 4 sur téléphone), « À rattraper » (3 jours), Le podcast, Explained, Choisir un sujet.
 - Fond crème, une couleur par format. Max tient à la section « L'actu des derniers jours » et à ce nom. Pas de sous-texte ni de barre sous « À rattraper ».
 - Datactu sur l'accueil : barres avec valeurs pour les types bars et parts, avec en rouge la ligne égale au grand chiffre (ig.big), sinon la plus haute ; pour les autres types, le grand chiffre et le petit graphique.
 - Le choix Jour / Nuit / Système est dans le bas de page. Sous 900 px, le menu s'ouvre avec le bouton « Menu ».
 - style.css et site.js sont aussi écrits sous un nom avec empreinte (style-xxxxxxxx.css), que les pages appellent. Envoyer ces fichiers avec les pages, et laisser les anciens en place : une page encore en cache en a besoin.
+
+## 14. Trois éditions d'actualité par jour (demande de Max, 29 décembre 2026)
+- Matin (tâche de 5 h 52, avec le savoir, Datactu et Explained), midi (vers 12 h) et fin d'après-midi (vers 17 h) : 3 articles par édition au plus, 9 par jour. Midi et 17 h ne font que de l'actualité.
+- **3 est un plafond, pas un quota.** Max veut plus de contenu pour Google, et Google fait reculer ou retire les sites qui publient en volume sans rien apporter (https://developers.google.com/search/docs/essentials/spam-policies). Un sujet entre s'il y a une vraie information, deux sources fiables et quelque chose qu'on ne lit pas partout : la source officielle ouverte, un calcul, une mise en perspective, un lien avec un contenu du site. Sinon, l'édition sort avec 2 articles, 1 ou aucun, et Max est prévenu.
+- Jamais deux articles sur la même recherche, le même jour ni la même semaine. Si un sujet du matin a évolué, on complète l'article en ligne et on remplit `maj` : on n'en écrit pas un deuxième.
+- Varier : 3 thèmes différents par édition, et pas plus de 3 articles du même thème dans la journée.
+- Les nouveaux articles vont en tête de actus.json, avec leur heure réelle. L'accueil met les 3 plus récents en avant, les autres passent dans « L'actu des derniers jours ».

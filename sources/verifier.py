@@ -53,7 +53,10 @@ for a in A:
         from PIL import Image
         if Image.open(f).size != (1280, 720): faute(s, ': photo pas en 1280 x 720')
     elif f'img/actu/{s}.webp' not in connus: faute(s, ': photo manquante')
-if sum(a['date'] == der for a in A) != 3: faute('il faut 3 articles à la date', der)
+n = sum(a['date'] == der for a in A)
+if not 1 <= n <= 9: faute('entre 1 et 9 articles par jour (3 par édition au plus), il y en a', n, 'à la date', der)
+for a, b in zip(A, A[1:]):
+    if (a['date'], a.get('heure') or '') < (b['date'], b.get('heure') or '') and a['date'] == der: faute(a['slug'], ': les articles les plus récents vont en tête de actus.json, avec leur heure réelle')
 print(len(pages), 'pages,', len(P), 'problème(s)'); print('\n'.join(P[:40]))
 if '--ecrans' in sys.argv:
     import http.server, threading, functools, shutil

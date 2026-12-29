@@ -1,6 +1,6 @@
 # N'importe quoi
 
-> Média en ligne en français : trois articles d'actualité par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D et un podcast d'enquête. Chaque page cite ses sources.
+> Média en ligne en français : des articles d'actualité trois fois par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D et un podcast d'enquête. Chaque page cite ses sources.
 
 Auteur : Max, journaliste. À propos et contact : https://maaxxxnrg.github.io/nimportequoi/a-propos.html
 
