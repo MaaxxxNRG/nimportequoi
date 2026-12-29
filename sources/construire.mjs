@@ -40,10 +40,13 @@ const window = F.window, info = n => (window.EP_INFO || {})[n] || {};
 const VIDES = new Set('a au aux ce ces d de des du en et l la le les leur ne on ou par pas pour qu que qui s sans se son sa ses sur un une plus chaque dans presque tout c est meme quand mais il y'.split(' '));
 const slug = t => { const c = t.split(/ : | ?\? |, | sans /)[0]; if (c.split(' ').length > 4) t = c; const m = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-'), o = []; for (const w of m) { if ([...o, w].join('-').length > 62) break; o.push(w); } while (o.length > 3 && VIDES.has(o.at(-1))) o.pop(); return o.join('-'); };
 const f = (type, id, date, sujet, titre, chapo, d) => ({ type, id, date, sujet, titre, chapo, d, theme: themeDe(sujet), page: `${FORMATS[type][0]}/${d.slug || slug(type === 'objet' ? d.nom : titre)}.html` });
+/* titres.json : un titre en phrase complète (et une description) pour les chiffres et les épisodes, dont les textes viennent d'ailleurs. L'adresse de la page, elle, ne bouge pas */
+const TITRES = existsSync(new URL('./titres.json', import.meta.url)) ? JSON.parse(lire('titres.json')) : {};
+const complet = (d, t, k, titre) => { const o = TITRES[k]?.[t]; return { ...d, slug: d.slug || slug(titre), ...(o?.desc ? { desc: o.desc } : {}), ...(o?.inter && d.prose ? { prose: d.prose.map(p => p?.h && o.inter[p.h] ? { ...p, h: o.inter[p.h] } : p) } : {}) }; };
 const TOUT = [
   ...JSON.parse(lire('actus.json')).actus.filter(a => a.date <= AUJ).map(a => f('actu', 'actu-' + a.slug, a.date, a.sujet, a.titre, a.chapo, a)),
-  ...window.EPISODES.filter(e => e.status === 'en ligne' && e.date <= AUJ).map(e => f('episode', 'episode-' + e.n, e.date, e.theme, e.title, e.hook, e)),
-  ...window.DAYS.filter(d => d.date <= AUJ).map(d => f('chiffre', 'chiffre-' + d.date, d.date, d.theme, d.title, d.lede, d)),
+  ...window.EPISODES.filter(e => e.status === 'en ligne' && e.date <= AUJ).map(e => f('episode', 'episode-' + e.n, e.date, e.theme, TITRES.podcast?.[e.n]?.titre || e.title, e.hook, complet(e, e.n, 'podcast', e.title))),
+  ...window.DAYS.filter(d => d.date <= AUJ).map(d => f('chiffre', 'chiffre-' + d.date, d.date, d.theme, TITRES.chiffres?.[d.date]?.titre || d.title, d.lede, complet(d, d.date, 'chiffres', d.title))),
   ...JSON.parse(lire('savoirs.json')).savoirs.filter(s => s.date <= AUJ).map(s => f('savoir', 'savoir-' + s.n, s.date, s.domaine, s.titre, s.chapo, s)),
   ...FICHES.filter(o => !(o.date > AUJ)).map(o => f('objet', 'objet-' + o.id, o.date || '', 'Objet', o.question, o.court, o)),
 ].sort((a, b) => b.date.localeCompare(a.date));
@@ -156,11 +159,12 @@ const filSavoirs = L => `<h1 class="cache">Un savoir par jour</h1>${bandeau(L[0]
 
 /* L'objet, sur la planche d'Explained : modèle 3D à manipuler, étapes, pièces */
 const PLANCHE = lire('planche.html');
+const bas = s => s[0].toLowerCase() + s.slice(1);
 function planche(x) {
   const d = x.d, i = FICHES.indexOf(d), s = FICHES[(i + 1) % FICHES.length], xs = TOUT.find(y => y.d === s);
   return `<div class="ex planche bord" id="ex" data-objet="${d.id}" style="--obj:${d.couleur}">${PLANCHE}<article class="lecture"><p class="fil"><a href="${uFormat('objet')}"><span class="puce">${ico('objet')}</span>${FORMATS.objet[1]}</a></p><h1 id="titre">${tit(d.nom)}</h1><p id="question">${tit(d.question)}</p><p id="court">${esc(d.court)}</p>
-<h2>Étape par étape</h2><ol id="etapes">${d.etapes.map((e, k) => `<li><button id="etape-${k}" data-i="${k}"><b>${esc(e.titre)}</b><span>${esc(e.txt)}</span></button></li>`).join('')}</ol><div id="texte">${d.texte.map(([a, b]) => `<section><h3>${esc(a)}</h3><p>${riche(b)}</p></section>`).join('')}</div>
-<h2>Les pièces</h2><ul id="pieces">${Object.entries(d.pieces).map(([id, p]) => `<li><button id="piece-${id}" data-p="${id}" aria-pressed="false"><b>${esc(p[0])}</b><span>${esc(p[1])}</span></button></li>`).join('')}</ul><h2>Sources</h2><ul id="sources">${d.sources.map(([n, u]) => `<li><a href="${sur(u)}">${esc(n)}</a></li>`).join('')}</ul><p class="note">${PAR()}. Modèles simplifiés pour montrer le mécanisme : couleurs et proportions sont adaptées.</p>
+<h2>Comment marche ${bas(d.nom)}, étape par étape</h2><ol id="etapes">${d.etapes.map((e, k) => `<li><button id="etape-${k}" data-i="${k}"><b>${esc(e.titre)}</b><span>${esc(e.txt)}</span></button></li>`).join('')}</ol><div id="texte">${d.texte.map(([a, b]) => `<section><h3>${esc(a)}</h3><p>${riche(b)}</p></section>`).join('')}</div>
+<h2>Les pièces ${bas(d.nom).replace(/^le /, 'du ').replace(/^(la |l')/, 'de $1')}</h2><ul id="pieces">${Object.entries(d.pieces).map(([id, p]) => `<li><button id="piece-${id}" data-p="${id}" aria-pressed="false"><b>${esc(p[0])}</b><span>${esc(p[1])}</span></button></li>`).join('')}</ul><h2>Sources</h2><ul id="sources">${d.sources.map(([n, u]) => `<li><a href="${sur(u)}">${esc(n)}</a></li>`).join('')}</ul><p class="note">${PAR()}. Modèles simplifiés pour montrer le mécanisme : couleurs et proportions sont adaptées.</p>
 <a id="suite" href="${url(xs)}" style="--c:${s.couleur}"><small>Objet suivant</small><b>${tit(s.nom)}</b><span>${tit(s.question)}</span></a></article></div>`;
 }
 /* Les liens entre pages : ceux des textes (nq:…) et ceux de liens.json, valables dans les deux sens */
@@ -189,7 +193,7 @@ const mentions = () => `<div class="page"><header class="art"><h1>Mentions léga
 /* ── L'habillage commun ── */
 const court = (t, n) => { t = String(t).replace(/\s+/g, ' ').trim(); return t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[,;:.]$/, '') + '…'; };
 /* Des phrases entières tant qu'elles tiennent, sinon une coupe propre */
-const phrase = (t, n = 155) => { t = String(t).replace(/\s+/g, ' ').trim(); const P = t.match(/[^.?!]+[.?!]+(?=\s|$)|.+$/g) || [t]; let o = ''; for (const p of P) { if ((o + p).length > n) break; o += p; } return o.trim().length >= 90 || o.trim() === t ? o.trim() : court(t, n); };
+const phrase = (t, n = 160) => { t = String(t).replace(/\s+/g, ' ').trim(); const P = t.match(/[^.?!]+[.?!]+(?=\s|$)|.+$/g) || [t]; let o = ''; for (const p of P) { if ((o + p).length > n) break; o += p; } return o.trim().length >= 70 || o.trim() === t ? o.trim() : court(t, n); };
 /* Le chiffre du jour est publié d'abord sur datactu.fr : c'est cette page-là que les moteurs doivent retenir. chiffres-urls.json = chiffre/urls.json du dépôt datactu */
 const URLS = existsSync(new URL('./chiffres-urls.json', import.meta.url)) ? JSON.parse(lire('chiffres-urls.json')) : {};
 const origine = x => x?.type === 'chiffre' && URLS[x.date] ? `${LIENS.chiffre}/chiffre/${URLS[x.date]}/` : '';
@@ -256,7 +260,7 @@ ecrire('index.html', { titre: "N'importe quoi : actus, podcast et culture géné
 ecrire('recherche.html', { titre: 'Rechercher', desc: "Tous les épisodes, chiffres, savoirs et objets de N'importe quoi.", vue: recherche, cache: 1 });
 ecrire('a-propos.html', { titre: 'À propos', desc: "Qui est derrière N'importe quoi, le média de Max, journaliste : les rubriques, la façon dont les textes sont faits et comment signaler une erreur.", vue: apropos });
 ecrire('mentions-legales.html', { titre: 'Mentions légales', desc: "Éditeur, hébergeur, contact, crédits photo et données personnelles du site N'importe quoi.", vue: mentions });
-for (const x of TOUT) ecrire(x.page, { titre: x.d.seo || x.titre, desc: x.d.desc || (x.type === 'episode' ? x.chapo + ' ' + x.d.summary : x.type === 'chiffre' ? x.chapo + ' ' + [].concat(x.d.prose || []).filter(p => typeof p === 'string')[0] : x.chapo), vue: () => article(x), actif: x.type, x });
+for (const x of TOUT) ecrire(x.page, { titre: x.d.seo || x.titre, desc: x.d.desc || (x.type === 'episode' ? x.chapo + ' ' + x.d.summary : x.type === 'chiffre' ? x.titre.replace(/[.?!]?$/, m => m || '.') + ' ' + x.chapo : x.type === 'objet' ? x.titre + ' ' + x.chapo : x.chapo), vue: () => article(x), actif: x.type, x });
 for (const [t, f] of Object.entries(FORMATS)) { const L = de(t), p = t === 'episode'; ecrire(f[0] + '.html', { titre: { actu: "Actualité du jour : ce que la France cherche", episode: "Podcast N'importe quoi : tous les épisodes", chiffre: 'Datactu : le chiffre du jour, en graphique', savoir: 'Un savoir par jour : culture générale sourcée', objet: 'Explained : comment marchent les objets, en 3D' }[t], nom: f[1], liste: L, desc: { actu: "Trois articles d'actualité par jour sur ce que la France cherche sur Google : les faits, les chiffres, ce qu'on ne sait pas encore, et toutes les sources.", episode: "Jeux vidéo, Père Noël, tricot, Netflix : " + window.SHOW.pitch[0].toLowerCase() + window.SHOW.pitch.slice(1) + ' Un nouvel épisode le lundi et le jeudi.', chiffre: "Chaque jour, un chiffre tiré de données publiques (Insee, Eurostat, ministères) : un graphique à explorer, l'explication et les sources.", savoir: "Chaque jour, un savoir de culture générale tiré de travaux de recherche, à lire en une, trois ou cinq minutes. Sciences, histoire, langue, animaux.", objet: 'Des objets du quotidien décortiqués en 3D, pièce par pièce, pour comprendre comment ils marchent.' }[t], actif: t, vue: () => t === 'chiffre' ? filChiffres(L) : t === 'savoir' ? filSavoirs(L) : rubrique(f[1], p ? window.SHOW.pitch : { actu: "Les trois sujets que la France cherche le plus ce matin, expliqués et sourcés.", savoir: 'Chaque jour, un savoir de culture générale tiré de travaux de recherche.', objet: "Les objets du quotidien, décortiqués pour comprendre ce qu'ils ont dans le ventre." }[t], L) + (p ? `<p class="plats seuls"><span>S'abonner</span>${plats()}</p>` : '') }); }
 const SUJETS = {
   economie: ['prix, salaires et logement', "Prix, salaires, logement, travail : l'économie du quotidien expliquée avec des chiffres officiels, des enquêtes et leurs sources."],
@@ -302,7 +306,7 @@ if (BASE) {
 }
 
 /* ── L'atelier : tout ce qu'il faut pour refaire le site ailleurs, et l'empreinte de chaque fichier pour ne renvoyer que ce qui a changé ── */
-const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'MODE-D-EMPLOI.md', 'titre.ttf'];
+const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
 writeFileSync(new URL('atelier/atelier.json', S), JSON.stringify(Object.fromEntries(sources.map(f => [f, readFileSync(ici(f)).toString('base64')]))));
 const sha = u => createHash('sha256').update(readFileSync(u)).digest('hex'), parcours = d => readdirSync(new URL(d, S), { withFileTypes: true }).flatMap(e => e.isDirectory() ? parcours(d + e.name + '/') : [d + e.name]);
 const EMP = 'atelier/empreintes.json', avant = existsSync(ici('empreintes.json')) ? JSON.parse(readFileSync(ici('empreintes.json'))) : {}, main = Object.fromEntries(parcours('./').map(f => f.slice(2)).filter(f => f !== EMP).sort().map(f => [f, sha(new URL(f, S))]));

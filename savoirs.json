@@ -7,6 +7,7 @@
       "domaine": "Zoologie",
       "titre": "Le poulpe a trois cœurs, et l'un d'eux s'arrête quand il nage",
       "seo": "Pourquoi le poulpe a trois cœurs et le sang bleu",
+      "desc": "Le poulpe a trois cœurs et le sang bleu. Cette anatomie répond à un problème très concret : respirer et bouger sous l'eau.",
       "chapo": "Du sang bleu et trois pompes au lieu d'une : l'anatomie du poulpe a l'air extravagante. Elle répond en fait à un problème très concret, respirer et bouger sous l'eau.",
       "chiffre": {
         "valeur": "3",
@@ -189,6 +190,7 @@
       "domaine": "Langue française",
       "titre": "« Nénuphar » s'est longtemps écrit « nénufar », et c'est toujours correct",
       "seo": "Nénuphar ou nénufar : quelle est la bonne orthographe ?",
+      "desc": "Le « ph » de nénuphar a l'air grec, mais il a été plaqué tardivement sur un mot venu de Perse. L'Académie donne aujourd'hui « nénufar » en premier.",
       "chapo": "Le « ph » de nénuphar a l'air savant et grec. Il a pourtant été plaqué tardivement sur un mot venu de Perse, et l'Académie française donne aujourd'hui « nénufar » en premier.",
       "chiffre": {
         "valeur": "1935",
@@ -313,6 +315,7 @@
       "domaine": "Histoire",
       "titre": "En 1582, dix jours ont disparu du calendrier",
       "seo": "1582 : pourquoi dix jours ont disparu du calendrier",
+      "desc": "À Rome, on s'est couché le jeudi 4 octobre 1582 et réveillé le vendredi 15. Personne n'a perdu dix jours de vie : le calendrier a été remis à l'heure.",
       "chapo": "Les Romains qui se sont couchés le jeudi 4 octobre 1582 se sont réveillés le vendredi 15. Personne n'a perdu dix jours de vie : c'est le calendrier qu'on a remis à l'heure.",
       "chiffre": {
         "valeur": "10",
@@ -560,6 +563,7 @@
       "domaine": "Astronomie",
       "titre": "La Lune s'éloigne de la Terre de 3,8 centimètres chaque année",
       "seo": "Pourquoi la Lune s'éloigne de la Terre de 3,8 cm par an",
+      "desc": "Des miroirs posés sur la Lune depuis 1969 renvoient des tirs de laser vers la Terre. Ils montrent que la Lune s'éloigne et que nos journées s'allongent.",
       "chapo": "Depuis 1969, des miroirs déposés sur la Lune renvoient des tirs de laser vers la Terre. Ils ont révélé que notre satellite prend lentement le large, et que nos journées s'allongent en retour.",
       "chiffre": {
         "valeur": "3,8 cm",
@@ -959,6 +963,7 @@
       "domaine": "Zoologie",
       "titre": "Les corneilles reconnaissent votre visage et apprennent aux autres à vous éviter",
       "seo": "Les corneilles reconnaissent-elles les visages humains ?",
+      "desc": "À Seattle, des chercheurs masqués ont capturé des corneilles. Des années plus tard, des oiseaux jamais attrapés criaient encore contre ce masque précis.",
       "chapo": "À Seattle, des chercheurs masqués ont capturé quelques corneilles. Des années plus tard, des oiseaux qui n'avaient jamais été attrapés criaient encore contre ce masque précis, et eux seulement.",
       "chiffre": {
         "valeur": "66 %",
@@ -1019,6 +1024,7 @@
       "domaine": "Linguistique",
       "titre": "« Hein ? » : le petit mot qu'on retrouve presque à l'identique dans 31 langues",
       "seo": "« Hein ? » : le mot qu'on retrouve dans 31 langues",
+      "desc": "Des linguistes ont comparé des conversations sur cinq continents : pour faire répéter quelqu'un, on lâche partout la même syllabe brève, proche de « hein ».",
       "chapo": "Des linguistes ont comparé des conversations enregistrées sur cinq continents : partout, pour faire répéter quelqu'un, on lâche la même syllabe brève et interrogative. Et selon eux, c'est un vrai mot.",
       "chiffre": {
         "valeur": "1,4 min",
@@ -1193,6 +1199,7 @@
       "domaine": "Architecture",
       "titre": "Le béton romain se répare seul grâce à des grains de chaux pris pour des défauts",
       "seo": "Béton romain : pourquoi il se répare tout seul",
+      "desc": "Le Panthéon tient debout depuis deux mille ans. Son béton doit beaucoup à de petits grumeaux de chaux que les archéologues prenaient pour des défauts.",
       "chapo": "Le Panthéon et les jetées romaines tiennent debout depuis deux mille ans. Le secret tient à de petits grumeaux blancs que les archéologues jugeaient négligés, et à une recette plus brûlante qu'on ne le croyait.",
       "chiffre": {
         "valeur": "2 semaines",
@@ -1254,6 +1261,7 @@
       "domaine": "Histoire",
       "titre": "Les Vikings n'ont jamais porté de casque à cornes : l'image date de 1876",
       "seo": "Les Vikings portaient-ils des casques à cornes ?",
+      "desc": "Aucun casque viking à cornes n'a jamais été retrouvé. Le cliché vient d'un costumier d'opéra et de savants du XIXe siècle.",
       "chapo": "Aucun casque viking à cornes n'a jamais été retrouvé. Les historiens ont reconstitué la naissance de ce cliché : un costumier d'opéra, des savants du XIXe siècle et des casques bien plus anciens, attribués au mauvais peuple.",
       "chiffre": {
         "valeur": "1876",
@@ -1312,6 +1320,7 @@
       "domaine": "Physique",
       "titre": "Pourquoi une goutte de café sèche en anneau, et pas une goutte de whisky",
       "seo": "Pourquoi une goutte de café sèche en anneau",
+      "desc": "La tache de café est plus foncée sur son pourtour. Expliquée en 1997 seulement, sa physique sert aujourd'hui à mieux imprimer et à analyser le sang.",
       "chapo": "La tache de café, plus foncée sur son pourtour, a résisté aux explications jusqu'en 1997. Sa physique sert aujourd'hui à mieux imprimer, peindre et analyser des gouttes de sang.",
       "chiffre": {
         "valeur": "90 %",
@@ -1371,6 +1380,7 @@
       "domaine": "Gastronomie",
       "titre": "Le pain ne rassit pas parce qu'il sèche, mais parce que son amidon recristallise",
       "seo": "Pourquoi le pain rassit : le rôle de l'amidon",
+      "desc": "Une baguette durcit même dans un sac étanche. Le coupable est l'amidon de la mie, qui se range en cristaux. Un passage au four peut défaire ce travail.",
       "chapo": "Une baguette enfermée dans un sac étanche durcit quand même en un jour ou deux. Les chimistes des céréales ont montré que le coupable est l'amidon de la mie, qui se range peu à peu en cristaux, et qu'un passage au four peut défaire ce travail.",
       "chiffre": {
         "valeur": "60 °C",
@@ -1434,6 +1444,7 @@
       "domaine": "Médecine",
       "titre": "Un placebo peut soulager même quand le patient sait que c'est un placebo",
       "seo": "Effet placebo : marche-t-il même quand on le sait ?",
+      "desc": "Depuis 2010, des essais donnent aux malades une boîte marquée « placebo », sans les tromper. L'effet ne disparaît pas forcément.",
       "chapo": "On croyait que le placebo ne marchait qu'à condition de tromper le malade. Depuis 2010, des essais où l'on tend ouvertement une boîte marquée « placebo » montrent que l'effet ne disparaît pas forcément.",
       "chiffre": {
         "valeur": "59 %",
@@ -1734,6 +1745,7 @@
       "domaine": "Biologie",
       "titre": "Doigts fripés dans le bain : un réflexe nerveux, pas une simple éponge",
       "seo": "Pourquoi les doigts se fripent dans l'eau",
+      "desc": "Les doigts ne se plissent pas dans l'eau parce que la peau gonfle : c'est le système nerveux qui commande ces rides. Leur utilité reste débattue.",
       "chapo": "Après un long bain, le bout des doigts se plisse. On a longtemps cru que la peau gonflait d'eau comme une éponge ; la recherche montre que c'est le système nerveux qui commande ces rides, et se demande encore à quoi elles servent.",
       "chiffre": {
         "valeur": "12 %",
@@ -1792,6 +1804,7 @@
       "domaine": "Zoologie",
       "titre": "Les éléphants s'appellent par leur « prénom », sans imiter la voix de l'autre",
       "seo": "Les éléphants s'appellent-ils par un prénom ?",
+      "desc": "Des centaines de grondements enregistrés au Kenya le montrent : les éléphants d'Afrique désignent chaque congénère par un appel qui lui est propre.",
       "chapo": "En analysant des centaines de grondements enregistrés au Kenya, une équipe a montré que les éléphants d'Afrique désignent chaque congénère par un appel qui lui est propre. Un procédé qu'on croyait réservé au langage humain.",
       "chiffre": {
         "valeur": "27,5 %",
@@ -2262,6 +2275,7 @@
       "domaine": "Zoologie",
       "titre": "En hiver, les yeux des rennes virent de l'or au bleu profond",
       "seo": "Pourquoi les yeux des rennes changent de couleur en hiver",
+      "desc": "Au fond de l'œil du renne, un miroir doré en été devient bleu pendant la nuit polaire. L'animal devient alors bien plus sensible à la pénombre.",
       "chapo": "Au fond de l'œil du renne, un miroir change de couleur avec les saisons. Doré en été, il devient bleu pendant la nuit polaire, et cette métamorphose rend l'animal bien plus sensible à la pénombre.",
       "chiffre": {
         "valeur": "× 1 000",
@@ -2436,6 +2450,7 @@
       "domaine": "Musique",
       "titre": "À l'aveugle, les violonistes ne reconnaissent pas un Stradivarius et préfèrent souvent un violon neuf",
       "seo": "Stradivarius : sonne-t-il mieux qu'un violon neuf ?",
+      "desc": "Des chercheurs ont caché l'identité des violons à des musiciens d'élite, puis à leur public. La légende du Stradivarius en est sortie bousculée.",
       "chapo": "Un Stradivarius peut valoir des millions d'euros, et sa sonorité passe pour inégalable. Des chercheurs ont pourtant caché l'identité des instruments à des musiciens d'élite, puis à leur public : la légende en est sortie bousculée.",
       "chiffre": {
         "valeur": "3 sur 17",
@@ -2493,6 +2508,7 @@
       "domaine": "Histoire",
       "titre": "Nos ancêtres dormaient-ils en deux fois ? Le « premier sommeil » divise encore les historiens",
       "seo": "Sommeil en deux fois : nos ancêtres dormaient-ils ainsi ?",
+      "desc": "Nos ancêtres auraient dormi en deux fois, avec une pause vers minuit. L'idée a conquis le monde, mais des chercheurs la contestent.",
       "chapo": "Se coucher, se réveiller vers minuit, bavarder ou prier, puis se rendormir jusqu'à l'aube : cette nuit coupée en deux aurait été banale en Europe avant la révolution industrielle. L'idée a conquis le monde, mais des chercheurs la contestent.",
       "chiffre": {
         "valeur": "2 000",
@@ -2551,6 +2567,7 @@
       "domaine": "Géologie",
       "titre": "L'Everest grandit encore, et une rivière voisine l'aide peut-être à se hisser",
       "seo": "L'Everest grandit-il encore ? Le rôle d'une rivière",
+      "desc": "Il y a environ 89 000 ans, une rivière a creusé une gorge géante près de l'Everest. Allégée, la croûte terrestre aurait soulevé le toit du monde.",
       "chapo": "Il y a environ 89 000 ans, une rivière de l'Himalaya en aurait « avalé » une autre. En creusant une gorge géante, elle a allégé la croûte terrestre, et le toit du monde se serait soulevé de quelques dizaines de mètres.",
       "chiffre": {
         "valeur": "15 à 50 m",
@@ -2784,7 +2801,7 @@
       "n": 48,
       "date": "2027-01-01",
       "domaine": "Psychologie",
-      "titre": "Les bonnes résolutions marchent mieux qu'on ne le croit, surtout formulées en positif",
+      "titre": "Les bonnes résolutions marchent mieux qu'on ne le croit, surtout quand elles sont formulées en positif",
       "seo": "Bonnes résolutions : est-ce que ça marche vraiment ?",
       "chapo": "On les dit condamnées à mourir avant février. Pourtant, les chercheurs qui ont suivi des milliers de « résolveurs » trouvent qu'une bonne partie tient le cap, et que la façon de formuler l'objectif pèse lourd.",
       "chiffre": {
@@ -2842,7 +2859,7 @@
       "n": 49,
       "date": "2027-01-02",
       "domaine": "Zoologie",
-      "titre": "Comment un chat lâché sur le dos se retourne sans appui, une énigme depuis 1894",
+      "titre": "Comment un chat lâché sur le dos se retourne sans appui : l'énigme intrigue les savants depuis 1894",
       "seo": "Pourquoi le chat retombe sur ses pattes",
       "chapo": "Il tombe sur le dos, ne s'appuie sur rien et atterrit pourtant sur ses quatre pattes. Photographiée en 1894, la pirouette du chat a longtemps semblé défier les lois de la physique. Une étude parue en 2026 regarde enfin du côté de sa colonne vertébrale.",
       "chiffre": {
@@ -2900,7 +2917,7 @@
       "n": 50,
       "date": "2027-01-03",
       "domaine": "Mathématiques",
-      "titre": "Couper un gâteau sans faire de jaloux : les mathématiciens ont cherché soixante-dix ans",
+      "titre": "Couper un gâteau sans faire de jaloux : les mathématiciens ont cherché la solution pendant soixante-dix ans",
       "seo": "Partager un gâteau équitablement : la solution des maths",
       "chapo": "À deux, un enfant connaît la solution : l'un coupe, l'autre choisit. À trois, l'affaire se complique. Et pour un nombre quelconque de convives, il a fallu attendre 2016 pour disposer d'une méthode qui finit à coup sûr, sur le papier du moins.",
       "chiffre": {

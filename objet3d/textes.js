@@ -3,7 +3,7 @@ export const FICHES = [
 {
   id: 'bouchon-champagne', date: '2026-12-29', nom: 'Le bouchon de champagne', couleur: '#a9d8ff', duree: 14,
   seo: "Comment marche un bouchon de champagne ? Vue en 3D",
-  question: "Pourquoi impossible de remettre le bouchon ?",
+  question: "Pourquoi est-il impossible de remettre un bouchon de champagne ?",
   court: "Parce qu'il a grossi. Au départ, c'est un cylindre de 31 millimètres, écrasé de force dans un col de 18. Dehors, le liège se détend et reprend du ventre. Le même liège qui t'empêche de reboucher la bouteille retenait le gaz depuis des années.",
   etapes: [
     { t: 0, titre: "Une foule sous un couvercle", txt: "Entre le vin et le bouchon, le gaz carbonique attend. Il pousse à 5 ou 6 fois la pression de l'air. Le liège serré contre le verre résiste, et le fil de fer veille." },
@@ -36,7 +36,7 @@ export const FICHES = [
 {
   id: 'robinet-thermostatique', date: '2026-12-28', nom: 'Le robinet thermostatique', couleur: '#ffb52e', duree: 14,
   seo: "Comment marche un robinet thermostatique ? Vue en 3D",
-  question: "Pourquoi le mettre sur 5 ne chauffe-t-il pas plus vite ?",
+  question: "Pourquoi un radiateur réglé sur 5 ne chauffe-t-il pas plus vite ?",
   court: "Parce que le chiffre règle l'arrivée, pas la vitesse. Dans la tête, une matière gonfle quand la pièce se réchauffe et pousse une tige qui ferme l'eau. Tant qu'il fait froid, le robinet est grand ouvert, sur 3 comme sur 5. Sur 5, il se ferme seulement plus tard.",
   etapes: [
     { t: 0, titre: "Il fait froid, l'eau passe", txt: "17 degrés dans la pièce, le robinet est sur 3. La cire jaune est tassée dans sa capsule. Le ressort tient le clapet bleu en l'air et l'eau chaude file vers le radiateur." },
@@ -73,7 +73,7 @@ export const FICHES = [
 {
   id: 'flacon-pompe', date: '2026-12-27', nom: 'Le flacon pompe', couleur: '#6fd3b5', duree: 11,
   seo: "Comment marche un flacon pompe ? Le mécanisme en 3D",
-  question: "Pourquoi le savon ne redescend-il jamais dans le flacon ?",
+  question: "Pourquoi le savon ne redescend-il jamais dans un flacon pompe ?",
   court: "Deux billes font la circulation. Quand tu appuies, celle du bas bouche le tube et le savon n'a qu'une sortie : le bec. Quand tu lâches, le ressort remonte le piston, la bille du haut ferme à son tour et la pompe aspire la dose suivante.",
   etapes: [
     { t: 0, titre: "La dose attend déjà", txt: "La pompe a servi hier, elle est donc pleine. Le ressort tient la tête en l'air et les deux billes jaunes sont posées sur leur siège. Rien ne coule." },
@@ -108,7 +108,7 @@ export const FICHES = [
 {
   id: 'cadenas-code', date: '2026-12-26', nom: 'Le cadenas à code', couleur: '#ff8a80', duree: 13,
   seo: "Comment marche un cadenas à code ? Le mécanisme en 3D",
-  question: "Comment sait-il que tu as le bon code ?",
+  question: "Comment un cadenas sait-il que tu as le bon code ?",
   court: "Il ne sait rien du tout. Derrière chaque molette se cache un disque avec une seule fente. L'anse porte des ergots qui butent contre ces disques. Quand toutes les fentes sont en face, les ergots passent et l'anse remonte.",
   etapes: [
     { t: 0, titre: "Le code est brouillé", txt: "Les trois fentes regardent chacune ailleurs. Sous chaque disque bleu, un ergot orange touche le métal plein. Tu peux tirer sur l'anse, elle ne bouge pas." },
@@ -140,7 +140,7 @@ export const FICHES = [
 {
   id: 'tire-bouchon', date: '2026-12-25', nom: 'Le tire-bouchon à bras', couleur: '#b98cff', duree: 12,
   seo: "Comment marche un tire-bouchon à bras ? Vue en 3D",
-  question: "Pourquoi lève-t-il les bras quand on le visse ?",
+  question: "Pourquoi un tire-bouchon lève-t-il les bras quand on le visse ?",
   court: "La tige du milieu est couverte d'anneaux, comme une pile de petites assiettes. Deux roues dentées, au bout des bras, s'y accrochent. Tu visses, la tige descend et les bras montent. Tu appuies sur les bras, la tige remonte et le bouchon la suit.",
   etapes: [
     { t: 0, titre: "On coiffe la bouteille", txt: "La cloche se pose sur le goulot et place la mèche pile au-dessus du bouchon. Les deux bras pendent de chaque côté." },
@@ -175,7 +175,7 @@ export const FICHES = [
 {
   id: 'stylo', date: '2026-12-24', nom: 'Le stylo à clic', couleur: '#ffd84a', duree: 12,
   seo: "Comment marche un stylo à clic ? Le mécanisme en 3D",
-  question: "Pourquoi le même clic fait-il sortir puis rentrer la mine ?",
+  question: "Pourquoi le même clic fait-il sortir puis rentrer la mine d'un stylo ?",
   court: "Le bouton ne pousse pas la mine directement. Il appuie sur une petite came qui tourne un peu à chaque clic. Une fois sur deux, elle se bloque en bas. La fois d'après, elle retombe en face d'une rainure et le ressort renvoie tout en haut.",
   etapes: [
     { t: 0, titre: "La mine est à l'abri", txt: "Les ailettes de la came bleue sont logées dans les rainures, entre les arrêts orange. Le ressort pousse la recharge vers le haut et la bille reste dans le stylo." },
@@ -210,7 +210,7 @@ export const FICHES = [
 {
   id: 'serrure', nom: 'La serrure', couleur: '#8fb0ff', duree: 11,
   seo: "Comment marche une serrure ? Le mécanisme en 3D",
-  question: "Comment un bout de métal dentelé reconnaît-il sa porte ?",
+  question: "Comment une serrure reconnaît-elle la bonne clé ?",
   court: "Cinq petites piles de goupilles bloquent le cylindre. La bonne clé les soulève toutes à la hauteur exacte où elles se séparent en deux. Le cylindre est libre, il tourne.",
   option: { nom: 'Mauvaise clé', aide: 'Glisse une clé taillée autrement et regarde la ligne rouge.' },
   etapes: [
@@ -243,7 +243,7 @@ export const FICHES = [
 {
   id: 'cafetiere', nom: 'La cafetière italienne', couleur: '#ff7a4d', duree: 14,
   seo: "Comment marche une cafetière italienne ? Vue en 3D",
-  question: "Comment l'eau fait-elle pour monter toute seule ?",
+  question: "Comment l'eau monte-t-elle toute seule dans une cafetière italienne ?",
   court: "En chauffant, l'air et la vapeur coincés dans la chaudière poussent sur l'eau. Sa seule sortie est un tube qui plonge au fond. Elle le remonte, traverse le café et ressort en haut.",
   etapes: [
     { t: 0, titre: "De l'eau en bas, du café au milieu", txt: "L'eau s'arrête sous la soupape. L'entonnoir plonge presque jusqu'au fond, et la mouture attend dans son panier. Un joint ferme le tout : la chaudière est étanche." },
@@ -275,7 +275,7 @@ export const FICHES = [
 {
   id: 'chasse-eau', nom: "La chasse d'eau", couleur: '#ffd23d', duree: 13,
   seo: "Comment marche une chasse d'eau ? Le mécanisme en 3D",
-  question: "Comment sait-elle quand s'arrêter de couler ?",
+  question: "Comment une chasse d'eau sait-elle quand s'arrêter de couler ?",
   court: "Le bouton soulève un bouchon au fond du réservoir et l'eau tombe d'un coup dans la cuvette. Un flotteur descend avec le niveau, ouvre le robinet, puis le referme en remontant. Pas d'électricité, pas de moteur.",
   option: { nom: 'Petit bouton (3 L)', aide: "Le réservoir ne se vide qu'en partie." },
   etapes: [
@@ -314,7 +314,7 @@ export const FICHES = [
 {
   id: 'fermeture-eclair', nom: 'La fermeture éclair', couleur: '#ff9ecb', duree: 9,
   seo: "Comment marche une fermeture éclair ? Vue en 3D",
-  question: "Pourquoi ça tient quand on tire dessus ?",
+  question: "Pourquoi une fermeture éclair tient-elle quand on tire dessus ?",
   court: "Chaque dent porte une bosse d'un côté et un creux de l'autre. Le curseur courbe les deux rangées pour les emboîter une par une. Une fois droites, elles se retiennent mutuellement.",
   etapes: [
     { t: 0, titre: "Deux rangées décalées", txt: "À gauche et à droite, les dents sont les mêmes, mais décalées d'un demi-pas. Celles de droite tombent toujours face aux trous de gauche." },
