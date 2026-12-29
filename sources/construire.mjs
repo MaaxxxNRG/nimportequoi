@@ -128,8 +128,22 @@ function recherche() {
 
 /* ── Un article ── */
 const heure = s => [s / 3600, s / 60 % 60, s % 60].map(v => String(Math.floor(v)).padStart(2, '0')).filter((v, i) => i || v !== '00').join(':');
-const paras = L => L.map(p => typeof p === 'object' ? `<h2>${tit(p.h)}</h2>` : p.startsWith('## ') ? `<h2>${esc(p.slice(3))}</h2>` : `<p>${riche(p)}</p>`).join('');
+const paras = (L, E = []) => poser(L.map(p => typeof p === 'object' ? `<h2>${tit(p.h)}</h2>` : p.startsWith('## ') ? `<h2>${esc(p.slice(3))}</h2>` : `<p>${riche(p)}</p>`), E);
 const srcs = L => L.length ? `<section class="src"><h2>${L.length} source${L.length > 1 ? 's' : ''}</h2><ul>${L.map(([t, u, d]) => `<li>${u ? `<a href="${sur(u)}">${esc(t)}</a>` : esc(t)}${d ? `<span>${esc(d)}</span>` : ''}</li>`).join('')}</ul></section>` : '';
+/* encarts.json : au milieu d'une page, un renvoi vers une autre page du site. {"page": [["page visée", "accroche", "début du paragraphe après lequel le poser (facultatif)"]]}.
+   Sans troisième valeur, les encarts se répartissent seuls dans le texte. Une liste vide veut dire : rien de pertinent, c'est voulu */
+const ENCARTS = existsSync(new URL('./encarts.json', import.meta.url)) ? JSON.parse(lire('encarts.json')) : {}, PAGE = new Map(TOUT.map(x => [x.page, x]));
+const encartsDe = x => (ENCARTS[x.page] || []).filter(([v]) => PAGE.has(v) && v !== x.page);
+const encart = ([v, a]) => { const y = PAGE.get(v); return `<aside class="enc f-${y.type}" aria-label="Sur le même sujet"><a href="${url(y)}">${image(y)}<span class="te"><small>${ico(y.type)}${FORMATS[y.type][1]}</small><b>${tit(y.type === 'objet' ? y.d.seo?.split(' ? ')[0].concat(' ?') || y.d.nom : y.titre)}</b><span>${esc(a)}</span></span></a></aside>`; };
+function poser(B, E) {
+  const nu = b => b.replace(/<[^>]+>/g, ''), L = B.map(b => nu(b).length), T = L.reduce((a, b) => a + b, 0) || 1, pris = new Map();
+  E.forEach((e, k) => {
+    let m = e[2] ? B.findIndex(b => nu(b).startsWith(esc(e[2]))) + 1 : 0, mieux = 9;
+    if (!m) for (let i = 1, l = 0; i <= B.length; i++) { l += L[i - 1]; const c = Math.abs(l / T - (k + 1) / (E.length + 1)) + (/^<(h2|h3|figure)/.test(B[i] || '') ? 0 : .06); if (c < mieux && !pris.has(i) && !/^<h[23]/.test(B[i - 1]) && (i < B.length || B.length === 1)) { mieux = c; m = i; } }
+    pris.set(m || B.length, (pris.get(m || B.length) || '') + encart(e));
+  });
+  return B.map((b, i) => b + (pris.get(i + 1) || '')).join('');
+}
 /* Un article d'actualité : liens dans le texte, tableaux, listes */
 /* [texte](https://…) vers l'extérieur, [texte](nq:savoirs/xxx.html) vers une page du site */
 const riche = s => esc(s).replace(/\[([^\]]+)\]\(nq:([a-z0-9\/.-]+)\)/g, (_, t, u) => `<a href="${P}${u}">${t}</a>`).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, (_, t, u) => `<a href="${u}">${t}</a>`).replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
@@ -141,14 +155,14 @@ function corps(x) {
   const d = x.d;
   if (x.type === 'actu') {
     const H = d.corps.filter(b => typeof b === 'string' && b.startsWith('## ')).map(b => b.slice(3));
-    return `<section class="ess" aria-labelledby="ess"><h2 id="ess">L'essentiel</h2><ul>${d.essentiel.map(e => `<li>${riche(e)}</li>`).join('')}</ul></section><details class="plan"><summary>Dans cet article</summary><ol>${H.map(h => `<li><button data-va="${ancre(h)}">${esc(h)}</button></li>`).join('')}</ol></details>${d.corps.map(b => (d.infographie && b === '## ' + d.infographie.avant ? `<figure class="info"><img src="${P}img/actu/${d.slug}-info.webp" alt="${esc(d.infographie.alt)}" width="1200" height="675" loading="lazy"></figure>` : '') + bloc(b)).join('')}${d.faq?.length ? `<section class="faq"><h2>Les questions qu'on se pose</h2>${d.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${riche(r)}</p>`).join('')}</section>` : ''}<p class="note">Article préparé avec une intelligence artificielle, sous la responsabilité de Max. <a href="${P}a-propos.html">Comment ce site est fait</a></p>`;
+    return `<section class="ess" aria-labelledby="ess"><h2 id="ess">L'essentiel</h2><ul>${d.essentiel.map(e => `<li>${riche(e)}</li>`).join('')}</ul></section><details class="plan"><summary>Dans cet article</summary><ol>${H.map(h => `<li><button data-va="${ancre(h)}">${esc(h)}</button></li>`).join('')}</ol></details>${poser(d.corps.map(b => (d.infographie && b === '## ' + d.infographie.avant ? `<figure class="info"><img src="${P}img/actu/${d.slug}-info.webp" alt="${esc(d.infographie.alt)}" width="1200" height="675" loading="lazy"></figure>` : '') + bloc(b)), encartsDe(x))}${d.faq?.length ? `<section class="faq"><h2>Les questions qu'on se pose</h2>${d.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${riche(r)}</p>`).join('')}</section>` : ''}<p class="note">Article préparé avec une intelligence artificielle, sous la responsabilité de Max. <a href="${P}a-propos.html">Comment ce site est fait</a></p>`;
   }
-  if (x.type === 'chiffre') return paras(d.prose || []) + `<p class="note">${esc(d.caveat || '')}</p>` + srcs((d.sources || []).map(s => [s.t, s.u, s.d])) + `<p class="note" style="margin-top:22px">Ce chiffre vient de <a href="${LIENS.chiffre}">Datactu</a>.</p>`;
+  if (x.type === 'chiffre') return paras(d.prose || [], encartsDe(x)) + `<p class="note">${esc(d.caveat || '')}</p>` + srcs((d.sources || []).map(s => [s.t, s.u, s.d])) + `<p class="note" style="margin-top:22px">Ce chiffre vient de <a href="${LIENS.chiffre}">Datactu</a>.</p>`;
   if (x.type === 'savoir') {
     const t = { court: "L'essentiel", detaille: 'Le détail', analyse: "L'analyse" }, K = Object.keys(t), min = k => Math.max(1, Math.round([].concat(d[k]).join(' ').split(/\s+/).length / 200)) + ' min', H = k => [].concat(d[k]).filter(p => p.startsWith('## '));
-    return `<div class="som">${K.map((k, i) => `<div data-som="${k}"${i ? ' hidden' : ''}>${H(k).length ? `<p>Dans ce texte</p><ol>${H(k).map((p, n) => `<li><button data-sec="${n}">${esc(p.slice(3))}</button></li>`).join('')}</ol>` : ''}</div>`).join('')}</div><div class="corps"><div class="niv" role="group" aria-label="Niveau de lecture">${K.map((k, i) => `<button data-n="${k}" aria-pressed="${!i}">${t[k]} <small>${min(k)}</small></button>`).join('')}</div>` + K.map((k, i) => `<div class="texte" id="n-${k}"${i ? ' hidden' : ''}>${paras([].concat(d[k]))}</div>`).join('') + srcs((d.sources || []).map(s => [s.titre, s.url, s.media])) + '</div>';
+    return `<div class="som">${K.map((k, i) => `<div data-som="${k}"${i ? ' hidden' : ''}>${H(k).length ? `<p>Dans ce texte</p><ol>${H(k).map((p, n) => `<li><button data-sec="${n}">${esc(p.slice(3))}</button></li>`).join('')}</ol>` : ''}</div>`).join('')}</div><div class="corps"><div class="niv" role="group" aria-label="Niveau de lecture">${K.map((k, i) => `<button data-n="${k}" aria-pressed="${!i}">${t[k]} <small>${min(k)}</small></button>`).join('')}</div>` + K.map((k, i) => `<div class="texte" id="n-${k}"${i ? ' hidden' : ''}>${paras([].concat(d[k]), encartsDe(x).slice(0, i ? 2 : 1))}</div>`).join('') + srcs((d.sources || []).map(s => [s.titre, s.url, s.media])) + '</div>';
   }
-  if (x.type === 'episode') { const I = info(d.n), C = I.chapters || []; return `<p class="act"><a class="b" href="${sur(d.url)}">Écouter l'épisode</a></p><p>${esc(d.summary)}</p>${C.length ? `<h2>Au programme</h2><ol class="chap">${C.map(c => `<li><time>${heure(c[0])}</time><span>${esc(c[1])}</span></li>`).join('')}</ol>` : ''}<h2>Où l'écouter</h2><p class="plats">${plats()}</p>` + srcs((I.sources || []).map(s => [s.t, s.u, [s.a, s.e, s.d && String(s.d).slice(0, 4)].filter(Boolean).join(', ')])); }
+  if (x.type === 'episode') { const I = info(d.n), C = I.chapters || [], [e1, ...e2] = encartsDe(x).map(encart); return `<p class="act"><a class="b" href="${sur(d.url)}">Écouter l'épisode</a></p><p>${esc(d.summary)}</p>${C.length ? `<h2>Au programme</h2><ol class="chap">${C.map(c => `<li><time>${heure(c[0])}</time><span>${esc(c[1])}</span></li>`).join('')}</ol>` : ''}${e1 || ''}<h2>Où l'écouter</h2><p class="plats">${plats()}</p>${e2.join('')}` + srcs((I.sources || []).map(s => [s.t, s.u, [s.a, s.e, s.d && String(s.d).slice(0, 4)].filter(Boolean).join(', ')])); }
   return '';
 }
 /* Le chiffre, présenté comme sur Datactu : couleur du jour, titre affiche, fiche avec le graphique interactif */
@@ -176,16 +190,16 @@ const bas = s => s[0].toLowerCase() + s.slice(1);
 function planche(x) {
   const d = x.d, i = FICHES.indexOf(d), s = FICHES[(i + 1) % FICHES.length], xs = TOUT.find(y => y.d === s);
   return `<div class="ex planche bord" id="ex" data-objet="${d.id}" style="--obj:${d.couleur}">${PLANCHE}<article class="lecture"><p class="fil"><a href="${uFormat('objet')}"><span class="puce">${ico('objet')}</span>${FORMATS.objet[1]}</a></p><h1 id="titre">${tit(d.nom)}</h1><p id="question">${tit(d.question)}</p><p id="court">${esc(d.court)}</p>
-<h2>Comment marche ${bas(d.nom)}, étape par étape</h2><ol id="etapes">${d.etapes.map((e, k) => `<li><button id="etape-${k}" data-i="${k}"><b>${esc(e.titre)}</b><span>${esc(e.txt)}</span></button></li>`).join('')}</ol><div id="texte">${d.texte.map(([a, b]) => `<section><h3>${esc(a)}</h3><p>${riche(b)}</p></section>`).join('')}</div>
+<h2>Comment marche ${bas(d.nom)}, étape par étape</h2><ol id="etapes">${d.etapes.map((e, k) => `<li><button id="etape-${k}" data-i="${k}"><b>${esc(e.titre)}</b><span>${esc(e.txt)}</span></button></li>`).join('')}</ol><div id="texte">${d.texte.map(([a, b]) => `<section><h3>${esc(a)}</h3><p>${riche(b)}</p></section>`).join('')}</div>${encartsDe(x).map(encart).join('')}
 <h2>Les pièces ${bas(d.nom).replace(/^le /, 'du ').replace(/^(la |l')/, 'de $1')}</h2><ul id="pieces">${Object.entries(d.pieces).map(([id, p]) => `<li><button id="piece-${id}" data-p="${id}" aria-pressed="false"><b>${esc(p[0])}</b><span>${esc(p[1])}</span></button></li>`).join('')}</ul><h2>Sources</h2><ul id="sources">${d.sources.map(([n, u]) => `<li><a href="${sur(u)}">${esc(n)}</a></li>`).join('')}</ul><p class="note">${PAR()}. Modèles simplifiés pour montrer le mécanisme : couleurs et proportions sont adaptées.</p>
 <a id="suite" href="${url(xs)}" style="--c:${s.couleur}"><small>Objet suivant</small><b>${tit(s.nom)}</b><span>${tit(s.question)}</span></a></article></div>`;
 }
 /* Les liens entre pages : ceux des textes (nq:…) et ceux de liens.json, valables dans les deux sens */
 const RELIES = new Map(TOUT.map(x => [x.page, new Set()]));
-for (const [a, b] of [...TOUT.flatMap(x => [...JSON.stringify(x.d).matchAll(/\]\(nq:([a-z0-9\/.-]+)\)/g)].map(m => [x.page, m[1]])), ...(existsSync(new URL('./liens.json', import.meta.url)) ? JSON.parse(lire('liens.json')) : [])]) if (RELIES.has(a) && RELIES.has(b)) { RELIES.get(a).add(b); RELIES.get(b).add(a); }
+for (const [a, b] of [...TOUT.flatMap(x => [...JSON.stringify(x.d).matchAll(/\]\(nq:([a-z0-9\/.-]+)\)/g)].map(m => [x.page, m[1]])), ...(existsSync(new URL('./liens.json', import.meta.url)) ? JSON.parse(lire('liens.json')) : []), ...Object.keys(ENCARTS).flatMap(p => ENCARTS[p].map(e => [p, e[0]]))]) if (RELIES.has(a) && RELIES.has(b)) { RELIES.get(a).add(b); RELIES.get(b).add(a); }
 function article(x) {
   const loin = y => Math.abs(Date.parse(y.date || '2026-12-22') - Date.parse(x.date || '2026-12-22')) + (y.date > x.date ? 1 : 0), pres = L => L.filter(y => y !== x).sort((a, b) => loin(a) - loin(b));
-  const meme = pres(TOUT.filter(y => y.theme === x.theme && y.type !== x.type)).slice(0, 2), lies = pres(TOUT.filter(y => RELIES.get(x.page).has(y.page))).sort((a, b) => (a.type === x.type) - (b.type === x.type)).slice(0, 4), suite = [...new Set([...lies, ...meme, ...pres(TOUT.filter(y => y.type === x.type))])].slice(0, 4), f = FORMATS[x.type];
+  const vus = new Set(encartsDe(x).map(e => e[0])), hors = L => L.filter(y => !vus.has(y.page)), meme = hors(pres(TOUT.filter(y => y.theme === x.theme && y.type !== x.type))).slice(0, 2), lies = hors(pres(TOUT.filter(y => RELIES.get(x.page).has(y.page)))).sort((a, b) => (a.type === x.type) - (b.type === x.type)).slice(0, 4), suite = [...new Set([...lies, ...meme, ...hors(pres(TOUT.filter(y => y.type === x.type)))])].slice(0, 4), f = FORMATS[x.type];
   const aussi = sect('suite', 'À lire aussi', '', `<div class="grille q4">${suite.map(y => art(y)).join('')}</div>`, uFormat(x.type), { actu: 'Toutes les actus', episode: 'Tous les épisodes', chiffre: 'Tous les chiffres', savoir: 'Tous les savoirs', objet: 'Tous les objets' }[x.type]).replace('</header>', auHasard() + '</header>');
   if (x.type === 'chiffre') return champ(x, 1) + `<section class="dx lire-dx bord" style="${dx(x.d)}"><div class="large deux"><h2>Ce que dit ce chiffre</h2><div class="corps">${corps(x)}</div></div></section>` + aussi;
   if (x.type === 'savoir') return bandeau(x, 1) + `<section class="sv lire-sv" style="${sv(x.d)}">${corps(x)}</section>` + aussi;
@@ -299,7 +313,7 @@ if (BASE) {
   writeFileSync(new URL('llms.txt', S), `# N'importe quoi\n\n> Média en ligne en français : des articles d'actualité trois fois par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D et un podcast d'enquête. Chaque page cite ses sources.\n\nAuteur : Max, journaliste. À propos et contact : ${BASE}/a-propos.html\n\n${[['actu', 12], ['savoir', 60], ['objet', 40], ['episode', 40]].map(([t, n]) => `## ${FORMATS[t][1]}\n\n${de(t, n).map(l).join('\n')}`).join('\n\n')}\n\n## Datactu\n\n- [Le chiffre du jour](https://datactu.fr/): les chiffres et leurs graphiques sont publiés d'abord sur datactu.fr.\n`);
 }
 /* Le carnet d'adresses pour écrire des liens internes : une page par ligne, reliées ou non */
-writeFileSync(new URL('./pages-du-site.txt', import.meta.url), TOUT.map(x => `${x.page} | ${FORMATS[x.type][1]} | ${x.theme.nom} | ${x.type === 'objet' ? x.d.nom : x.titre} | ${RELIES.get(x.page).size} lien(s)`).join('\n') + '\n');
+writeFileSync(new URL('./pages-du-site.txt', import.meta.url), TOUT.map(x => `${x.page} | ${FORMATS[x.type][1]} | ${x.theme.nom} | ${x.type === 'objet' ? x.d.nom : x.titre} | ${RELIES.get(x.page).size} lien(s) | ${ENCARTS[x.page] ? encartsDe(x).length + ' encart(s)' : 'SANS ENCART'}`).join('\n') + '\n');
 writeFileSync(new URL('pages.js', S), 'window.PAGES=' + JSON.stringify(TOUT.map(x => x.page)) + ';\n');
 for (const [f, n] of [['style.css', CSS], ['site.js', JS]]) cpSync(new URL('./' + f, import.meta.url), new URL(n, S));
 for (const f of ['style.css', 'site.js', 'graphique.js', 'geo.js', 'data.js', 'podcast.js', 'podcast-infos.js', 'savoirs.json', 'actus.json']) if (existsSync(new URL('./' + f, import.meta.url))) cpSync(new URL('./' + f, import.meta.url), new URL(f, S));
@@ -319,7 +333,7 @@ if (BASE) {
 }
 
 /* ── L'atelier : tout ce qu'il faut pour refaire le site ailleurs, et l'empreinte de chaque fichier pour ne renvoyer que ce qui a changé ── */
-const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
+const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'encarts.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
 writeFileSync(new URL('atelier/atelier.json', S), JSON.stringify(Object.fromEntries(sources.map(f => [f, readFileSync(ici(f)).toString('base64')]))));
 const sha = u => createHash('sha256').update(readFileSync(u)).digest('hex'), parcours = d => readdirSync(new URL(d, S), { withFileTypes: true }).flatMap(e => e.isDirectory() ? parcours(d + e.name + '/') : [d + e.name]);
 const EMP = 'atelier/empreintes.json', avant = existsSync(ici('empreintes.json')) ? JSON.parse(readFileSync(ici('empreintes.json'))) : {}, main = Object.fromEntries(parcours('./').map(f => f.slice(2)).filter(f => f !== EMP).sort().map(f => [f, sha(new URL(f, S))]));

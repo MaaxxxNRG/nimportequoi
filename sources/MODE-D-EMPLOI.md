@@ -66,6 +66,16 @@ Le site doit se lire de page en page, d'un format à l'autre. `node construire.m
 - `liens.json` sert aussi à toutes les autres pages : chaque jour, une à trois paires pour chaque nouvelle page, et une pour une ancienne page marquée « 0 lien(s) ». Un lien vaut dans les deux sens et passe en tête de « À lire aussi ».
 - Pertinence d'abord : même sujet, même mécanisme, même idée reçue, ou une suite logique pour le lecteur. Un simple mot en commun ne suffit pas. Rien de pertinent ? Pas de lien. Jamais vers une page datée du futur, ni de clin d'œil léger dans un article grave.
 
+### Les encarts au milieu des pages (demande de Max, 29 décembre 2026 : « les liens internes sont hyper importants »)
+`encarts.json` place au milieu d'une page un bloc cliquable (image, format, titre, accroche) vers une autre page du site. Le générateur s'occupe de l'affichage et de la position.
+- Format : `"actus/xxx.html": [["chiffres/yyy.html", "Une accroche."], ["savoirs/zzz.html", "Une autre."]]`. Une troisième valeur, facultative, donne les premiers mots du paragraphe après lequel poser l'encart, si l'endroit compte. Clés et adresses : celles de `pages-du-site.txt`.
+- **Chaque nouvelle page en reçoit un ou deux**, tous formats confondus : actu, savoir, objet, chiffre, épisode. Deux au plus. Un article long en mérite souvent deux.
+- **Dans les deux sens** : pour chaque nouvelle page, cherche aussi une à trois pages déjà en ligne qui devraient renvoyer vers elle, et ajoute ou remplace leur encart. Remplace d'abord un encart qui mène à une actu périmée.
+- **Choix** : même sujet, ou la question que le lecteur se pose juste après. De préférence un autre format que la page, et une autre cible que les liens déjà posés dans le texte. Exemple de Max : au milieu de l'article sur « Avengers : Doomsday », le chiffre Datactu sur le cinéma.
+- **Accroche** : une phrase complète de 6 à 18 mots qui dit le rapport entre les deux sujets. Elle ne répète pas le titre, n'annonce rien que la page visée ne contienne pas, et évite « découvrez », « à lire aussi », « cliquez ». Ouvre la page visée avant de l'écrire. Vers une actu, donne un repère de date si la phrase vieillit mal.
+- **Rien de pertinent ?** Une liste vide, `"page": []`, dit que c'est voulu. Pas d'encart léger dans un article grave (rappel sanitaire, morts, violences).
+- `pages-du-site.txt` signale les pages « SANS ENCART », et `verifier.py` bloque les pages du dernier jour qui n'en ont pas, les adresses inconnues et les accroches trop longues.
+
 ## 9. Écrire un savoir
 - Vulgariser la recherche : travaux publiés (revues à comité de lecture, thèses, méta-analyses, ouvrages universitaires, CNRS, Inserm, Muséum, NASA ; pour l'histoire, la langue ou les arts : Persée, Cairn, OpenEdition, HAL). La presse ne sert qu'en complément. Dire qui a cherché quoi, comment, ce qu'on a trouvé, les limites et les débats.
 - Sujet concret et surprenant, jamais traité dans `savoirs.json` ni dans Explained, d'un domaine différent des 7 derniers. Rien de morbide ni d'anxiogène, pas de conseil médical, politique et religion factuelles. `domaine` en un ou deux mots, de préférence un déjà présent.

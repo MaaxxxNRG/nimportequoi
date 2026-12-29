@@ -53,6 +53,16 @@ for a in A:
         from PIL import Image
         if Image.open(f).size != (1280, 720): faute(s, ': photo pas en 1280 x 720')
     elif f'img/actu/{s}.webp' not in connus: faute(s, ': photo manquante')
+EN = json.load(open(os.path.join(I, 'encarts.json'), encoding='utf-8')) if os.path.exists(os.path.join(I, 'encarts.json')) else {}
+for p, L in EN.items():
+    if p not in connus: continue # page datée du futur
+    if len(L) > 2: faute('encarts.json : deux encarts au plus :', p)
+    for e in L:
+        if e[0] not in connus or e[0] == p: faute('encarts.json : page visée inconnue :', p, '->', e[0])
+        if not 5 <= len(e[1].split()) <= 24 or '—' in e[1]: faute('encarts.json : accroche à revoir (6 à 18 mots, une phrase, sans tiret long) :', p, '->', e[1])
+        if len(e) > 2 and html.escape(e[2]).replace('&#x27;', "'")[:20] not in re.sub(r'<[^>]+>', '', open(os.path.join(S, p), encoding='utf-8').read()).replace('\u00a0', ' '): faute('encarts.json : paragraphe introuvable :', p, '->', e[2])
+for p in sorted(p for p in pages if re.match(r'(actus|savoirs|objets|chiffres|podcast)/', p) and f'"datePublished":"{der}' in open(os.path.join(S, p), encoding='utf-8').read()):
+    if p not in EN: faute('encarts.json : pas d\'encart pour cette page du jour (section 8, ou [] si rien n\'est pertinent) :', p)
 n = sum(a['date'] == der for a in A)
 if not 1 <= n <= 9: faute('entre 1 et 9 articles par jour (3 par édition au plus), il y en a', n, 'à la date', der)
 for a, b in zip(A, A[1:]):
