@@ -1,6 +1,7 @@
 {
  "actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html": [
-  ["actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html", "Autre changement attendu début 2027 : ce que les patients paieront à l'hôpital."]
+  ["actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html", "Autre changement attendu début 2027 : ce que les patients paieront à l'hôpital."],
+  ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un décret paru le 29 décembre encadre aussi la suspension des allocations chômage."]
  ],
  "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html": [
   ["objets/le-robinet-thermostatique.html", "Sans gros travaux, cette petite tête règle déjà la chaleur pièce par pièce."],
@@ -12,7 +13,7 @@
  ],
  "actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html": [
   ["chiffres/urgences-55-minutes-en-dix-ans.html", "La facture pourrait monter, et l'attente aussi s'est allongée."],
-  ["actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html", "Un autre dossier de fin d'année inquiète des personnes handicapées."]
+  ["actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html", "À partir du 1er janvier 2027, certaines ordonnances ne seront plus remboursées du tout."]
  ],
  "actus/licenciement-video-maison-patron-messenger-cour-appel-lyon.html": [
   ["actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html", "Du changement aussi pour les salariés qui règlent leurs courses avec leurs titres."]
@@ -143,10 +144,12 @@
   ["chiffres/grippe-43-des-seniors-pas-vaccines.html", "Un autre virus, d'hiver celui-là, contre lequel un vaccin existe."]
  ],
  "chiffres/maths-les-eleves-perdent-16-points.html": [
-  ["savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html", "Lire sur papier ou sur écran change un peu ce qu'on comprend."]
+  ["savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html", "Lire sur papier ou sur écran change un peu ce qu'on comprend."],
+  ["actus/conseil-de-discipline-dasen-directeur-academique-decret-lycee.html", "Au collège et au lycée, le pouvoir de sanctionner change en partie de mains."]
  ],
  "chiffres/le-chomage-remonte-dans-la-zone-euro.html": [
-  ["podcast/expulser-les-etrangers-une-fausse-bonne-affaire.html", "Les travailleurs étrangers prennent-ils des emplois ? Une enquête à écouter."]
+  ["podcast/expulser-les-etrangers-une-fausse-bonne-affaire.html", "Les travailleurs étrangers prennent-ils des emplois ? Une enquête à écouter."],
+  ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "En France, une allocation peut désormais être suspendue avant toute sanction."]
  ],
  "chiffres/cinema-2026-depasse-deja-2025.html": [
   ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Depuis, les grosses sorties de Noël sont arrivées en salle."]
@@ -341,5 +344,14 @@
  "actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html": [],
  "chiffres/35-journalistes-tues-en-un-an.html": [],
  "chiffres/134-pour-0-contre-sur-l-esclavage.html": [],
- "chiffres/defense-6-7-milliards-au-projet-2027.html": []
+ "chiffres/defense-6-7-milliards-au-projet-2027.html": [],
+ "actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html": [
+  ["chiffres/urgences-55-minutes-en-dix-ans.html", "Avant même la question du remboursement, l'attente s'est allongée aux urgences."]
+ ],
+ "actus/conseil-de-discipline-dasen-directeur-academique-decret-lycee.html": [
+  ["chiffres/maths-les-eleves-perdent-16-points.html", "Autre inquiétude pour l'école : le niveau des élèves en maths a reculé depuis 2022."]
+ ],
+ "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html": [
+  ["chiffres/le-chomage-remonte-dans-la-zone-euro.html", "En octobre 2026, le taux de chômage français dépassait la moyenne de la zone euro."]
+ ]
 }

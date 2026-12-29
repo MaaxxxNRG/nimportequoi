@@ -2,6 +2,349 @@
   "actus": [
     {
       "date": "2026-12-29",
+      "heure": "16:47",
+      "slug": "ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027",
+      "sujet": "Santé",
+      "titre": "Les ordonnances des médecins de secteur 3 ne seront plus remboursées à partir du 1er janvier",
+      "seo": "Ordonnance d'un médecin de secteur 3 : fin du remboursement",
+      "desc": "Le décret est paru : à partir du 1er janvier 2027, les médicaments et examens prescrits par un médecin non conventionné restent à la charge du patient.",
+      "chapo": "À partir du vendredi 1er janvier 2027, l'Assurance maladie ne remboursera plus les médicaments, les analyses ni les soins prescrits par un médecin de secteur 3, c'est-à-dire non conventionné. Le décret d'application est paru mardi au Journal officiel. Il oblige ces médecins à l'écrire noir sur blanc sur leurs ordonnances.",
+      "tendance": {
+        "recherche": "ordonnance",
+        "volume": "plus de 2 000 recherches",
+        "releve": "29 décembre 2026, 16 h 40"
+      },
+      "essentiel": [
+        "À partir du 1er janvier 2027, tout ce que prescrit un médecin non conventionné cesse d'être remboursé par l'Assurance maladie.",
+        "La mesure touche 939 médecins libéraux sur 113 351, dont 575 généralistes. Les secteurs 1 et 2 ne sont pas concernés.",
+        "L'ordonnance devra porter une mention indiquant que les prescriptions ne sont pas remboursables.",
+        "Le remboursement est maintenu quand le médecin prescrit gratuitement pour lui-même ou pour ses proches."
+      ],
+      "corps": [
+        "Le tarif de la consultation ne changera pas. C'est à la pharmacie que le patient verra la différence. Jusqu'à jeudi soir, une boîte de médicaments prescrite par un médecin hors convention est remboursée comme n'importe quelle autre. Vendredi, elle ne le sera plus du tout.",
+        "La règle vaut pour l'ensemble de l'ordonnance : médicaments, analyses de sang, radios, soins infirmiers, séances de kinésithérapie. Elle figure dans le budget de la Sécurité sociale pour 2026, voté il y a un an, qui avait fixé lui-même la date du 1er janvier 2027. Il manquait le mode d'emploi. Le décret publié ce mardi 29 décembre le fournit.",
+        "## L'ordonnance devra dire qu'elle n'est pas remboursable",
+        "Le médecin devra inscrire une mention sur chaque prescription. Dans le cas général, elle signalera que les produits et les actes prescrits ne sont pas remboursables. Deux autres formules sont prévues pour les cas où l'Assurance maladie continue de payer : quand le praticien prescrit pour lui-même, ou quand il soigne gratuitement un proche.",
+        "Un oubli pourra lui coûter cher. Si la Sécurité sociale rembourse à tort parce que la mention manquait, elle pourra engager une procédure pour récupérer la somme.",
+        "Prenons un médicament à 30 euros, remboursé à 65 %. L'Assurance maladie en rembourse aujourd'hui 19,50 euros, hors franchise. Avec une ordonnance de secteur 3, ce sera zéro. La complémentaire ne comblera pas forcément le trou : dans la majorité des cas, elle ne remboursera pas sa part non plus, précise [la dépêche consacrée au décret](https://www.boursorama.com/actualite-economique/actualites/sante-les-ordonnances-des-medecins-de-secteur-3-ne-seront-plus-remboursees-des-le-1er-janvier-c9b1ffc7286475c55b92825b1c9251d2). Tout dépend du contrat.",
+        {
+          "table": [
+            [
+              "Chez un médecin de secteur 3",
+              "Jusqu'au 31 décembre 2026",
+              "À partir du 1er janvier 2027"
+            ],
+            [
+              "Consultation d'un généraliste",
+              "De 0,43 à 0,61 € remboursés",
+              "Inchangé"
+            ],
+            [
+              "Consultation d'un spécialiste",
+              "De 0,85 à 1,22 € remboursés",
+              "Inchangé"
+            ],
+            [
+              "Médicaments prescrits",
+              "Remboursés au taux habituel",
+              "Non remboursés"
+            ],
+            [
+              "Analyses, radios, soins prescrits",
+              "Remboursés au taux habituel",
+              "Non remboursés"
+            ]
+          ],
+          "legende": "Ce que rembourse l'Assurance maladie, d'après Egora, Boursorama et Pharmactu"
+        },
+        "## Moins d'un médecin libéral sur cent exerce hors convention",
+        "Un médecin de secteur 3 n'a pas signé d'accord avec l'Assurance maladie. Il fixe librement ses honoraires, et sa consultation n'est remboursée que de quelques dizaines de centimes. Rien à voir avec le secteur 2, où les dépassements existent mais où le praticien reste conventionné : ses ordonnances seront remboursées comme avant.",
+        "Ils étaient 939 à la fin de 2025, sur 113 351 médecins libéraux en activité, soit 0,8 %. On compte parmi eux 575 généralistes, 219 spécialistes et 145 médecins dits à expertise particulière, qui pratiquent par exemple l'acupuncture ou l'hypnose. Parmi les spécialistes figurent 55 psychiatres et 49 chirurgiens.",
+        "Le gouvernement attend de la mesure près de 200 millions d'euros d'économies par an. Rapportée à 939 praticiens, la somme représente environ 213 000 euros de remboursements par médecin et par an. L'objectif affiché est aussi de les pousser à revenir dans la convention.",
+        "## Les syndicats de médecins ont perdu devant le Conseil d'État",
+        "Les opposants jugent que la sanction frappe le patient plutôt que le praticien. Dès décembre 2025, l'UFML-Syndicat qualifiait la mesure d'[« aussi injuste qu'injustifiable »](https://www.egora.fr/actus-pro/politiques/deremboursement-des-prescriptions-des-medecins-de-secteur-3-lufml-appelle) et y voyait une rupture d'égalité. Le syndicat MS3, qui défend ces médecins, estime qu'il s'agit d'« assécher le secteur 3 ».",
+        "Plusieurs syndicats ont tenté de porter l'affaire devant le Conseil constitutionnel. Le 1er octobre, le Conseil d'État a refusé de lui transmettre leur question.",
+        "Combien de patients sont touchés ? Les chiffres ne mesurent pas la même chose. Le député Thierry Benoit parle de « plus d'un million » de personnes suivies par ces médecins. La ministre de la Santé, Stéphanie Rist, insiste sur ceux qui n'ont pas d'autre choix. Selon elle, moins de 20 000 personnes vivent dans les quinze communes où le seul généraliste installé exerce hors convention.",
+        "La facture s'ajoute à d'autres. [La journée d'hôpital passerait de 23 à 26,50 euros le 1er février](nq:actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html), selon un projet transmis à l'Assurance maladie.",
+        "## Le sort des ordonnances signées en décembre reste flou",
+        "Beaucoup de traitements courent sur plusieurs mois. Que devient une ordonnance rédigée en 2026 et présentée en janvier ? La loi ne prévoit pas de transition, relève le site spécialisé Pharmactu, et ne dit pas si c'est la date de la prescription ou celle de la délivrance qui compte. Le cas des arrêts de travail n'est pas mentionné non plus.",
+        "Les patients concernés ont intérêt à interroger leur pharmacien ou leur caisse avant le prochain renouvellement, sans interrompre un traitement de leur propre initiative. Le secteur d'un médecin se vérifie dans l'annuaire santé de l'Assurance maladie, sur le site ameli.fr. La question se posera au comptoir dès la réouverture des pharmacies, samedi 2 janvier."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "939",
+        "haut": "Médecins libéraux hors convention",
+        "bas": "Sur 113 351 en activité fin 2025",
+        "alt": "939 médecins libéraux exerçaient hors convention à la fin de 2025, sur 113 351 en activité",
+        "avant": "Moins d'un médecin libéral sur cent exerce hors convention"
+      },
+      "sources": [
+        [
+          "Santé : les ordonnances des médecins de secteur 3 ne seront plus remboursées dès le 1er janvier",
+          "https://www.boursorama.com/actualite-economique/actualites/sante-les-ordonnances-des-medecins-de-secteur-3-ne-seront-plus-remboursees-des-le-1er-janvier-c9b1ffc7286475c55b92825b1c9251d2",
+          "Boursorama, 29 décembre 2026"
+        ],
+        [
+          "Certaines ordonnances vont changer à partir du 1er janvier, de quoi s'agit-il ?",
+          "https://www.ouest-france.fr/sante/garantir-la-parfaite-information-du-patient-certaines-ordonnances-vont-changer-a-partir-du-1er-janvier-de-quoi-sagit-il-64c3fe4a-0379-11f2-afe2-cc6bee96f170",
+          "Ouest-France, 29 décembre 2026"
+        ],
+        [
+          "Médecin non conventionné : ses ordonnances ne seront plus remboursées au 1er janvier 2027",
+          "https://pharmactu.fr/articles/ordonnance-medecin-non-conventionne-plus-remboursee-1er-janvier-2027",
+          "Pharmactu, décembre 2026"
+        ],
+        [
+          "Médecin déconventionné : le décret prêt",
+          "https://selectra.info/assurance/actualites/marche/medecin-deconventionne-2027-ordonnances-decret",
+          "Selectra, décembre 2026"
+        ],
+        [
+          "Déremboursement des prescriptions des médecins de secteur 3 : l'UFML appelle à saisir le Conseil constitutionnel",
+          "https://www.egora.fr/actus-pro/politiques/deremboursement-des-prescriptions-des-medecins-de-secteur-3-lufml-appelle",
+          "Egora, 11 décembre 2025"
+        ],
+        [
+          "Dérembourser les prescriptions des médecins hors convention, « c'est assécher le secteur 3 »",
+          "https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/derembourser-les-prescriptions-des-medecins-hors-convention-cest-assecher-le-secteur-3-selon-le",
+          "Le Quotidien du médecin, 5 octobre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Hush Naidoo Jade Photography",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/black-and-gray-stethoscope-yo01Z-9HQAw",
+        "alt": "Un stéthoscope posé sur un drap, en noir et blanc",
+        "legende": "Moins de mille médecins libéraux exercent sans convention avec l'Assurance maladie. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "heure": "16:47",
+      "slug": "allocation-chomage-suspendue-soupcon-fraude-france-travail-decret",
+      "sujet": "Emploi",
+      "titre": "Chômage : France Travail pourra suspendre une allocation dès le 30 décembre en cas de soupçon de fraude",
+      "seo": "Allocation chômage suspendue : délais et minimum garanti",
+      "desc": "À partir du 30 décembre 2026, France Travail peut suspendre une allocation chômage trois mois au plus. L'allocataire a 14 jours pour répondre.",
+      "chapo": "À partir du mercredi 30 décembre 2026, France Travail pourra suspendre le versement d'une allocation chômage dès qu'il existe des indices sérieux de fraude, avant toute sanction. Un décret paru mardi fixe les règles du jeu : trois mois au maximum, quatorze jours pour se défendre et un minimum que le foyer doit conserver.",
+      "tendance": {
+        "recherche": "chômage",
+        "volume": "plus de 20 000 recherches",
+        "releve": "29 décembre 2026, 16 h 40"
+      },
+      "essentiel": [
+        "Le décret du 26 décembre 2026 permet à France Travail de suspendre une allocation pendant trois mois au plus, à partir du 30 décembre.",
+        "Il faut plusieurs indices sérieux de fraude, réunis par des agents assermentés.",
+        "L'allocataire a quatorze jours pour répondre. France Travail a ensuite quatorze jours pour se prononcer, et son silence maintient la suspension.",
+        "Les ressources du foyer ne peuvent pas descendre sous le montant forfaitaire du RSA, soit 651,69 euros pour une personne seule."
+      ],
+      "corps": [
+        "Dans beaucoup de démarches, le silence de l'administration finit par profiter à l'usager. Ici, c'est l'inverse. Un allocataire dont l'indemnisation est suspendue pourra envoyer ses explications à France Travail. Si l'organisme ne répond pas dans les quatorze jours, la suspension continue.",
+        "C'est l'un des détails que règle le décret numéro 2026-1264, publié au Journal officiel du 29 décembre. La mesure, elle, vient de la loi du 25 juin 2026 contre les fraudes sociales et fiscales. Elle attendait ce texte pour s'appliquer.",
+        "## Un seul indice ne suffira pas à couper les versements",
+        "La loi exige « plusieurs » indices sérieux, réunis par des agents assermentés et agréés. Ils doivent faire penser à des manœuvres frauduleuses, à un manquement délibéré aux obligations du demandeur d'emploi ou à une infraction. La décision est motivée, notifiée immédiatement, et indique les recours possibles.",
+        "Il s'agit d'une mesure d'attente. La sanction éventuelle vient après, au terme d'une procédure distincte, et ne peut pas tomber avant la fin du premier délai de quatorze jours. Si aucune sanction n'est prononcée pour les mêmes faits, les sommes retenues à tort doivent être rendues sans délai, indique [Économie Matin](https://www.economiematin.fr/france-travail-suspension-allocations-fraude-14-jours-decret-2026), qui a détaillé le texte.",
+        "## Le bras de fer peut durer un mois avant une première réponse",
+        "Prenons une suspension notifiée mercredi 30 décembre, premier jour possible. L'allocataire a jusqu'au 13 janvier pour écrire et demander à être entendu, accompagné de la personne de son choix. S'il attend le dernier jour, France Travail a jusqu'au 27 janvier pour lui répondre. Soit vingt-huit jours au total.",
+        {
+          "table": [
+            [
+              "Étape",
+              "Délai prévu",
+              "Exemple, pour une suspension notifiée le 30 décembre"
+            ],
+            [
+              "Observations de l'allocataire",
+              "14 jours après la notification",
+              "13 janvier 2027"
+            ],
+            [
+              "Réponse de France Travail",
+              "14 jours après réception",
+              "27 janvier 2027 au plus tard"
+            ],
+            [
+              "Fin de la suspension",
+              "3 mois au plus",
+              "30 mars 2027"
+            ]
+          ],
+          "legende": "Calcul de N'importe quoi d'après les délais du décret, pour des observations reçues le dernier jour"
+        },
+        "Mieux vaut donc répondre tout de suite : chaque jour gagné par l'allocataire avance d'autant la réponse attendue. France Travail peut lever la mesure à tout moment.",
+        "## Le foyer doit garder au moins l'équivalent du RSA",
+        "La suspension n'est pas forcément totale. Elle ne doit pas priver le ménage des ressources nécessaires à ses dépenses courantes, et le plancher est le montant forfaitaire du RSA. Il s'élève à 651,69 euros par mois pour une personne seule, 977,54 euros pour un couple sans enfant et 1 368,55 euros pour un couple avec deux enfants.",
+        "Ce plancher n'est pas un versement automatique, et il s'apprécie pour l'ensemble du ménage, pas pour le seul allocataire.",
+        "## Le Conseil constitutionnel a validé la mesure en juin",
+        "Saisi de la loi, le Conseil constitutionnel a jugé cet article conforme [dans sa décision du 18 juin](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000054398790). Il n'y voit pas une punition, mais une façon de protéger l'argent public le temps des vérifications. Il s'appuie sur trois garanties : la durée limitée à trois mois, la protection des ressources du ménage et la possibilité de saisir le juge administratif, y compris en urgence. Il souligne que la loi « n'a pas prévu qu'elle puisse être renouvelée ». Il a en revanche émis une réserve sur un article voisin, qui encadre l'usage des données de connexion pour vérifier où vit un allocataire.",
+        "D'autres voix appellent à la prudence. Dans un rapport d'avril 2026, antérieur à la loi, la Défenseure des droits demandait de « ne pas confondre erreur de bonne foi et fraude ». Elle rappelait aussi que France Travail ne réalise pas de contrôles sur place. Tout se joue à distance, ce qui complique la défense de ceux qui maîtrisent mal la langue ou les procédures.",
+        "Le même rapport situe l'enjeu financier. Pour France Travail, la fraude était évaluée à 110 millions d'euros en 2024 par le Haut Conseil du financement de la protection sociale. C'est moins de 1 % du total estimé cette année-là pour l'ensemble de la fraude sociale, environ 13 milliards d'euros.",
+        "## Toutes les allocations chômage sont concernées",
+        "Le mécanisme vise l'allocation d'aide au retour à l'emploi, la plus courante, mais aussi les autres aides versées par France Travail, dont l'allocation de solidarité spécifique. Cette dernière est déjà au cœur d'un autre dossier de fin d'année : [8 000 personnes handicapées attendent de savoir si elles pourront encore la cumuler avec l'AAH](nq:actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html).",
+        "L'Unédic prévoyait 2,6 millions de demandeurs d'emploi indemnisés en 2026. Combien verront leur dossier suspendu ? Aucun objectif chiffré n'apparaît dans les textes que nous avons consultés. Une date est sûre, en revanche : les suspensions notifiées dès ce mercredi devront avoir pris fin le 30 mars."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "14",
+        "haut": "Jours pour présenter sa défense",
+        "bas": "Puis 14 jours pour la réponse",
+        "alt": "L'allocataire a 14 jours pour présenter ses observations, puis France Travail a 14 jours pour répondre",
+        "avant": "Le bras de fer peut durer un mois avant une première réponse"
+      },
+      "sources": [
+        [
+          "Décision 2026-904 DC du 18 juin 2026, loi relative à la lutte contre les fraudes sociales et fiscales",
+          "https://www.legifrance.gouv.fr/cons/id/CONSTEXT000054398790",
+          "Conseil constitutionnel, Légifrance, 18 juin 2026"
+        ],
+        [
+          "Allocations chômage suspendues pour soupçon de fraude : France Travail devra répondre sous quatorze jours",
+          "https://www.economiematin.fr/france-travail-suspension-allocations-fraude-14-jours-decret-2026",
+          "Économie Matin, 29 décembre 2026"
+        ],
+        [
+          "Chômage : France Travail vous laisse 14 jours si votre allocation est suspendue",
+          "https://stephanelarue.com/chomage-france-travail-vous-laisse-14-jours-si-votre-allocation-est-suspendue/",
+          "Stéphane Larue News, 29 décembre 2026"
+        ],
+        [
+          "Suspicion de fraude : France Travail peut désormais suspendre les allocations chômage",
+          "https://tpeactu.fr/2026/11/18/suspension-allocations-chomage-suspicion-fraude-france-travail-2026/",
+          "TPE Actu, 18 novembre 2026"
+        ],
+        [
+          "La lutte contre la fraude aux prestations sociales",
+          "https://www.defenseurdesdroits.fr/sites/default/files/2026-04/ddd_rapport_fraude-prestations-sociales-2026_20260410.pdf",
+          "Défenseure des droits, avril 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Scott Graham",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/man-writing-on-paper-OQMZwNd3ThU",
+        "alt": "Des mains qui remplissent un document au stylo sur une table",
+        "legende": "L'allocataire peut présenter ses observations par écrit et demander à être entendu. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "heure": "16:47",
+      "slug": "conseil-de-discipline-dasen-directeur-academique-decret-lycee",
+      "sujet": "Éducation",
+      "titre": "Discipline au lycée : un directeur académique pourra sanctionner un élève sans l'accord du proviseur",
+      "seo": "Conseil de discipline : ce que le Dasen pourra décider seul",
+      "desc": "Dès le 30 décembre 2026, le directeur académique peut sanctionner lui-même un collégien ou un lycéen. L'exclusion définitive reste au conseil de discipline.",
+      "chapo": "Un décret paru mardi 29 décembre permet aux directeurs académiques d'engager eux-mêmes une procédure disciplinaire contre un élève de collège ou de lycée public, sans attendre le chef d'établissement. Il s'applique dès mercredi. Le Conseil supérieur de l'éducation l'avait rejeté douze jours plus tôt, sans une seule voix pour.",
+      "tendance": {
+        "recherche": "élève",
+        "volume": "plus de 20 000 recherches",
+        "releve": "29 décembre 2026, 16 h 40"
+      },
+      "essentiel": [
+        "Le décret du 26 décembre 2026 autorise le directeur académique à lancer une procédure contre un élève de sa propre initiative.",
+        "Il peut prononcer seul un blâme ou une exclusion temporaire, mais pas une exclusion définitive.",
+        "Le Conseil supérieur de l'éducation, consulté le 17 décembre, a voté contre par 56 voix, sans aucune voix pour.",
+        "Les procédures déjà lancées avant la parution du décret suivent les anciennes règles."
+      ],
+      "corps": [
+        "Cinquante-six voix contre, aucune pour, une abstention et un refus de vote. Le 17 décembre, le Conseil supérieur de l'éducation n'a laissé aucun doute sur son opinion. Mais son avis est consultatif. Le gouvernement a signé le texte neuf jours plus tard et l'a publié pendant les vacances de Noël.",
+        "Le décret numéro 2026-1280 déplace un pouvoir. Au collège et au lycée, punir un élève revenait d'abord au principal ou au proviseur, qui saisit le conseil de discipline quand les faits sont graves. Le directeur académique des services de l'Éducation nationale, le Dasen, représente l'administration dans le département. Il pourra désormais prendre la main.",
+        "## Le proviseur sera informé, mais ne pourra plus agir",
+        "Jusqu'ici, le Dasen ne pouvait intervenir qu'à la demande motivée du chef d'établissement, et seulement pour une atteinte aux principes de la République, comme la laïcité. Le nouveau texte supprime la première condition et élargit la seconde aux atteintes aux personnes ou aux biens.",
+        "Quand le Dasen ouvre une procédure, le chef d'établissement en est averti. Il ne peut alors ni en lancer une autre, ni sanctionner l'élève pour les mêmes faits, détaille [le site PolitiqueMatin](https://www.politiquematin.fr/discipline-college-lycee-pouvoirs-dasen-decret-2026-1280). L'élève garde le droit de présenter sa défense.",
+        {
+          "table": [
+            [
+              "Ce que peut faire le Dasen",
+              "Avant",
+              "Depuis le décret"
+            ],
+            [
+              "Engager une procédure",
+              "À la demande du chef d'établissement",
+              "De sa propre initiative"
+            ],
+            [
+              "Pour quels faits",
+              "Atteinte aux principes de la République",
+              "S'y ajoutent les atteintes aux personnes ou aux biens"
+            ],
+            [
+              "Prononcer un blâme ou une exclusion temporaire",
+              "Dans ce seul cadre",
+              "Oui, seul"
+            ],
+            [
+              "Prononcer une exclusion définitive",
+              "Non",
+              "Non, le conseil de discipline décide"
+            ]
+          ],
+          "legende": "D'après PolitiqueMatin et Le Café pédagogique"
+        },
+        "L'échelle des sanctions, elle, ne bouge pas. Seul, le Dasen peut aller jusqu'à l'exclusion temporaire, huit jours au plus. L'exclusion définitive reste entre les mains d'un conseil de discipline. Mais pour les faits graves, il pourra présider ce conseil, ou envoyer l'affaire devant le conseil départemental. Une personne désignée par les services académiques pourra aussi assister aux débats, avec une voix seulement consultative.",
+        "## Le ministre invoque la gravité des violences",
+        "Le texte arrive après un automne agité. Depuis la mi-septembre, des lycéens se mobilisent sur leurs conditions d'enseignement, les effectifs, l'état des bâtiments et Parcoursup. Des établissements ont été bloqués, et le ministère fait état de violences.",
+        "Le 26 novembre, le ministre de l'Éducation nationale, Édouard Geffray, faisait état d'environ 500 élèves et 290 membres du personnel blessés depuis le début du mouvement. « C'est dire la gravité des événements auxquels nous sommes confrontés », ajoutait-il. Le gouvernement dit vouloir « assurer la sérénité de la procédure ».",
+        "Les sanctions n'ont pas attendu le décret. Fin novembre, le ministre parlait de 3 000 procédures engagées avant les vacances de la Toussaint, qui avaient déjà conduit à un peu plus de 400 exclusions définitives. Le 9 décembre, sur BFM, il en annonçait 1 000 depuis le début du mouvement. Un élève exclu définitivement doit être inscrit dans un autre établissement.",
+        "## Les syndicats craignent que l'exception devienne la règle",
+        "Les organisations d'enseignants et la FCPE, une fédération de parents d'élèves, ont combattu le projet depuis sa révélation par [Le Café pédagogique](https://www.cafepedagogique.net/2026/12/29/discipline-scolaire-les-pouvoirs-des-dasen-renforces/) le 23 novembre. Le SNES-FSU accepte des sanctions quand la responsabilité d'un élève est établie, mais juge le dispositif inutile. La FCPE redoute l'arbitraire.",
+        "Une partie des chefs d'établissement voit aussi un pouvoir lui échapper. Edmond Porra, secrétaire général adjoint de FSU-PerDir, refuse une société où « l'état d'exception devient ainsi la norme ». Chez FO, les personnels de direction rappellent un principe : un élève ne peut pas être puni pour sa seule présence sur les lieux d'un blocage. Le Café pédagogique relevait de son côté, à propos du projet, que la notion de gravité n'y était pas définie.",
+        "## La composition du conseil départemental changera en février",
+        "Une dernière pièce arrivera plus tard. Le 1er février 2027, le conseil de discipline départemental passera de dix à douze membres, sans compter son président. Les deux nouveaux sièges iront aux services académiques. L'un d'eux au moins reviendra à un professionnel de santé, du service social ou à un psychologue de l'Éducation nationale.",
+        "Le même numéro du Journal officiel contient un autre décret applicable dès le lendemain, celui qui fixe [les règles de suspension des allocations chômage en cas de soupçon de fraude](nq:actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html).",
+        "Pour les familles, une date sépare les deux régimes. Les procédures en cours le 29 décembre se termineront selon les anciennes règles. Les suivantes relèveront du nouveau texte, et son usage se mesurera à la rentrée de janvier, selon que les directeurs académiques se saisiront souvent, ou presque jamais, de leur nouveau pouvoir."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "56 à 0",
+        "haut": "Conseil supérieur de l'éducation",
+        "bas": "Le vote contre le décret, le 17 décembre",
+        "alt": "Le Conseil supérieur de l'éducation a voté contre le décret par 56 voix à zéro le 17 décembre 2026",
+        "avant": "Les syndicats craignent que l'exception devienne la règle"
+      },
+      "sources": [
+        [
+          "Discipline scolaire : les pouvoirs des DASEN renforcés",
+          "https://www.cafepedagogique.net/2026/12/29/discipline-scolaire-les-pouvoirs-des-dasen-renforces/",
+          "Le Café pédagogique, 29 décembre 2026"
+        ],
+        [
+          "Collège et lycée : le directeur académique pourra sanctionner un élève de sa propre initiative",
+          "https://www.politiquematin.fr/discipline-college-lycee-pouvoirs-dasen-decret-2026-1280",
+          "PolitiqueMatin, 29 décembre 2026"
+        ],
+        [
+          "Lycées : les directeurs académiques pourront désormais engager eux-mêmes des procédures disciplinaires",
+          "https://entrevue.fr/education/lycees-les-directeurs-academiques-pourront-desormais-engager-eux-memes/",
+          "Entrevue, 29 décembre 2026"
+        ],
+        [
+          "Conseils de discipline : ce que changerait le projet de décret",
+          "https://www.vousnousils.fr/2026/12/02/conseils-de-discipline-ce-que-changerait-le-projet-de-decret-qui-donne-la-main-aux-directeurs-academiques-706481",
+          "VousNousIls, décembre 2026"
+        ],
+        [
+          "Mobilisation lycéenne : 1000 élèves définitivement exclus de leur établissement",
+          "https://www.vousnousils.fr/2026/12/10/mobilisation-lyceenne-plus-de-400-eleves-definitivement-exclus-de-leur-etablissement-706396",
+          "VousNousIls, 10 décembre 2026"
+        ],
+        [
+          "Conseils de discipline : le DASEN à la place du chef d'établissement",
+          "https://www.cafepedagogique.net/2026/11/23/conseils-de-discipline-le-dasen-a-la-place-du-chef-detablissement/",
+          "Le Café pédagogique, 23 novembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Feliphe Schiarolli",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/photography-of-school-room-hes6nUC1MVc",
+        "alt": "Des rangées de tables et de chaises vides dans une salle de classe",
+        "legende": "Le décret entre en vigueur pendant les vacances de Noël. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-29",
       "heure": "07:31",
       "slug": "aah-ass-fin-du-cumul-prolongation-2027-decret",
       "sujet": "Société",
