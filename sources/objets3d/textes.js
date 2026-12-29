@@ -1,6 +1,39 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'bouchon-champagne', date: '2026-12-29', nom: 'Le bouchon de champagne', couleur: '#a9d8ff', duree: 14,
+  seo: "Comment marche un bouchon de champagne ? Vue en 3D",
+  question: "Pourquoi impossible de remettre le bouchon ?",
+  court: "Parce qu'il a grossi. Au départ, c'est un cylindre de 31 millimètres, écrasé de force dans un col de 18. Dehors, le liège se détend et reprend du ventre. Le même liège qui t'empêche de reboucher la bouteille retenait le gaz depuis des années.",
+  etapes: [
+    { t: 0, titre: "Une foule sous un couvercle", txt: "Entre le vin et le bouchon, le gaz carbonique attend. Il pousse à 5 ou 6 fois la pression de l'air. Le liège serré contre le verre résiste, et le fil de fer veille." },
+    { t: .4, titre: "Le fil de fer part, rien ne bouge", txt: "Sans muselet, le bouchon n'est plus tenu que par son frottement contre le col. En général, ça suffit quelques instants. Mais il peut partir tout seul : garde la main dessus.", vue: { c: [0, 1.8, 0], z: .55, d: [.3, .14, 1] } },
+    { t: .55, titre: "Le liège glisse", txt: "Une petite rotation, et le frottement lâche prise. Le gaz fait le travail à ta place. Tout ce qui dépasse du col gonfle aussitôt.", vue: { c: [0, 1.8, 0], z: .55, d: [.3, .14, 1] } },
+    { t: .68, titre: "Pop", txt: "Le bas du bouchon quitte le verre. Le gaz se détend d'un coup et se refroidit de 80 degrés environ. L'humidité se change en un petit nuage au bout du col." },
+    { t: 1, titre: "Trop gros pour rentrer", txt: "Le pied s'est élargi, le bouchon a sa forme de champignon. Dans la bouteille, la pression est tombée : le gaz dissous dans le vin sort en bulles." },
+  ],
+  texte: [
+    ["Un cylindre qui se prend pour un champignon", "À l'usine, il n'a rien d'un champignon. La machine l'écrase et n'en enfonce qu'une partie dans le col. Le haut, resté dehors, s'arrondit sous la plaque et le fil de fer. Le bas ne prend sa forme évasée qu'à la sortie. Après de longues années dans le col, il perd de son ressort et reste plus droit."],
+    ["Une douzaine de kilos sous le liège", "Cinq kilos par centimètre carré, sur un rond de 18 millimètres : ça fait une bonne douzaine de kilos qui poussent sans arrêt. Voilà pourquoi le muselet existe. Voilà aussi pourquoi on ne vise personne, ni le lustre. Incline la bouteille, tiens le bouchon et tourne la bouteille, doucement."],
+    ["Garde la bouteille au froid", "Plus le vin est chaud, plus la pression monte. À 20 degrés, des chercheurs ont filmé un jet de gaz deux fois plus rapide que le son, pendant une milliseconde. Bien frais, le bouchon part plus sagement. Notre bouteille est raccourcie et son verre simplifié, pour que tu voies tout d'un coup."],
+  ],
+  pieces: {
+    muselet: ["Muselet", "Une petite cage en fil de fer, accrochée sous la bague du col. Elle retient le bouchon que le gaz pousse."],
+    plaque: ["Plaque", "La capsule de métal que certains collectionnent. Elle empêche le fil de couper le liège."],
+    bouchon: ["Manche", "Des grains de liège collés ensemble. C'est le corps du bouchon."],
+    rondelles: ["Rondelles", "Du liège d'un seul tenant, du côté du vin. Ici il y en a deux, parfois une ou trois."],
+    gaz: ["Gaz carbonique", "Né de la seconde fermentation, dans la bouteille. C'est lui qui pousse."],
+    vin: ["Vin", "Il garde du gaz dissous. Tant que la bouteille est fermée, presque aucune bulle."],
+    bouteille: ["Bouteille", "Du verre épais, taillé pour tenir la pression. Le bourrelet du col sert à accrocher le muselet."],
+  },
+  sources: [
+    ["Union des Maisons de Champagne, Corking and muselage", "https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage"],
+    ["GuildSomm, An Overview of Champagne Corks", "https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/champagne-corks"],
+    ["Physics World, Six secrets of champagne", "https://physicsworld.com/a/six-secrets-of-champagne/"],
+    ["Decanter, Popping a Champagne cork is rocket science, says study", "https://www.decanter.com/wine-news/champagne-cork-popping-study-426794/"],
+  ],
+},
+{
   id: 'robinet-thermostatique', date: '2026-12-28', nom: 'Le robinet thermostatique', couleur: '#ffb52e', duree: 14,
   seo: "Comment marche un robinet thermostatique ? Vue en 3D",
   question: "Pourquoi le mettre sur 5 ne chauffe-t-il pas plus vite ?",

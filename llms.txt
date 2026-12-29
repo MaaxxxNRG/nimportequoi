@@ -69,6 +69,7 @@ Auteur : Max, journaliste. À propos et contact : https://maaxxxnrg.github.io/ni
 
 ## Explained
 
+- [Comment marche un bouchon de champagne ? Vue en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-bouchon-de-champagne.html): Parce qu'il a grossi. Au départ, c'est un cylindre de 31 millimètres, écrasé de force dans un col de 18.
 - [Comment marche un robinet thermostatique ? Vue en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-robinet-thermostatique.html): Parce que le chiffre règle l'arrivée, pas la vitesse. Dans la tête, une matière gonfle quand la pièce se réchauffe et pousse une tige qui ferme l'eau.
 - [Comment marche un flacon pompe ? Le mécanisme en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-flacon-pompe.html): Deux billes font la circulation. Quand tu appuies, celle du bas bouche le tube et le savon n'a qu'une sortie : le bec.
 - [Comment marche un cadenas à code ? Le mécanisme en 3D](https://maaxxxnrg.github.io/nimportequoi/objets/le-cadenas-a-code.html): Il ne sait rien du tout. Derrière chaque molette se cache un disque avec une seule fente. L'anse porte des ergots qui butent contre ces disques.
