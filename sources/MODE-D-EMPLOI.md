@@ -105,3 +105,10 @@ Max a trouvé des titres et des intertitres où il manquait des mots. Rien ne pa
 - Chaque matin, relis aussi 5 anciennes pages (`python3 relire.py --tout`, en commençant par les plus anciennes jamais reprises) et corrige un titre bancal, une description faible ou un lien manquant. Ne touche ni à l'adresse, ni à la date, ni à `maj`.
 
 **C. Contrôle automatique.** `python3 relire.py` puis `python3 verifier.py`. Corrige tous les BLOQUE. Chaque ligne RELIRE se traite une par une : si la phrase a vraiment un verbe, elle reste ; sinon, réécris-la. Le script ne connaît pas tous les verbes : c'est ton oreille qui décide, pas lui. Refabrique, puis relance les deux jusqu'à zéro BLOQUE et zéro problème.
+
+## 13. Le design de l'accueil (29 décembre 2026)
+Tout est fabriqué par construire.mjs (fonction accueil) et style.css : il n'y a rien à faire à la main chaque matin, et rien à changer sans demande de Max.
+- Ordre de la page : bandeau du dernier épisode, « L'actu du [date] » (les 3 articles du jour), Datactu + Explained + Un savoir par jour, « L'actu des derniers jours » (les 6 actus d'avant, 4 sur téléphone), « À rattraper » (3 jours), Le podcast, Explained, Choisir un sujet.
+- Fond crème, une couleur par format. Max tient à la section « L'actu des derniers jours » et à ce nom. Pas de sous-texte ni de barre sous « À rattraper ».
+- Datactu sur l'accueil : barres avec valeurs pour les types bars et parts, avec en rouge la ligne égale au grand chiffre (ig.big), sinon la plus haute ; pour les autres types, le grand chiffre et le petit graphique.
+- Le choix Jour / Nuit / Système est dans le bas de page. Sous 900 px, le menu s'ouvre avec le bouton « Menu ».
