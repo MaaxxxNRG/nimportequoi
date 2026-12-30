@@ -201,10 +201,10 @@
    "recherche": "robinet qui goutte apres fermeture",
    "titre": "Robinet qui goutte après fermeture : ce que l'on perd vraiment, et comment l'arrêter",
    "seo": "Robinet qui goutte après fermeture : causes, prix",
-   "desc": "4 litres ou 120 litres par jour ? Les chiffres officiels se contredisent. Mesurez votre fuite avec un verre, puis changez le joint ou la cartouche.",
-   "chapo": "« Un robinet qui goutte gaspille 120 litres par jour. » Le chiffre est partout, y compris sur des sites sérieux. Nous avons compté les gouttes. Il ne tient pas pour un simple goutte-à-goutte. Ce qui n'empêche pas de réparer, d'autant que la pièce coûte souvent moins de 3 euros.",
+   "desc": "4, 22 ou 120 litres par jour ? Tout dépend du rythme des gouttes. Mesurez votre fuite avec un verre, puis changez le joint ou la cartouche.",
+   "chapo": "« Un robinet qui goutte gaspille 120 litres par jour. » Le chiffre est partout, y compris sur des sites sérieux. Il décrit une grosse fuite. À une goutte par seconde, le calcul donne plutôt 22 litres. C'est déjà beaucoup, et la pièce à changer coûte souvent moins de 3 euros.",
    "visuel": {
-    "gros": "4,3 litres",
+    "gros": "22 litres",
     "legende": "Ce que perd en un jour un robinet qui laisse tomber une goutte par seconde"
    },
    "reponse": "Quelques gouttes dans les secondes qui suivent la fermeture sont normales : le bec se vide. Si le robinet goutte encore dix minutes plus tard, un joint est usé sur un robinet à deux poignées, ou la cartouche sur un mitigeur. Le joint coûte de 0,50 à 3 euros, la cartouche de 15 à 40 euros. Coupez l'eau avant de démonter.",
@@ -213,9 +213,9 @@
     "Fermez le robinet et regardez l'heure. L'eau restée dans le bec s'écoule par à-coups pendant quelques secondes, parfois une minute avec un long col ou un mousseur entartré. Ce n'est pas une fuite.",
     "Revenez dix minutes plus tard. Essuyez le bout du bec avec un mouchoir et attendez. Une goutte se forme ? L'eau passe à travers la fermeture. Le problème ne disparaîtra pas de lui-même, et serrer plus fort l'aggrave : on écrase un peu plus le joint à chaque fois.",
     "## 120 litres par jour, vraiment ?",
-    "[L'UFC-Que Choisir](https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/) écrit qu'un robinet qui goutte perd environ 5 litres par heure, soit 120 litres par jour, et cite le ministère de l'Écologie. [Le parc naturel régional du Luberon](https://www.parcduluberon.fr/wp-content/uploads/2017/07/02_Chasse_aux_fuites.pdf) annonce près de 4 litres par jour. Trente fois moins, pour la même panne. L'administration wallonne, elle, parle de 800 litres par mois à raison d'une goutte par seconde, donc 26 litres par jour.",
-    "Reprenons au début. Les soignants comptent [vingt gouttes par millilitre](https://www.elsevier.com/fr-fr/connect/ifsiinfirmier/doses-et-perfusions-en-poche-!) dans une perfusion ordinaire. Une goutte pèse donc à peu près 0,05 millilitre. À une goutte par seconde, il en tombe 86 400 en un jour, soit 4,3 litres. Une goutte de robinet peut être un peu plus grosse, ce qui ne change pas l'ordre de grandeur.",
-    "Pour perdre 120 litres, il faudrait 28 gouttes par seconde. L'œil n'y voit plus des gouttes, mais un mince filet continu. Le chiffre de 120 litres décrit cette fuite-là.",
+    "[L'UFC-Que Choisir](https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/) écrit qu'un robinet qui goutte perd environ 5 litres par heure, soit 120 litres par jour, et cite le ministère de l'Écologie. [Le parc naturel régional du Luberon](https://www.parcduluberon.fr/wp-content/uploads/2017/07/02_Chasse_aux_fuites.pdf) annonce près de 4 litres par jour. Trente fois moins, pour une panne qui porte le même nom. L'administration wallonne, elle, parle de 800 litres par mois à raison d'une goutte par seconde, donc 26 litres par jour.",
+    "Pour trancher, il faut connaître la taille d'une goutte. L'institut américain de géologie, l'USGS, en a mesuré sur plusieurs lavabos et éviers : il retient [un quart de millilitre](https://water.usgs.gov/edu/activity-drip.html), soit 4 000 gouttes par litre. C'est cinq fois plus gros qu'une goutte de compte-gouttes, parce que le bec est plus large. À une goutte par seconde, il en tombe 86 400 en un jour, donc près de 22 litres. L'agence américaine de l'environnement parle de [plus de 11 000 litres par an](https://www.epa.gov/watersense/fix-leak-week) au même rythme, soit une trentaine de litres par jour.",
+    "Les trois chiffres du départ décrivent en fait trois fuites. Quatre litres, c'est une goutte toutes les cinq secondes. Vingt-six litres, une goutte par seconde. Cent vingt litres, entre cinq et six gouttes par seconde : elles se touchent presque et forment un filet.",
     {
      "table": [
       [
@@ -226,21 +226,21 @@
       ],
       [
        "Une goutte toutes les cinq secondes",
-       "0,9 litre",
-       "0,3 m³",
-       "1,50 €"
-      ],
-      [
-       "Une goutte par seconde",
        "4,3 litres",
        "1,6 m³",
        "7,70 €"
       ],
       [
-       "Cinq gouttes par seconde",
+       "Une goutte par seconde",
        "21,6 litres",
        "7,9 m³",
        "39 €"
+      ],
+      [
+       "Trois gouttes par seconde",
+       "64,8 litres",
+       "23,7 m³",
+       "116 €"
       ],
       [
        "Un filet continu, 5 litres par heure",
@@ -249,11 +249,11 @@
        "214 €"
       ]
      ],
-     "legende": "Ce que coûte une fuite selon son débit. Calculs de la rédaction, 20 gouttes par millilitre et 4,89 € par m³."
+     "legende": "Ce que coûte une fuite selon son débit. Calculs de la rédaction, avec des gouttes de 0,25 millilitre et 4,89 € par m³."
     },
-    "La bonne nouvelle, c'est que votre goutte coûte sans doute quelques euros. La mauvaise, c'est qu'elle tourne souvent au filet.",
+    "La taille des gouttes varie d'un bec à l'autre, prenez ces montants comme des repères. Une fuite lente coûte quelques euros, une fuite rapide dépasse vite la centaine.",
     "### L'eau chaude triple l'addition",
-    "Porter un mètre cube d'eau de 15 à 55 degrés demande environ 46 kWh, d'après [la formule des fournisseurs d'électricité](https://www.fournisseurs-electricite.com/compteur/consommation-electrique/chauffe-eau). Au tarif réglementé de 0,2001 euro, cela fait 9,30 euros, presque deux fois le prix de l'eau elle-même. La goutte par seconde passe alors de 7,70 à 22 euros par an, et le filet continu dépasse 600 euros. Commencez donc par le robinet dont l'eau est tiède.",
+    "Porter un mètre cube d'eau de 15 à 55 degrés demande environ 46 kWh, d'après [la formule des fournisseurs d'électricité](https://www.fournisseurs-electricite.com/compteur/consommation-electrique/chauffe-eau). Au tarif réglementé de 0,2001 euro, cela fait 9,30 euros, presque deux fois le prix de l'eau elle-même. La goutte par seconde passe alors de 39 à 112 euros par an, et le filet continu dépasse 600 euros. Commencez donc par le robinet dont l'eau est tiède.",
     "## Mesurez la vôtre avec un verre",
     {
      "outil": "goutte"
@@ -324,7 +324,7 @@
      ],
      "legende": "Prix des pièces et des interventions, d'après Ootravaux, consulté le 30 décembre 2026."
     },
-    "Face à une fuite à 8 euros par an, payer 90 euros pour un joint paraît absurde. Le vrai calcul inclut le bruit, la trace de calcaire et le filet à venir. Regroupez les petits travaux : un plombier qui change trois joints facture un seul déplacement. Et si le robinet a vingt ans, un neuf d'entrée de gamme coûte parfois moins cher que l'intervention.",
+    "Face à une fuite lente à 8 euros par an, payer 90 euros pour un joint paraît excessif. À une goutte par seconde, 39 euros par an, le plombier est remboursé en un peu plus de deux ans, et bien plus vite si l'eau est chaude. Regroupez les petits travaux : un plombier qui change trois joints facture un seul déplacement. Et si le robinet a vingt ans, un neuf d'entrée de gamme coûte parfois moins cher que l'intervention.",
     "Un goutte-à-goutte ne justifie jamais un dépannage de nuit. Fermez l'arrêt sous l'évier et attendez lundi.",
     "## Locataire : le joint est pour vous",
     "La liste officielle des réparations locatives comprend [le remplacement des joints, clapets et presse-étoupes des robinets](https://www.univ-lyon2.fr/medias/fichier/annexe-4-version-du-15-10-2019_1576689024086-pdf). Le locataire paie donc le joint. Le propriétaire prend le relais quand le robinet lui-même est usé par l'âge ou défectueux dès l'entrée dans les lieux.",
@@ -351,7 +351,7 @@
      "Oui, pendant que l'eau est coupée. Ils ont le même âge, et le second lâchera bientôt."
     ]
    ],
-   "note": "Prix de l'eau retenu : 4,89 euros par mètre cube, moyenne au 1er janvier 2025. Le vôtre figure sur la facture ou auprès de la mairie.",
+   "note": "Prix de l'eau retenu : 4,89 euros par mètre cube, moyenne au 1er janvier 2025. Le vôtre figure sur la facture ou auprès de la mairie. Correction du 30 décembre 2026 : une première version de ce guide sous-estimait la taille d'une goutte de robinet et annonçait 4,3 litres par jour au lieu d'environ 22.",
    "verif": [
     [
      "Sur un robinet à deux poignées, le joint est en cause ; sur un mitigeur, la cartouche",
@@ -360,10 +360,10 @@
      "https://www.bricomarche.com/conseils/comment-reparer-un-robinet-qui-fuit"
     ],
     [
-     "Vingt gouttes d'eau font environ un millilitre",
-     "https://www.elsevier.com/fr-fr/connect/ifsiinfirmier/doses-et-perfusions-en-poche-!",
-     "https://learn-paramedical.helmo.be/pluginfile.php/694525/mod_resource/content/1/Calculs%20de%20d%C3%A9bit%20v2023.pdf",
-     "https://moodle.univ-lyon1.fr/mod/resource/view.php?id=375679"
+     "Une goutte par seconde représente entre 19 et 31 litres par jour environ",
+     "https://water.usgs.gov/edu/activity-drip.html",
+     "https://www.epa.gov/watersense/fix-leak-week",
+     "https://selectra.be/fr/energie/actualites/robinet-eau-chaude-goutte-cout-wallonie"
     ],
     [
      "Le remplacement des joints et clapets de robinet revient au locataire",
