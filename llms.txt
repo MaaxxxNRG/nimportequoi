@@ -1,6 +1,6 @@
 # N'importe quoi
 
-> Média en ligne en français : des articles d'actualité trois fois par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D et un podcast d'enquête. Chaque page cite ses sources.
+> Média en ligne en français : des articles d'actualité trois fois par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D, des guides pratiques et un podcast d'enquête. Chaque page cite ses sources.
 
 Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-propos.html
 
@@ -101,6 +101,11 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 - [D'où vient le mot « bug » ? Le vrai insecte de l'histoire](https://nimporte-quoi.fr/savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html): En 1947, des ingénieurs de Harvard retrouvent un papillon de nuit coincé dans leur calculateur et le collent dans leur journal de bord.
 - [Point Nemo : l'endroit le plus isolé du monde](https://nimporte-quoi.fr/savoirs/le-point-nemo-l-endroit-le-plus-isole-de-la-planete.html): Le point Nemo, dans le Pacifique Sud, se trouve à 2 688 km de toute terre. Ses voisins les plus proches sont parfois des astronautes.
 - [Pourquoi le poulpe a trois cœurs et le sang bleu](https://nimporte-quoi.fr/savoirs/le-poulpe-a-trois-coeurs.html): Le poulpe a trois cœurs et le sang bleu. Cette anatomie répond à un problème très concret : respirer et bouger sous l'eau.
+
+## Toolbox
+
+- [Préavis de location : 1 mois ou 3 mois ? Règles et lettre](https://nimporte-quoi.fr/guides/preavis-location-1-mois-ou-3-mois.html): Logement vide ou meublé, zone tendue, mutation, perte d'emploi : les cas où le préavis tombe à un mois, le calcul de la date de fin et la lettre à…
+- [Chasse d'eau qui coule : trouver la cause et réparer](https://nimporte-quoi.fr/guides/chasse-d-eau-qui-coule-en-continu.html): L'eau coule sans arrêt dans les toilettes ? Un test de deux minutes désigne la pièce en cause : flotteur, robinet ou joint.
 
 ## Explained
 

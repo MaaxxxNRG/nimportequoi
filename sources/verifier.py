@@ -16,7 +16,7 @@ for p in pages:
     if m and m[1] not in connus: faute('image de partage absente :', p, m[1])
     if p == '404.html': continue
     for u in re.findall(r'(?:href|src)="([^"]+)"', h):
-        u = html.unescape(u)
+        u = html.unescape(u).split('#')[0] or '#'
         if re.match(r'[a-z]+:|#|//', u): continue
         if re.fullmatch(r'(\.\./|\./|/)*index\.html(#.*)?', u): faute('lien vers index.html au lieu de la racine :', p)
         c = os.path.normpath(os.path.join(os.path.dirname(p), u))
@@ -29,7 +29,7 @@ for s in json.load(open(os.path.join(I, 'savoirs.json'), encoding='utf-8'))['sav
     if not 20 <= len(s.get('seo', '')) <= 62: faute('savoir', s['n'], ': il manque seo, le titre court pour Google (20 à 62 signes, les mots que les gens tapent)')
 for b in re.findall(r"\n  id: '([^']+)'(.*?)\n  question:", open(os.path.join(I, 'textes.js'), encoding='utf-8').read(), re.S):
     if 'seo:' not in b[1]: faute('objet', b[0], ': il manque seo avant question, du type « Comment marche un briquet ? Le mécanisme en 3D »')
-if any('datactu.fr' in re.sub(r'mailto:[^"]*"[^<]*', '', open(os.path.join(S, p), encoding='utf-8').read()) for p in pages): faute('un lien mène encore à datactu.fr, qui ne sert plus que de redirection')
+if any('datactu.fr' in open(os.path.join(S, p), encoding='utf-8').read() for p in pages): faute('un lien mène encore à datactu.fr, qui ne sert plus que de redirection')
 A = json.load(open(os.path.join(I, 'actus.json'), encoding='utf-8'))['actus']; der = A[0]['date']; vus = set()
 for a in A:
     s = a['slug']
@@ -53,6 +53,19 @@ for a in A:
         from PIL import Image
         if Image.open(f).size != (1280, 720): faute(s, ': photo pas en 1280 x 720')
     elif f'img/actu/{s}.webp' not in connus: faute(s, ': photo manquante')
+G = json.load(open(os.path.join(I, 'guides.json'), encoding='utf-8'))['guides'] if os.path.exists(os.path.join(I, 'guides.json')) else []; rech = {}
+for a in G:  # la Toolbox (section 17 du mode d'emploi)
+    s = 'guide ' + a['slug']; t = json.dumps([a['chapo'], a['reponse'], a.get('retenir', []), a['corps'], a.get('faq', [])], ensure_ascii=False); nu = re.sub(r'\((?:https?|nq):[^)]*\)', '', t); n = len(nu.split())
+    if n < 1800: faute(s, ': trop court,', n, 'mots (1 800 au moins)')
+    if not 35 <= len(re.sub(r'\(https?:[^)]*\)', '', a['reponse']).split()) <= 75: faute(s, ': la réponse courte fait 40 à 70 mots')
+    for k, m in (('seo', 62), ('desc', 160), ('titre', 110)):
+        if len(a[k]) > m: faute(s, ':', k, len(a[k]), 'signes, maximum', m)
+    if len(a['sources']) < 4 or any(not x[1].startswith('https://') for x in a['sources']): faute(s, ': il faut au moins 4 sources en https')
+    if len(re.findall(r'\]\(nq:', t)) < 1: faute(s, ': il faut au moins un lien interne dans le texte')
+    if '—' in t or '–' in t: faute(s, ': tiret long dans le texte')
+    if a['recherche'].lower() in rech: faute(s, ': vise la même recherche que', rech[a['recherche'].lower()])
+    rech[a['recherche'].lower()] = a['slug']
+    if a.get('verifie', '') < a['date'] and not a.get('verifie'): faute(s, ': champ verifie absent')
 EN = json.load(open(os.path.join(I, 'encarts.json'), encoding='utf-8')) if os.path.exists(os.path.join(I, 'encarts.json')) else {}
 for p, L in EN.items():
     if p not in connus: continue # page datée du futur
@@ -61,7 +74,7 @@ for p, L in EN.items():
         if e[0] not in connus or e[0] == p: faute('encarts.json : page visée inconnue :', p, '->', e[0])
         if not 5 <= len(e[1].split()) <= 24 or '—' in e[1]: faute('encarts.json : accroche à revoir (6 à 18 mots, une phrase, sans tiret long) :', p, '->', e[1])
         if len(e) > 2 and html.escape(e[2]).replace('&#x27;', "'")[:20] not in re.sub(r'<[^>]+>', '', open(os.path.join(S, p), encoding='utf-8').read()).replace('\u00a0', ' '): faute('encarts.json : paragraphe introuvable :', p, '->', e[2])
-for p in sorted(p for p in pages if re.match(r'(actus|savoirs|objets|chiffres|podcast)/', p) and f'"datePublished":"{der}' in open(os.path.join(S, p), encoding='utf-8').read()):
+for p in sorted(p for p in pages if re.match(r'(actus|savoirs|objets|chiffres|podcast|guides)/', p) and f'"datePublished":"{der}' in open(os.path.join(S, p), encoding='utf-8').read()):
     if p not in EN: faute('encarts.json : pas d\'encart pour cette page du jour (section 8, ou [] si rien n\'est pertinent) :', p)
 TH = json.load(open(os.path.join(I, 'themes.json'), encoding='utf-8')) if os.path.exists(os.path.join(I, 'themes.json')) else {}
 for p, t in TH.items():

@@ -1,400 +1,914 @@
 {
  "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html": [
-  ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Le pape Grégoire XIII a supprimé dix jours : voici ce que cela a changé, pays par pays."],
-  ["objets/le-sablier.html", "Avant le compte à rebours, on regardait aussi le temps couler, grain après grain."]
+  [
+   "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
+   "Le pape Grégoire XIII a supprimé dix jours : voici ce que cela a changé, pays par pays."
+  ],
+  [
+   "objets/le-sablier.html",
+   "Avant le compte à rebours, on regardait aussi le temps couler, grain après grain."
+  ]
  ],
  "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html": [
-  ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Les salles se remplissent, mais tous les films n'en profitent pas de la même façon."],
-  ["chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html", "La facture s'est allégée. Voici ce que paient les ménages allemands pour le même kilowattheure."]
+  [
+   "actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html",
+   "Les salles se remplissent, mais tous les films n'en profitent pas de la même façon."
+  ],
+  [
+   "chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html",
+   "La facture s'est allégée. Voici ce que paient les ménages allemands pour le même kilowattheure."
+  ]
  ],
  "objets/le-sablier.html": [
-  ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Mesurer le temps est une chose. Le ranger dans un calendrier a coûté dix jours à l'Europe."],
-  ["podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html", "À minuit, le 31 décembre, on compte les secondes. Le choix de cette date a une longue histoire."]
+  [
+   "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
+   "Mesurer le temps est une chose. Le ranger dans un calendrier a coûté dix jours à l'Europe."
+  ],
+  [
+   "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html",
+   "À minuit, le 31 décembre, on compte les secondes. Le choix de cette date a une longue histoire."
+  ]
  ],
  "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html": [
-  ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un départ de l'entreprise pose aussi la question du chômage : les règles viennent de changer."],
-  ["chiffres/smic-476-de-moins-qu-en-allemagne.html", "Ce que gagne un salarié au salaire minimum, des deux côtés du Rhin."]
+  [
+   "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html",
+   "Un départ de l'entreprise pose aussi la question du chômage : les règles viennent de changer."
+  ],
+  [
+   "chiffres/smic-476-de-moins-qu-en-allemagne.html",
+   "Ce que gagne un salarié au salaire minimum, des deux côtés du Rhin."
+  ]
  ],
  "actus/paracetamol-fabrique-en-france-roussillon-prix-boite-2027.html": [
-  ["savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html", "Une pilule sans aucun principe actif peut parfois soulager, même quand le patient le sait."],
-  ["chiffres/grippe-43-des-seniors-pas-vaccines.html", "L'hiver, la demande de médicaments suit les virus, et le vaccin reste boudé."]
+  [
+   "savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html",
+   "Une pilule sans aucun principe actif peut parfois soulager, même quand le patient le sait."
+  ],
+  [
+   "chiffres/grippe-43-des-seniors-pas-vaccines.html",
+   "L'hiver, la demande de médicaments suit les virus, et le vaccin reste boudé."
+  ]
  ],
  "actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html": [
-  ["savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html", "À 400 kilomètres, la station reste une voisine. La Lune, elle, prend ses distances."]
+  [
+   "savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html",
+   "À 400 kilomètres, la station reste une voisine. La Lune, elle, prend ses distances."
+  ]
  ],
  "savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html": [
-  ["savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html", "La glace garde un autre secret : ce qui la rend si glissante."],
-  ["actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html", "Le bulletin du 28 décembre annonçait peut-être quelques flocons pour le Nouvel An."]
+  [
+   "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html",
+   "La glace garde un autre secret : ce qui la rend si glissante."
+  ],
+  [
+   "actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html",
+   "Le bulletin du 28 décembre annonçait peut-être quelques flocons pour le Nouvel An."
+  ]
  ],
  "actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html": [
-  ["actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html", "Autre changement attendu début 2027 : ce que les patients paieront à l'hôpital."],
-  ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un décret paru le 29 décembre encadre aussi la suspension des allocations chômage."]
+  [
+   "actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html",
+   "Autre changement attendu début 2027 : ce que les patients paieront à l'hôpital."
+  ],
+  [
+   "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html",
+   "Un décret paru le 29 décembre encadre aussi la suspension des allocations chômage."
+  ]
  ],
  "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html": [
-  ["objets/le-robinet-thermostatique.html", "Sans gros travaux, cette petite tête règle déjà la chaleur pièce par pièce."],
-  ["chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html", "Le nouveau calcul favorise le chauffage électrique. Voici ce que coûte le kWh en France et en Allemagne."]
+  [
+   "objets/le-robinet-thermostatique.html",
+   "Sans gros travaux, cette petite tête règle déjà la chaleur pièce par pièce."
+  ],
+  [
+   "chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html",
+   "Le nouveau calcul favorise le chauffage électrique. Voici ce que coûte le kWh en France et en Allemagne."
+  ]
  ],
  "actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html": [
-  ["chiffres/cinema-2026-depasse-deja-2025.html", "Avant même les sorties de Noël, les salles avaient déjà fait mieux que sur toute l'année précédente."],
-  ["savoirs/l-effet-koulechov-un-meme-visage-semble-triste-ou-affame-selon.html", "Ce que le montage fait croire au spectateur, et ce que les chercheurs ont vraiment pu vérifier."]
+  [
+   "chiffres/cinema-2026-depasse-deja-2025.html",
+   "Avant même les sorties de Noël, les salles avaient déjà fait mieux que sur toute l'année précédente."
+  ],
+  [
+   "savoirs/l-effet-koulechov-un-meme-visage-semble-triste-ou-affame-selon.html",
+   "Ce que le montage fait croire au spectateur, et ce que les chercheurs ont vraiment pu vérifier."
+  ]
  ],
  "actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html": [
-  ["chiffres/urgences-55-minutes-en-dix-ans.html", "La facture pourrait monter, et l'attente aussi s'est allongée."],
-  ["actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html", "À partir du 1er janvier 2027, certaines ordonnances ne seront plus remboursées du tout."]
+  [
+   "chiffres/urgences-55-minutes-en-dix-ans.html",
+   "La facture pourrait monter, et l'attente aussi s'est allongée."
+  ],
+  [
+   "actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html",
+   "À partir du 1er janvier 2027, certaines ordonnances ne seront plus remboursées du tout."
+  ]
  ],
  "actus/licenciement-video-maison-patron-messenger-cour-appel-lyon.html": [
-  ["actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html", "Du changement aussi pour les salariés qui règlent leurs courses avec leurs titres."],
-  ["actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html", "L'impôt sur les indemnités de licenciement se joue devant le Conseil constitutionnel fin 2026."]
+  [
+   "actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html",
+   "Du changement aussi pour les salariés qui règlent leurs courses avec leurs titres."
+  ],
+  [
+   "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html",
+   "L'impôt sur les indemnités de licenciement se joue devant le Conseil constitutionnel fin 2026."
+  ]
  ],
  "actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html": [
-  ["savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html", "Pourquoi on dérape sur une plaque de verglas : la réponse apprise à l'école ne tient pas."],
-  ["objets/le-robinet-thermostatique.html", "Quand le froid arrive, voici ce qui se passe dans la tête du radiateur."]
+  [
+   "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html",
+   "Pourquoi on dérape sur une plaque de verglas : la réponse apprise à l'école ne tient pas."
+  ],
+  [
+   "objets/le-robinet-thermostatique.html",
+   "Quand le froid arrive, voici ce qui se passe dans la tête du radiateur."
+  ]
  ],
  "actus/livret-a-taux-fevrier-2027-hausse-inflation.html": [
-  ["actus/melenchon-gouverneur-banque-de-france-revocation-loi.html", "Le gouverneur qui évoque ce taux est aussi au cœur d'un débat politique."],
-  ["chiffres/prix-du-gaz-57-en-un-an.html", "L'énergie pèse sur les prix : la hausse du gaz en un graphique."]
+  [
+   "actus/melenchon-gouverneur-banque-de-france-revocation-loi.html",
+   "Le gouverneur qui évoque ce taux est aussi au cœur d'un débat politique."
+  ],
+  [
+   "chiffres/prix-du-gaz-57-en-un-an.html",
+   "L'énergie pèse sur les prix : la hausse du gaz en un graphique."
+  ]
  ],
  "actus/melenchon-gouverneur-banque-de-france-revocation-loi.html": [
-  ["actus/livret-a-taux-fevrier-2027-hausse-inflation.html", "Le gouverneur de la Banque de France s'exprime aussi sur votre épargne."]
+  [
+   "actus/livret-a-taux-fevrier-2027-hausse-inflation.html",
+   "Le gouverneur de la Banque de France s'exprime aussi sur votre épargne."
+  ]
  ],
  "actus/loup-ille-et-vilaine-saulnieres-brebis-premiere-attaque.html": [
-  ["savoirs/les-loups-ont-ils-vraiment-fait-renaitre-yellowstone.html", "En Amérique, le retour du loup a nourri une belle histoire. Les études de terrain la compliquent."]
+  [
+   "savoirs/les-loups-ont-ils-vraiment-fait-renaitre-yellowstone.html",
+   "En Amérique, le retour du loup a nourri une belle histoire. Les études de terrain la compliquent."
+  ]
  ],
  "actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html": [
-  ["chiffres/tomates-et-courgettes-24-en-un-an.html", "Au supermarché, tous les rayons n'ont pas augmenté au même rythme."],
-  ["actus/intermarche-danone-magnum-kronenbourg-lu-produits-rayons.html", "Certains rayons se vident, et ce n'est pas une pénurie."]
+  [
+   "chiffres/tomates-et-courgettes-24-en-un-an.html",
+   "Au supermarché, tous les rayons n'ont pas augmenté au même rythme."
+  ],
+  [
+   "actus/intermarche-danone-magnum-kronenbourg-lu-produits-rayons.html",
+   "Certains rayons se vident, et ce n'est pas une pénurie."
+  ]
  ],
  "actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html": [
-  ["chiffres/routes-72-morts-de-moins-en-novembre.html", "Où en est la mortalité sur les routes de l'Hexagone."],
-  ["chiffres/37-de-cyclistes-tues-depuis-2019.html", "Les cyclistes, eux, sont plus nombreux à mourir sur la route qu'en 2019."]
+  [
+   "chiffres/routes-72-morts-de-moins-en-novembre.html",
+   "Où en est la mortalité sur les routes de l'Hexagone."
+  ],
+  [
+   "chiffres/37-de-cyclistes-tues-depuis-2019.html",
+   "Les cyclistes, eux, sont plus nombreux à mourir sur la route qu'en 2019."
+  ]
  ],
  "actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html": [
-  ["savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html", "Pourquoi on demande souvent trop cher pour un objet qui nous appartient."],
-  ["savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html", "Des économistes ont calculé ce que perd un cadeau mal choisi. Ils se disputent encore."]
+  [
+   "savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html",
+   "Pourquoi on demande souvent trop cher pour un objet qui nous appartient."
+  ],
+  [
+   "savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html",
+   "Des économistes ont calculé ce que perd un cadeau mal choisi. Ils se disputent encore."
+  ]
  ],
  "actus/grippe-epidemie-france-noel-urgences-pic.html": [
-  ["chiffres/grippe-43-des-seniors-pas-vaccines.html", "Les plus de 65 ans sont les premiers concernés par le vaccin."],
-  ["chiffres/urgences-55-minutes-en-dix-ans.html", "Avant même l'épidémie, le passage aux urgences s'était déjà allongé."]
+  [
+   "chiffres/grippe-43-des-seniors-pas-vaccines.html",
+   "Les plus de 65 ans sont les premiers concernés par le vaccin."
+  ],
+  [
+   "chiffres/urgences-55-minutes-en-dix-ans.html",
+   "Avant même l'épidémie, le passage aux urgences s'était déjà allongé."
+  ]
  ],
  "actus/rer-b-massy-palaiseau-incendie-reprise-trafic.html": [
-  ["chiffres/saint-lazare-premiere-porte-du-metro.html", "Par quelles stations les voyageurs entrent dans le métro."],
-  ["chiffres/passe-navigo-24-depuis-2020.html", "Ce que coûte l'abonnement, année après année."]
+  [
+   "chiffres/saint-lazare-premiere-porte-du-metro.html",
+   "Par quelles stations les voyageurs entrent dans le métro."
+  ],
+  [
+   "chiffres/passe-navigo-24-depuis-2020.html",
+   "Ce que coûte l'abonnement, année après année."
+  ]
  ],
  "actus/soldes-hiver-2027-dates-prolongation-9-fevrier.html": [
-  ["actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html", "Avant les soldes, une autre ruée a commencé dès le matin de Noël."],
-  ["savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html", "La valeur qu'on donne à un objet change dès qu'on le possède."]
+  [
+   "actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html",
+   "Avant les soldes, une autre ruée a commencé dès le matin de Noël."
+  ],
+  [
+   "savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html",
+   "La valeur qu'on donne à un objet change dès qu'on le possède."
+  ]
  ],
  "actus/cyberattaque-ministere-interieur-hesperis-messagerie.html": [
-  ["savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html", "Bien avant les attaques, un papillon de nuit s'était coincé dans un ordinateur."]
+  [
+   "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html",
+   "Bien avant les attaques, un papillon de nuit s'était coincé dans un ordinateur."
+  ]
  ],
  "actus/intermarche-danone-magnum-kronenbourg-lu-produits-rayons.html": [
-  ["chiffres/tomates-et-courgettes-24-en-un-an.html", "Ce qui a vraiment augmenté dans le panier de courses."],
-  ["actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html", "À la caisse, une règle devait changer fin décembre. Elle est prolongée."]
+  [
+   "chiffres/tomates-et-courgettes-24-en-un-an.html",
+   "Ce qui a vraiment augmenté dans le panier de courses."
+  ],
+  [
+   "actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html",
+   "À la caisse, une règle devait changer fin décembre. Elle est prolongée."
+  ]
  ],
  "podcast/non-coca-cola-n-a-pas-invente-le-pere-noel.html": [
-  ["savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html", "Une autre image que tout le monde a en tête, fabriquée au XIXe siècle."],
-  ["savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html", "Et sous le sapin ? Les économistes ont leur avis sur les paquets."]
+  [
+   "savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html",
+   "Une autre image que tout le monde a en tête, fabriquée au XIXe siècle."
+  ],
+  [
+   "savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html",
+   "Et sous le sapin ? Les économistes ont leur avis sur les paquets."
+  ]
  ],
  "podcast/netflix-nous-prend-il-pour-des-idiots.html": [
-  ["savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html", "L'attention change selon le support : papier ou écran, les études ont tranché, de peu."],
-  ["chiffres/cinema-2026-depasse-deja-2025.html", "Pendant ce temps, les salles de cinéma se remplissent."]
+  [
+   "savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html",
+   "L'attention change selon le support : papier ou écran, les études ont tranché, de peu."
+  ],
+  [
+   "chiffres/cinema-2026-depasse-deja-2025.html",
+   "Pendant ce temps, les salles de cinéma se remplissent."
+  ]
  ],
  "podcast/non-les-jeux-video-ne-rendent-pas-violents.html": [
-  ["savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html", "Mozart rendrait intelligent, les jeux rendraient violent : deux idées passées au même crible."],
-  ["savoirs/l-effet-dunning-kruger-existe-mais-pas-sous-la-forme.html", "Comment une étude prudente devient une phrase choc sur Internet."]
+  [
+   "savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html",
+   "Mozart rendrait intelligent, les jeux rendraient violent : deux idées passées au même crible."
+  ],
+  [
+   "savoirs/l-effet-dunning-kruger-existe-mais-pas-sous-la-forme.html",
+   "Comment une étude prudente devient une phrase choc sur Internet."
+  ]
  ],
  "podcast/expulser-les-etrangers-une-fausse-bonne-affaire.html": [
-  ["chiffres/le-chomage-remonte-dans-la-zone-euro.html", "Où en est l'emploi dans la zone euro."],
-  ["chiffres/plus-de-deces-que-de-naissances.html", "L'autre donnée du débat : la population française ne se renouvelle plus par les naissances."]
+  [
+   "chiffres/le-chomage-remonte-dans-la-zone-euro.html",
+   "Où en est l'emploi dans la zone euro."
+  ],
+  [
+   "chiffres/plus-de-deces-que-de-naissances.html",
+   "L'autre donnée du débat : la population française ne se renouvelle plus par les naissances."
+  ]
  ],
  "podcast/entre-espionnage-et-royaute-la-folle-histoire-du-tricot.html": [
-  ["objets/la-fermeture-eclair.html", "L'autre grande invention de nos vêtements, à démonter en 3D."],
-  ["savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html", "Encore une machine dont on raconte mal l'histoire."]
+  [
+   "objets/la-fermeture-eclair.html",
+   "L'autre grande invention de nos vêtements, à démonter en 3D."
+  ],
+  [
+   "savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html",
+   "Encore une machine dont on raconte mal l'histoire."
+  ]
  ],
  "chiffres/tabac-2027-le-marlboro-passe-a-14.html": [
-  ["chiffres/prix-du-timbre-146-depuis-2015.html", "Un autre prix augmente le 1er janvier."]
+  [
+   "chiffres/prix-du-timbre-146-depuis-2015.html",
+   "Un autre prix augmente le 1er janvier."
+  ]
  ],
  "chiffres/le-logement-28-du-budget-des-menages.html": [
-  ["actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html", "Le 1er janvier, des millions de logements pourraient changer d'étiquette énergie."]
+  [
+   "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html",
+   "Le 1er janvier, des millions de logements pourraient changer d'étiquette énergie."
+  ],
+  [
+   "guides/preavis-location-1-mois-ou-3-mois.html",
+   "Avant de déménager, vérifiez si un seul mois de préavis suffit."
+  ]
  ],
  "chiffres/prix-du-gaz-57-en-un-an.html": [
-  ["objets/le-robinet-thermostatique.html", "La pièce qui évite de chauffer pour rien, vue de l'intérieur."]
+  [
+   "objets/le-robinet-thermostatique.html",
+   "La pièce qui évite de chauffer pour rien, vue de l'intérieur."
+  ]
  ],
  "chiffres/grippe-43-des-seniors-pas-vaccines.html": [
-  ["actus/grippe-epidemie-france-noel-urgences-pic.html", "Cet hiver, l'épidémie a déjà gagné toutes les régions de l'Hexagone."]
+  [
+   "actus/grippe-epidemie-france-noel-urgences-pic.html",
+   "Cet hiver, l'épidémie a déjà gagné toutes les régions de l'Hexagone."
+  ]
  ],
  "chiffres/noel-78-de-livres.html": [
-  ["savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html", "Offrir un livre en papier garde un petit avantage, mesuré par des dizaines d'études."]
+  [
+   "savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html",
+   "Offrir un livre en papier garde un petit avantage, mesuré par des dizaines d'études."
+  ]
  ],
  "chiffres/noel-22-de-bebes-en-moins.html": [
-  ["savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html", "Les dates de naissance réservent une autre surprise, dans n'importe quelle classe."]
+  [
+   "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html",
+   "Les dates de naissance réservent une autre surprise, dans n'importe quelle classe."
+  ]
  ],
  "chiffres/prix-du-timbre-146-depuis-2015.html": [
-  ["chiffres/tabac-2027-le-marlboro-passe-a-14.html", "Le 1er janvier, le paquet de cigarettes augmente aussi."]
+  [
+   "chiffres/tabac-2027-le-marlboro-passe-a-14.html",
+   "Le 1er janvier, le paquet de cigarettes augmente aussi."
+  ]
  ],
  "chiffres/routes-72-morts-de-moins-en-novembre.html": [
-  ["actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html", "Une règle qui change au 1er janvier veut protéger les piétons."]
+  [
+   "actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html",
+   "Une règle qui change au 1er janvier veut protéger les piétons."
+  ]
  ],
  "chiffres/macron-son-patrimoine-en-trois-dates.html": [
-  ["actus/livret-a-taux-fevrier-2027-hausse-inflation.html", "Côté Livret A, les Français pourraient voir leur taux remonter."]
+  [
+   "actus/livret-a-taux-fevrier-2027-hausse-inflation.html",
+   "Côté Livret A, les Français pourraient voir leur taux remonter."
+  ]
  ],
  "chiffres/urgences-55-minutes-en-dix-ans.html": [
-  ["actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html", "Se soigner à l'hôpital pourrait coûter plus cher dès février."]
+  [
+   "actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html",
+   "Se soigner à l'hôpital pourrait coûter plus cher dès février."
+  ]
  ],
  "chiffres/tomates-et-courgettes-24-en-un-an.html": [
-  ["actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html", "De quoi payer encore ses courses avec ses titres en 2027."]
+  [
+   "actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html",
+   "De quoi payer encore ses courses avec ses titres en 2027."
+  ]
  ],
  "chiffres/plein-de-gazole-18.html": [
-  ["chiffres/prix-du-gaz-57-en-un-an.html", "À la maison aussi, l'énergie a augmenté, et bien plus vite."]
+  [
+   "chiffres/prix-du-gaz-57-en-un-an.html",
+   "À la maison aussi, l'énergie a augmenté, et bien plus vite."
+  ]
  ],
  "chiffres/quitter-ses-parents-23-8-ans-en-france.html": [
-  ["chiffres/les-prix-des-logements-reculent-en-france.html", "Pour partir, il faut se loger : l'évolution des prix en France et en Europe."]
+  [
+   "chiffres/les-prix-des-logements-reculent-en-france.html",
+   "Pour partir, il faut se loger : l'évolution des prix en France et en Europe."
+  ],
+  [
+   "guides/preavis-location-1-mois-ou-3-mois.html",
+   "Une fois locataire, mieux vaut savoir comment quitter son logement sans payer trop."
+  ]
  ],
  "chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html": [
-  ["actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html", "Le diagnostic énergétique change de calcul au 1er janvier."]
+  [
+   "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html",
+   "Le diagnostic énergétique change de calcul au 1er janvier."
+  ]
  ],
  "chiffres/passe-navigo-24-depuis-2020.html": [
-  ["actus/rer-b-massy-palaiseau-incendie-reprise-trafic.html", "Fin 2026, un incendie a coupé le RER B au sud de Paris pendant les fêtes."]
+  [
+   "actus/rer-b-massy-palaiseau-incendie-reprise-trafic.html",
+   "Fin 2026, un incendie a coupé le RER B au sud de Paris pendant les fêtes."
+  ]
  ],
  "chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html": [
-  ["chiffres/la-france-exporte-un-record-d-electricite.html", "La France produit tant d'électricité qu'elle en vend à ses voisins."],
-  ["chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html", "La baisse du prix de l'électricité figure parmi huit bonnes nouvelles de 2026."]
+  [
+   "chiffres/la-france-exporte-un-record-d-electricite.html",
+   "La France produit tant d'électricité qu'elle en vend à ses voisins."
+  ],
+  [
+   "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html",
+   "La baisse du prix de l'électricité figure parmi huit bonnes nouvelles de 2026."
+  ]
  ],
  "chiffres/smic-476-de-moins-qu-en-allemagne.html": [
-  ["chiffres/1-498-heures-de-travail-par-an.html", "Après le salaire, le temps passé à le gagner."]
+  [
+   "chiffres/1-498-heures-de-travail-par-an.html",
+   "Après le salaire, le temps passé à le gagner."
+  ]
  ],
  "chiffres/37-de-cyclistes-tues-depuis-2019.html": [
-  ["actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html", "Une place supprimée avant un passage piéton, pour mieux se voir."]
+  [
+   "actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html",
+   "Une place supprimée avant un passage piéton, pour mieux se voir."
+  ]
  ],
  "chiffres/les-prix-des-logements-reculent-en-france.html": [
-  ["chiffres/le-logement-28-du-budget-des-menages.html", "Même quand les prix d'achat reculent, se loger reste une grosse dépense."]
+  [
+   "chiffres/le-logement-28-du-budget-des-menages.html",
+   "Même quand les prix d'achat reculent, se loger reste une grosse dépense."
+  ],
+  [
+   "guides/preavis-location-1-mois-ou-3-mois.html",
+   "Vous quittez votre location pour acheter ? Le préavis dépend de votre commune."
+  ]
  ],
  "chiffres/record-de-cas-de-virus-du-nil.html": [
-  ["chiffres/grippe-43-des-seniors-pas-vaccines.html", "Un autre virus, d'hiver celui-là, contre lequel un vaccin existe."]
+  [
+   "chiffres/grippe-43-des-seniors-pas-vaccines.html",
+   "Un autre virus, d'hiver celui-là, contre lequel un vaccin existe."
+  ]
  ],
  "chiffres/maths-les-eleves-perdent-16-points.html": [
-  ["savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html", "Lire sur papier ou sur écran change un peu ce qu'on comprend."],
-  ["actus/conseil-de-discipline-dasen-directeur-academique-decret-lycee.html", "Au collège et au lycée, le pouvoir de sanctionner change en partie de mains."]
+  [
+   "savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html",
+   "Lire sur papier ou sur écran change un peu ce qu'on comprend."
+  ],
+  [
+   "actus/conseil-de-discipline-dasen-directeur-academique-decret-lycee.html",
+   "Au collège et au lycée, le pouvoir de sanctionner change en partie de mains."
+  ]
  ],
  "chiffres/le-chomage-remonte-dans-la-zone-euro.html": [
-  ["podcast/expulser-les-etrangers-une-fausse-bonne-affaire.html", "Les travailleurs étrangers prennent-ils des emplois ? Une enquête à écouter."],
-  ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "En France, une allocation peut désormais être suspendue avant toute sanction."]
+  [
+   "podcast/expulser-les-etrangers-une-fausse-bonne-affaire.html",
+   "Les travailleurs étrangers prennent-ils des emplois ? Une enquête à écouter."
+  ],
+  [
+   "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html",
+   "En France, une allocation peut désormais être suspendue avant toute sanction."
+  ]
  ],
  "chiffres/cinema-2026-depasse-deja-2025.html": [
-  ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Depuis, les grosses sorties de Noël sont arrivées en salle."],
-  ["chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html", "Le retour du public en salle fait partie des bonnes nouvelles chiffrées de l'année 2026."]
+  [
+   "actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html",
+   "Depuis, les grosses sorties de Noël sont arrivées en salle."
+  ],
+  [
+   "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html",
+   "Le retour du public en salle fait partie des bonnes nouvelles chiffrées de l'année 2026."
+  ]
  ],
  "chiffres/la-france-exporte-un-record-d-electricite.html": [
-  ["chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html", "Et sur la facture ? La comparaison avec l'Allemagne."]
+  [
+   "chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html",
+   "Et sur la facture ? La comparaison avec l'Allemagne."
+  ]
  ],
  "chiffres/plus-de-deces-que-de-naissances.html": [
-  ["chiffres/noel-22-de-bebes-en-moins.html", "Les naissances ne se répartissent pas au hasard dans l'année."],
-  ["chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html", "L'espérance de vie, elle, a encore un peu progressé en 2025."]
+  [
+   "chiffres/noel-22-de-bebes-en-moins.html",
+   "Les naissances ne se répartissent pas au hasard dans l'année."
+  ],
+  [
+   "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html",
+   "L'espérance de vie, elle, a encore un peu progressé en 2025."
+  ]
  ],
  "chiffres/saint-lazare-premiere-porte-du-metro.html": [
-  ["chiffres/passe-navigo-24-depuis-2020.html", "Combien coûte le droit de passer ces portes."]
+  [
+   "chiffres/passe-navigo-24-depuis-2020.html",
+   "Combien coûte le droit de passer ces portes."
+  ]
  ],
  "chiffres/1-498-heures-de-travail-par-an.html": [
-  ["chiffres/smic-476-de-moins-qu-en-allemagne.html", "Et combien rapporte un mois au salaire minimum, de chaque côté du Rhin."]
+  [
+   "chiffres/smic-476-de-moins-qu-en-allemagne.html",
+   "Et combien rapporte un mois au salaire minimum, de chaque côté du Rhin."
+  ]
  ],
  "objets/le-bouchon-de-champagne.html": [
-  ["objets/le-tire-bouchon-a-bras.html", "Pour le vin sans bulles, il faut un levier."]
+  [
+   "objets/le-tire-bouchon-a-bras.html",
+   "Pour le vin sans bulles, il faut un levier."
+  ]
  ],
  "objets/le-robinet-thermostatique.html": [
-  ["chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html", "Bien se chauffer reste hors de portée pour une partie des Français."]
+  [
+   "chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html",
+   "Bien se chauffer reste hors de portée pour une partie des Français."
+  ]
  ],
  "objets/le-flacon-pompe.html": [
-  ["objets/la-chasse-d-eau.html", "Une autre histoire d'eau et de bouchon, en plus grand."]
+  [
+   "objets/la-chasse-d-eau.html",
+   "Une autre histoire d'eau et de bouchon, en plus grand."
+  ]
  ],
  "objets/le-cadenas-a-code.html": [
-  ["objets/la-serrure.html", "Sa cousine à clé cache cinq piles de goupilles."]
+  [
+   "objets/la-serrure.html",
+   "Sa cousine à clé cache cinq piles de goupilles."
+  ]
  ],
  "objets/le-tire-bouchon-a-bras.html": [
-  ["objets/le-bouchon-de-champagne.html", "Celui-là sort tout seul, ou presque."]
+  [
+   "objets/le-bouchon-de-champagne.html",
+   "Celui-là sort tout seul, ou presque."
+  ]
  ],
  "objets/le-stylo-a-clic.html": [
-  ["savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html", "Écrire à la machine a aussi sa légende."]
+  [
+   "savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html",
+   "Écrire à la machine a aussi sa légende."
+  ]
  ],
  "objets/la-serrure.html": [
-  ["objets/le-cadenas-a-code.html", "Et quand il n'y a pas de clé, seulement des chiffres ?"]
+  [
+   "objets/le-cadenas-a-code.html",
+   "Et quand il n'y a pas de clé, seulement des chiffres ?"
+  ]
  ],
  "objets/la-cafetiere-italienne.html": [
-  ["savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html", "Le café renversé obéit lui aussi à une physique étonnante."]
+  [
+   "savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html",
+   "Le café renversé obéit lui aussi à une physique étonnante."
+  ]
  ],
  "objets/la-chasse-d-eau.html": [
-  ["objets/le-robinet-thermostatique.html", "Un autre objet qui coupe l'eau tout seul, au degré près."]
+  [
+   "objets/le-robinet-thermostatique.html",
+   "Un autre objet qui coupe l'eau tout seul, au degré près."
+  ],
+  [
+   "guides/chasse-d-eau-qui-coule-en-continu.html",
+   "Elle coule sans arrêt chez vous ? Voici comment trouver la pièce et la réparer."
+  ]
  ],
  "objets/la-fermeture-eclair.html": [
-  ["podcast/entre-espionnage-et-royaute-la-folle-histoire-du-tricot.html", "Du fil, des aiguilles et des espionnes : l'histoire du tricot à écouter."]
+  [
+   "podcast/entre-espionnage-et-royaute-la-folle-histoire-du-tricot.html",
+   "Du fil, des aiguilles et des espionnes : l'histoire du tricot à écouter."
+  ]
  ],
  "savoirs/pourquoi-les-doigts-craquent-une-bulle-filmee-en-irm-a-relance.html": [
-  ["savoirs/doigts-fripes-dans-le-bain.html", "Vos doigts cachent un autre mystère, à observer dans la baignoire."]
+  [
+   "savoirs/doigts-fripes-dans-le-bain.html",
+   "Vos doigts cachent un autre mystère, à observer dans la baignoire."
+  ]
  ],
  "savoirs/l-everest-grandit-encore-et-une-riviere-voisine-l-aide-peut.html": [
-  ["savoirs/les-diamants-ne-viennent-pas-du-charbon.html", "Plus bas, bien plus bas : ce que la Terre fabrique dans ses profondeurs."]
+  [
+   "savoirs/les-diamants-ne-viennent-pas-du-charbon.html",
+   "Plus bas, bien plus bas : ce que la Terre fabrique dans ses profondeurs."
+  ]
  ],
  "savoirs/nos-ancetres-dormaient-ils-en-deux-fois.html": [
-  ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Après les nuits coupées en deux, des journées entières effacées."]
+  [
+   "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
+   "Après les nuits coupées en deux, des journées entières effacées."
+  ]
  ],
  "savoirs/a-l-aveugle-les-violonistes-ne-reconnaissent.html": [
-  ["savoirs/le-frisson-musical-le-cerveau-libere-de-la-dopamine-avant.html", "Ce qui se passe dans le cerveau quand un morceau nous touche."],
-  ["savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html", "Savoir ce qu'on reçoit change ce qu'on ressent, en médecine aussi."]
+  [
+   "savoirs/le-frisson-musical-le-cerveau-libere-de-la-dopamine-avant.html",
+   "Ce qui se passe dans le cerveau quand un morceau nous touche."
+  ],
+  [
+   "savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html",
+   "Savoir ce qu'on reçoit change ce qu'on ressent, en médecine aussi."
+  ]
  ],
  "savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html": [
-  ["savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html", "L'expérience qui complique le calcul : un objet vaut plus quand il est à nous."],
-  ["actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html", "Dans la vraie vie, beaucoup de paquets finissent en petites annonces."]
+  [
+   "savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html",
+   "L'expérience qui complique le calcul : un objet vaut plus quand il est à nous."
+  ],
+  [
+   "actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html",
+   "Dans la vraie vie, beaucoup de paquets finissent en petites annonces."
+  ]
  ],
  "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html": [
-  ["savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html", "Encore un geste banal qui a occupé des physiciens pendant des années."],
-  ["savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html", "Avant de glisser, la glace tombe du ciel sous des formes très différentes."]
+  [
+   "savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html",
+   "Encore un geste banal qui a occupé des physiciens pendant des années."
+  ],
+  [
+   "savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html",
+   "Avant de glisser, la glace tombe du ciel sous des formes très différentes."
+  ]
  ],
  "savoirs/en-hiver-les-yeux-des-rennes-virent-de-l-or-au-bleu-profond.html": [
-  ["savoirs/le-poulpe-a-trois-coeurs.html", "Une autre anatomie qui paraît extravagante et répond à un vrai problème."]
+  [
+   "savoirs/le-poulpe-a-trois-coeurs.html",
+   "Une autre anatomie qui paraît extravagante et répond à un vrai problème."
+  ]
  ],
  "savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html": [
-  ["podcast/netflix-nous-prend-il-pour-des-idiots.html", "Suit-on vraiment une série avec le téléphone à la main ? L'enquête à écouter."],
-  ["chiffres/maths-les-eleves-perdent-16-points.html", "Au test PISA, les élèves français reculent, en maths cette fois."]
+  [
+   "podcast/netflix-nous-prend-il-pour-des-idiots.html",
+   "Suit-on vraiment une série avec le téléphone à la main ? L'enquête à écouter."
+  ],
+  [
+   "chiffres/maths-les-eleves-perdent-16-points.html",
+   "Au test PISA, les élèves français reculent, en maths cette fois."
+  ]
  ],
  "savoirs/bouba-ou-kiki-meme-des-poussins-nes-la-veille-associent-sons.html": [
-  ["savoirs/hein-le-petit-mot-qu-on-retrouve-presque-a-l-identique-dans-31.html", "Un autre son qui traverse les langues."]
+  [
+   "savoirs/hein-le-petit-mot-qu-on-retrouve-presque-a-l-identique-dans-31.html",
+   "Un autre son qui traverse les langues."
+  ]
  ],
  "savoirs/la-pleine-lune-parait-enorme-a-l-horizon.html": [
-  ["savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html", "Elle paraît plus grosse, mais elle s'en va."],
-  ["savoirs/l-effet-mona-lisa-existe.html", "Autre tour de l'œil et du cerveau, devant le plus célèbre des tableaux."]
+  [
+   "savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html",
+   "Elle paraît plus grosse, mais elle s'en va."
+  ],
+  [
+   "savoirs/l-effet-mona-lisa-existe.html",
+   "Autre tour de l'œil et du cerveau, devant le plus célèbre des tableaux."
+  ]
  ],
  "savoirs/l-odeur-de-la-pluie-doit-beaucoup-a-la-geosmine.html": [
-  ["savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html", "Une autre molécule qui nous monte au nez, et aux yeux."]
+  [
+   "savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html",
+   "Une autre molécule qui nous monte au nez, et aux yeux."
+  ]
  ],
  "savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html": [
-  ["savoirs/une-fleur-qui-entend-les-abeilles-sucre-son-nectar-en-trois.html", "Et les plantes, que perçoivent-elles ? Une expérience sur l'onagre des plages."],
-  ["savoirs/les-loups-ont-ils-vraiment-fait-renaitre-yellowstone.html", "Une autre belle histoire de la nature que la recherche nuance."]
+  [
+   "savoirs/une-fleur-qui-entend-les-abeilles-sucre-son-nectar-en-trois.html",
+   "Et les plantes, que perçoivent-elles ? Une expérience sur l'onagre des plages."
+  ],
+  [
+   "savoirs/les-loups-ont-ils-vraiment-fait-renaitre-yellowstone.html",
+   "Une autre belle histoire de la nature que la recherche nuance."
+  ]
  ],
  "savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html": [
-  ["savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html", "Une autre histoire de machine, avec un vrai papillon."],
-  ["objets/le-stylo-a-clic.html", "Un outil d'écriture plus simple, mais pas tant que ça."]
+  [
+   "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html",
+   "Une autre histoire de machine, avec un vrai papillon."
+  ],
+  [
+   "objets/le-stylo-a-clic.html",
+   "Un outil d'écriture plus simple, mais pas tant que ça."
+  ]
  ],
  "savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html": [
-  ["savoirs/le-frisson-musical-le-cerveau-libere-de-la-dopamine-avant.html", "La musique agit bien sur le cerveau, mais autrement."],
-  ["podcast/non-les-jeux-video-ne-rendent-pas-violents.html", "Une autre idée reçue sur nos loisirs, passée au crible de trente ans d'études."]
+  [
+   "savoirs/le-frisson-musical-le-cerveau-libere-de-la-dopamine-avant.html",
+   "La musique agit bien sur le cerveau, mais autrement."
+  ],
+  [
+   "podcast/non-les-jeux-video-ne-rendent-pas-violents.html",
+   "Une autre idée reçue sur nos loisirs, passée au crible de trente ans d'études."
+  ]
  ],
  "savoirs/les-elephants-s-appellent-par-leur-prenom.html": [
-  ["savoirs/les-corneilles-reconnaissent-votre-visage-et-apprennent.html", "D'autres animaux savent très bien à qui ils ont affaire."]
+  [
+   "savoirs/les-corneilles-reconnaissent-votre-visage-et-apprennent.html",
+   "D'autres animaux savent très bien à qui ils ont affaire."
+  ]
  ],
  "savoirs/doigts-fripes-dans-le-bain.html": [
-  ["savoirs/pourquoi-les-doigts-craquent-une-bulle-filmee-en-irm-a-relance.html", "Et ce « crac » quand on tire dessus ?"]
+  [
+   "savoirs/pourquoi-les-doigts-craquent-une-bulle-filmee-en-irm-a-relance.html",
+   "Et ce « crac » quand on tire dessus ?"
+  ]
  ],
  "savoirs/pourquoi-tant-de-nombres-commencent-par-1.html": [
-  ["savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html", "Un autre calcul qui prend notre intuition en défaut."]
+  [
+   "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html",
+   "Un autre calcul qui prend notre intuition en défaut."
+  ]
  ],
  "savoirs/les-six-degres-de-separation.html": [
-  ["savoirs/l-effet-dunning-kruger-existe-mais-pas-sous-la-forme.html", "Une autre étude célèbre, plus nuancée que sa légende."]
+  [
+   "savoirs/l-effet-dunning-kruger-existe-mais-pas-sous-la-forme.html",
+   "Une autre étude célèbre, plus nuancée que sa légende."
+  ]
  ],
  "savoirs/l-effet-mona-lisa-existe.html": [
-  ["savoirs/l-effet-koulechov-un-meme-visage-semble-triste-ou-affame-selon.html", "Un visage peut aussi changer d'expression sans bouger."]
+  [
+   "savoirs/l-effet-koulechov-un-meme-visage-semble-triste-ou-affame-selon.html",
+   "Un visage peut aussi changer d'expression sans bouger."
+  ]
  ],
  "savoirs/les-loups-ont-ils-vraiment-fait-renaitre-yellowstone.html": [
-  ["actus/loup-ille-et-vilaine-saulnieres-brebis-premiere-attaque.html", "Fin 2026, des brebis tuées en Bretagne ont relancé la question du loup."],
-  ["savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html", "La forêt solidaire, autre récit que les chercheurs discutent."]
+  [
+   "actus/loup-ille-et-vilaine-saulnieres-brebis-premiere-attaque.html",
+   "Fin 2026, des brebis tuées en Bretagne ont relancé la question du loup."
+  ],
+  [
+   "savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html",
+   "La forêt solidaire, autre récit que les chercheurs discutent."
+  ]
  ],
  "savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html": [
-  ["savoirs/a-l-aveugle-les-violonistes-ne-reconnaissent.html", "Quand on cache l'étiquette, les certitudes vacillent aussi chez les musiciens."],
-  ["actus/paracetamol-fabrique-en-france-roussillon-prix-boite-2027.html", "En France, le vrai médicament le plus vendu contient une poudre importée. Cela doit changer en 2027."]
+  [
+   "savoirs/a-l-aveugle-les-violonistes-ne-reconnaissent.html",
+   "Quand on cache l'étiquette, les certitudes vacillent aussi chez les musiciens."
+  ],
+  [
+   "actus/paracetamol-fabrique-en-france-roussillon-prix-boite-2027.html",
+   "En France, le vrai médicament le plus vendu contient une poudre importée. Cela doit changer en 2027."
+  ]
  ],
  "savoirs/le-pain-ne-rassit-pas-parce-qu-il-seche.html": [
-  ["savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html", "La cuisine cache d'autres réactions chimiques."]
+  [
+   "savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html",
+   "La cuisine cache d'autres réactions chimiques."
+  ]
  ],
  "savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html": [
-  ["objets/la-cafetiere-italienne.html", "Avant la tache, il y a la cafetière : à démonter en 3D."],
-  ["objets/le-sablier.html", "Des grains au sec se comportent encore autrement : dans un sablier, ils coulent toujours au même rythme."]
+  [
+   "objets/la-cafetiere-italienne.html",
+   "Avant la tache, il y a la cafetière : à démonter en 3D."
+  ],
+  [
+   "objets/le-sablier.html",
+   "Des grains au sec se comportent encore autrement : dans un sablier, ils coulent toujours au même rythme."
+  ]
  ],
  "savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html": [
-  ["podcast/non-coca-cola-n-a-pas-invente-le-pere-noel.html", "Le Père Noël a lui aussi droit à sa fausse histoire de costume."]
+  [
+   "podcast/non-coca-cola-n-a-pas-invente-le-pere-noel.html",
+   "Le Père Noël a lui aussi droit à sa fausse histoire de costume."
+  ]
  ],
  "savoirs/le-beton-romain-se-repare-seul-grace-a-des-grains-de-chaux.html": [
-  ["savoirs/le-plus-vieux-papyrus-ecrit-raconte-le-chantier-de-la-grande.html", "Un autre chantier antique, raconté par un homme qui y travaillait."]
+  [
+   "savoirs/le-plus-vieux-papyrus-ecrit-raconte-le-chantier-de-la-grande.html",
+   "Un autre chantier antique, raconté par un homme qui y travaillait."
+  ]
  ],
  "savoirs/les-diamants-ne-viennent-pas-du-charbon.html": [
-  ["savoirs/l-everest-grandit-encore-et-une-riviere-voisine-l-aide-peut.html", "La Terre travaille aussi en surface, et en altitude."]
+  [
+   "savoirs/l-everest-grandit-encore-et-une-riviere-voisine-l-aide-peut.html",
+   "La Terre travaille aussi en surface, et en altitude."
+  ]
  ],
  "savoirs/la-main-chaude-des-basketteurs.html": [
-  ["savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html", "Le hasard nous trompe souvent, la preuve dans une salle de classe."]
+  [
+   "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html",
+   "Le hasard nous trompe souvent, la preuve dans une salle de classe."
+  ]
  ],
  "savoirs/hein-le-petit-mot-qu-on-retrouve-presque-a-l-identique-dans-31.html": [
-  ["savoirs/bouba-ou-kiki-meme-des-poussins-nes-la-veille-associent-sons.html", "Certains sons semblent avoir une forme, même pour un poussin."]
+  [
+   "savoirs/bouba-ou-kiki-meme-des-poussins-nes-la-veille-associent-sons.html",
+   "Certains sons semblent avoir une forme, même pour un poussin."
+  ]
  ],
  "savoirs/les-corneilles-reconnaissent-votre-visage-et-apprennent.html": [
-  ["savoirs/les-elephants-s-appellent-par-leur-prenom.html", "Eux ne se contentent pas de se reconnaître : ils s'appellent."]
+  [
+   "savoirs/les-elephants-s-appellent-par-leur-prenom.html",
+   "Eux ne se contentent pas de se reconnaître : ils s'appellent."
+  ]
  ],
  "savoirs/une-tasse-vaut-soudain-deux-fois-plus-cher-des-qu-elle-vous.html": [
-  ["savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html", "Que devient cette valeur quand l'objet est offert ?"],
-  ["actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html", "Le matin de Noël, des propriétaires tout neufs revendaient déjà."]
+  [
+   "savoirs/les-cadeaux-de-noel-detruisent-ils-de-la-valeur.html",
+   "Que devient cette valeur quand l'objet est offert ?"
+  ],
+  [
+   "actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html",
+   "Le matin de Noël, des propriétaires tout neufs revendaient déjà."
+  ]
  ],
  "savoirs/l-effet-koulechov-un-meme-visage-semble-triste-ou-affame-selon.html": [
-  ["savoirs/l-effet-mona-lisa-existe.html", "Un autre visage impassible auquel on prête des intentions."],
-  ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Côté salles, voici ce que les Français sont allés voir à Noël."]
+  [
+   "savoirs/l-effet-mona-lisa-existe.html",
+   "Un autre visage impassible auquel on prête des intentions."
+  ],
+  [
+   "actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html",
+   "Côté salles, voici ce que les Français sont allés voir à Noël."
+  ]
  ],
  "savoirs/le-plus-vieux-papyrus-ecrit-raconte-le-chantier-de-la-grande.html": [
-  ["savoirs/le-beton-romain-se-repare-seul-grace-a-des-grains-de-chaux.html", "D'autres bâtisseurs de l'Antiquité avaient un secret dans leur mortier."]
+  [
+   "savoirs/le-beton-romain-se-repare-seul-grace-a-des-grains-de-chaux.html",
+   "D'autres bâtisseurs de l'Antiquité avaient un secret dans leur mortier."
+  ]
  ],
  "savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html": [
-  ["savoirs/le-pain-ne-rassit-pas-parce-qu-il-seche.html", "Autre idée reçue de cuisine, autre explication chimique."]
+  [
+   "savoirs/le-pain-ne-rassit-pas-parce-qu-il-seche.html",
+   "Autre idée reçue de cuisine, autre explication chimique."
+  ]
  ],
  "savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html": [
-  ["savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html", "Un autre phénomène quotidien que les physiciens discutent encore."]
+  [
+   "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html",
+   "Un autre phénomène quotidien que les physiciens discutent encore."
+  ]
  ],
  "savoirs/le-frisson-musical-le-cerveau-libere-de-la-dopamine-avant.html": [
-  ["savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html", "La musique fait frissonner. Rend-elle plus intelligent ?"]
+  [
+   "savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html",
+   "La musique fait frissonner. Rend-elle plus intelligent ?"
+  ]
  ],
  "savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html": [
-  ["savoirs/la-pleine-lune-parait-enorme-a-l-horizon.html", "Et pourtant, certains soirs, elle paraît immense."],
-  ["actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html", "Bien plus près de nous, une autre voisine de la Terre est tombée en panne à Noël 2026."]
+  [
+   "savoirs/la-pleine-lune-parait-enorme-a-l-horizon.html",
+   "Et pourtant, certains soirs, elle paraît immense."
+  ],
+  [
+   "actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html",
+   "Bien plus près de nous, une autre voisine de la Terre est tombée en panne à Noël 2026."
+  ]
  ],
  "savoirs/la-carte-de-la-langue-est-un-mythe-ne-d-un-graphique-mal-lu.html": [
-  ["savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html", "Une autre erreur que les images ont installée dans les têtes."]
+  [
+   "savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html",
+   "Une autre erreur que les images ont installée dans les têtes."
+  ]
  ],
  "savoirs/une-fleur-qui-entend-les-abeilles-sucre-son-nectar-en-trois.html": [
-  ["savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html", "Et sous terre, les plantes se parlent-elles ? Le débat est vif."]
+  [
+   "savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html",
+   "Et sous terre, les plantes se parlent-elles ? Le débat est vif."
+  ]
  ],
  "savoirs/l-effet-dunning-kruger-existe-mais-pas-sous-la-forme.html": [
-  ["savoirs/les-six-degres-de-separation.html", "Une autre expérience dont on a surtout retenu le slogan."]
+  [
+   "savoirs/les-six-degres-de-separation.html",
+   "Une autre expérience dont on a surtout retenu le slogan."
+  ]
  ],
  "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html": [
-  ["podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html", "Pourquoi l'année commence-t-elle un 1er janvier ? La réponse passe par Rome et par un roi de France."],
-  ["objets/le-sablier.html", "Avant les horloges, on mesurait déjà une durée avec du sable et un peu de verre."]
+  [
+   "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html",
+   "Pourquoi l'année commence-t-elle un 1er janvier ? La réponse passe par Rome et par un roi de France."
+  ],
+  [
+   "objets/le-sablier.html",
+   "Avant les horloges, on mesurait déjà une durée avec du sable et un peu de verre."
+  ]
  ],
  "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html": [
-  ["chiffres/noel-22-de-bebes-en-moins.html", "Dans la réalité, tous les jours de naissance ne se valent pas."]
+  [
+   "chiffres/noel-22-de-bebes-en-moins.html",
+   "Dans la réalité, tous les jours de naissance ne se valent pas."
+  ]
  ],
  "savoirs/nenuphar-s-est-longtemps-ecrit-nenufar.html": [
-  ["savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html", "Un autre mot dont on raconte mal l'origine."]
+  [
+   "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html",
+   "Un autre mot dont on raconte mal l'origine."
+  ]
  ],
  "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html": [
-  ["savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html", "Une autre légende de l'histoire des machines."]
+  [
+   "savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html",
+   "Une autre légende de l'histoire des machines."
+  ]
  ],
  "savoirs/le-point-nemo-l-endroit-le-plus-isole-de-la-planete.html": [
-  ["actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html", "Fin décembre 2026, deux astronautes ont dû réparer d'urgence la station qui survole ce point."],
-  ["savoirs/l-everest-grandit-encore-et-une-riviere-voisine-l-aide-peut.html", "De l'endroit le plus isolé au point le plus haut."]
+  [
+   "actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html",
+   "Fin décembre 2026, deux astronautes ont dû réparer d'urgence la station qui survole ce point."
+  ],
+  [
+   "savoirs/l-everest-grandit-encore-et-une-riviere-voisine-l-aide-peut.html",
+   "De l'endroit le plus isolé au point le plus haut."
+  ]
  ],
  "savoirs/le-poulpe-a-trois-coeurs.html": [
-  ["savoirs/en-hiver-les-yeux-des-rennes-virent-de-l-or-au-bleu-profond.html", "Un autre animal a une drôle d'adaptation, au fond de l'œil."]
+  [
+   "savoirs/en-hiver-les-yeux-des-rennes-virent-de-l-or-au-bleu-profond.html",
+   "Un autre animal a une drôle d'adaptation, au fond de l'œil."
+  ]
  ],
  "actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html": [],
  "chiffres/35-journalistes-tues-en-un-an.html": [],
  "chiffres/134-pour-0-contre-sur-l-esclavage.html": [],
  "chiffres/defense-6-7-milliards-au-projet-2027.html": [],
  "actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html": [
-  ["chiffres/urgences-55-minutes-en-dix-ans.html", "Avant même la question du remboursement, l'attente s'est allongée aux urgences."]
+  [
+   "chiffres/urgences-55-minutes-en-dix-ans.html",
+   "Avant même la question du remboursement, l'attente s'est allongée aux urgences."
+  ]
  ],
  "actus/conseil-de-discipline-dasen-directeur-academique-decret-lycee.html": [
-  ["chiffres/maths-les-eleves-perdent-16-points.html", "Autre inquiétude pour l'école : le niveau des élèves en maths a reculé depuis 2022."]
+  [
+   "chiffres/maths-les-eleves-perdent-16-points.html",
+   "Autre inquiétude pour l'école : le niveau des élèves en maths a reculé depuis 2022."
+  ]
  ],
  "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html": [
-  ["chiffres/le-chomage-remonte-dans-la-zone-euro.html", "En octobre 2026, le taux de chômage français dépassait la moyenne de la zone euro."]
+  [
+   "chiffres/le-chomage-remonte-dans-la-zone-euro.html",
+   "En octobre 2026, le taux de chômage français dépassait la moyenne de la zone euro."
+  ]
  ],
  "savoirs/l-eau-gazeuse-pique-la-langue.html": [
-  ["objets/le-bouchon-de-champagne.html", "Le même gaz, enfermé sous pression, peut chasser un bouchon d'un seul coup."]
+  [
+   "objets/le-bouchon-de-champagne.html",
+   "Le même gaz, enfermé sous pression, peut chasser un bouchon d'un seul coup."
+  ]
  ],
  "savoirs/les-bonnes-resolutions-marchent-mieux-qu-on-ne-le-croit.html": [
-  ["podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html", "Pourquoi prend-on ces résolutions un 1er janvier ? La date elle-même a une histoire."]
+  [
+   "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html",
+   "Pourquoi prend-on ces résolutions un 1er janvier ? La date elle-même a une histoire."
+  ]
+ ],
+ "guides/preavis-location-1-mois-ou-3-mois.html": [
+  [
+   "chiffres/le-logement-28-du-budget-des-menages.html",
+   "Le loyer pèse lourd : voici la part du logement dans le budget des ménages."
+  ]
+ ],
+ "guides/chasse-d-eau-qui-coule-en-continu.html": [
+  [
+   "objets/la-chasse-d-eau.html",
+   "Le mécanisme démonté pièce par pièce, pour voir où l'eau s'échappe."
+  ]
  ]
 }

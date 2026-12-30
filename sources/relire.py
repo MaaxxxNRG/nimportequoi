@@ -23,7 +23,7 @@ def tournure(t):
 B, R, jour = [], [], '--tout' not in sys.argv
 A = json.loads(lis('actus.json'))['actus']; der = A[0]['date']; T = json.loads(lis('titres.json')) if os.path.exists(os.path.join(I, 'titres.json')) else {}
 actus = {f"actus/{a['slug']}.html": a for a in A}; D, vus = {}, []
-FIXES = {"L'essentiel", 'À lire aussi', 'Sources', 'Ce que dit ce chiffre', 'Au programme', "Où l'écouter", "Ce qu'il faut retenir"}
+FIXES = {"L'essentiel", 'La réponse courte', 'Questions fréquentes', 'À lire aussi', 'Sources', 'Ce que dit ce chiffre', 'Au programme', "Où l'écouter", "Ce qu'il faut retenir"}
 nouveau = {os.path.relpath(f, S) for f in glob.glob(S + '/*/*.html') if f'"datePublished":"{der}' in open(f, encoding='utf-8').read()}
 nouveau |= {p for p, a in actus.items() if a['date'] == der}
 for f in sorted(glob.glob(S + '/**/*.html', recursive=True)):
@@ -40,9 +40,9 @@ for f in sorted(glob.glob(S + '/**/*.html', recursive=True)):
     if any(b - a > 1 for a, b in zip(n, n[1:])): B.append(f'{p} : niveau de titre sauté')
     if p != 'recherche.html' and 'rel="canonical"' not in h: B.append(f'{p} : pas d\'adresse canonique')
     if p != 'index.html' and len(set(H2)) != len(H2): B.append(f'{p} : deux intertitres identiques')
-    if not re.match(r'(?:actus|savoirs|objets|chiffres|podcast)/', p): continue
+    if not re.match(r'(?:actus|savoirs|objets|chiffres|podcast|guides)/', p): continue
     grand = lambda t: {re.sub(r's$', '', w) for w in re.findall(r'[a-zà-ÿ0-9]{4,}', t.lower())}
-    if p.startswith('actus/') and not grand(ti.split(' | ')[0]) & grand(h1): B.append(f'{p} : le titre Google et le titre de la page n\'ont aucun mot en commun')
+    if p.startswith(('actus/', 'guides/')) and not grand(ti.split(' | ')[0]) & grand(h1): B.append(f'{p} : le titre Google et le titre de la page n\'ont aucun mot en commun')
     if jour and p not in nouveau: continue
     vus.append(p); print(f'\n{p}\n  Google : {ti}\n  Titre  : {h1}\n  Descr. : {de}'); print(''.join(f'  Inter  : {t}\n' for t in H2), end='')
     q = x(r'<p id="question">(.*?)</p>')

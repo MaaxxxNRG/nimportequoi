@@ -3,7 +3,7 @@
 Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et des fichiers de données.
 
 ## 1. Préparer le dossier
-`atelier/atelier.json` contient `construire.mjs`, `mini.mjs`, `textes.js`, `planche.html`, `style.css`, `site.js`, `couvertures.py`, `vignette.py`, `verifier.py`, `partage.py`, `liens.json`, `titres.json`, `relire.py`, `titre.ttf` et ce fichier. À déplier dans un dossier vide. À côté, il faut aussi `actus.json`, `data.js`, `podcast.js`, `podcast-infos.js`, `savoirs.json` et `empreintes.json` (= `atelier/empreintes.json`, l'état du site en ligne).
+`atelier/atelier.json` contient `construire.mjs`, `mini.mjs`, `textes.js`, `planche.html`, `style.css`, `site.js`, `couvertures.py`, `vignette.py`, `verifier.py`, `partage.py`, `liens.json`, `titres.json`, `relire.py`, `titre.ttf` et ce fichier. À déplier dans un dossier vide. (depuis le 30 décembre 2026, il contient aussi `guides.json` et `outils.js`, la Toolbox). À côté, il faut aussi `actus.json`, `data.js`, `podcast.js`, `podcast-infos.js`, `savoirs.json` et `empreintes.json` (= `atelier/empreintes.json`, l'état du site en ligne).
 
 ## 2. Commandes
 - `python3 couvertures.py` : photos de Une et infographies (demande Pillow).
@@ -180,3 +180,15 @@ Une tâche à part les prépare chaque matin, après l'édition. Elle ne publie 
 - Pour que les slides restent lisibles : `court` d'un savoir commence par une phrase de 105 signes au plus quand c'est naturel ; un objet a 4 ou 5 étapes, titre de 40 signes au plus, texte de 200 signes au plus.
 - Le dossier `reseaux/` vit seulement dans le dépôt GitHub (`sources/reseaux/`), pas dans l'artefact du site. Les images des posts ne vont ni dans le dépôt, ni sur le site.
 - `reseaux/visuels.json`, facultatif, remplace un texte trop long sur les slides sans toucher au site : {"AAAA-MM-JJ": {"savoir": {"titre": "…", "legende": "…", "texte": ["slide 2", "slide 3"]}, "objet": {"question": "…", "etapes": [{"t": 0, "titre": "…", "txt": "…"}, …]}}}. `etapes` se donne en entier, avec les mêmes `t`.
+
+## 17. La Toolbox : les guides pratiques (demande de Max, 30 décembre 2026)
+Des guides très longs, faits pour être trouvés sur Google. Un guide = une recherche. Ils sont dans `guides.json` (liste `guides`, les plus récents d'abord), le style est le lilas, l'adresse `guides/<slug>.html`.
+- **Avant d'écrire** : la recherche visée (`recherche`) n'est celle d'aucune autre page du site (`pages-du-site.txt`). Regarde les suggestions de Google sur le sujet et les premières pages de résultats : le guide doit apporter ce qu'elles n'ont pas (un calcul, un calculateur, un modèle à copier, une règle toute récente, un tableau qui tranche). Rien à apporter ? On change de sujet.
+- **Champs** : `slug`, `date`, `heure`, `maj` (seulement après une vraie mise à jour), `verifie` (jour où les informations ont été contrôlées), `sujet`, `dossier` (louer, maison, travail, argent, papiers, cuisine, numerique, jardin), `recherche`, `titre` (110 signes au plus), `seo` (50 à 62), `desc` (70 à 160), `chapo`, `visuel` {gros, legende} (un chiffre ou deux mots, plus une ligne), `reponse` (40 à 70 mots, complète à elle seule), `retenir` (3 phrases), `corps`, `faq` (4 à 6 vraies questions tirées des suggestions de Google, sans répéter le corps), `note`, `sources` (4 au moins, toutes ouvertes).
+- **Blocs du corps** : paragraphe, "## …", "### …", {table, legende}, {liste, ordre}, {etapes: [[titre, texte]…]}, {alerte, texte}, {lettre: titre, lignes: […]} (avec bouton Copier), {outil: "preavis" ou "fuite"}. Un nouveau calculateur se déclare dans `OUTILS` (construire.mjs) et se calcule dans `outils.js`.
+- **Longueur** : 1 800 mots au moins, 2 500 à 3 500 si le sujet le demande. Jamais de remplissage : une phrase qui n'aide pas à agir sort.
+- **Sources** : la source officielle d'abord (Service Public, Légifrance, ministères, Ameli, Ademe). Chaque règle, prix ou délai est confirmé par deux sources, avec sa date. Un point incertain est écrit comme tel. Prix et droits : `verifie` à jour.
+- **Sécurité** : électricité, gaz, produits ménagers, santé, droit : l'avertissement vient avant les étapes, et le guide dit quand appeler un professionnel.
+- **Liens** : au moins un lien interne dans le texte, un ou deux encarts, et un à trois encarts posés sur d'anciennes pages vers le nouveau guide (section 8). Les guides d'un même dossier se citent entre eux.
+- **Rythme** : Google sanctionne les pages produites en masse sans valeur ajoutée. Aucun quota ne justifie un guide faible.
+- `verifier.py` contrôle la longueur, la réponse courte, les sources et les recherches en double. La relecture de la section 12 s'applique en entier.
