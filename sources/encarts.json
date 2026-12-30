@@ -1,11 +1,15 @@
 {
+ "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html": [
+  ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Le pape Grégoire XIII a supprimé dix jours : voici ce que cela a changé, pays par pays."],
+  ["objets/le-sablier.html", "Avant le compte à rebours, on regardait aussi le temps couler, grain après grain."]
+ ],
  "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html": [
   ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Les salles se remplissent, mais tous les films n'en profitent pas de la même façon."],
   ["chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html", "La facture s'est allégée. Voici ce que paient les ménages allemands pour le même kilowattheure."]
  ],
  "objets/le-sablier.html": [
   ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Mesurer le temps est une chose. Le ranger dans un calendrier a coûté dix jours à l'Europe."],
-  ["savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html", "D'autres grains minuscules, ceux du café, se déplacent aussi d'une drôle de façon."]
+  ["podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html", "À minuit, le 31 décembre, on compte les secondes. Le choix de cette date a une longue histoire."]
  ],
  "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html": [
   ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un départ de l'entreprise pose aussi la question du chômage : les règles viennent de changer."],
@@ -355,7 +359,7 @@
   ["savoirs/les-six-degres-de-separation.html", "Une autre expérience dont on a surtout retenu le slogan."]
  ],
  "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html": [
-  ["savoirs/nos-ancetres-dormaient-ils-en-deux-fois.html", "Le temps de nos ancêtres réserve d'autres surprises, la nuit."],
+  ["podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html", "Pourquoi l'année commence-t-elle un 1er janvier ? La réponse passe par Rome et par un roi de France."],
   ["objets/le-sablier.html", "Avant les horloges, on mesurait déjà une durée avec du sable et un peu de verre."]
  ],
  "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html": [
@@ -389,5 +393,8 @@
  ],
  "savoirs/l-eau-gazeuse-pique-la-langue.html": [
   ["objets/le-bouchon-de-champagne.html", "Le même gaz, enfermé sous pression, peut chasser un bouchon d'un seul coup."]
+ ],
+ "savoirs/les-bonnes-resolutions-marchent-mieux-qu-on-ne-le-croit.html": [
+  ["podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html", "Pourquoi prend-on ces résolutions un 1er janvier ? La date elle-même a une histoire."]
  ]
 }

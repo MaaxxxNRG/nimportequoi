@@ -50,5 +50,12 @@ window.EPISODES=[
    summary:"Au réveillon, il y a toujours quelqu'un pour affirmer que Coca-Cola a inventé le Père Noël rouge. Même la marque dit le contraire. De saint Nicolas de Myre au poème de 1823, du dessinateur Thomas Nast aux vraies publicités Coca-Cola, l'histoire du personnage, avec un détour par Dijon, où l'on a brûlé le Père Noël en 1951.",
    audio:"https://audio.ausha.co/zA8a3HVKwLp0.mp3",cover:"https://image.ausha.co/wtmdhvNV8oD7CTyL6x8D9t3ZnjPhWkOOJKkazBXy_400x400.jpeg",
    url:"https://smartlink.ausha.co/n-importe-quoi/coca-invente-pere-noel",
+   related:[]},
+  {n:6,status:"en ligne",date:"2026-12-30",secs:2819,dur:"46 min",theme:"Histoire",
+   title:"Pourquoi fête-t-on le nouvel an le 1er janvier ?",
+   hook:"Une date sans aucun sens astronomique, fixée par des consuls romains, puis par un roi de France.",
+   summary:"Le 1er janvier ne correspond à aucun événement dans le ciel. Max remonte de la fête babylonienne de l'Akitu au compte à rebours de Times Square, en passant par les consuls romains, l'année de 445 jours de Jules César, l'édit de Roussillon de Charles IX et les dix jours supprimés par le pape Grégoire XIII. Avec, au passage, l'histoire du mot réveillon et ce que dit la science des bonnes résolutions.",
+   audio:"https://audio.ausha.co/9pZWjfEWdVwW.mp3",cover:"https://image.ausha.co/bj4zmsDMCteKAHufBZ5aXQ07R0UBVzH5xOfAD5hV_400x400.jpeg",
+   url:"https://smartlink.ausha.co/n-importe-quoi/pourquoi-nouvel-an-janvier",
    related:[]}
 ];
