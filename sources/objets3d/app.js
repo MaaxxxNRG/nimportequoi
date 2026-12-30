@@ -187,11 +187,20 @@ toile.addEventListener('keydown', e => { const k = { ArrowLeft: -.12, ArrowRight
 /* ── Boucle : on ne dessine que si quelque chose change ── */
 const taille = new ResizeObserver(() => {
   const r = $('scene').getBoundingClientRect(); if (!R || !r.width || (r.width === W && r.height === H)) return;
-  W = r.width; H = r.height; R.setSize(W, H, false); plume.taille(W, H); cam.aspect = W / H; cam.updateProjectionMatrix(); if (M) viser(null, true);
+  W = r.width; H = r.height; finesse(); cam.aspect = W / H; cam.updateProjectionMatrix(); if (M) viser(null, true);
 }); taille.observe($('scene'));
 const guet = new IntersectionObserver(e => { visible = e.at(-1).isIntersecting; sale = true; }); guet.observe($('scene'));
 let avant = 0;
-function image(n) { requestAnimationFrame(image); const dt = Math.min(.05, (n - avant) / 1000); avant = n; if (visible) pas(dt); }
+// Si l'animation saccade (moins de 40 images par seconde), on dessine un peu moins fin. Si ça n'y change rien, on revient en arrière.
+let q = 1, qAvant = 1, essai = 0, stable = false, nb = 0, somme = 0, dessine = false;
+function finesse() { R.setPixelRatio(Math.max(1, Math.min(devicePixelRatio, 2) * q)); R.setSize(W, H, false); plume.taille(W, H, q); sale = true; }
+function mesurer(ms) {
+  if (stable) return; if (ms > 1000 || !dessine) { nb = somme = 0; return; }
+  somme += ms; if (++nb < 40) return; const m = somme / nb; nb = somme = 0;
+  if (essai && m > essai * .9) { q = qAvant; stable = true; finesse(); return; }
+  essai = 0; if (m > 25 && q > .5) { essai = m; qAvant = q; q *= .75; finesse(); }
+}
+function image(n) { requestAnimationFrame(image); const dt = Math.min(.05, (n - avant) / 1000); if (visible) { mesurer(n - avant); dessine = false; } avant = n; if (visible) pas(dt); }
 function pas(dt) {
   if (!M || !W) return;
   tps += dt;
@@ -203,7 +212,7 @@ function pas(dt) {
   eclateC = Math.abs(eclate - eclateC) < .002 ? eclate : lerp(eclateC, eclate, v); coupeC = Math.abs(coupe - coupeC) < .004 ? coupe : lerp(coupeC, coupe, v);
   ctl.update();
   const coule = !calme && t > .1 && t < .999 && (F.id === 'cafetiere' || F.id === 'chasse-eau' || F.coule);
-  if (sale || coule) { sale = false; rendre(); }
+  if (sale || coule) { sale = false; dessine = true; rendre(); }
 }
 function rendre() {
   M.maj(t, tps, eclateC, option);

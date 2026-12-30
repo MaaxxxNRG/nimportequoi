@@ -14,7 +14,9 @@ const volume = (s, f) => { let v = 0; for (let i = 1; i <= N; i++) { const h = (
 const inverse = (g, v, a, b) => { for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (g(m) < v) a = m; else b = m; } return (a + b) / 2; };
 const PLEIN = volume(dessus(Y0), sol);
 // Contour fermé entre le fond f et la surface s
-const contour = (s, f) => { let k = 0; while (k < N && s[k + 1] > f[k + 1]) k++; const p = []; for (let i = 0; i <= k; i++) p.push([RS[i], f[i]]); if (k < N) { const a = s[k] - f[k], b = f[k + 1] - s[k + 1], u = a / (a + b); p.push([RS[k] + (RS[k + 1] - RS[k]) * u, f[k] + (f[k + 1] - f[k]) * u]); } for (let i = k; i >= 0; i--) p.push([RS[i], Math.max(s[i], f[i] + .002)]); return p; };
+const contour = (s, f) => { let k = 0; while (k < N && s[k + 1] > f[k + 1]) k++; const p = []; for (let i = 0; i <= k; i++) p.push([RS[i], f[i]]); if (k < N) { const a = s[k] - f[k], b = f[k + 1] - s[k + 1], u = a / (a + b); p.push([RS[k] + (RS[k + 1] - RS[k]) * u, f[k] + (f[k + 1] - f[k]) * u]); } for (let i = k; i >= 0; i--) p.push([RS[i], Math.max(s[i], f[i] + .002)]); return leger(p); };
+// Les points alignés ne changent rien à la forme : on les retire, le sable se recalcule bien plus vite.
+const leger = p => { const o = [p[0]]; for (let a = 0; a < p.length - 1;) { let b = a + 1; for (let c = a + 2; c < p.length; c++) { const [x, y] = p[a], dx = p[c][0] - x, dy = p[c][1] - y, l = Math.hypot(dx, dy) || 1e-9; let ok = true; for (let i = a + 1; i < c && ok; i++) ok = Math.abs((p[i][0] - x) * dy - (p[i][1] - y) * dx) / l < .003; if (!ok) break; b = c; } o.push(p[b]); a = b; } return o; };
 
 export default function sablier() {
   const A = atelier(), deux = (g, prof, m) => { const L = [tour(prof, m(), coupe), capot(tour(prof, m(), part))]; g.add(...L); return L; };

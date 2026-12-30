@@ -36,12 +36,8 @@ export function extr(shape, depth, bevel = .03) {
 export function tour(profil, m, { segs = 96, start = 0, len = Math.PI * 2 } = {}) {
   const g = new T.Group();
   const pts = [...profil, profil[0]].map(p => new T.Vector2(Math.max(p[0], .0001), p[1]));
-  let geo = new T.LatheGeometry(pts, segs, start, len);
-  if (!m.userData.plat) { // arêtes nettes le long du profil, courbe lisse autour
-    const parts = [];
-    for (let i = 0; i < pts.length - 1; i++) parts.push(new T.LatheGeometry([pts[i], pts[i + 1]], segs, start, len));
-    geo = fusion(parts);
-  }
+  // arêtes nettes le long du profil, courbe lisse autour
+  const geo = m.userData.plat ? new T.LatheGeometry(pts, segs, start, len) : revolution(pts, segs, start, len);
   g.add(mesh(geo, m));
   if (len < Math.PI * 2 - .01) {
     const tr = m.clone(); tr.uniforms.uPlat.value = false; tr.userData.plat = false; tr.uniforms.uC.value = 1;
@@ -49,17 +45,18 @@ export function tour(profil, m, { segs = 96, start = 0, len = Math.PI * 2 } = {}
   }
   return g;
 }
-function fusion(list) {
-  const P = [], N = [], I = []; let o = 0;
-  for (const g of list) {
-    P.push(...g.attributes.position.array); N.push(...g.attributes.normal.array);
-    for (const i of g.index.array) I.push(i + o);
-    o += g.attributes.position.count; g.dispose();
+// Surface de révolution d'un seul bloc : une bande par segment du profil, sans créer d'objet intermédiaire.
+function revolution(pts, segs, start, len) {
+  const n = pts.length - 1, L = segs + 1, P = new Float32Array(n * L * 6), N = new Float32Array(n * L * 6), I = new Uint32Array(n * segs * 6), S = [], C = [];
+  for (let i = 0; i < L; i++) { const a = start + i / segs * len; S.push(Math.sin(a)); C.push(Math.cos(a)); }
+  let o = 0, q = 0;
+  for (let k = 0; k < n; k++) {
+    const a = pts[k], b = pts[k + 1], l = Math.hypot(b.x - a.x, b.y - a.y) || 1, nr = (b.y - a.y) / l, ny = (a.x - b.x) / l, base = k * L * 2;
+    for (let i = 0; i < L; i++) for (const p of [a, b]) { P[o] = p.x * S[i]; P[o + 1] = p.y; P[o + 2] = p.x * C[i]; N[o] = nr * S[i]; N[o + 1] = ny; N[o + 2] = nr * C[i]; o += 3; }
+    for (let i = 0; i < segs; i++) { const v = base + i * 2; I[q++] = v; I[q++] = v + 2; I[q++] = v + 1; I[q++] = v + 3; I[q++] = v + 1; I[q++] = v + 2; }
   }
   const g = new T.BufferGeometry();
-  g.setAttribute('position', new T.Float32BufferAttribute(P, 3));
-  g.setAttribute('normal', new T.Float32BufferAttribute(N, 3));
-  g.setIndex(I); return g;
+  g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setAttribute('normal', new T.BufferAttribute(N, 3)); g.setIndex(new T.BufferAttribute(I, 1)); return g;
 }
 
 // Liquide dont la forme suit le récipient : profil(niveau) redonne la section.

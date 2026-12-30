@@ -88,7 +88,7 @@ export function dessinateur(R) {
   q.frustumCulled = false; const Q = new T.Scene(); Q.add(q); const vide = new T.Color(0); let id = 0;
   return {
     encre: q.material.uniforms.uEncre.value,
-    taille(w, h) { const k = Math.min(2.5, Math.max(2, devicePixelRatio)); G.setSize(w * k, h * k); q.material.uniforms.uPx.value.set(1 / w, 1 / h); },
+    taille(w, h, fin = 1) { const k = Math.max(1, Math.min(2.5, Math.max(2, devicePixelRatio)) * fin); G.setSize(w * k, h * k); q.material.uniforms.uPx.value.set(1 / w, 1 / h); },
     rendre(scene, cam) {
       const rang = [];
       scene.traverse(o => { // passe 1 : relief (normale, distance, numéro de pièce)
