@@ -6,6 +6,237 @@ if(BIRTHS.length!==61||DEATHS.length!==61) console.warn("Série démographique i
 
 window.DAYS=[
 {
+ "date": "2026-12-30",
+ "kind": "bilan",
+ "theme": "Bilan 2026",
+ "field": [
+  "#7ee08a",
+  "#1d5b2a"
+ ],
+ "src": [
+  "Bilan 2026",
+  "8 chiffres de l'année"
+ ],
+ "title": "L'année 2026 a apporté huit bonnes nouvelles",
+ "lede": "Prix, santé, train : ces bonnes nouvelles reposent sur des chiffres officiels.",
+ "card": "Bilan 2026 : huit bonnes nouvelles de l'année",
+ "ig": {
+  "ro": [
+   [
+    "+22,4 %",
+    "d'entrées au cinéma en 2026"
+   ],
+   [
+    "−7 %",
+    "sur le prix du kWh en un an"
+   ],
+   [
+    "85,9 ans",
+    "d'espérance de vie pour les femmes"
+   ]
+  ],
+  "chartCaption": "",
+  "big": "+22,4 %",
+  "bigLabel": "Les entrées au cinéma ont augmenté de 22,4 % de janvier à novembre 2026.",
+  "why": "En 2026, la facture d'électricité s'est allégée, les trains et les salles de cinéma se sont remplis, et les cambriolages ont reculé. Chacun de ces huit chiffres est vérifié auprès de sa source officielle."
+ },
+ "data": {
+  "tone": "pos",
+  "year": "2026",
+  "items": [
+   {
+    "v": "−7 %",
+    "dir": "down",
+    "w": "Prix de l'électricité des ménages",
+    "d": "Au 1er semestre 2026, un ménage payait en moyenne 24,9 centimes le kWh, taxes comprises, soit 7 % de moins qu'un an plus tôt.",
+    "s": "Eurostat",
+    "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261030-2"
+   },
+   {
+    "v": "85,9 ans",
+    "dir": "up",
+    "w": "Espérance de vie des femmes",
+    "d": "En 2025, l'espérance de vie à la naissance atteint 85,9 ans pour les femmes et 80,3 ans pour les hommes, 0,1 an de plus qu'en 2024.",
+    "s": "Insee",
+    "u": "https://www.insee.fr/fr/statistiques/8721209"
+   },
+   {
+    "v": "+4 %",
+    "dir": "up",
+    "w": "Voyageurs dans les trains",
+    "d": "Les voyageurs ont parcouru 118 milliards de kilomètres en train en 2025, 4 % de plus qu'en 2024 : c'est un quatrième record d'affilée.",
+    "s": "ART",
+    "u": "https://www.autorite-transports.fr/wp-content/uploads/2026/06/art-bilan-ferroviaire-france-premiers-chiffres-2025.pdf"
+   },
+   {
+    "v": "+22,4 %",
+    "dir": "up",
+    "w": "Entrées au cinéma",
+    "d": "De janvier à novembre 2026, les salles ont vendu 165,55 millions d'entrées, contre 135,29 millions sur la même période de 2025.",
+    "s": "CNC",
+    "u": "https://www.cnc.fr/professionnels/communiques-de-presse/avec-plus-de-165-millions-dentree-fin-novembre-la-frequentation-depasse-deja-celle-de-lannee-2025_2711476"
+   },
+   {
+    "v": "−3 %",
+    "dir": "down",
+    "w": "Cambriolages de logements",
+    "d": "Police et gendarmerie ont enregistré 3 % de cambriolages de logements de moins en 2025 qu'en 2024, selon le service statistique de l'Intérieur.",
+    "s": "SSMSI",
+    "u": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental"
+   },
+   {
+    "v": "−2,1 %",
+    "dir": "down",
+    "w": "Émissions de gaz à effet de serre",
+    "d": "La France a émis 359 millions de tonnes équivalent CO2 en 2025, hors puits de carbone, contre 367 millions en 2024.",
+    "s": "Citepa",
+    "u": "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf"
+   },
+   {
+    "v": "−0,7 pt",
+    "dir": "down",
+    "w": "Jeunes sortis de l'école sans diplôme",
+    "d": "En 2025, 7,2 % des 18-24 ans avaient quitté l'école sans CAP, BEP ni bac et sans formation en cours, contre 7,9 % en 2024.",
+    "s": "Insee",
+    "u": "https://www.insee.fr/fr/statistiques/8992675"
+   },
+   {
+    "v": "692 GW",
+    "dir": "up",
+    "w": "Renouvelables installées dans le monde",
+    "d": "Le monde a installé 692 gigawatts de capacités renouvelables en 2025, un record : le parc mondial a grandi de 15,5 % en un an.",
+    "s": "Irena",
+    "u": "https://www.zawya.com/en/press-release/research-and-studies/near-700-gw-surge-in-2025-proves-renewable-energy-resilience-dize36ne"
+   }
+  ]
+ },
+ "prose": [
+  "Une année de chiffres ne se résume pas aux hausses de prix et aux records de chaleur. En 2026, plusieurs indicateurs publiés par la statistique publique sont allés dans le bon sens pour la vie de tous les jours : une facture d'électricité plus légère, des trains mieux remplis, des salles de cinéma qui retrouvent leur public, moins de cambriolages et une espérance de vie qui progresse encore.",
+  "Datactu a retenu huit de ces bonnes nouvelles, chacune confirmée par sa source officielle et par un deuxième organisme ou média. La plupart comparent la dernière année publiée à la précédente : 2025 face à 2024 pour les bilans annuels parus en 2026, et 2026 face à 2025 quand les données de l'année en cours existent déjà, comme pour le cinéma ou l'électricité.",
+  {
+   "h": "Le prix de l'électricité a baissé de 7 % en un an"
+  },
+  "Selon Eurostat, un ménage français payait en moyenne 24,9 centimes le kilowattheure au premier semestre 2026, taxes et abonnement compris. C'est 7 % de moins qu'au premier semestre 2025, et 3 % de moins qu'au second semestre 2025. Le prix français reste aussi inférieur à la moyenne de l'Union européenne, qui atteint 28,3 centimes. Ces moyennes valent pour une consommation de 2 500 à 5 000 kWh par an : la baisse réelle dépend du contrat et du fournisseur de chacun.",
+  {
+   "h": "L'espérance de vie a atteint un niveau record en 2025"
+  },
+  "D'après le bilan démographique de l'Insee publié le 13 janvier 2026, l'espérance de vie à la naissance atteint 85,9 ans pour les femmes et 80,3 ans pour les hommes en 2025. Elle gagne 0,1 an pour les deux sexes et atteint, selon l'Insee, un niveau historiquement élevé. En 2024, les Françaises vivaient déjà plus longtemps que la moyenne des Européennes, 85,8 ans contre 84,4 ans. Le gain reste modeste, et ces chiffres sont encore provisoires.",
+  {
+   "h": "Les trains ont battu leur record de fréquentation en 2025"
+  },
+  "Selon les premiers chiffres de l'Autorité de régulation des transports (ART), les voyageurs ont parcouru 118 milliards de kilomètres en train en France en 2025, soit 4 % de plus qu'en 2024. C'est le quatrième record d'affilée. Les RER progressent de 6 %, et l'Île-de-France dépasse pour la première fois son niveau de 2019. Les trains sont aussi mieux remplis : 52 % des places sont occupées en moyenne, près de 77 % dans les TGV. Seule ombre au tableau, les retards des TGV ont un peu augmenté.",
+  {
+   "h": "Les salles de cinéma ont retrouvé leur public en 2026"
+  },
+  "Du 1er janvier au 30 novembre 2026, les salles françaises ont vendu 165,55 millions d'entrées, contre 135,29 millions sur la même période de 2025, soit 22,4 % de plus, selon le Centre national du cinéma (CNC). Fin novembre, 2026 avait déjà dépassé toute l'année 2025, qui s'était arrêtée à 156,2 millions d'entrées. Le mois d'août a même établi un record depuis 1980. Les chiffres de décembre ne sont pas encore connus, et ceux de novembre restent des estimations, fiables à 5 % près.",
+  {
+   "h": "Les cambriolages de logements ont reculé de 3 % en 2025"
+  },
+  "Le service statistique du ministère de l'Intérieur (SSMSI) a recensé 3 % de cambriolages de logements de moins en 2025 qu'en 2024. D'autres vols reculent aussi : les vols de véhicules baissent de 9 %, et les vols avec armes de 7 %. Ces chiffres ne comptent que les faits enregistrés par la police et la gendarmerie, et un cambriolage qui n'a pas été déclaré n'y figure pas. Le risque reste plus élevé dans les grandes villes, rappelle Dégrouptest à partir de l'atlas départemental publié en juillet 2026.",
+  {
+   "h": "La France a émis moins de gaz à effet de serre en 2025"
+  },
+  "Selon le rapport Secten 2026 du Citepa, l'organisme chargé de l'inventaire officiel, la France a émis 359 millions de tonnes équivalent CO2 en 2025, hors puits de carbone, contre 367 millions en 2024. La baisse atteint 2,1 %, soit 7,6 millions de tonnes de moins. Une première estimation, publiée en avril, ne donnait que 1,5 % de baisse. Le ministère chargé de l'écologie parle pourtant d'une baisse légère, qui met en risque les objectifs climatiques du pays : le progrès est réel, mais trop lent.",
+  {
+   "h": "Moins de jeunes ont quitté l'école sans diplôme en 2025"
+  },
+  "En 2025, 7,2 % des jeunes de 18 à 24 ans étaient des « sortants précoces » : ils ne suivaient plus d'études ni de formation, et n'avaient ni CAP, ni BEP, ni bac. Ils étaient 7,9 % un an plus tôt, selon l'Insee et le ministère de l'Éducation nationale. Les garçons restent plus concernés que les filles, 8,7 % contre 5,6 %. Dans « L'état de l'École 2026 », le ministère rappelle que cette part a été divisée par cinq depuis la fin des années 1970.",
+  {
+   "h": "Le monde a installé un record d'énergies renouvelables en 2025"
+  },
+  "D'après l'Agence internationale pour les énergies renouvelables (Irena), le monde a ajouté 692 gigawatts de capacités renouvelables en 2025, un record. Le parc mondial a grandi de 15,5 % et atteint 5 149 GW. Le solaire en fournit l'essentiel, avec 511 GW, devant l'éolien, avec 159 GW. Les renouvelables représentent 85,6 % des nouvelles capacités électriques de l'année. Une capacité installée ne dit pas combien d'électricité est produite, et l'Irena a ensuite révisé le total à 693 GW en juillet.",
+  "Ces huit chiffres ne gomment pas le reste de l'année, et certains progrès restent fragiles, à commencer par la baisse des émissions, jugée trop lente. Ils montrent pourtant que des tendances de fond tiennent bon : on vit un peu plus longtemps, on prend davantage le train, on retourne au cinéma et on paie son électricité un peu moins cher. Rendez-vous demain, 31 décembre, pour l'autre colonne du bilan, celle des mauvaises nouvelles."
+ ],
+ "sources": [
+  {
+   "t": "Eurostat, Household electricity prices ease in 1st half of 2026",
+   "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261030-2",
+   "d": "Source officielle : prix de l'électricité des ménages par pays, 30 octobre 2026."
+  },
+  {
+   "t": "Euronews, Dans l'UE, les factures d'électricité et de gaz des ménages ont reculé au 1er semestre 2026",
+   "u": "https://fr.euronews.com/2026/11/12/dans-lue-les-factures-delectricite-et-de-gaz-des-menages-ont-recule-au-1er-semestre-2026",
+   "d": "Recoupement : 24,9 € les 100 kWh en France, −7 % en un an (12 novembre 2026)."
+  },
+  {
+   "t": "Insee, Bilan démographique 2025 (Insee Première n° 2087)",
+   "u": "https://www.insee.fr/fr/statistiques/8721209",
+   "d": "Source officielle : espérance de vie à la naissance en 2025, publiée le 13 janvier 2026."
+  },
+  {
+   "t": "Vidal, La baisse des naissances s'est poursuivie en 2025 en France",
+   "u": "https://www.vidal.fr/actualites/37334-la-baisse-des-naissances-s-est-poursuivie-en-2025-en-france-les-deces-sont-desormais-plus-nombreux-insee.html",
+   "d": "Recoupement : 85,9 ans pour les femmes, 80,3 ans pour les hommes (15 janvier 2026)."
+  },
+  {
+   "t": "Autorité de régulation des transports, Marché du transport ferroviaire, premiers chiffres 2025 (PDF)",
+   "u": "https://www.autorite-transports.fr/wp-content/uploads/2026/06/art-bilan-ferroviaire-france-premiers-chiffres-2025.pdf",
+   "d": "Source officielle : fréquentation, occupation et ponctualité des trains en 2025."
+  },
+  {
+   "t": "L'Écho touristique, Le rail français face à son succès",
+   "u": "https://www.lechotouristique.com/article/le-rail-francais-face-a-son-succes-rames-pleines-offre-stagnante-et-prix-contrastes",
+   "d": "Recoupement : quatrième record consécutif de fréquentation (25 juin 2026)."
+  },
+  {
+   "t": "CNC, Avec plus de 165 millions d'entrées fin novembre, la fréquentation dépasse déjà celle de l'année 2025",
+   "u": "https://www.cnc.fr/professionnels/communiques-de-presse/avec-plus-de-165-millions-dentree-fin-novembre-la-frequentation-depasse-deja-celle-de-lannee-2025_2711476",
+   "d": "Source officielle : entrées en salles de janvier à novembre 2026."
+  },
+  {
+   "t": "The Media Leader, Les salles ont déjà dépassé 2025 avec 165,55 millions d'entrées",
+   "u": "https://fr.themedialeader.com/les-salles-ont-deja-depasse-2025-avec-16555-millions-dentrees/",
+   "d": "Recoupement des chiffres du CNC."
+  },
+  {
+   "t": "Ministère de l'Intérieur, Insécurité et délinquance en 2025 : bilan statistique et atlas départemental",
+   "u": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental",
+   "d": "Source officielle : −3 % de cambriolages de logements (9 juillet 2026)."
+  },
+  {
+   "t": "Vie publique, Insécurité et délinquance : les premiers chiffres pour 2025",
+   "u": "https://www.vie-publique.fr/en-bref/301862-insecurite-et-delinquance-les-premiers-chiffres-pour-2025",
+   "d": "Recoupement : cambriolages −3 %, vols de véhicules −9 %, vols avec armes −7 %."
+  },
+  {
+   "t": "Dégrouptest, Les cambriolages ont reculé en 2025",
+   "u": "https://www.degrouptest.com/actualite/cambriolages-recul-2025-ssmsi-disparites-regionales",
+   "d": "Recoupement et écarts entre territoires (8 août 2026)."
+  },
+  {
+   "t": "Citepa, Secten 2026, synthèse et messages clés (PDF)",
+   "u": "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf",
+   "d": "Source officielle : 367 Mt CO2e en 2024, 359 Mt CO2e estimées en 2025, −2,1 %."
+  },
+  {
+   "t": "Ministère de la Transition écologique, fiche Secten 2026 (PDF)",
+   "u": "https://www.ecologie.gouv.fr/sites/default/files/documents/Fiche_SECTEN_2026_V4_mini-site_SNBC_clean.pdf",
+   "d": "Recoupement : 359,4 Mt CO2e en 2025 hors puits de carbone."
+  },
+  {
+   "t": "Insee, Niveau de formation (sortants précoces)",
+   "u": "https://www.insee.fr/fr/statistiques/8992675",
+   "d": "Source officielle : 7,2 % de sortants précoces en 2025, 7,9 % en 2024 (7 décembre 2026)."
+  },
+  {
+   "t": "Ministère de l'Éducation nationale (DEPP), L'état de l'École 2026 (PDF)",
+   "u": "https://www.education.gouv.fr/sites/default/files/document/l-tat-de-l-cole-2026-523020.pdf",
+   "d": "Recoupement : 7 % de sortants précoces en 2025."
+  },
+  {
+   "t": "Irena, Near-700 GW surge in 2025 proves renewable energy resilience (communiqué)",
+   "u": "https://www.zawya.com/en/press-release/research-and-studies/near-700-gw-surge-in-2025-proves-renewable-energy-resilience-dize36ne",
+   "d": "Source officielle : 692 GW ajoutés en 2025, +15,5 %, 5 149 GW au total."
+  },
+  {
+   "t": "Anadolu Agency, Global renewable capacity up 15.5% with record growth, IRENA says",
+   "u": "https://www.aa.com.tr/en/energy/renewable/global-renewable-capacity-up-155-with-record-growth-irena-says/56030",
+   "d": "Recoupement : 692 GW, dont 511 GW de solaire et 159 GW d'éolien (1er avril 2026)."
+  }
+ ],
+ "caveat": "Les années de référence diffèrent selon les chiffres : 2025 face à 2024 pour la plupart des bilans annuels publiés en 2026, janvier à novembre 2026 pour le cinéma, premier semestre 2026 pour l'électricité. Plusieurs valeurs sont provisoires et peuvent être révisées."
+},
+{
  "date": "2026-12-29",
  "kind": "bars",
  "theme": "Santé",

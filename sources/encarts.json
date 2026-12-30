@@ -1,4 +1,8 @@
 {
+ "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html": [
+  ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Les salles se remplissent, mais tous les films n'en profitent pas de la même façon."],
+  ["chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html", "La facture s'est allégée. Voici ce que paient les ménages allemands pour le même kilowattheure."]
+ ],
  "objets/le-sablier.html": [
   ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Mesurer le temps est une chose. Le ranger dans un calendrier a coûté dix jours à l'Europe."],
   ["savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html", "D'autres grains minuscules, ceux du café, se déplacent aussi d'une drôle de façon."]
@@ -149,7 +153,8 @@
   ["actus/rer-b-massy-palaiseau-incendie-reprise-trafic.html", "Fin 2026, un incendie a coupé le RER B au sud de Paris pendant les fêtes."]
  ],
  "chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html": [
-  ["chiffres/la-france-exporte-un-record-d-electricite.html", "La France produit tant d'électricité qu'elle en vend à ses voisins."]
+  ["chiffres/la-france-exporte-un-record-d-electricite.html", "La France produit tant d'électricité qu'elle en vend à ses voisins."],
+  ["chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html", "La baisse du prix de l'électricité figure parmi huit bonnes nouvelles de 2026."]
  ],
  "chiffres/smic-476-de-moins-qu-en-allemagne.html": [
   ["chiffres/1-498-heures-de-travail-par-an.html", "Après le salaire, le temps passé à le gagner."]
@@ -172,13 +177,15 @@
   ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "En France, une allocation peut désormais être suspendue avant toute sanction."]
  ],
  "chiffres/cinema-2026-depasse-deja-2025.html": [
-  ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Depuis, les grosses sorties de Noël sont arrivées en salle."]
+  ["actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html", "Depuis, les grosses sorties de Noël sont arrivées en salle."],
+  ["chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html", "Le retour du public en salle fait partie des bonnes nouvelles chiffrées de l'année 2026."]
  ],
  "chiffres/la-france-exporte-un-record-d-electricite.html": [
   ["chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html", "Et sur la facture ? La comparaison avec l'Allemagne."]
  ],
  "chiffres/plus-de-deces-que-de-naissances.html": [
-  ["chiffres/noel-22-de-bebes-en-moins.html", "Les naissances ne se répartissent pas au hasard dans l'année."]
+  ["chiffres/noel-22-de-bebes-en-moins.html", "Les naissances ne se répartissent pas au hasard dans l'année."],
+  ["chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html", "L'espérance de vie, elle, a encore un peu progressé en 2025."]
  ],
  "chiffres/saint-lazare-premiere-porte-du-metro.html": [
   ["chiffres/passe-navigo-24-depuis-2020.html", "Combien coûte le droit de passer ces portes."]
