@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réseaux sociaux</title>
-<meta name="claude:search" content="Le bureau de publication de N'importe quoi. Chaque jour, trois carrousels prêts à poster sur Instagram et TikTok (Datactu, Un savoir par jour, Explained) : les images à enregistrer, les légendes à copier d'un geste, et des cases pour noter ce qui est posté. Fond crème, grands titres condensés, une couleur par carrousel. Calendrier éditorial, planning de posts.">
+<meta name="claude:search" content="Le bureau de publication de N'importe quoi. Chaque jour, deux carrousels prêts à poster sur Instagram et TikTok (le chiffre Datactu le matin, la revue des grosses actus vers 17 h) : les images à enregistrer, les légendes à copier d'un geste, et des cases pour noter ce qui est posté. Fond crème, grands titres condensés, une couleur par carrousel. Calendrier éditorial, planning de posts.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..700&family=League+Gothic&display=swap">
 <style>
 :root{color-scheme:light dark;--fond:light-dark(#faf6ed,#1c1b1d);--encre:light-dark(#17161a,#f3efeb);--doux:light-dark(#625c55,#aea8a2);--trait:light-dark(#ddd5c5,#403d44);--orange:#ff5a1f}
@@ -29,7 +29,7 @@ section{--c:#ffd23f;--s:#17110c;padding-bottom:34px}.tete{background:var(--c);co
 .corps{padding:0 max(16px,4vw)}.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:14px}.cp{width:100%;background:var(--orange);border-color:var(--orange);color:#17110c}
 .txt{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0;font-size:16px;max-height:9.2em;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent);user-select:text;-webkit-user-select:text}.txt.o{max-height:none;-webkit-mask:none;mask:none}
 .plus{border:0;padding:6px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:16px}.poste{display:flex;align-items:center;gap:12px;min-height:48px;font-weight:600;cursor:pointer}.poste input{width:26px;height:26px;accent-color:var(--orange);margin:0}.aide{flex:1 0 100%;max-width:60ch}.aide summary{min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.aide p{margin:0 0 10px}figure img{-webkit-touch-callout:default}.pied{display:flex;flex-wrap:wrap;gap:10px}
-#dit{position:fixed;left:16px;right:16px;bottom:18px;margin:auto;max-width:460px;background:var(--encre);color:var(--fond);padding:14px 18px;border-radius:8px;font-weight:600;text-align:center}.vide{padding:10px max(16px,4vw) 60px;max-width:62ch}
+#dit{position:fixed;left:16px;right:16px;bottom:18px;margin:auto;max-width:460px;background:var(--encre);color:var(--fond);padding:14px 18px;border-radius:8px;font-weight:600;text-align:center}.attend{margin:0;padding:0 max(16px,4vw) 18px;font-weight:600}.vide{padding:10px max(16px,4vw) 60px;max-width:62ch}
 </style>
 <main id="vue"><p class="vide">Chargement des posts…</p></main>
 <p id="dit" role="status" hidden></p>
@@ -44,7 +44,7 @@ async function copier(t,b,z){
   try{await navigator.clipboard.writeText(t);dit('Légende copiée')}
   catch{z.classList.add('o');const r=document.createRange();r.selectNodeContents(z);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch{}dit(ok?'Légende copiée':'Texte sélectionné : choisis « Copier »')}
 }
-const nomF=(p,n)=>`${({datactu:'1 Datactu',savoir:'2 Savoir',explained:'3 Explained'})[p.id]||p.nom} ${n}.jpg`;
+const nomF=(p,n)=>`${({datactu:'1 Datactu',savoir:'2 Savoir',explained:'3 Explained',revue:'2 Revue'})[p.id]||p.nom} ${n}.jpg`;
 const tactile=matchMedia('(pointer:coarse)').matches;
 // L'appli iPhone n'accepte qu'un fichier par appui : tout le carrousel part donc dans un seul .zip (sans compression).
 const crc=(()=>{const T=Uint32Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n});return u=>{let c=~0;for(const x of u)c=T[(c^x)&255]^(c>>>8);return~c>>>0}})();
@@ -84,10 +84,11 @@ function post(p){
   s.append(E('div',{className:'tete'},E('p',{textContent:p.nom}),E('h2',{textContent:p.sujet.replace(/ ([?!:;%€»])/g,'\u00a0$1')})),rail,E('div',{className:'corps'},pied,E('div',{className:'deux'},legende(p,'instagram','Instagram'),legende(p,'tiktok','TikTok'))));return s;
 }
 function dessine(){
-  const j=J.find(x=>x.date===jour);if(!j){$('vue').replaceChildren(E('p',{className:'vide',textContent:'Rien à poster pour l\'instant. Les carrousels du jour arrivent ici chaque matin.'}));return}
+  const j=J.find(x=>x.date===jour);if(!j){$('vue').replaceChildren(E('p',{className:'vide',textContent:'Rien à poster pour l\'instant. Le chiffre Datactu arrive ici chaque matin, la revue des actus vers 17 h.'}));return}
   $('titre').textContent=maj(date(jour,{weekday:'long',day:'numeric',month:'long'}).replace(/ 1 /,' 1er '));
   $('jours').replaceChildren(...J.map(x=>{const b=E('button',{textContent:date(x.date,{weekday:'short',day:'numeric',month:'short'})});b.setAttribute('aria-pressed',x.date===jour);b.onclick=()=>{jour=x.date;history.replaceState(null,'','#jour-'+jour);dessine();scrollTo(0,0)};return b}));
-  $('vue').replaceChildren(...j.posts.map(post));
+  const n=new Date(),auj=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`,attend=jour===auj&&!j.posts.some(p=>p.id==='revue');
+  $('vue').replaceChildren(...(attend?[E('p',{className:'attend',textContent:'La revue des actus arrive ici vers 17 h.'})]:[]),...j.posts.map(post));
 }
 (async()=>{
   try{const r=await fetch('jours.json',{cache:'no-cache'});J=await r.json()}catch{$('vue').replaceChildren(E('p',{className:'vide',textContent:'Les posts n\'ont pas pu être chargés. Ferme puis rouvre la page.'}));return}

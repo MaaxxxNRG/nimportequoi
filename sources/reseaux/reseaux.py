@@ -1,4 +1,4 @@
-# Les visuels du jour pour les réseaux. Usage : python3 reseaux.py AAAA-MM-JJ [--controle] [--atelier DOSSIER] [--sortie DOSSIER]
+# Les visuels du jour pour les réseaux. Usage : python3 reseaux.py AAAA-MM-JJ [--controle] [--seul datactu] [--atelier DOSSIER] [--sortie DOSSIER]
 # Sort dans <sortie>/AAAA-MM-JJ/ : slide-1.jpg…slide-N.jpg, story.jpg, carrousel.pdf, savoir-1.jpg à savoir-4.jpg, explained-1.jpg à explained-4.jpg. --controle : seulement les slides Datactu, dans ./controle.
 # Demande playwright, pillow, node, et three@0.170.0 (installé tout seul dans l'atelier) pour montrer les étapes d'Explained. Les polices sont dans ./polices (licence OFL).
 import base64, html, io, json, os, re, shutil, subprocess, sys, tempfile
@@ -29,7 +29,9 @@ console.log(JSON.stringify({ chiffre: ch || null, infos: { datactu: ch && { suje
 with tempfile.TemporaryDirectory() as tmp:
     f = os.path.join(tmp, 'lire.mjs'); open(f, 'w').write(LIRE); q = subprocess.run(['node', f, ATELIER, JOUR], capture_output=True, text=True)
     if q.returncode: sys.exit('lecture impossible : ' + q.stderr[-800:])
-X = json.loads(q.stdout); V = os.path.join(ICI, 'visuels.json'); V = json.load(open(V, encoding='utf-8')).get(JOUR, {}) if os.path.exists(V) else {}
+X = json.loads(q.stdout); SEUL = opt('--seul', '')
+if SEUL == 'datactu': X['savoir'] = X['objet'] = None; X['infos'] = {'datactu': X['infos'].get('datactu')}  # depuis le 30 décembre 2026, le savoir et Explained passent en vidéo
+V = os.path.join(ICI, 'visuels.json'); V = json.load(open(V, encoding='utf-8')).get(JOUR, {}) if os.path.exists(V) else {}
 for k in ('savoir', 'objet'):
     if X[k]: X[k].update(V.get(k, {}))
 esc = lambda s: html.escape(re.sub(r' ([?!:;»%€])', '\u00a0\\1', str(s)).replace('« ', '«\u00a0'))
@@ -126,7 +128,7 @@ with sync_playwright() as p, tempfile.TemporaryDirectory() as tmp:
             poser('story', story(X['chiffre'], os.path.join(tmp, 's1.png')), 1080, 1920)
         g.close(); print(len(S), 'slides Datactu')
     else: ALERTE.append('pas de chiffre Datactu à cette date dans data.js')
-    if not CTRL:
+    if not CTRL and not SEUL:
         if X['savoir']:
             for i, h in enumerate(savoir(X['savoir']), 1): poser(f'savoir-{i}', h)
             print('4 slides savoir :', X['savoir']['titre'])
