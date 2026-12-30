@@ -2,6 +2,222 @@
   "actus": [
     {
       "date": "2026-12-30",
+      "heure": "16:51",
+      "slug": "taxe-logement-vacant-residence-secondaire-1er-janvier-2027",
+      "sujet": "Logement",
+      "titre": "Logement vacant ou résidence secondaire : la taxe à payer en 2027 dépend de la situation au 1er janvier",
+      "seo": "Résidence secondaire ou logement vacant : la taxe en 2027",
+      "desc": "Une taxe unique sur les logements vacants entre en vigueur le 1er janvier 2027. Meublée, une résidence secondaire y échappe, mais pas à la taxe d'habitation.",
+      "chapo": "Une nouvelle taxe sur les logements vacants remplace les deux anciennes à partir de vendredi 1er janvier 2027. Elle peut atteindre 60 % de la valeur locative dans les communes où l'on peine à se loger. Une résidence secondaire meublée n'est pas concernée, mais elle reste soumise à la taxe d'habitation, que les mêmes communes peuvent alourdir.",
+      "tendance": {
+        "recherche": "résidence secondaire",
+        "volume": "plus de 1 000 recherches",
+        "releve": "30 décembre 2026, 16 h 40"
+      },
+      "essentiel": [
+        "La taxe sur la vacance des locaux d'habitation remplace en 2027 les deux anciennes taxes, la TLV et la THLV.",
+        "En zone tendue, un logement vide depuis au moins un an est taxé à 17 % de sa valeur locative la première année, puis à 34 %. La commune peut monter à 30 % et 60 %.",
+        "Ailleurs, il faut deux ans de vacance et un vote local, avec un taux de 50 % au plus.",
+        "Une résidence secondaire meublée relève de la taxe d'habitation, dont la part communale peut être majorée de 5 à 60 % en zone tendue."
+      ],
+      "corps": [
+        "Deux maisons voisines ont les volets clos tout l'hiver. Dans la première, il reste des lits, une table, de la vaisselle : c'est une résidence secondaire. La seconde a été vidée de ses meubles après un héritage : c'est un logement vacant. De la rue, rien ne les distingue. Pour les impôts, elles ne relèvent pas de la même taxe, et la règle change vendredi.",
+        "Jusqu'ici, deux impôts visaient les logements vides. La taxe sur les logements vacants, ou TLV, allait à l'État et lui rapportait environ 290 millions d'euros en 2024. La taxe d'habitation sur les logements vacants, ou THLV, 178 millions la même année, revenait aux communes et aux intercommunalités qui l'avaient choisie. La loi de finances pour 2026 les a fondues en une seule, la taxe sur la vacance des locaux d'habitation. Elle est inscrite à l'article 1406 bis du code général des impôts et s'applique pour la première fois en 2027.",
+        "## Un logement vide paie jusqu'à 60 % de sa valeur locative",
+        "Tout dépend d'abord de la commune. Un décret du 25 août dresse la liste de celles où la demande de logements dépasse nettement l'offre, les zones dites tendues. Le cabinet Équipatrimoine en a compté 3 689, des grandes agglomérations aux stations balnéaires. En Loire-Atlantique, La Baule-Escoublac, Pornichet et Guérande en font partie. La taxe y est automatique dès qu'un logement est vacant depuis un an au 1er janvier. Partout ailleurs, il faut deux ans de vacance et une décision des élus locaux, [explique la direction générale des collectivités locales](https://www.collectivites-locales.gouv.fr/taxe-dhabitation-sur-les-logements-vacants).",
+        {
+          "table": [
+            [
+              "Commune",
+              "Taux",
+              "Pour une valeur locative de 4 000 €"
+            ],
+            [
+              "Zone tendue, première année",
+              "17 %, jusqu'à 30 % sur vote",
+              "680 à 1 200 €"
+            ],
+            [
+              "Zone tendue, années suivantes",
+              "34 %, jusqu'à 60 % sur vote",
+              "1 360 à 2 400 €"
+            ],
+            [
+              "Hors zone tendue, si la taxe est votée",
+              "50 % au plus",
+              "2 000 € au plus"
+            ]
+          ],
+          "legende": "Calculs de la rédaction d'après l'article 1406 bis du code général des impôts, hors frais éventuels. La valeur locative de 4 000 € est un exemple"
+        },
+        "La valeur locative n'est pas le loyer réel. C'est une estimation de l'administration, la même qui sert de base à la taxe d'habitation.",
+        "Pour un particulier, deux exceptions comptent surtout. Un logement occupé plus de 90 jours de suite pendant la période examinée échappe à la taxe. Celui qui reste vide malgré son propriétaire aussi, par exemple s'il est proposé à un prix normal sans trouver preneur, [détaille la revue Actu-Juridique](https://www.actu-juridique.fr/fiscalite/fiscal-finances/logements-vacants-une-nouvelle-taxe-unique-a-partir-de-2027/). L'argument pourrait servir dans un marché où [les prix de vente avaient baissé de 0,8 % en un an au deuxième trimestre](nq:chiffres/les-prix-des-logements-reculent-en-france.html).",
+        "## Une résidence secondaire meublée échappe à la nouvelle taxe",
+        "Pour l'ancienne taxe, l'administration tenait pour vacant un logement sans meubles. Une maison de vacances équipée n'entre donc pas dans cette case, même si personne n'y dort onze mois sur douze. Elle paie en revanche la taxe d'habitation, supprimée en 2023 pour les seules résidences principales.",
+        "C'est là que la commune reprend la main. En zone tendue, elle peut majorer sa part de cette taxe de 5 à 60 %. Pour 800 euros de part communale, la majoration maximale ajoute 480 euros. Les surtaxes déjà votées restent en place en 2027, sauf si le conseil municipal en décide autrement. Une nouvelle hausse devait être votée avant le 1er octobre pour s'appliquer l'an prochain.",
+        "## Les propriétaires contestent un impôt qu'ils ne votent pas",
+        "La surtaxe a nourri la campagne des municipales de mars 2026. Membre d'un collectif à Argelès-sur-Mer, Bernard Olivier dénonçait alors auprès de l'AFP une taxe « imposée à des personnes qui n'ont pas pu choisir l'élu » qui la décide. Selon lui, environ 700 résidents occasionnels s'étaient inscrits sur les listes électorales de cette commune des Pyrénées-Orientales.",
+        "En face, Jean-Paul Lebas, qui défend les habitants à l'année, répondait en parlant d'« une réaction égoïste d'enfants gâtés ». À Merlimont, dans le Pas-de-Calais, sept logements sur dix sont des résidences secondaires. La maire chiffrait la majoration à 168 euros en moyenne pour chacune.",
+        "## Le fisc recherche les résidences secondaires oubliées",
+        "Les contrôles avancent en parallèle. Au 22 juin, l'administration avait émis 200 millions d'euros d'impositions supplémentaires, 45 % de plus que le montant de référence de 2024, d'après une réponse de Bercy publiée au Sénat le 17 décembre et relayée par PolitiqueMatin. Ces sommes sont réclamées, pas forcément encaissées, et elles ne prouvent pas une fraude.",
+        "Bercy admet d'ailleurs que le service en ligne « Gérer mes biens immobiliers » a pu provoquer des taxations injustifiées. Un propriétaire a donc intérêt à vérifier ce qu'il y a déclaré, et à garder de quoi prouver l'usage du logement : factures d'électricité, photos des pièces meublées, annonces de vente ou de location. La situation du logement s'apprécie vendredi. L'avis d'imposition, lui, n'arrivera que plus tard dans l'année."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "34 %",
+        "haut": "La taxe sur un logement vide",
+        "bas": "En zone tendue, dès la 2e année",
+        "alt": "En zone tendue, un logement vacant est taxé à 34 pour cent de sa valeur locative à partir de la deuxième année",
+        "avant": "Un logement vide paie jusqu'à 60 % de sa valeur locative"
+      },
+      "sources": [
+        [
+          "Taxe d'habitation sur les logements vacants",
+          "https://www.collectivites-locales.gouv.fr/taxe-dhabitation-sur-les-logements-vacants",
+          "Direction générale des collectivités locales"
+        ],
+        [
+          "Article 1406 bis du code général des impôts",
+          "https://lawplayer.com/fr/article/LEGITEXT000006069577/LEGIARTI000053536221",
+          "LawPlayer, d'après Légifrance"
+        ],
+        [
+          "Logements vacants : une nouvelle taxe unique à partir de 2027",
+          "https://www.actu-juridique.fr/fiscalite/fiscal-finances/logements-vacants-une-nouvelle-taxe-unique-a-partir-de-2027/",
+          "Actu-Juridique, 2026"
+        ],
+        [
+          "Taxe sur la vacance en 2027 : la liste des communes est publiée",
+          "https://www.equipatrimoine.fr/blog/taxe-vacance-2027-residence-secondaire-littoral",
+          "Équipatrimoine, 9 octobre 2026"
+        ],
+        [
+          "Taxe d'habitation : le fisc contrôle les résidences secondaires",
+          "https://www.politiquematin.fr/taxe-habitation-residences-secondaires-controles-fisc-communes",
+          "PolitiqueMatin, 23 décembre 2026"
+        ],
+        [
+          "Quand les propriétaires de résidences secondaires s'immiscent dans les municipales",
+          "https://www.banquedesterritoires.fr/quand-les-proprietaires-de-residences-secondaires-simmiscent-dans-les-municipales",
+          "Banque des Territoires avec l'AFP, 4 mars 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Karine Zenda",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/lHgBKm0rF4o",
+        "alt": "Une maison blanche au toit de tuiles, avec des volets gris dont une paire presque fermée",
+        "legende": "Meublée ou vide, une même maison ne relève pas de la même taxe. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "heure": "16:51",
+      "slug": "lamberet-repreneur-prive-holding-650-emplois-ain",
+      "sujet": "Emploi",
+      "titre": "Lamberet est repris par le groupe Prive Holding, qui s'engage à garder 650 emplois sur 694",
+      "seo": "Lamberet : Prive Holding repreneur, 650 emplois conservés",
+      "desc": "Le tribunal de Lyon a choisi Prive Holding pour reprendre Lamberet, spécialiste du camion frigorifique dans l'Ain. L'offre allemande supprimait 261 postes.",
+      "chapo": "Le tribunal des activités économiques de Lyon a tranché : Lamberet, le fabricant de camions frigorifiques installé à Saint-Cyr-sur-Menthon, dans l'Ain, passe au groupe d'investissement Prive Holding. L'annonce est tombée mercredi 30 décembre, après six mois de redressement judiciaire. L'autre candidat, l'allemand Schmitz Cargobull, prévoyait de supprimer 261 postes.",
+      "tendance": {
+        "recherche": "lamberet",
+        "volume": "plus de 2 000 recherches",
+        "releve": "30 décembre 2026, 16 h 40"
+      },
+      "essentiel": [
+        "Prive Holding reprend Lamberet et s'engage à conserver 650 emplois sur 694, selon les chiffres du Progrès.",
+        "Tous les sites de production doivent rester ouverts, dont Saint-Cyr-sur-Menthon, dans l'Ain, et Saint-Eusèbe, en Saône-et-Loire.",
+        "L'offre concurrente de Schmitz Cargobull prévoyait 261 suppressions de postes.",
+        "Lamberet était en redressement judiciaire depuis le 2 juillet, avec des commandes mais plus assez de trésorerie."
+      ],
+      "corps": [
+        "Il y a une semaine encore, une partie de la presse professionnelle voyait un favori, et il était allemand. Schmitz Cargobull, un constructeur de remorques qui pèse plus de 2 milliards d'euros de chiffre d'affaires, était le seul candidat dont le nom avait été rendu public, par un avis de l'Autorité de la concurrence le 19 novembre. Le tribunal a finalement choisi l'autre dossier.",
+        "L'écart entre les deux projets se compte en emplois. Prive Holding promet d'en garder 650 sur 694, d'après Le Progrès, dont les chiffres sont repris par plusieurs médias régionaux. Les 44 autres postes, soit 6 % de l'effectif, ne sont pas garantis. Schmitz Cargobull, associé à des cadres de l'entreprise, prévoyait d'en supprimer 261, plus d'un tiers.",
+        "## Prive Holding conserve 650 postes et toutes les usines",
+        {
+          "table": [
+            [
+              "Offre",
+              "Postes non conservés",
+              "Part de l'effectif"
+            ],
+            [
+              "Prive Holding (retenue)",
+              "44",
+              "6 %"
+            ],
+            [
+              "Schmitz Cargobull (écartée)",
+              "261",
+              "38 %"
+            ]
+          ],
+          "legende": "Calculs de la rédaction sur la base de 694 emplois, le total donné par Le Progrès"
+        },
+        "Le nombre exact varie un peu d'une source à l'autre : [le média économique régional Ecomedia](https://groupe-ecomedia.com/ain-le-repreneur-de-lamberet-connu/) compte 691 postes au départ, et non 694. L'engagement, lui, est le même partout : 650. Aucun site ne doit fermer. Le siège de Saint-Cyr-sur-Menthon et l'usine de Saint-Eusèbe, en Saône-et-Loire, poursuivent leur activité, et l'offre couvre aussi le site de Sarreguemines, en Moselle.",
+        "Sept offres étaient sur la table à la fin d'octobre, quatre au moment de [la clôture des dépôts, le 7 décembre](https://journaldupoidslourd.com/constructeurs/reprise-lamberet-quatre-offres/). Le tribunal les a examinées le 22 décembre et s'est donné une semaine de réflexion. Selon Radio Scoop, deux seulement ont été jugées recevables.",
+        "Le dossier allemand voyait plus loin que l'Hexagone. L'avis de l'Autorité de la concurrence mentionnait aussi des filiales de Lamberet, dont Lamberet Deutschland, l'espagnole Lamberet Vehículos Frigoríficos et Kerstner. Les articles consultés mercredi ne précisent pas ce qu'elles deviennent avec le nouveau propriétaire.",
+        "## Le repreneur vient du transport maritime",
+        "La presse présente Prive Holding comme un groupe turc, actif dans le transport maritime et le négoce de pétrole. Son siège se trouve pourtant à Dubaï, avec des bureaux à Istanbul et à Londres, précise Ecomedia. Le groupe revendique des « racines maritimes ». Depuis 2025, il rachète des entreprises industrielles en France, en Allemagne, en Italie et en Belgique.",
+        "Ce n'est pas la première fois que l'entreprise de l'Ain, née il y a 92 ans, change de mains. Il y a onze ans, elle avait déjà été reprise, par Xinfei France, une filiale du groupe public chinois AVIC. Le choix de mercredi la fait donc passer d'un propriétaire étranger à un autre.",
+        "## Lamberet avait des commandes, mais plus de trésorerie",
+        "Lamberet habille les camions et les remorques qui transportent des produits à température contrôlée. Ses carnets de commandes sont pleins, mais l'argent manquait pour acheter les matières premières nécessaires aux fabrications. Or les prix des résines, de l'acier et de l'aluminium ont augmenté.",
+        "Le 10 décembre, des salariés s'étaient rassemblés devant le siège à l'appel de la CFDT. Ils avaient cité trois causes : la conjoncture d'après-Covid, l'inflation et la défaillance d'un client important. C'est la société elle-même qui avait demandé son placement en redressement, une procédure qui permet de continuer à travailler sous le contrôle du tribunal pendant qu'une solution est cherchée.",
+        "Pour les salariés, l'issue compte d'autant plus que le chômage remonte. En octobre, [le taux de chômage atteignait 8,3 % en France](nq:chiffres/le-chomage-remonte-dans-la-zone-euro.html), soit 0,3 point de plus qu'un an auparavant, selon Eurostat.",
+        "## Le projet industriel reste à présenter",
+        "La direction actuelle dit prendre acte de la décision et laisse la parole au nouveau propriétaire : les orientations du projet « seront présentées par Prive Holding ». Le prix de la reprise, le montant des investissements et la durée des engagements sur l'emploi n'apparaissent dans aucun des articles que nous avons consultés mercredi. On ignore aussi quels métiers et quels sites seront touchés par les 44 postes non repris.",
+        "Une autre décision de cette fin d'année pourrait concerner d'éventuels partants. Le Conseil constitutionnel examine [le nouveau plafond d'exonération des indemnités de licenciement](nq:actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html), que le budget 2027 ramènerait à 48 900 euros pour les sommes versées l'an prochain."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "650",
+        "haut": "Emplois que le repreneur veut garder",
+        "bas": "Sur 694 chez Lamberet, soit 94 %",
+        "alt": "Prive Holding s'engage à garder 650 emplois sur 694 chez Lamberet, soit 94 pour cent",
+        "avant": "Prive Holding conserve 650 postes et toutes les usines"
+      },
+      "sources": [
+        [
+          "Lamberet repris par le turc Prive Holding : 650 emplois préservés",
+          "https://www.trm24.fr/lamberet-repris-par-le-turc-prive-holding-650-emplois-preserves/",
+          "TRM24, 30 décembre 2026"
+        ],
+        [
+          "Ain : Le repreneur de Lamberet connu",
+          "https://groupe-ecomedia.com/ain-le-repreneur-de-lamberet-connu/",
+          "Groupe Ecomedia, 30 décembre 2026"
+        ],
+        [
+          "Ain : offre de reprise acceptée pour cette entreprise historique, 650 emplois sauvés",
+          "https://www.radioscoop.com/infos/ain-offre-de-reprise-acceptee-pour-cette-entreprise-historique-650-emplois-sauves_370911",
+          "Radio Scoop, 30 décembre 2026"
+        ],
+        [
+          "Reprise de Lamberet : 650 emplois préservés",
+          "https://www.fcradio.fr/news/reprise-de-lamberet-650-emplois-preserves-1592",
+          "FC Radio, 30 décembre 2026"
+        ],
+        [
+          "Qui reprendra le carrossier français Lamberet ?",
+          "https://www.auto-infos.fr/article/qui-reprendra-le-carrossier-francais-lamberet-la-decision-du-tribunal-a-ete-mise-en-delibere.294978",
+          "Auto Infos, 23 décembre 2026"
+        ],
+        [
+          "Lamberet : quatre offres de reprise encore en lice",
+          "https://journaldupoidslourd.com/constructeurs/reprise-lamberet-quatre-offres/",
+          "Journal du Poids Lourd, décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Artem Balashevsky",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/ZhNYKwjRMh4",
+        "alt": "Un camion blanc à remorque fermée roule sur une route de campagne au soleil couchant",
+        "legende": "Un semi-remorque à caisse fermée. Lamberet équipe ceux qui transportent sous température contrôlée. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
       "heure": "11:47",
       "slug": "tempete-eric-1er-janvier-2027-previsions-rafales-maree",
       "sujet": "Environnement",
