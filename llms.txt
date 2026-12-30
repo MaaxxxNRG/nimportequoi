@@ -104,6 +104,14 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Toolbox
 
+- [Conserver une soupe maison : combien de jours au frigo](https://nimporte-quoi.fr/guides/conserver-une-soupe-maison): Deux à trois jours au réfrigérateur, quatre mois au congélateur : les durées officielles, la règle des deux heures et la façon de refroidir une…
+- [Robinet qui goutte après fermeture : causes, prix](https://nimporte-quoi.fr/guides/robinet-qui-goutte-apres-fermeture): 4 litres ou 120 litres par jour ? Les chiffres officiels se contredisent. Mesurez votre fuite avec un verre, puis changez le joint ou la cartouche.
+- [Combien consomme un frigo par jour ? kWh et euros](https://nimporte-quoi.fr/guides/combien-consomme-un-frigo-par-jour): Un combiné consomme environ 0,73 kWh par jour, soit 15 centimes. Les mesures par type d'appareil, un calculateur et les gestes qui font baisser la…
+- [Machine à laver qui fuit par le bas : causes](https://nimporte-quoi.fr/guides/machine-a-laver-qui-fuit-par-le-bas): Filtre mal revissé, petit tuyau de vidange, durite ou pompe : comment trouver la fuite d'un lave-linge selon le moment du cycle, et combien coûte la…
+- [Radiateur chaud en haut, froid en bas : que faire](https://nimporte-quoi.fr/guides/radiateur-chaud-en-haut-froid-en-bas): Chaud en haut et froid en bas, un radiateur contient des boues, pas de l'air. Le test à faire, le prix d'un désembouage et la question de qui paie.
+- [Disjoncteur qui saute et ne se remet pas : que faire](https://nimporte-quoi.fr/guides/disjoncteur-qui-saute-et-ne-se-remet-pas): La manette retombe aussitôt ? Comment isoler le circuit en défaut sans rien démonter, ce que dit chaque type de disjoncteur, et quand appeler Enedis.
+- [Frigo qui fuit : causes et solutions, pas à pas](https://nimporte-quoi.fr/guides/frigo-qui-fuit): Eau sous le bac à légumes, flaque devant ou derrière : l'endroit désigne la panne.
+- [Attestation sur l'honneur de vie commune : modèle](https://nimporte-quoi.fr/guides/attestation-sur-l-honneur-de-vie-commune): Un modèle à recopier pour prouver que vous vivez en couple sans être mariés, les justificatifs acceptés, la solution de la mairie et ce que vous…
 - [Préavis de démission en CDI de moins de 2 ans : durée](https://nimporte-quoi.fr/guides/preavis-demission-cdi-moins-de-2-ans): La loi ne fixe pas la durée du préavis de démission. Où la trouver, ce que prévoient Syntec, la restauration et la métallurgie, et la date de départ.
 - [Jour férié travaillé : est-il payé ou récupéré ?](https://nimporte-quoi.fr/guides/jour-ferie-travaille-recuperer): Sauf le 1er mai, la loi ne donne ni salaire double ni repos en échange d'un jour férié travaillé.
 - [Arrêt maladie pendant les congés : récupérer ses jours](https://nimporte-quoi.fr/guides/arret-maladie-pendant-les-conges): Depuis un arrêt de septembre 2025, les congés passés malade se reportent. Les délais à respecter, le compteur de quinze mois et la lettre à envoyer.

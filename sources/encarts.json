@@ -385,6 +385,10 @@
   [
    "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html",
    "Le diagnostic énergétique change de calcul au 1er janvier."
+  ],
+  [
+   "guides/radiateur-chaud-en-haut-froid-en-bas.html",
+   "Un radiateur froid en bas chauffe mal : le test à faire en deux minutes."
   ]
  ],
  "chiffres/passe-navigo-24-depuis-2020.html": [
@@ -465,6 +469,10 @@
   [
    "chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html",
    "Et sur la facture ? La comparaison avec l'Allemagne."
+  ],
+  [
+   "guides/combien-consomme-un-frigo-par-jour.html",
+   "Et chez vous ? Un réfrigérateur coûte environ 15 centimes par jour."
   ]
  ],
  "chiffres/plus-de-deces-que-de-naissances.html": [
@@ -503,6 +511,10 @@
   [
    "chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html",
    "Bien se chauffer reste hors de portée pour une partie des Français."
+  ],
+  [
+   "guides/radiateur-chaud-en-haut-froid-en-bas.html",
+   "Chaud en haut, froid en bas ? Votre radiateur contient des boues, pas de l'air."
   ]
  ],
  "objets/le-flacon-pompe.html": [
@@ -805,6 +817,10 @@
   [
    "savoirs/le-pain-ne-rassit-pas-parce-qu-il-seche.html",
    "Autre idée reçue de cuisine, autre explication chimique."
+  ],
+  [
+   "guides/conserver-une-soupe-maison.html",
+   "L'oignon est dans la marmite ? Deux ou trois jours au frais, pas davantage."
   ]
  ],
  "savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html": [
@@ -1052,6 +1068,86 @@
   [
    "chiffres/smic-476-de-moins-qu-en-allemagne.html",
    "Avant de négocier votre prochain salaire, regardez l'écart avec l'Allemagne."
+  ]
+ ],
+ "guides/attestation-sur-l-honneur-de-vie-commune.html": [
+  [
+   "guides/garant-location-apres-30-ans.html",
+   "Vous cherchez un logement à deux ? Le garant n'est pas toujours obligatoire."
+  ],
+  [
+   "chiffres/le-logement-28-du-budget-des-menages.html",
+   "Se loger prend plus d'un quart du budget des ménages : le détail en un graphique."
+  ]
+ ],
+ "guides/frigo-qui-fuit.html": [
+  [
+   "guides/machine-a-laver-qui-fuit-par-le-bas.html",
+   "Une autre machine qui goutte ? Le lave-linge a lui aussi sa trappe à vérifier."
+  ],
+  [
+   "guides/disjoncteur-qui-saute-et-ne-se-remet-pas.html",
+   "L'eau a fait sauter le courant ? Voici comment isoler le circuit sans danger."
+  ]
+ ],
+ "guides/disjoncteur-qui-saute-et-ne-se-remet-pas.html": [
+  [
+   "chiffres/la-france-exporte-un-record-d-electricite.html",
+   "Chez vous, le courant saute. Le pays, lui, en exporte comme jamais."
+  ],
+  [
+   "guides/combien-consomme-un-frigo-par-jour.html",
+   "Le frigo a perdu le courant quelques heures ? Voici ce qu'il consomme en une journée."
+  ]
+ ],
+ "guides/radiateur-chaud-en-haut-froid-en-bas.html": [
+  [
+   "chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html",
+   "Des Français ont froid chez eux, deux fois plus souvent que leurs voisins allemands."
+  ],
+  [
+   "objets/la-chasse-d-eau.html",
+   "Un autre objet qui cache bien son jeu : la chasse d'eau, démontée en 3D."
+  ]
+ ],
+ "guides/machine-a-laver-qui-fuit-par-le-bas.html": [
+  [
+   "objets/la-chasse-d-eau.html",
+   "Toujours une histoire de joint : la chasse d'eau à manipuler en 3D."
+  ],
+  [
+   "guides/etat-des-lieux-de-sortie-obligatoire.html",
+   "Le parquet a pris l'eau et vous partez bientôt ? L'état des lieux se prépare."
+  ]
+ ],
+ "guides/combien-consomme-un-frigo-par-jour.html": [
+  [
+   "guides/conserver-une-soupe-maison.html",
+   "Un bon réglage protège aussi vos restes : combien de jours garder une soupe ?"
+  ],
+  [
+   "chiffres/la-france-exporte-un-record-d-electricite.html",
+   "La France vend plus d'électricité que jamais à ses voisins. Le record en images."
+  ]
+ ],
+ "guides/robinet-qui-goutte-apres-fermeture.html": [
+  [
+   "guides/evier-bouche-locataire-ou-proprietaire.html",
+   "Et si l'eau ne s'écoule plus ? L'évier bouché, et la question de qui paie."
+  ],
+  [
+   "objets/le-robinet-thermostatique.html",
+   "Un robinet qui travaille seul : celui de votre radiateur, à démonter en 3D."
+  ]
+ ],
+ "guides/conserver-une-soupe-maison.html": [
+  [
+   "savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html",
+   "Vous épluchez des oignons pour la prochaine ? Voici pourquoi vous pleurez."
+  ],
+  [
+   "guides/frigo-qui-fuit.html",
+   "De l'eau sous le bac à légumes ? La panne se règle souvent avec un coton-tige."
   ]
  ]
 }

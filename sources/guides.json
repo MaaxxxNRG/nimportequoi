@@ -1,6 +1,1551 @@
 {
  "guides": [
   {
+   "slug": "conserver-une-soupe-maison",
+   "date": "2026-12-30",
+   "heure": "13:35",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Société",
+   "dossier": "cuisine",
+   "recherche": "conserver une soupe maison",
+   "titre": "Conserver une soupe maison : deux jours, trois jours, plus ? Ce que disent les agences sanitaires",
+   "seo": "Conserver une soupe maison : combien de jours au frigo",
+   "desc": "Deux à trois jours au réfrigérateur, quatre mois au congélateur : les durées officielles, la règle des deux heures et la façon de refroidir une grande marmite.",
+   "chapo": "Une grande marmite le dimanche, et l'on est tranquille jusqu'au vendredi. L'idée est belle, les agences sanitaires la jugent trop optimiste de deux jours. Elles ne donnent d'ailleurs pas toutes le même chiffre. Voici comment s'y retrouver, et comment tenir la semaine quand même.",
+   "visuel": {
+    "gros": "3 jours",
+    "legende": "La limite conseillée au réfrigérateur pour un plat fait maison"
+   },
+   "reponse": "Une soupe maison se garde deux à trois jours au réfrigérateur, à 4 °C au maximum, et environ quatre mois au congélateur, à −18 °C. Mettez-la au froid moins de deux heures après la cuisson, répartie dans de petits récipients. Avec de la viande, du poisson, de la crème ou un œuf, visez deux jours. Pour un bébé, ne dépassez pas 48 heures.",
+   "corps": [
+    "## Deux, trois ou quatre jours : pourquoi les avis diffèrent",
+    "[Santé.fr, le service public d'information en santé](https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene), demande de manger les restes faits maison dans les trois jours. [Santé Canada](https://www.canada.ca/fr/services/sante/publications/aliments-et-nutrition/infographie-les-restes.html) a une ligne pour les soupes : deux à trois jours. L'agence belge de sécurité alimentaire va plus loin, avec [trois à quatre jours au maximum](https://www.parismatch.be/lifestyle/food/2026/10/19/combien-de-temps-se-conserve-la-soupe-faite-maison-R37YWHA5FVGYNJHXUXD6THC2M4/), selon ses déclarations reprises par Paris Match Belgique.",
+    "Personne ne se trompe. Une bactérie ne regarde pas le calendrier. Tout dépend de la vitesse de refroidissement, de la température réelle du réfrigérateur et de ce que contient la soupe. Les agences choisissent une marge de sécurité, plus ou moins large. En France même, deux voix officielles diffèrent : [le ministère de l'Agriculture, cité par Allo Docteurs](https://www.allodocteurs.fr/peut-on-se-fier-a-lodeur-dun-plat-pour-savoir-sil-est-encore-bon-45159.html), conseillait 48 heures au maximum pour les restes faits maison, quand Santé.fr accorde trois jours. Nous retenons donc deux jours pour être tranquille, trois comme limite.",
+    {
+     "table": [
+      [
+       "Type de soupe",
+       "Au réfrigérateur",
+       "Au congélateur"
+      ],
+      [
+       "Légumes mixés, sans crème",
+       "3 jours",
+       "4 mois"
+      ],
+      [
+       "Avec crème, lait ou fromage",
+       "2 jours",
+       "À congeler avant d'ajouter la crème"
+      ],
+      [
+       "Avec viande, volaille ou bouillon de carcasse",
+       "2 jours",
+       "4 mois"
+      ],
+      [
+       "Avec poisson ou fruits de mer",
+       "1 à 2 jours",
+       "Peu recommandé, la texture souffre"
+      ],
+      [
+       "Pour un bébé",
+       "48 heures au plus",
+       "En petites portions"
+      ]
+     ],
+     "legende": "Combien de temps garder une soupe maison. Repères de la rédaction, à partir de Santé.fr, de Santé Canada et de l'Anses."
+    },
+    "Les durées de deux jours pour les soupes riches sont une précaution de notre part, et non une règle publiée ligne à ligne. L'Anses fixe en revanche elle-même [la limite de 48 heures pour les préparations des nourrissons](https://www.anses.fr/fr/system/files/ANSES-Ft-HygieneDomestique.pdf?download=1).",
+    "## Les deux premières heures comptent plus que le nombre de jours",
+    "Une soupe qui bout ne contient presque plus de bactéries vivantes. Certaines laissent toutefois des spores, des formes endormies qui résistent à la cuisson. Entre 63 et 10 degrés environ, elles se réveillent et se multiplient. Une marmite de cinq litres oubliée sur la plaque met une bonne partie de la nuit à traverser cette zone.",
+    "D'où la règle que [l'Anses](https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene) et le ministère de l'Agriculture répètent dans les mêmes termes : pas plus de deux heures entre la fin de la cuisson et le réfrigérateur. Une soupe restée dehors jusqu'au matin se jette. La refaire bouillir ne suffit pas toujours, car certaines toxines résistent à la chaleur.",
+    {
+     "alerte": "Ni brûlante au frigo, ni froide au réveil",
+     "texte": "Une marmite fumante réchauffe tout le réfrigérateur, y compris le poulet d'à côté. Attendre qu'elle soit froide prend trop longtemps. La solution tient en un mot : diviser."
+    },
+    "## Refroidir cinq litres en moins de deux heures",
+    {
+     "etapes": [
+      [
+       "Répartir tout de suite",
+       "Versez la soupe dans des boîtes ou des bocaux d'un litre au plus. Une couche peu épaisse refroidit beaucoup plus vite."
+      ],
+      [
+       "Plonger dans l'eau froide",
+       "Posez les récipients dans l'évier rempli d'eau froide. Renouvelez l'eau quand elle tiédit. Remuez la soupe de temps en temps."
+      ],
+      [
+       "Laisser la vapeur sortir",
+       "Couvrez sans fermer. Un bocal en verre ordinaire peut éclater s'il passe du brûlant au glacé."
+      ],
+      [
+       "Fermer et ranger",
+       "Dès que la boîte est tiède au toucher, fermez-la et placez-la dans la zone la plus froide."
+      ],
+      [
+       "Écrire la date",
+       "Un morceau de ruban adhésif et un stylo. Dans trois jours, vous ne saurez plus."
+      ]
+     ]
+    },
+    "La zone la plus froide n'est pas la même partout. Elle se trouve en bas sur certains modèles, en haut sur d'autres. Un pictogramme l'indique. Vérifiez la température avec un thermomètre posé là pendant une nuit : au-dessus de 4 degrés, aucune des durées de ce guide ne tient. Un réfrigérateur mal réglé coûte aussi plus cher, comme le montre [notre calcul de consommation](nq:guides/combien-consomme-un-frigo-par-jour.html).",
+    "## Congeler pour tenir la semaine",
+    "La marmite du dimanche reste une bonne idée. Gardez au réfrigérateur ce que vous mangerez jusqu'au mardi ou au mercredi, congelez le reste le soir même. Ne congelez pas le troisième jour ce qui a déjà vieilli : le froid arrête les bactéries, il ne les tue pas.",
+    "Laissez deux centimètres vides en haut de chaque récipient, car l'eau gonfle en gelant. Les sacs posés à plat gagnent de la place et décongèlent vite. Les moules à muffins font de bonnes portions individuelles, à démouler dans un sac.",
+    "Certaines recettes supportent mal le voyage. La pomme de terre devient granuleuse, un coup de mixeur au réchauffage arrange souvent les choses. Les pâtes et le riz gonflent : ajoutez-les au dernier moment. La crème tranche, versez-la dans l'assiette.",
+    "Décongelez au réfrigérateur pendant la nuit, ou directement dans la casserole à feu doux. Pas sur le plan de travail. Une soupe décongelée [ne se recongèle pas](https://agriculture.gouv.fr/la-maison-les-bons-gestes-dhygiene-font-toute-la-difference), le ministère de l'Agriculture le déconseille clairement.",
+    "## Réchauffer une seule fois",
+    "Prélevez la portion du soir et laissez le reste au froid. Chaque aller-retour de la marmite entre la plaque et le réfrigérateur lui fait traverser deux fois la zone à risque.",
+    "Portez la soupe à ébullition en remuant. Au micro-ondes, mélangez à mi-parcours, car il laisse des poches froides. Ce qui a été réchauffé et n'a pas été mangé se jette. Pour un bébé, le biberon de soupe entamé aussi.",
+    "## Est-elle encore bonne ? Le nez ne suffit pas",
+    "Des bulles à la surface sans chauffer, une odeur aigre, un couvercle bombé, un voile blanc : jetez sans goûter. Mais l'absence de signe ne prouve rien. Les bactéries qui rendent malade ne sont pas celles qui sentent mauvais. Au bout de cinq jours, une soupe qui paraît parfaite peut provoquer une intoxication.",
+    "Vomissements, diarrhée et fièvre après un repas suspect justifient un appel au médecin ou au 15 s'ils touchent un enfant, une femme enceinte ou une personne âgée, ou s'ils durent. Une vision double, une bouche sèche ou une difficulté à avaler sont une urgence.",
+    "## Les bocaux « fermés à l'envers » : une mauvaise idée",
+    "Des vidéos montrent une soupe brûlante versée dans un bocal, retournée, puis rangée au placard pour des mois. La méthode fait un vide, pas une conserve. Elle ne détruit pas les spores de la bactérie du botulisme, qui se développe justement sans air, dans les aliments peu acides.",
+    "[Santé.fr cite les carottes et les potirons](https://sante.fr/decryptage/nos-reponses/conserves-maison-comment-eviter-le-botulisme) parmi les légumes en cause dans des cas de botulisme. [Le ministère de l'Agriculture prévient](https://agriculture.gouv.fr/telecharger/152158) que les « stérilisateurs » vendus aux particuliers, qui chauffent sans pression, ne conviennent pas aux aliments peu acides. Santé Canada range la soupe dans cette famille. Il faut un appareil sous pression, un autoclave, et des durées précises. Sans cet équipement, choisissez le congélateur.",
+    "## Une organisation qui marche",
+    {
+     "table": [
+      [
+       "Quand",
+       "Ce que vous faites",
+       "Quantité"
+      ],
+      [
+       "Dimanche, dans les deux heures",
+       "Répartir et refroidir",
+       "5 litres"
+      ],
+      [
+       "Dimanche soir",
+       "Congeler",
+       "3 litres"
+      ],
+      [
+       "Lundi à mercredi",
+       "Manger la part du réfrigérateur",
+       "2 litres"
+      ],
+      [
+       "Mercredi soir",
+       "Sortir une boîte du congélateur",
+       "1 litre"
+      ],
+      [
+       "Jeudi et vendredi",
+       "Manger la boîte décongelée",
+       "1 litre"
+      ]
+     ],
+     "legende": "Exemple pour cinq litres préparés le dimanche soir, soit environ quinze bols."
+    },
+    "Il vous restera deux litres d'avance pour un soir sans courage. Avec des légumes de saison, la marmite coûte peu. [Les tomates et les courgettes, elles, ont pris 24 % en un an](nq:chiffres/tomates-et-courgettes-24-en-un-an.html), une raison de plus pour cuisiner le poireau en hiver."
+   ],
+   "faq": [
+    [
+     "Peut-on manger une soupe de cinq jours ?",
+     "Ce n'est pas conseillé, même si elle sent bon. Aucune des agences consultées ne va jusque-là pour une soupe conservée au réfrigérateur."
+    ],
+    [
+     "Et une soupe du commerce entamée ?",
+     "Suivez l'étiquette. Elle indique le plus souvent une consommation dans les deux ou trois jours après ouverture, au froid."
+    ],
+    [
+     "Faut-il la garder dans la casserole ?",
+     "Non. Elle refroidit mal et le métal peut donner un goût. Préférez le verre ou une boîte alimentaire fermée."
+    ],
+    [
+     "Peut-on refaire bouillir la soupe chaque jour pour la prolonger ?",
+     "La méthode de nos grands-mères repose sur des ébullitions longues et régulières. Un seul oubli suffit à la rendre risquée. Diviser et congeler demande moins d'efforts."
+    ]
+   ],
+   "note": "Repères valables pour un adulte en bonne santé. Une femme enceinte, une personne âgée ou fragile et un jeune enfant ont intérêt à s'en tenir à la durée la plus courte.",
+   "verif": [
+    [
+     "Un plat préparé maison va au réfrigérateur dans les deux heures",
+     "https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene",
+     "https://agriculture.gouv.fr/la-maison-les-bons-gestes-dhygiene-font-toute-la-difference",
+     "https://www.pays-de-la-loire.ars.sante.fr/media/39659/download"
+    ],
+    [
+     "Les restes faits maison se consomment dans les trois jours",
+     "https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene",
+     "https://www.canada.ca/fr/services/sante/publications/aliments-et-nutrition/infographie-les-restes.html",
+     "https://www.consoglobe.com/pourquoi-il-vaut-mieux-ne-pas-attendre-que-la-soupe-soit-froide-avant-de-la-ranger-au-frigo-pour-la-nuit-cg"
+    ],
+    [
+     "Le point le plus froid du réfrigérateur doit rester entre 0 et 4 °C",
+     "https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene",
+     "https://agriculture.gouv.fr/la-maison-les-bons-gestes-dhygiene-font-toute-la-difference",
+     "https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene"
+    ]
+   ],
+   "photo": {
+    "auteur": "Keesha's Kitchen",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-bowl-of-soup-with-a-spoon-7ax3l4quF-M",
+    "alt": "Un bol de soupe avec des morceaux de carottes, de courgettes, de maïs et de viande",
+    "legende": "Avec de la viande, la soupe se garde moins longtemps. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "robinet-qui-goutte-apres-fermeture",
+   "date": "2026-12-30",
+   "heure": "13:30",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "maison",
+   "recherche": "robinet qui goutte apres fermeture",
+   "titre": "Robinet qui goutte après fermeture : ce que l'on perd vraiment, et comment l'arrêter",
+   "seo": "Robinet qui goutte après fermeture : causes, prix",
+   "desc": "4 litres ou 120 litres par jour ? Les chiffres officiels se contredisent. Mesurez votre fuite avec un verre, puis changez le joint ou la cartouche.",
+   "chapo": "« Un robinet qui goutte gaspille 120 litres par jour. » Le chiffre est partout, y compris sur des sites sérieux. Nous avons compté les gouttes. Il ne tient pas pour un simple goutte-à-goutte. Ce qui n'empêche pas de réparer, d'autant que la pièce coûte souvent moins de 3 euros.",
+   "visuel": {
+    "gros": "4,3 litres",
+    "legende": "Ce que perd en un jour un robinet qui laisse tomber une goutte par seconde"
+   },
+   "reponse": "Quelques gouttes dans les secondes qui suivent la fermeture sont normales : le bec se vide. Si le robinet goutte encore dix minutes plus tard, un joint est usé sur un robinet à deux poignées, ou la cartouche sur un mitigeur. Le joint coûte de 0,50 à 3 euros, la cartouche de 15 à 40 euros. Coupez l'eau avant de démonter.",
+   "corps": [
+    "## Gouttes normales ou vraie fuite ?",
+    "Fermez le robinet et regardez l'heure. L'eau restée dans le bec s'écoule par à-coups pendant quelques secondes, parfois une minute avec un long col ou un mousseur entartré. Ce n'est pas une fuite.",
+    "Revenez dix minutes plus tard. Essuyez le bout du bec avec un mouchoir et attendez. Une goutte se forme ? L'eau passe à travers la fermeture. Le problème ne disparaîtra pas de lui-même, et serrer plus fort l'aggrave : on écrase un peu plus le joint à chaque fois.",
+    "## 120 litres par jour, vraiment ?",
+    "[L'UFC-Que Choisir](https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/) écrit qu'un robinet qui goutte perd environ 5 litres par heure, soit 120 litres par jour, et cite le ministère de l'Écologie. [Le parc naturel régional du Luberon](https://www.parcduluberon.fr/wp-content/uploads/2017/07/02_Chasse_aux_fuites.pdf) annonce près de 4 litres par jour. Trente fois moins, pour la même panne. L'administration wallonne, elle, parle de 800 litres par mois à raison d'une goutte par seconde, donc 26 litres par jour.",
+    "Reprenons au début. Les soignants comptent [vingt gouttes par millilitre](https://www.elsevier.com/fr-fr/connect/ifsiinfirmier/doses-et-perfusions-en-poche-!) dans une perfusion ordinaire. Une goutte pèse donc à peu près 0,05 millilitre. À une goutte par seconde, il en tombe 86 400 en un jour, soit 4,3 litres. Une goutte de robinet peut être un peu plus grosse, ce qui ne change pas l'ordre de grandeur.",
+    "Pour perdre 120 litres, il faudrait 28 gouttes par seconde. L'œil n'y voit plus des gouttes, mais un mince filet continu. Le chiffre de 120 litres décrit cette fuite-là.",
+    {
+     "table": [
+      [
+       "Ce que vous voyez",
+       "Par jour",
+       "Par an",
+       "Coût annuel"
+      ],
+      [
+       "Une goutte toutes les cinq secondes",
+       "0,9 litre",
+       "0,3 m³",
+       "1,50 €"
+      ],
+      [
+       "Une goutte par seconde",
+       "4,3 litres",
+       "1,6 m³",
+       "7,70 €"
+      ],
+      [
+       "Cinq gouttes par seconde",
+       "21,6 litres",
+       "7,9 m³",
+       "39 €"
+      ],
+      [
+       "Un filet continu, 5 litres par heure",
+       "120 litres",
+       "43,8 m³",
+       "214 €"
+      ]
+     ],
+     "legende": "Ce que coûte une fuite selon son débit. Calculs de la rédaction, 20 gouttes par millilitre et 4,89 € par m³."
+    },
+    "La bonne nouvelle, c'est que votre goutte coûte sans doute quelques euros. La mauvaise, c'est qu'elle tourne souvent au filet.",
+    "### L'eau chaude triple l'addition",
+    "Porter un mètre cube d'eau de 15 à 55 degrés demande environ 46 kWh, d'après [la formule des fournisseurs d'électricité](https://www.fournisseurs-electricite.com/compteur/consommation-electrique/chauffe-eau). Au tarif réglementé de 0,2001 euro, cela fait 9,30 euros, presque deux fois le prix de l'eau elle-même. La goutte par seconde passe alors de 7,70 à 22 euros par an, et le filet continu dépasse 600 euros. Commencez donc par le robinet dont l'eau est tiède.",
+    "## Mesurez la vôtre avec un verre",
+    {
+     "outil": "goutte"
+    },
+    "Placez un verre doseur sous le bec le soir et relevez-le le matin. Plus la mesure est longue, plus elle est juste. Le calculateur donne le volume par jour et le coût par an. Changez le prix de l'eau si votre facture en indique un autre.",
+    "## Robinet à deux poignées : changez le joint",
+    "Ce modèle ferme en écrasant un petit disque de caoutchouc, le clapet. Il durcit, se creuse, et l'eau passe. [Castorama détaille l'opération](https://www.castorama.fr/idees-et-conseils/plomberie/fuite-deau/comment-reparer-un-robinet-qui-goutte), à la portée d'un débutant patient. Comptez trente à quarante-cinq minutes la première fois.",
+    {
+     "alerte": "Coupez l'eau, puis vérifiez",
+     "texte": "Fermez les petits robinets sous l'évier ou l'arrivée générale. Ouvrez ensuite le robinet à réparer : rien ne doit couler. Beaucoup d'inondations commencent par cette étape oubliée. Bouchez aussi la bonde, une vis tombée dans le siphon gâche l'après-midi."
+    },
+    {
+     "etapes": [
+      [
+       "Trouver le côté fautif",
+       "Touchez l'eau qui goutte. Tiède, c'est l'eau chaude. Vous pouvez aussi fermer un seul arrêt sous l'évier et observer."
+      ],
+      [
+       "Retirer la poignée",
+       "Soulevez la pastille de couleur avec un couteau, dévissez la vis, tirez."
+      ],
+      [
+       "Dévisser la tête",
+       "Avec une clé à molette et un chiffon pour protéger le chrome."
+      ],
+      [
+       "Changer le clapet",
+       "Il se trouve au bout. Emportez l'ancien au magasin pour prendre exactement la même taille."
+      ],
+      [
+       "Regarder le siège",
+       "C'est l'anneau de métal où il s'appuie, au fond. S'il est rayé ou entartré, nettoyez-le. Un joint neuf sur un siège abîmé fuira encore."
+      ],
+      [
+       "Remonter",
+       "Serrez sans forcer, rouvrez l'eau doucement, fermez à la main."
+      ]
+     ]
+    },
+    "[Bricomarché insiste sur la dimension](https://www.bricomarche.com/conseils/comment-reparer-un-robinet-qui-fuit) : un millimètre d'écart suffit pour que la fuite revienne. Un assortiment de joints coûte à peine plus cher qu'un seul et dépannera la prochaine fois.",
+    "## Mitigeur : la cartouche se remplace en bloc",
+    "Un mitigeur n'a pas de clapet. Il contient une cartouche avec deux disques de céramique qui glissent l'un sur l'autre. Un grain de calcaire les raye, et l'eau passe. On ne répare pas une cartouche, on la change.",
+    "Soulevez le petit cache sous la manette et dévissez la vis, souvent avec une clé Allen. La manette vient, puis une bague, puis la cartouche. Avant d'acheter, mesurez son diamètre : [28, 35 ou 40 millimètres le plus souvent](https://www.espace-aubade.fr/blog/salle-de-bains/choisir-et-entretenir-la-cartouche-de-son-mitigeur.html). Comparez aussi la forme de la base et la position des ergots. La marque et la référence gravées sous le robinet évitent un second voyage.",
+    "Posez la neuve dans le même sens, sans la forcer : les ergots doivent tomber dans leurs trous. Si l'eau chaude et l'eau froide se retrouvent inversées, elle est montée à l'envers.",
+    "## Ce que cela coûte, seul ou avec un plombier",
+    {
+     "table": [
+      [
+       "Réparation",
+       "La pièce seule",
+       "Avec un plombier"
+      ],
+      [
+       "Joint de clapet",
+       "0,50 à 3 €",
+       "55 à 90 €"
+      ],
+      [
+       "Cartouche de mitigeur",
+       "15 à 40 €",
+       "75 à 140 €"
+      ],
+      [
+       "Robinet neuf complet",
+       "30 à 100 €",
+       "100 à 250 €"
+      ]
+     ],
+     "legende": "Prix des pièces et des interventions, d'après Ootravaux, consulté le 30 décembre 2026."
+    },
+    "Face à une fuite à 8 euros par an, payer 90 euros pour un joint paraît absurde. Le vrai calcul inclut le bruit, la trace de calcaire et le filet à venir. Regroupez les petits travaux : un plombier qui change trois joints facture un seul déplacement. Et si le robinet a vingt ans, un neuf d'entrée de gamme coûte parfois moins cher que l'intervention.",
+    "Un goutte-à-goutte ne justifie jamais un dépannage de nuit. Fermez l'arrêt sous l'évier et attendez lundi.",
+    "## Locataire : le joint est pour vous",
+    "La liste officielle des réparations locatives comprend [le remplacement des joints, clapets et presse-étoupes des robinets](https://www.univ-lyon2.fr/medias/fichier/annexe-4-version-du-15-10-2019_1576689024086-pdf). Le locataire paie donc le joint. Le propriétaire prend le relais quand le robinet lui-même est usé par l'âge ou défectueux dès l'entrée dans les lieux.",
+    "Vous arrivez dans un logement et un robinet goutte ? Faites-le écrire dans l'état des lieux. À la sortie, un robinet qui fuit peut entraîner [une retenue sur le dépôt de garantie](nq:guides/depot-de-garantie-delai-restitution.html), pour une pièce à 2 euros que vous auriez pu changer.",
+    "## Et si tout goutte dans la maison ?",
+    "Plusieurs robinets qui fuient en même temps, des bruits dans les tuyaux, un chauffe-eau dont la soupape coule beaucoup : la pression est peut-être trop forte. Un réducteur, posé après le compteur, la ramène à un niveau raisonnable. Un plombier la mesure en deux minutes avec un manomètre.",
+    "Terminez par le compteur d'eau. Relevez-le le soir, n'utilisez rien, relevez-le le matin. S'il a tourné alors que vos robinets sont secs, cherchez du côté des toilettes : [une chasse d'eau qui coule](nq:guides/chasse-d-eau-qui-coule-en-continu.html) peut laisser partir des centaines de litres par jour, sans un bruit."
+   ],
+   "faq": [
+    [
+     "Mettre du ruban de Téflon arrête-t-il la fuite ?",
+     "Non, pas à la sortie du bec. Il sert à rendre étanche un filetage. La fuite vient ici de la fermeture elle-même."
+    ],
+    [
+     "Pourquoi mon robinet goutte-t-il seulement la nuit ?",
+     "La pression du réseau monte quand le quartier dort. Un joint fatigué retient l'eau le jour et cède la nuit."
+    ],
+    [
+     "Le vinaigre peut-il suffire ?",
+     "Il dissout le calcaire du mousseur, au bout du bec, et réduit les gouttes qui suivent la fermeture. Il ne répare ni un joint creusé ni une cartouche rayée."
+    ],
+    [
+     "Faut-il changer les deux joints d'un mélangeur ?",
+     "Oui, pendant que l'eau est coupée. Ils ont le même âge, et le second lâchera bientôt."
+    ]
+   ],
+   "note": "Prix de l'eau retenu : 4,89 euros par mètre cube, moyenne au 1er janvier 2025. Le vôtre figure sur la facture ou auprès de la mairie.",
+   "verif": [
+    [
+     "Sur un robinet à deux poignées, le joint est en cause ; sur un mitigeur, la cartouche",
+     "https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/",
+     "https://www.castorama.fr/idees-et-conseils/plomberie/fuite-deau/comment-reparer-un-robinet-qui-goutte",
+     "https://www.bricomarche.com/conseils/comment-reparer-un-robinet-qui-fuit"
+    ],
+    [
+     "Vingt gouttes d'eau font environ un millilitre",
+     "https://www.elsevier.com/fr-fr/connect/ifsiinfirmier/doses-et-perfusions-en-poche-!",
+     "https://learn-paramedical.helmo.be/pluginfile.php/694525/mod_resource/content/1/Calculs%20de%20d%C3%A9bit%20v2023.pdf",
+     "https://moodle.univ-lyon1.fr/mod/resource/view.php?id=375679"
+    ],
+    [
+     "Le remplacement des joints et clapets de robinet revient au locataire",
+     "https://www.univ-lyon2.fr/medias/fichier/annexe-4-version-du-15-10-2019_1576689024086-pdf",
+     "https://kohenavocats.fr/2026/10/08/radiateurs-froids-purge-desembouage-locataire-bailleur-recours-2026/",
+     "https://www.charente.gouv.fr/index.php/contenu/telechargement/23968/157849/file/Votre%20habitation%20qui%20r%C3%A9pare%20qui%20entretient.pdf"
+    ]
+   ],
+   "photo": {
+    "auteur": "Jos Speetjens",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/stainless-steel-faucet-on-white-ceramic-sink-b2P4_I9G_mA",
+    "alt": "Un robinet chromé d'où tombe un filet de gouttes, sur fond sombre",
+    "legende": "Quelques gouttes après la fermeture n'ont rien d'anormal. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "combien-consomme-un-frigo-par-jour",
+   "date": "2026-12-30",
+   "heure": "13:25",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "maison",
+   "recherche": "combien consomme un frigo par jour",
+   "titre": "Combien consomme un frigo par jour ? Moins de 1 kWh, soit 15 centimes pour un combiné courant",
+   "seo": "Combien consomme un frigo par jour ? kWh et euros",
+   "desc": "Un combiné consomme environ 0,73 kWh par jour, soit 15 centimes. Les mesures par type d'appareil, un calculateur et les gestes qui font baisser la note.",
+   "chapo": "Le réfrigérateur ne s'arrête jamais. On l'accuse donc volontiers de vider le portefeuille. Des mesures faites dans cent logements pendant un an donnent une réponse plus calme, et plus basse que les moyennes recopiées depuis des années.",
+   "visuel": {
+    "gros": "15 centimes",
+    "legende": "Le coût quotidien d'un réfrigérateur combiné courant"
+   },
+   "reponse": "Un réfrigérateur avec congélateur consomme environ 0,73 kWh par jour, soit 268 kWh et 54 euros par an au tarif réglementé. Sans congélateur, la moitié : 0,37 kWh par jour. Ces chiffres sont des valeurs médianes mesurées en France en 2023 et 2024. Un modèle américain peut dépasser 1,7 kWh par jour, un combiné neuf très sobre descendre sous 0,3.",
+   "corps": [
+    "## Les chiffres, type par type",
+    "L'Ademe a suivi une centaine de logements entre juillet 2023 et juillet 2024. [Wisiko a exploité ces données ouvertes](https://wisiko.com/fr/combien-consomme-un-frigo/), appareil par appareil. Le résultat est une valeur médiane : la moitié des foyers consomme moins, l'autre moitié davantage.",
+    {
+     "table": [
+      [
+       "Appareil",
+       "Par jour",
+       "Par an",
+       "Coût par jour",
+       "Coût par an"
+      ],
+      [
+       "Combiné réfrigérateur et congélateur",
+       "0,73 kWh",
+       "268 kWh",
+       "15 centimes",
+       "54 €"
+      ],
+      [
+       "Réfrigérateur sans congélateur",
+       "0,37 kWh",
+       "134 kWh",
+       "7 centimes",
+       "27 €"
+      ],
+      [
+       "Congélateur armoire",
+       "0,66 kWh",
+       "242 kWh",
+       "13 centimes",
+       "48 €"
+      ],
+      [
+       "Congélateur coffre",
+       "0,63 kWh",
+       "229 kWh",
+       "13 centimes",
+       "46 €"
+      ]
+     ],
+     "legende": "Consommation mesurée et coût, au tarif de 0,2001 € par kWh. Calculs de la rédaction. Source des mesures : panel de l'Ademe, 2023-2024."
+    },
+    "Derrière la médiane se cachent de grands écarts. La moitié centrale des combinés va de 186 à 353 kWh par an, presque du simple au double. L'âge, la taille et la place de l'appareil expliquent la différence. L'échantillon est petit pour les réfrigérateurs sans congélateur, vingt-quatre appareils : prenez ce chiffre comme un repère.",
+    "## Pourquoi d'autres sites annoncent 346 kWh",
+    "Vous lirez souvent un chiffre plus haut. [Fournisseurs-electricite.com](https://www.fournisseurs-electricite.com/compteur/consommation-electrique/frigo) retient 346 kWh par an pour un combiné, 174 pour un modèle à une porte et 640 pour un américain. [EDF](https://particulier.edf.fr/fr/accueil/guide-energie/economies-energie/comment-bien-choisir-son-frigo.html) donne environ 332 kWh. Ces moyennes proviennent de relevés antérieurs, quand les cuisines comptaient davantage d'appareils anciens.",
+    "Les deux séries ne se contredisent pas vraiment. Une moyenne est tirée vers le haut par quelques vieux réfrigérateurs très gourmands. Une médiane ne l'est pas. Et le parc s'est renouvelé. Si votre appareil a quinze ans, l'ancien chiffre lui ressemble sans doute davantage.",
+    {
+     "outil": "frigo"
+    },
+    "## Votre appareil, mesuré en une journée",
+    "L'étiquette affiche une consommation annuelle, établie en laboratoire. Chez vous, la porte s'ouvre et la cuisine chauffe. Pour savoir, il faut mesurer. Une prise wattmètre se vend dans les magasins de bricolage, et se prête facilement entre voisins.",
+    {
+     "etapes": [
+      [
+       "Brancher le wattmètre",
+       "Entre la prise murale et le réfrigérateur. Remettez le compteur à zéro."
+      ],
+      [
+       "Attendre au moins 24 heures",
+       "Le moteur tourne par cycles. Une mesure d'une heure ne vaut rien, une semaine vaut mieux qu'un jour."
+      ],
+      [
+       "Relever les kWh",
+       "Notez aussi la durée exacte."
+      ],
+      [
+       "Ramener à l'année",
+       "Divisez par le nombre de jours, multipliez par 365."
+      ]
+     ]
+    },
+    "Un exemple : 5,6 kWh en sept jours font 0,8 kWh par jour, 292 par an, soit 58 euros. Au-delà de 1,2 kWh par jour pour un combiné ordinaire, cherchez la cause.",
+    "Sans wattmètre, un compteur Linky peut aider. Regardez la consommation entre 3 et 5 heures du matin sur votre espace client. Vous verrez le réfrigérateur, la box et les veilles. C'est approximatif, mais un réfrigérateur malade se repère. Comparez deux nuits, l'une avec l'appareil branché, l'autre coupé pendant deux heures : la différence lui revient.",
+    "## Ce que la puissance inscrite ne dit pas",
+    "Une erreur revient sans cesse. L'étiquette au dos indique 150 watts, on multiplie par 24 heures et l'on trouve 3,6 kWh par jour. C'est faux : le moteur ne tourne qu'une partie du temps. Il se met en route, refroidit, puis se tait. Fiez-vous aux kWh par an, jamais aux watts. EDF rappelle d'ailleurs que deux modèles d'une même classe peuvent avoir des consommations différentes : c'est le nombre de l'étiquette qui compte.",
+    "Le bruit vous renseigne. Un réfrigérateur qui ne se tait jamais en hiver, porte fermée, a un problème : joint usé, givre, thermostat ou manque de gaz.",
+    "## Les gestes qui changent vraiment la facture",
+    "Tous les conseils ne se valent pas. Voici ceux dont l'effet est chiffré, avec ce qu'ils représentent en euros pour un combiné à 54 euros par an.",
+    {
+     "table": [
+      [
+       "Situation",
+       "Effet annoncé",
+       "Surcoût par an"
+      ],
+      [
+       "Trois millimètres de givre",
+       "Jusqu'à 30 %",
+       "Jusqu'à 16 €"
+      ],
+      [
+       "Réglé deux degrés trop froid",
+       "Environ 10 %",
+       "5 €"
+      ],
+      [
+       "Grille arrière et joints sales",
+       "Jusqu'à 30 %",
+       "Jusqu'à 16 €"
+      ]
+     ],
+     "legende": "Ce que coûte chaque mauvaise habitude, pour un combiné de 268 kWh par an. Calculs de la rédaction à partir des pourcentages cités par les sources."
+    },
+    "[L'UFC-Que Choisir recommande un dégivrage tous les trois mois](https://www.quechoisir.org/conseils-refrigerateurs-et-congelateurs-7-solutions-pour-consommer-moins-d-electricite-n7199) pour les appareils sans froid ventilé, et une distance avec le four, le radiateur et la fenêtre. Le bon réglage est de 4 degrés au point le plus froid. Le chiffre de la molette n'est pas une température : posez un thermomètre à l'intérieur pendant une nuit.",
+    "EDF conseille de laisser une dizaine de centimètres derrière et au-dessus. Un réfrigérateur collé au mur évacue mal sa chaleur. Dans une cuisine équipée, vérifiez que les grilles d'aération ne sont pas bouchées par un torchon ou un carton.",
+    "Quant à la porte, ouvrez-la sans culpabiliser. Quelques ouvertures en plus coûtent des centimes. La laisser entrouverte toute la nuit, en revanche, givre l'appareil et finit parfois par [une flaque dans la cuisine](nq:guides/frigo-qui-fuit.html).",
+    "## Changer d'appareil : le calcul que les vendeurs évitent",
+    "Un combiné très sobre consomme autour de 100 kWh par an. Face aux 268 kWh d'un appareil courant, vous économisez 168 kWh, donc 34 euros par an. S'il coûte 600 euros, il faut dix-huit ans pour le rembourser par la seule électricité.",
+    "Le remplacement a du sens quand l'ancien tombe en panne, ou quand il est vraiment gourmand. Avec un américain à 640 kWh, le gain passe à 108 euros par an, et le même achat est amorti en moins de six ans. Le geste le plus rentable reste ailleurs : débrancher le second réfrigérateur du garage. Il refroidit trois bouteilles pour le prix d'un plein de courses.",
+    {
+     "table": [
+      [
+       "Appareil remplacé",
+       "Économie par an",
+       "Durée"
+      ],
+      [
+       "Combiné courant, 268 kWh",
+       "34 €",
+       "18 ans"
+      ],
+      [
+       "Combiné ancien, 346 kWh",
+       "49 €",
+       "12 ans"
+      ],
+      [
+       "Modèle américain, 640 kWh",
+       "108 €",
+       "6 ans"
+      ]
+     ],
+     "legende": "Combien d'années pour amortir un combiné de 100 kWh par an acheté 600 € ? Calculs de la rédaction, prix du kWh constant."
+    },
+    "À l'achat, comparez les kWh par an imprimés sur l'étiquette plutôt que la lettre. Elle dépend du volume : un grand appareil bien classé peut consommer plus qu'un petit moins bien noté. Et prenez la taille qu'il vous faut : EDF recommande 100 à 150 litres pour une personne seule, 250 à 350 litres pour trois.",
+    "Une réparation mérite aussi d'être chiffrée. [Le bonus réparation retire 25 euros](https://caf.fr/allocataires/caf-de-paris/offre-de-service/logement/aide-la-reparation-de-l-electromenager) de la facture d'un réfrigérateur hors garantie, chez un professionnel labellisé QualiRépar. Un joint de porte ou un thermostat changé fait souvent repartir pour des années un appareil dont le moteur va bien, et ramène sa consommation à un niveau normal.",
+    "## Partir en vacances : couper ou laisser ?",
+    "Pour deux semaines, un combiné coûte environ 2 euros. Vider, nettoyer et couper ne vaut la peine que pour une absence d'un mois ou plus. Dans ce cas, laissez la porte entrouverte pour éviter les moisissures. Pour un court séjour, videz les produits frais et gardez le congélateur en marche.",
+    "Rapporté à toute la maison, le réfrigérateur pèse peu face au chauffage et à l'eau chaude. [Un ménage français paie son électricité 11 centimes de moins par kWh](nq:chiffres/electricite-11-centimes-de-moins-qu-en-allemagne.html) qu'un ménage allemand : outre-Rhin, le même combiné coûterait environ 30 euros de plus par an."
+   ],
+   "faq": [
+    [
+     "Un frigo vide consomme-t-il moins ?",
+     "La différence est faible. Des aliments déjà froids gardent la température quand on ouvre la porte. Évitez surtout de le remplir au point de bloquer l'air."
+    ],
+    [
+     "Est-ce plus cher en été ?",
+     "Oui. Plus la cuisine est chaude, plus le moteur travaille. Un wattmètre branché en juillet donnera un chiffre supérieur à celui de janvier."
+    ],
+    [
+     "Combien consomme un petit frigo de chambre ?",
+     "Autour de 100 kWh par an, soit 20 euros. Un modèle bas de gamme peut consommer autant qu'un grand appareil bien isolé."
+    ],
+    [
+     "Les heures creuses changent-elles quelque chose ?",
+     "Très peu, car l'appareil fonctionne jour et nuit. Un tiers environ de sa consommation tombe dans les heures creuses."
+    ]
+   ],
+   "note": "Coûts calculés avec le tarif réglementé en vigueur depuis le 1er août 2026 : 0,2001 euro par kWh, option Base, jusqu'à 6 kVA, hors abonnement. Ce prix doit être révisé le 1er février 2027.",
+   "verif": [
+    [
+     "Le kWh coûte 0,2001 euro en option Base depuis le 1er août 2026",
+     "https://particuliers.engie.fr/electricite/conseils-electricite/conseils-tarifs-electricite/prix-elec-trve-engie",
+     "https://www.hellowatt.fr/contrat-electricite/prix-trv-electricite",
+     "https://www.fournisseurs-electricite.com/compteur/consommation-electrique/frigo"
+    ],
+    [
+     "Ancienne moyenne de l'Ademe pour un combiné : 346 kWh par an",
+     "https://www.fournisseurs-electricite.com/compteur/consommation-electrique/frigo",
+     "https://particuliers.engie.fr/economies-energie/conseils-economies-energie/conseils-eco-gestes-au-quotidien/economiser-equipements-electriques",
+     "https://selectra.info/energie/actualites/marche/canicule-frigo-congelateur-surconsommation-facture"
+    ],
+    [
+     "Le givre fait grimper la consommation, jusqu'à 30 % dès 3 millimètres",
+     "https://www.quechoisir.org/conseils-refrigerateurs-et-congelateurs-7-solutions-pour-consommer-moins-d-electricite-n7199",
+     "https://particuliers.engie.fr/economies-energie/conseils/les-eco-gestes-au-quotidien/economiser-equipements-electriques.html",
+     "https://selectra.info/energie/actualites/marche/bouton-frigo-reduction-consommation"
+    ]
+   ],
+   "photo": {
+    "auteur": "Lisa Anna",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-refrigerator-in-a-kitchen-next-to-a-window-ZkWMfHPNWpw",
+    "alt": "Un grand réfrigérateur en inox à deux portes dans une cuisine lumineuse",
+    "legende": "Un modèle américain peut consommer deux fois plus qu'un combiné. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "machine-a-laver-qui-fuit-par-le-bas",
+   "date": "2026-12-30",
+   "heure": "13:20",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "maison",
+   "recherche": "machine a laver qui fuit par le bas",
+   "titre": "Machine à laver qui fuit par le bas : le moment où l'eau apparaît désigne la pièce en cause",
+   "seo": "Machine à laver qui fuit par le bas : causes",
+   "desc": "Filtre mal revissé, petit tuyau de vidange, durite ou pompe : comment trouver la fuite d'un lave-linge selon le moment du cycle, et combien coûte la réparation.",
+   "chapo": "Une mare sous le lave-linge ne dit pas grand-chose. L'heure à laquelle elle se forme, si. Pendant le remplissage, au lavage, à la vidange : chaque étape met une pièce différente sous pression. Un cycle, une lampe et du papier absorbant suffisent souvent pour trouver.",
+   "visuel": {
+    "gros": "80 à 150 €",
+    "legende": "Le prix d'une réparation simple par un dépanneur"
+   },
+   "reponse": "Commencez par la trappe en bas à l'avant : un bouchon de filtre mal revissé ou un petit tuyau de vidange mal rebouché provoquent beaucoup de fuites par le bas. Vérifiez ensuite les tuyaux à l'arrière et le joint du hublot. Si l'eau vient de l'intérieur de la machine, une durite, la pompe ou un joint de cuve peuvent être en cause.",
+   "corps": [
+    {
+     "alerte": "L'eau et l'électricité se rencontrent sous cette machine",
+     "texte": "Si la flaque touche une prise ou une multiprise, coupez d'abord le courant au tableau, les pieds au sec. Fermez ensuite le robinet d'arrivée d'eau, puis débranchez. N'ouvrez pas le hublot tant que l'eau est visible derrière la vitre, et laissez-la refroidir : à 60 degrés, elle brûle."
+    },
+    "## Ouvrez d'abord la petite trappe",
+    "En bas de la façade se cache un clapet. Derrière, un gros bouchon à visser protège le filtre et la pompe. À côté, sur beaucoup de modèles, un petit tuyau en caoutchouc sert à vider la machine à la main.",
+    "C'est la première chose à regarder, surtout si quelqu'un a nettoyé le filtre récemment. [Miele cite le filtre mal vissé](https://www.miele.fr/support/customer-assistance/lave_linge-579/toutes_les_categories/fuite_au_niveau_du_clapet-93000911755) en tête des causes d'une fuite à cet endroit. [Siemens demande de vérifier les deux bouchons](https://www.siemens-home.bsh-group.com/be/fr/nos-services/aide-en-ligne/depannage/lave-linge/fuite), celui du filtre et celui du tuyau. Un cheveu ou un peu de lessive sèche sur le filetage suffit à laisser passer l'eau.",
+    {
+     "etapes": [
+      [
+       "Protéger le sol",
+       "Une serpillière et un plat large et bas. Il peut rester plusieurs litres dans la machine."
+      ],
+      [
+       "Vider par le petit tuyau",
+       "Tirez-le, tenez-le à deux mains, retirez le bouchon au-dessus du plat. Samsung recommande les deux mains, car un tuyau qui glisse à l'intérieur oblige à démonter."
+      ],
+      [
+       "Dévisser le filtre",
+       "Lentement, dans le sens inverse des aiguilles d'une montre. Retirez pièces, épingles et peluches."
+      ],
+      [
+       "Nettoyer le filetage",
+       "Essuyez le pas de vis et le joint du bouchon. Remplacez-le s'il est fendu."
+      ],
+      [
+       "Revisser à fond",
+       "Bien droit, jusqu'à la butée. Remettez le petit bouchon et rangez le tuyau dans son logement."
+      ]
+     ]
+    },
+    "Lancez ensuite un rinçage court, trappe ouverte, avec une lampe. Aucune goutte au sol ? Vous avez trouvé la cause.",
+    "## Suivez le cycle, il vous montrera la fuite",
+    "Posez des feuilles de papier absorbant tout autour de la machine et dessous si vous pouvez. Lancez un programme court à froid, sans linge. Restez là. Le premier papier mouillé et l'étape en cours valent tous les diagnostics.",
+    {
+     "table": [
+      [
+       "Étape du cycle",
+       "Pièces à soupçonner"
+      ],
+      [
+       "Machine à l'arrêt, robinet ouvert",
+       "Tuyau d'arrivée, joint du raccord, robinet mural"
+      ],
+      [
+       "Pendant le remplissage",
+       "Bac à lessive, durite qui le relie à la cuve"
+      ],
+      [
+       "Pendant le lavage, à l'avant",
+       "Joint du hublot, excès de mousse"
+      ],
+      [
+       "Pendant la vidange",
+       "Filtre, pompe, tuyau d'évacuation, siphon bouché"
+      ],
+      [
+       "À l'essorage, avec du bruit",
+       "Roulements et joint de cuve"
+      ]
+     ],
+     "legende": "À quel moment l'eau apparaît-elle ? Synthèse de la rédaction d'après Spareka, MesDépanneurs, Darty et Siemens."
+    },
+    "Une fuite qui survient seulement avec une machine pleine oriente vers le joint du hublot ou la mousse. Refaites l'essai avec une charge normale si le test à vide ne donne rien. Filmez la scène avec votre téléphone : la vidéo aidera le réparateur, et parfois l'assureur.",
+    "## À l'arrière, deux tuyaux à vérifier",
+    "Le tuyau d'arrivée se visse au robinet et à la machine. Passez la main sèche sur toute sa longueur. [Darty conseille de contrôler le raccord et son joint](https://www.darty.com/dossier/gros_electromenager/lavage_toutes_les_solutions_a_vos_questions.html), et de changer un tuyau abîmé sans chercher à le réparer. Un joint coûte quelques centimes. Il s'écrase avec les années.",
+    "Le tuyau d'évacuation pose un autre problème. S'il est enfoncé dans une canalisation bouchée, l'eau remonte et coule au sol. La machine n'y est pour rien. Testez en vidant un seau dans l'évacuation : si elle déborde, [débouchez le conduit](nq:guides/evier-bouche-locataire-ou-proprietaire.html), pas le lave-linge.",
+    "## Le joint du hublot et le piège de la mousse",
+    "Ouvrez la porte et écartez les plis du gros joint gris. Cherchez une entaille, une pièce de monnaie, un trombone. Une chaussette coincée entre la vitre et le caoutchouc crée une fuite le temps d'un lavage, puis disparaît sans explication.",
+    "L'eau qui sort par la porte ruisselle le long de la façade et finit dessous. On croit alors à une fuite par le bas. Séchez la façade, lancez un cycle et observez la vitre.",
+    "La mousse trompe aussi. Trop de lessive, une eau douce, un petit volume de linge : elle déborde par le bac ou par le joint. Faites tourner un programme à vide sans lessive. Si le sol reste sec, réduisez la dose de moitié la prochaine fois.",
+    "## Quand la fuite vient de l'intérieur",
+    "Tuyaux secs, filtre propre, joint intact : l'eau vient d'une durite, de la pompe ou de la cuve. [Spareka propose de retirer les panneaux](https://www.spareka.fr/comment-reparer/electromenager/lave-linge/pourquoi-mon-lave-linge-fuit) pour suivre les traces blanches de calcaire, qui dessinent le chemin de l'eau. Ce travail demande d'être à l'aise avec un tournevis, machine débranchée et arrivée d'eau fermée.",
+    "Les durites cèdent au niveau des colliers. La pompe goutte par son axe ou par sa coque fendue, souvent à cause d'une épingle passée à travers le filtre. Un joint de cuve usé s'annonce par un grondement à l'essorage et des traces de rouille : c'est la panne la plus lourde, car il faut sortir le tambour.",
+    {
+     "table": [
+      [
+       "Pièce",
+       "La pièce seule, à partir de",
+       "Avec un dépanneur"
+      ],
+      [
+       "Filtre de vidange",
+       "4,70 €",
+       "80 à 150 €"
+      ],
+      [
+       "Tuyau ou durite",
+       "4,53 €",
+       "80 à 150 €"
+      ],
+      [
+       "Joint de hublot",
+       "3,92 €",
+       "80 à 150 €"
+      ],
+      [
+       "Pompe",
+       "Selon le modèle",
+       "150 à 400 €"
+      ],
+      [
+       "Roulements",
+       "4,59 €",
+       "150 à 400 €"
+      ]
+     ],
+     "legende": "Combien coûte la réparation ? Sources : MesDépanneurs pour les interventions, Spareka pour les pièces, tarifs relevés en décembre 2026."
+    },
+    "Les prix « à partir de » concernent la pièce la moins chère du catalogue. La vôtre peut coûter bien davantage. Relevez la référence complète de l'appareil, sur l'étiquette derrière le hublot.",
+    "## Réparer ou changer ?",
+    "Un lave-linge de moins de deux ans relève de la garantie légale. N'ouvrez rien, écrivez au vendeur. Au-delà, faites un calcul simple. Une réparation simple se justifie presque toujours. Une pompe se discute après dix ans. Des roulements sur une machine fatiguée, rarement.",
+    "[Le bonus réparation retire 50 euros](https://caf.fr/allocataires/caf-de-paris/offre-de-service/logement/aide-la-reparation-de-l-electromenager) de la facture d'un lave-linge. Trois conditions : l'appareil est hors garantie, le professionnel porte le label QualiRépar et la remise apparaît sur la facture. Une intervention à 120 euros revient donc à 70 euros, ce qui change la décision pour une machine de huit ans. Demandez le label dès l'appel, car [seuls les réparateurs labellisés](https://www.economie.gouv.fr/particuliers/bonus-reparation-comment-ca-marche) peuvent l'appliquer. Exigez un devis écrit avant le démontage, pièces et main-d'œuvre séparées, et le prix du déplacement si vous renoncez.",
+    "## Les voisins et le sol n'attendent pas",
+    "L'eau s'infiltre sous une plinthe en quelques minutes. Épongez, soulevez un coin de revêtement et ventilez. Si le voisin du dessous voit une tache, remplissez ensemble un constat de dégât des eaux et déclarez le sinistre à votre assurance dans les cinq jours ouvrés. Elle couvre en général les dommages, pas la réparation de la machine.",
+    "Fermez le robinet d'arrivée quand vous partez plusieurs jours. Un tuyau d'arrivée reste sous pression en permanence, même machine éteinte. Il existe des modèles à double paroi qui coupent l'eau en cas de rupture.",
+    "Et si le courant a sauté en même temps, ne rebranchez pas pour voir. Suivez plutôt [la méthode pour isoler le circuit en défaut](nq:guides/disjoncteur-qui-saute-et-ne-se-remet-pas.html)."
+   ],
+   "faq": [
+    [
+     "Puis-je finir mon cycle avec une machine qui fuit ?",
+     "Non. Arrêtez-la, vidangez-la par le petit tuyau et terminez l'essorage à la main. Quelques litres sous un moteur suffisent à causer une panne plus chère."
+    ],
+    [
+     "Pourquoi la fuite n'apparaît-elle qu'une fois sur deux ?",
+     "Le poids du linge, la mousse et la vitesse d'essorage changent à chaque lessive. Notez le programme utilisé les jours où l'eau apparaît."
+    ],
+    [
+     "Mon lave-linge n'a pas de trappe, où est le filtre ?",
+     "Sur certains modèles, il se trouve derrière la plinthe du bas ou dans le tambour. D'autres n'en ont pas. La notice, en ligne avec la référence, le précise."
+    ],
+    [
+     "Un produit détartrant peut-il arrêter une fuite ?",
+     "Il ne répare pas un joint. Il peut dégager un bac à lessive entartré qui déborde."
+    ]
+   ],
+   "note": "Méthode générale, à compléter par la notice de votre appareil. Débranchez toujours la machine avant d'ouvrir une trappe ou un panneau.",
+   "verif": [
+    [
+     "Un filtre mal revissé ou un petit tuyau de vidange mal rebouché cause une fuite en bas à l'avant",
+     "https://www.siemens-home.bsh-group.com/be/fr/nos-services/aide-en-ligne/depannage/lave-linge/fuite",
+     "https://www.darty.com/dossier/gros_electromenager/lavage_toutes_les_solutions_a_vos_questions.html",
+     "https://www.miele.fr/support/customer-assistance/lave_linge-579/toutes_les_categories/fuite_au_niveau_du_clapet-93000911755"
+    ],
+    [
+     "Avant tout, couper l'eau et débrancher la machine",
+     "https://www.mesdepanneurs.fr/blog/fuite-lave-linge",
+     "https://www.spareka.fr/comment-reparer/electromenager/lave-linge/pourquoi-mon-lave-linge-fuit",
+     "https://sav.darty.com/thematic/MON-LAVE-LINGE-NE-VIDANGE-PLUS-/8?p=109"
+    ],
+    [
+     "Les durites, la pompe et le joint de cuve sont les causes internes à examiner",
+     "https://www.spareka.fr/comment-reparer/electromenager/lave-linge/pourquoi-mon-lave-linge-fuit",
+     "https://www.mesdepanneurs.fr/blog/fuite-lave-linge",
+     "https://www.mediamarkt.be/fr/content/menage-bien-etre/lavage/fuite-lave-linge"
+    ]
+   ],
+   "photo": {
+    "auteur": "PlanetCare",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/white-front-load-washing-machine-5cpBWEl6y6c",
+    "alt": "Un lave-linge à hublot blanc dans une pièce claire, entouré d'étagères",
+    "legende": "La trappe du filtre se trouve en bas, à l'avant. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "radiateur-chaud-en-haut-froid-en-bas",
+   "date": "2026-12-30",
+   "heure": "13:15",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "maison",
+   "recherche": "radiateur chaud en haut froid en bas",
+   "titre": "Radiateur chaud en haut et froid en bas : purger ne servira à rien, voici pourquoi",
+   "seo": "Radiateur chaud en haut, froid en bas : que faire",
+   "desc": "Chaud en haut et froid en bas, un radiateur contient des boues, pas de l'air. Le test à faire, le prix d'un désembouage et la question de qui paie.",
+   "chapo": "Le premier réflexe est de sortir la clé de purge. Mauvaise piste. Une bulle d'air se loge en haut d'un radiateur, jamais au fond. Quand c'est le bas qui reste froid, le coupable est plus lourd que l'eau. Un test de deux minutes permet de le confirmer.",
+   "visuel": {
+    "gros": "2 minutes",
+    "legende": "Le temps du test qui sépare l'air de la boue"
+   },
+   "reponse": "Un radiateur à eau chaud en haut et froid en bas est presque toujours emboué : des dépôts d'oxyde de fer occupent le fond et empêchent l'eau de circuler. La purge n'y change rien. Vérifiez d'abord que le robinet du bas est ouvert. Si l'eau de purge sort noire, faites chiffrer un désembouage, entre 300 et 900 euros pour la plupart des logements.",
+   "corps": [
+    "## Le haut et le bas racontent deux pannes différentes",
+    "L'eau chaude entre dans le radiateur, le traverse, puis repart plus tiède. Deux intrus peuvent la gêner. L'air, léger, monte et occupe le haut. La boue, lourde, descend et tapisse le fond. La zone froide vous dit donc lequel des deux vous avez.",
+    {
+     "table": [
+      [
+       "Ce que vous sentez",
+       "Ce qu'il contient",
+       "Ce qui le règle"
+      ],
+      [
+       "Froid en haut, chaud en bas",
+       "De l'air",
+       "Une purge"
+      ],
+      [
+       "Chaud en haut, froid en bas",
+       "Des boues",
+       "Un désembouage"
+      ],
+      [
+       "Chaud d'un côté, froid de l'autre",
+       "Un débit insuffisant ou des boues",
+       "Le réglage du bas, puis un professionnel"
+      ],
+      [
+       "Froid partout, les autres sont chauds",
+       "Un robinet bloqué",
+       "Le robinet thermostatique"
+      ],
+      [
+       "Tous froids",
+       "Une panne de chaudière ou de circulation",
+       "Un chauffagiste"
+      ]
+     ],
+     "legende": "Lire son radiateur avec la main. Sources : Selectra, Habitatpresto et JeChange, 2026."
+    },
+    "Une précision évite bien des frayeurs. Un écart de quelques degrés entre le haut et le bas est normal, puisque l'eau donne sa chaleur en route. Quand la chaudière tourne doucement, le bas paraît tiède, sans aucune panne. Faites le test un jour froid, chauffage lancé depuis une bonne demi-heure.",
+    "## Une boue noire qui se fabrique toute seule",
+    "Le circuit contient de l'eau, de l'acier et un peu d'oxygène. L'eau attaque le métal et détache des particules de rouille. [Selectra décrit une boue sombre](https://selectra.info/energie/actualites/marche/desembouage-circuit-chauffage-radiateur-tiede) qui s'accumule dans les points bas : fond des radiateurs, coudes, collecteurs. Chaque fois que l'on rajoute de l'eau du robinet dans le circuit, on y fait entrer de l'oxygène neuf, et tout repart.",
+    "Le premier touché est souvent le radiateur le plus bas ou le plus éloigné de la chaudière. Un seul suffit à donner l'alerte. Quand trois pièces chauffent mal, l'ensemble du circuit est concerné.",
+    "## Le test : de l'air ou de la boue ?",
+    {
+     "alerte": "Attention à l'eau, elle peut brûler",
+     "texte": "Protégez votre main avec un chiffon et éloignez les enfants. Une eau de circuit noircit durablement un tapis ou un parquet : étalez une vieille serviette. Dans un immeuble au chauffage collectif, demandez au gardien ou au syndic avant d'ouvrir un purgeur."
+    },
+    {
+     "etapes": [
+      [
+       "Préparer",
+       "Un récipient, un chiffon, une clé de purge ou un tournevis plat. Placez le récipient sous la petite vis, en haut du radiateur, du côté opposé au robinet."
+      ],
+      [
+       "Ouvrir à peine",
+       "Un quart de tour suffit. Ne dévissez jamais complètement."
+      ],
+      [
+       "Écouter",
+       "Un sifflement, puis des crachotements ? C'est de l'air. Attendez que l'eau coule sans bulles et refermez."
+      ],
+      [
+       "Regarder",
+       "L'eau sort tout de suite, sombre ou noire ? Vous avez de la boue. Refermez, la purge ne servira à rien."
+      ],
+      [
+       "Contrôler la pression",
+       "Sur une chaudière individuelle, l'aiguille doit revenir entre 1 et 1,5 bar. Complétez si besoin, sans dépasser."
+      ]
+     ]
+    },
+    "L'eau d'un circuit n'est jamais limpide. Une teinte grise légère ne prouve rien. Une eau d'encre, avec un dépôt au fond du bol après une heure, si.",
+    "## Avant de payer, regardez le robinet du bas",
+    "Un radiateur possède deux robinets. Celui que tout le monde tourne, et un autre, en bas de l'autre côté, caché sous un capuchon. Les chauffagistes l'appellent le té de réglage. Il dose la quantité d'eau qui traverse l'appareil.",
+    "Il arrive qu'on le ferme pour repeindre un mur et qu'on l'oublie. L'eau entre alors au compte-gouttes, le haut chauffe, le bas reste froid. [Habitatpresto conseille de noter sa position](https://www.habitatpresto.com/mag/chauffage/panne-radiateur) et de compter les tours avant d'y toucher, avec une clé Allen de 6 millimètres. Ouvrez d'un demi-tour et attendez une heure.",
+    "Un té trop ouvert prive les autres pièces. Si la chambre du fond se refroidit, revenez en arrière. Ce réglage, l'équilibrage, se fait bien par un professionnel quand plusieurs radiateurs sont en cause.",
+    "Le robinet du haut mérite aussi un regard. Sa tige se coince après un été sans servir. Vous pouvez voir [comment fonctionne un robinet thermostatique](nq:objets/le-robinet-thermostatique.html) sur notre modèle en 3D, et comprendre pourquoi un petit coup sur le côté le débloque parfois.",
+    "## Le désembouage : ce qu'on fait et ce que cela coûte",
+    "Un professionnel relie une machine au circuit et fait passer de l'eau à fort débit, dans un sens puis dans l'autre. Il existe aussi une méthode chimique : un produit circule pendant un à plusieurs jours, décolle les dépôts, puis tout est vidé et rincé.",
+    {
+     "table": [
+      [
+       "Source",
+       "Prix d'un désembouage",
+       "Précision donnée"
+      ],
+      [
+       "Habitatpresto",
+       "300 à 500 €",
+       "Méthode avec machine"
+      ],
+      [
+       "Selectra",
+       "400 à 800 €",
+       "Selon la taille du logement"
+      ],
+      [
+       "JeChange",
+       "400 à 900 €",
+       "Jusqu'à 1 500 € pour un grand circuit"
+      ]
+     ],
+     "legende": "Les prix annoncés varient du simple au triple selon la source. Relevé de la rédaction, décembre 2026."
+    },
+    "Comptez une demi-journée à une journée. Demandez trois devis et vérifiez les mêmes lignes sur chacun : nombre de radiateurs, méthode, produit protecteur ajouté à la fin, remise en pression, réglage des radiateurs. Un pot à boues aimanté, posé près de la chaudière, attrape les particules suivantes. JeChange l'estime entre 150 et 300 euros.",
+    "Les liquides vendus en magasin promettent le même résultat pour quelques dizaines d'euros. Ils peuvent aider un circuit légèrement encrassé. Sur un réseau ancien, ils détachent d'un coup des plaques qui vont boucher plus loin, et un produit mal rincé reste dans l'installation. Demandez l'avis du chauffagiste qui suit la chaudière.",
+    "## « Quinze pour cent d'économies » : à prendre avec prudence",
+    "Le chiffre se lit partout. Un circuit propre ferait baisser la facture de gaz de 15 %. Nous avons cherché l'étude. [JeChange reconnaît que ce pourcentage vient des installateurs](https://www.jechange.fr/energie/gaz/news/radiateur-chaud-en-haut-froid-en-bas-circuit-encrasse-15-pourcent-gaz) et qu'aucune statistique publique ne le mesure. Selectra refuse de donner un gain fiable : tout dépend de l'état du circuit au départ.",
+    "Le confort, lui, se constate. Un radiateur dont un tiers reste froid chauffe moins, et l'on monte le thermostat pour compenser. Faites désembouer parce que la pièce est froide, pas parce qu'un vendeur au téléphone vous promet un remboursement en deux hivers.",
+    "Même prudence sur les aides. Le dispositif des certificats d'économies d'énergie ne finance plus le désembouage en habitat collectif depuis un arrêté de février 2026, indique Selectra. Il subsiste sous conditions pour certaines maisons. Un démarcheur qui annonce une opération « gratuite, financée par l'État » mérite que l'on raccroche. [Le prix du gaz a déjà pris 57 % en un an](nq:chiffres/prix-du-gaz-57-en-un-an.html), inutile d'y ajouter une arnaque.",
+    "## Locataire ou propriétaire : la réponse divise",
+    "La purge revient au locataire, tout le monde s'accorde. Pour les boues, les sources se contredisent, et il faut le dire.",
+    "[Engie](https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-radiateurs/desembouage-radiateur-gaz.html) et [MesDépanneurs](https://www.mesdepanneurs.fr/blog/desembouage-radiateur) affirment que le désembouage est à la charge du propriétaire. D'autres sites destinés aux bailleurs soutiennent l'inverse. Tous citent le même décret du 26 août 1987. Ce texte ne contient pas le mot. Il attribue au locataire [le « rinçage et nettoyage des corps de chauffe et tuyauteries »](https://www.univ-lyon2.fr/medias/fichier/annexe-4-version-du-15-10-2019_1576689024086-pdf), ce qui laisse de la place aux deux lectures.",
+    "[Un cabinet d'avocats parisien](https://kohenavocats.fr/2026/10/08/radiateurs-froids-purge-desembouage-locataire-bailleur-recours-2026/) propose un repère de bon sens : l'entretien courant est pour le locataire, la remise en état d'une installation ne l'est pas. Un circuit encrassé par vingt ans d'usage, que vous avez trouvé en entrant, plaide pour le propriétaire. Notez la date des premiers symptômes, photographiez l'eau noire et écrivez sans attendre.",
+    {
+     "lettre": "Signaler un radiateur emboué à son propriétaire",
+     "lignes": [
+      "[Prénom et nom], locataire du [adresse]",
+      "À [nom du propriétaire ou de l'agence]",
+      "À [ville], le [date]",
+      "Objet : radiateur froid en partie basse",
+      "Madame, Monsieur,",
+      "Depuis le [date], le radiateur de [pièce] reste froid dans sa partie basse alors que le haut est chaud. J'ai effectué une purge le [date] : l'eau est sortie noire, sans air. La photo jointe le montre.",
+      "Ces signes correspondent à un embouage du circuit de chauffage, que la purge ne peut pas régler.",
+      "Je vous remercie de faire intervenir un chauffagiste. La température relevée dans la pièce est de [température] degrés, chauffage en marche.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "Dans un immeuble chauffé collectivement, adressez-vous au syndic ou au bailleur. Aucun occupant ne peut désembouer son seul radiateur, puisque l'eau circule partout.",
+    "## Éviter que la boue revienne",
+    "Surveillez la pression de la chaudière. Si l'aiguille baisse et que vous rajoutez de l'eau tous les mois, il y a une fuite, et chaque appoint nourrit la corrosion. Réparez la fuite d'abord : désembouer un circuit qui fuit revient à payer deux fois.",
+    "Aucun texte n'impose de fréquence. Les professionnels parlent de cinq à dix ans. Fiez-vous au radiateur plutôt qu'au calendrier : une main posée en bas, chaque automne, au premier jour de chauffage."
+   ],
+   "faq": [
+    [
+     "Peut-on vivre avec un radiateur emboué ?",
+     "Oui, il ne présente pas de danger immédiat. La pièce chauffe moins et la pompe de la chaudière force davantage. Traitez le problème avant l'hiver suivant."
+    ],
+    [
+     "Faut-il purger quand même ?",
+     "Une fois, pour vérifier. Si aucun air ne sort, recommencer ne fait que baisser la pression du circuit."
+    ],
+    [
+     "Taper sur le radiateur sert-il à quelque chose ?",
+     "Quelques coups de maillet en caoutchouc peuvent déplacer un dépôt léger. Il se redéposera ailleurs, faute d'être retiré du circuit."
+    ],
+    [
+     "Un radiateur en aluminium s'emboue-t-il ?",
+     "Il ne rouille pas comme l'acier, mais il reçoit les particules du reste du circuit. Prévenez le chauffagiste : certains produits ne conviennent pas à l'aluminium."
+    ]
+   ],
+   "note": "Ce guide concerne les radiateurs à eau chaude, reliés à une chaudière, à une pompe à chaleur ou au chauffage collectif. Un radiateur électrique ne se purge pas.",
+   "verif": [
+    [
+     "Froid en bas indique des boues, froid en haut indique de l'air",
+     "https://selectra.info/energie/actualites/marche/desembouage-circuit-chauffage-radiateur-tiede",
+     "https://www.habitatpresto.com/mag/chauffage/panne-radiateur",
+     "https://www.jechange.fr/energie/gaz/news/radiateur-chaud-en-haut-froid-en-bas-circuit-encrasse-15-pourcent-gaz"
+    ],
+    [
+     "La purge ne traite que l'air et ne retire pas les boues",
+     "https://selectra.info/energie/actualites/marche/desembouage-circuit-chauffage-radiateur-tiede",
+     "https://www.habitatpresto.com/mag/chauffage/panne-radiateur",
+     "https://www.jechange.fr/energie/gaz/news/radiateur-chaud-en-haut-froid-en-bas-circuit-encrasse-15-pourcent-gaz"
+    ],
+    [
+     "Un désembouage coûte de 300 à 900 euros dans la plupart des logements",
+     "https://selectra.info/energie/actualites/marche/desembouage-circuit-chauffage-radiateur-tiede",
+     "https://www.habitatpresto.com/mag/chauffage/panne-radiateur",
+     "https://www.jechange.fr/energie/gaz/news/radiateur-chaud-en-haut-froid-en-bas-circuit-encrasse-15-pourcent-gaz"
+    ]
+   ],
+   "photo": {
+    "auteur": "Hessam Nabavi",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/silver-round-coin-on-white-plastic-case-gPu0ZXk6O5w",
+    "alt": "Le haut d'un radiateur en aluminium et son robinet, en noir et blanc",
+    "legende": "Les boues se déposent en bas, à l'opposé du purgeur. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "disjoncteur-qui-saute-et-ne-se-remet-pas",
+   "date": "2026-12-30",
+   "heure": "13:10",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "maison",
+   "recherche": "disjoncteur qui saute et ne se remet pas",
+   "titre": "Disjoncteur qui saute et ne se remet pas : la méthode pour trouver le coupable sans danger",
+   "seo": "Disjoncteur qui saute et ne se remet pas : que faire",
+   "desc": "La manette retombe aussitôt ? Comment isoler le circuit en défaut sans rien démonter, ce que dit chaque type de disjoncteur, et quand appeler Enedis.",
+   "chapo": "Vous remontez la manette, elle retombe. Une fois, deux fois, trois fois. Le disjoncteur ne fait pas de caprice : il refuse de remettre le courant parce qu'un défaut est toujours là. On peut le localiser en quelques minutes, sans ouvrir le tableau ni toucher un fil.",
+   "visuel": {
+    "gros": "1 par 1",
+    "legende": "La façon de remonter les manettes pour repérer le circuit en panne"
+   },
+   "reponse": "Un disjoncteur qui ne se réenclenche pas signale un défaut toujours présent. Débranchez les appareils du circuit et réessayez une fois. S'il retombe, abaissez toutes les manettes, remontez le disjoncteur général, puis les autres une par une : celle qui fait tout sauter désigne le circuit en cause. Laissez-la baissée. Avec une odeur de brûlé ou de l'eau, ne réessayez pas et appelez un électricien.",
+   "corps": [
+    {
+     "alerte": "À vérifier avant de toucher au tableau",
+     "texte": "Odeur de brûlé, trace noire, grésillement, prise chaude ou eau à proximité : ne réarmez rien. Coupez le disjoncteur général si vous pouvez l'atteindre les pieds au sec, éloignez tout le monde et appelez un professionnel. En cas de fumée ou de flamme, sortez et composez le 18 ou le 112. Jamais d'eau sur un feu électrique."
+    },
+    "## Forcer la manette n'arrange rien",
+    "Un disjoncteur coupe pour empêcher un fil de chauffer ou quelqu'un de prendre une décharge. S'il retombe tout de suite, c'est que le danger n'a pas disparu. [Legrand, qui en fabrique](https://www.legrand.fr/questions-frequentes/que-faire-quand-un-disjoncteur-saute-ou-ne-se-rearme-pas), conseille de ne pas forcer. Le maintenir relevé avec du ruban adhésif, comme on le voit parfois dans de vieux garages, revient à arracher un détecteur de fumée parce qu'il sonne.",
+    "Une petite chose trompe beaucoup de monde. Après une coupure, certaines manettes restent à mi-course. Il faut les abaisser à fond avant de les remonter. Essayez une fois de cette façon. Si elle retombe, passez au diagnostic.",
+    "## Lequel a sauté ? Trois appareils, trois messages",
+    "Un tableau contient trois sortes de protections. Elles ne surveillent pas la même chose, et leur nom inscrit sur la façade aide à les reconnaître.",
+    {
+     "table": [
+      [
+       "Celui qui a sauté",
+       "Où il se trouve",
+       "Ce qu'il a détecté"
+      ],
+      [
+       "Le petit disjoncteur d'un circuit",
+       "Dans une rangée, marqué 10, 16, 20 ou 32 A",
+       "Trop d'appareils, ou deux fils qui se touchent"
+      ],
+      [
+       "L'interrupteur différentiel",
+       "En tête de rangée, avec un bouton « T » ou « Test »",
+       "Du courant qui s'échappe vers la terre"
+      ],
+      [
+       "Le disjoncteur général",
+       "Près du compteur",
+       "Trop de puissance, ou un défaut plus grave"
+      ]
+     ],
+     "legende": "Ce que vous dit chaque appareil. Sources : Legrand et Selectra."
+    },
+    "La distinction compte. Un petit disjoncteur protège les câbles contre la surchauffe. [Le différentiel, lui, protège les personnes](https://www.legrand.fr/questions-frequentes/que-faire-quand-un-interrupteur-differentiel-saute) : il coupe quand 30 milliampères manquent à l'appel, soit trois centièmes d'ampère. Un lave-linge dont l'eau touche un fil suffit. Il peut même réagir plus tôt : [Selectra rapporte, d'après Promotelec](https://selectra.info/energie/actualites/marche/differentiel-qui-saute-la-nuit), que le déclenchement se produit entre 15 et 30 milliampères.",
+    "Un différentiel qui saute sans raison apparente n'est donc pas trop sensible. Il fait son travail, et sauve des vies.",
+    "## Trouver le circuit en panne sans rien démonter",
+    "Munissez-vous d'une lampe, d'un papier et d'un stylo. Mains sèches, chaussures aux pieds. Vous n'aurez à toucher que les manettes.",
+    {
+     "etapes": [
+      [
+       "Débrancher les suspects",
+       "Retirez de la prise ce qui fonctionnait au moment de la coupure : bouilloire, four, lave-linge, chauffage d'appoint. Éteindre ne suffit pas, il faut débrancher."
+      ],
+      [
+       "Réessayer une fois",
+       "Si la manette tient, l'un de ces appareils est en cause. Rebranchez-les un par un, à plusieurs minutes d'écart."
+      ],
+      [
+       "Tout abaisser",
+       "Si elle retombe, baissez tous les petits disjoncteurs du tableau, puis les différentiels."
+      ],
+      [
+       "Remonter le général",
+       "Lui seul. S'il tient, le défaut est dans un circuit du logement."
+      ],
+      [
+       "Remonter le reste",
+       "Un différentiel, puis ses petits disjoncteurs, l'un après l'autre. Attendez dix secondes entre deux."
+      ],
+      [
+       "Repérer le coupable",
+       "Celui qui fait tout retomber commande le circuit en panne. Laissez-le baissé et remettez les autres."
+      ]
+     ]
+    },
+    "Vous retrouvez ainsi le courant partout, sauf dans une pièce ou sur un appareil. La nuit peut se passer. Écrivez sur le papier le nom du circuit et l'heure : l'électricien gagnera un quart d'heure, vous aussi.",
+    {
+     "alerte": "Le disjoncteur général ne tient pas, même avec tout abaissé",
+     "texte": "Le problème se situe alors entre le compteur et le tableau. N'insistez pas. [Legrand renvoie alors vers Enedis](https://www.legrand.fr/questions-frequentes/que-faire-quand-un-disjoncteur-saute-ou-ne-se-rearme-pas), le gestionnaire du réseau, dont le numéro de dépannage figure sur votre facture. Vérifiez avant si les voisins ont du courant."
+    },
+    "## Le circuit est trouvé, reste à savoir pourquoi",
+    "Débranchez tout ce qui se trouve sur ce circuit et remontez la manette. Elle tient ? Un appareil est en faute. Elle retombe quand plus rien n'est branché ? Le défaut est dans le mur, dans une prise ou dans une boîte de raccordement. Ici s'arrête le travail d'un particulier.",
+    "Les appareils fautifs sont souvent les mêmes. Ceux qui mélangent l'eau et la chaleur viennent en tête : lave-linge, lave-vaisselle, chauffe-eau, four. Leur résistance s'use, l'isolant se fend, et le courant fuit vers la carcasse métallique. Le différentiel coupe dès qu'ils chauffent, parfois dix minutes après le démarrage. Si c'est votre lave-linge et que le sol est mouillé, lisez [notre guide sur les fuites par le bas](nq:guides/machine-a-laver-qui-fuit-par-le-bas.html) avant de le rebrancher.",
+    {
+     "table": [
+      [
+       "Quand le courant coupe",
+       "Piste principale"
+      ],
+      [
+       "À l'instant où vous remontez la manette",
+       "Court-circuit"
+      ],
+      [
+       "Au branchement d'un appareil précis",
+       "Cet appareil"
+      ],
+      [
+       "Après quelques minutes de chauffe",
+       "Résistance d'un four, d'un lave-linge ou d'un chauffe-eau"
+      ],
+      [
+       "Quand il pleut",
+       "Prise ou éclairage extérieur humide"
+      ],
+      [
+       "Quand tout fonctionne à la fois",
+       "Puissance ou nombre d'appareils"
+      ]
+     ],
+     "legende": "Le moment de la coupure donne un indice. Synthèse de la rédaction d'après Legrand, Engie et Habitatpresto."
+    },
+    "La pluie mérite une attention particulière. Une guirlande de Noël, une prise de jardin ou un portail électrique prennent l'humidité. Baissez le circuit extérieur et laissez sécher un jour ou deux.",
+    "## Trop d'appareils, ou une vraie panne ?",
+    "Une surcharge se reconnaît à sa patience. Le disjoncteur tient plusieurs minutes, puis coupe quand le radiateur, le four et le sèche-cheveux se rencontrent. Attendez que la manette refroidisse, répartissez les appareils, et tout rentre dans l'ordre.",
+    "[Un court-circuit ne laisse pas ce délai](https://particuliers.engie.fr/electricite/conseils-electricite/conseils-installation-electrique/que-faire-disjoncteur-qui-saute). La coupure est immédiate, même avec une seule lampe allumée. Un clou planté dans une gaine, un câble écrasé par un meuble ou une ampoule grillée suffisent. Vous avez accroché un cadre le matin même ? Vous tenez une piste sérieuse. Ne retirez pas le clou, laissez le circuit baissé et montrez-le au professionnel.",
+    "Les multiprises branchées les unes sur les autres cumulent les deux risques. Une seule par prise murale, sans radiateur ni lave-linge dessus : l'habitude évite plus d'incendies que de pannes.",
+    "## Et si le disjoncteur lui-même est mort ?",
+    "Cela arrive, après vingt ou trente ans de service ou à la suite d'un orage. On le soupçonne quand tout est débranché, que le circuit a été contrôlé et que la manette refuse encore. Le remplacement demande de couper en amont et de serrer correctement les fils. Une erreur de serrage chauffe pendant des mois avant de brûler. Laissez ce travail à un électricien, même si la pièce coûte peu.",
+    "Demandez un devis écrit, avec le prix du déplacement et de l'heure. La nuit ou le dimanche, les tarifs doublent parfois. Si vous avez pu isoler le circuit, rien ne presse : attendez le lendemain et comparez.",
+    "## Locataire, prévenez votre propriétaire",
+    "L'installation électrique d'un logement loué doit être en bon état et sans danger. Le tableau, les câbles et les prises encastrées relèvent du propriétaire quand l'usure est en cause. Les ampoules, les fusibles et vos propres appareils restent à votre charge. Envoyez une photo du tableau, l'heure des coupures et le nom du circuit. Un défaut qui se répète justifie une lettre recommandée.",
+    "Avant l'arrivée du professionnel, ne laissez pas le congélateur sur le circuit coupé. Une rallonge en bon état, déroulée en entier et branchée sur un circuit sain, le temps d'une nuit, sauve son contenu. Porte fermée, il garde le froid de longues heures."
+   ],
+   "faq": [
+    [
+     "Combien de fois peut-on essayer de réarmer ?",
+     "Une ou deux, après avoir débranché les appareils. Au-delà, chaque tentative fait passer un courant violent dans le défaut. Cherchez la cause."
+    ],
+    [
+     "Pourquoi le courant saute-t-il toujours la nuit ?",
+     "Le chauffe-eau démarre souvent aux heures creuses. S'il a une fuite de courant, la coupure tombe toujours à la même heure. Baissez son disjoncteur une nuit pour vérifier."
+    ],
+    [
+     "Faut-il appuyer sur le bouton « Test » du différentiel ?",
+     "Oui, en temps normal : il doit couper aussitôt. Legrand conseille un essai par mois, Promotelec un tous les six mois. Ne le faites pas pendant une panne, vous brouilleriez le diagnostic."
+    ],
+    [
+     "Un disjoncteur peut-il sauter à cause du compteur Linky ?",
+     "Le compteur coupe lui-même quand la puissance souscrite est dépassée, et l'indique sur son écran. La manette du tableau n'a alors pas bougé. Réduisez les appareils en marche avant de remettre le courant."
+    ]
+   ],
+   "note": "Ce guide se limite à des gestes sans démontage. Toute intervention dans le tableau, sur une prise ou sur un câble revient à un électricien. Numéro d'urgence : 18 ou 112 en cas de feu.",
+   "verif": [
+    [
+     "Méthode : tout abaisser, réarmer le général, puis les circuits un par un",
+     "https://www.legrand.fr/questions-frequentes/que-faire-quand-un-interrupteur-differentiel-saute",
+     "https://prix-elec.com/electricite/disjoncteur",
+     "https://blog.trustup.be/fr/disjoncteur-qui-saute-causes-solutions/"
+    ],
+    [
+     "Le différentiel réagit à une fuite de courant de 30 mA, le divisionnaire à une surintensité ou un court-circuit",
+     "https://www.legrand.fr/questions-frequentes/que-faire-quand-un-interrupteur-differentiel-saute",
+     "https://selectra.info/energie/guides/compteurs/electrique/disjoncteur",
+     "https://www.habitatpresto.com/mag/electricite/disjoncteur-qui-saute"
+    ],
+    [
+     "Un court-circuit fait retomber la manette aussitôt, même avec peu d'appareils branchés",
+     "https://particuliers.engie.fr/electricite/conseils-electricite/conseils-installation-electrique/que-faire-disjoncteur-qui-saute",
+     "https://www.legrand.fr/questions-frequentes/que-faire-quand-un-disjoncteur-saute-ou-ne-se-rearme-pas",
+     "https://www.habitatpresto.com/mag/electricite/disjoncteur-qui-saute"
+    ]
+   ],
+   "photo": {
+    "auteur": "Mark Kats",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/white-circuit-breakers-oj1zW_PNI4k",
+    "alt": "Une rangée de disjoncteurs blancs dans un tableau électrique ouvert",
+    "legende": "N'ouvrez jamais un tableau comme celui-ci : les manettes suffisent. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "frigo-qui-fuit",
+   "date": "2026-12-30",
+   "heure": "13:05",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "maison",
+   "recherche": "frigo qui fuit",
+   "titre": "Frigo qui fuit : trouver d'où vient l'eau et déboucher l'écoulement en dix minutes",
+   "seo": "Frigo qui fuit : causes et solutions, pas à pas",
+   "desc": "Eau sous le bac à légumes, flaque devant ou derrière : l'endroit désigne la panne. Comment déboucher l'écoulement, vérifier le joint et le bac arrière.",
+   "chapo": "Une flaque au pied du réfrigérateur fait craindre la panne à 600 euros. C'est rarement le cas. Le plus souvent, il s'agit d'un trou de quelques millimètres bouché par une miette. Encore faut-il savoir où il se cache. Regardez d'abord où l'eau apparaît.",
+   "visuel": {
+    "gros": "10 minutes",
+    "legende": "Le temps de déboucher l'écoulement, la cause la plus fréquente"
+   },
+   "reponse": "Si l'eau stagne sous le bac à légumes, le petit trou d'évacuation au fond du réfrigérateur est bouché : débouchez-le avec un coton-tige ou un goupillon, puis versez un peu d'eau tiède. Si l'eau coule derrière, contrôlez le bac posé sur le compresseur. Si elle arrive par l'avant, regardez le joint de la porte et le niveau de l'appareil.",
+   "corps": [
+    "## D'où vient toute cette eau ?",
+    "Un réfrigérateur ne contient pas de réservoir. L'eau vient de l'air. À chaque ouverture, de l'air humide entre, touche la paroi froide du fond et se transforme en gouttes, parfois en givre. L'appareil s'en débarrasse tout seul, plusieurs fois par jour. Les gouttes glissent dans une petite rigole, passent par un trou et descendent dans un bac placé derrière, au-dessus du moteur. La chaleur les fait disparaître.",
+    "[Bosch décrit ce trajet dans son aide en ligne](https://www.bosch-home.fr/nos-services/aide-en-ligne/congelateur-evacuation-eau). Tant qu'il est libre, vous ne voyez rien. Dès qu'une miette, une feuille de salade ou un morceau de glace ferme le passage, l'eau reste à l'intérieur, remplit le fond, puis déborde.",
+    "C'est une bonne nouvelle : le moteur, le gaz et le froid n'ont rien à voir avec cette panne. Votre réfrigérateur fonctionne.",
+    {
+     "table": [
+      [
+       "Où est l'eau ?",
+       "Cause la plus probable",
+       "Premier geste"
+      ],
+      [
+       "Sous le bac à légumes",
+       "Trou d'évacuation bouché",
+       "Le déboucher"
+      ],
+      [
+       "Derrière l'appareil",
+       "Bac de récupération fendu, plein ou déplacé",
+       "Le remettre en place ou le changer"
+      ],
+      [
+       "Devant, sous la porte",
+       "Trop-plein du fond ou joint abîmé",
+       "Déboucher, puis tester le joint"
+      ],
+      [
+       "Sur les clayettes du haut",
+       "Aliment contre la paroi, plat tiède",
+       "Dégager le fond"
+      ],
+      [
+       "Près de l'arrivée d'eau",
+       "Raccord du distributeur de glaçons",
+       "Couper l'eau, vérifier le raccord"
+      ]
+     ],
+     "legende": "L'endroit de la flaque désigne la cause. Sources : Bosch, Liebherr, Spareka et Darty."
+    },
+    "## Déboucher l'évacuation, le geste qui règle presque tout",
+    "Le trou se trouve au bas de la paroi du fond, juste au-dessus ou derrière le bac à légumes. Il est petit, souvent noir de saleté, au bout d'une rigole en forme de V.",
+    {
+     "alerte": "Rien de pointu, rien de brûlant",
+     "texte": "Un tournevis ou une aiguille peut percer le conduit et, plus grave, un tuyau de gaz réfrigérant derrière la paroi. L'eau bouillante peut déformer le plastique. Débranchez l'appareil avant de commencer, surtout s'il y a de l'eau au sol."
+    },
+    {
+     "etapes": [
+      [
+       "Vider le bas",
+       "Sortez les bacs à légumes et les clayettes du dessous. Épongez l'eau stagnante avec un torchon."
+      ],
+      [
+       "Repérer le trou",
+       "Suivez la rigole avec le doigt. Retirez les débris visibles."
+      ],
+      [
+       "Déboucher doucement",
+       "Passez un coton-tige imbibé de vinaigre blanc ou un goupillon fin. Certains fabricants fournissent une petite tige en plastique, déjà enfoncée dans le trou : tirez-la, nettoyez-la, remettez-la."
+      ],
+      [
+       "Rincer",
+       "Versez l'équivalent d'un demi-verre d'eau tiède dans la rigole, avec une paille ou une seringue sans aiguille. Elle doit disparaître en quelques secondes."
+      ],
+      [
+       "Vérifier derrière",
+       "L'eau versée arrive dans le bac du compresseur. Si rien n'arrive, le bouchon est plus bas dans le conduit."
+      ],
+      [
+       "Remettre en route",
+       "Séchez, rangez, rebranchez. Contrôlez le lendemain."
+      ]
+     ]
+    },
+    "[Liebherr conseille le même outil](https://www.liebherr.com/fr-fr/refrigerateurs-congelateurs/pourquoi-il-y-a-de-leau-dans-mon-refrigerateur-8295811), le coton-tige et le vinaigre. Si l'eau stagne encore après deux essais, un glaçon ferme peut-être le conduit. Laissez l'appareil débranché et ouvert pendant une nuit, les aliments fragiles chez un voisin ou dans une glacière, puis recommencez.",
+    "### Vous ne trouvez pas de trou",
+    "Les modèles à froid ventilé, souvent vendus sous le nom « No Frost », cachent l'évacuation derrière un panneau. Les forums des fabricants débordent de propriétaires qui la cherchent en vain. Ne démontez pas l'habillage si l'appareil est sous garantie. Un dégivrage complet, porte ouverte pendant douze à vingt-quatre heures, suffit souvent à libérer un conduit gelé. Si l'eau revient dans le mois, la résistance de dégivrage ou une sonde peut être en cause, et il faut un technicien.",
+    "## L'eau coule à l'arrière : regardez le bac",
+    "Tirez l'appareil vers vous, sans forcer sur le câble. En bas, sur le compresseur, se trouve un petit bac en plastique. [Darty rappelle qu'un bac abîmé ou mal placé](https://www.darty.com/darty-et-vous/maison/entretien-de-la-maison/entretien-des-appareils-menagers/pourquoi-mon-refrigerateur-fait-de-l-eau) laisse l'eau tomber directement au sol. Pensez-y après un déménagement ou un grand ménage.",
+    "Sortez-le s'il se retire, sinon épongez-le. Cherchez une fissure. Un bac neuf coûte bien moins cher qu'un déplacement de réparateur, à condition de noter la référence complète de l'appareil, inscrite sur une étiquette à l'intérieur, près des légumes.",
+    "Un bac entier qui déborde raconte autre chose. Il reçoit plus d'eau qu'il ne peut en évaporer, parce que la porte ferme mal ou que la pièce est très humide. Profitez-en pour le laver : l'eau stagnante y développe des odeurs, [prévient Bosch](https://www.bosch-home.fr/nos-services/aide-en-ligne/bac-collecteur-refrigerateur).",
+    "## Le test de la feuille de papier",
+    "Un joint fatigué laisse entrer l'air chaud toute la journée. Le réfrigérateur produit alors plus d'eau et davantage de givre.",
+    "Glissez une feuille entre le joint et la carrosserie, fermez la porte, tirez. Si la feuille sort sans résistance, le contact est mauvais à cet endroit. Recommencez tous les vingt centimètres. Un joint sale se nettoie à l'eau tiède savonneuse. Un joint déformé reprend parfois sa forme avec un sèche-cheveux réglé sur tiède, tenu à distance. S'il est fendu, il se remplace.",
+    "Regardez aussi les pieds. Un appareil qui penche vers l'avant ferme mal. Relevez légèrement les pieds de devant : la porte doit se refermer seule quand vous la laissez à moitié ouverte.",
+    "## Les habitudes qui fabriquent de l'eau",
+    "Un plat encore tiède dégage de la vapeur dans un espace fermé. Une salade lavée et mal essorée aussi. Un aliment collé contre la paroi du fond gèle, puis fond, et ses gouttes tombent à côté de la rigole. Laissez deux ou trois centimètres libres à l'arrière.",
+    "Les restes doivent malgré tout aller au froid dans les deux heures. Répartissez-les dans de petites boîtes et couvrez-les. [Notre guide sur la conservation des soupes](nq:guides/conserver-une-soupe-maison.html) détaille la méthode.",
+    "La température joue un rôle. Réglé trop froid, l'appareil givre et rejette plus d'eau à chaque dégivrage. Quatre degrés suffisent au point le plus froid. Vous gagnerez aussi sur la facture, dont [le calcul par jour](nq:guides/combien-consomme-un-frigo-par-jour.html) surprend souvent.",
+    "## Une fuite sous le bac à légumes chaque semaine",
+    "Le problème revient quand la cause reste. Trois pistes méritent un examen. Le conduit garde un reste de bouchon plus bas : rincez-le avec une seringue remplie d'eau tiède, plusieurs fois. Le bac arrière est si sale que l'eau n'y entre plus : nettoyez-le. Ou la porte s'ouvre toute seule la nuit, poussée par un pot trop grand.",
+    "Nettoyez la rigole à chaque grand ménage de l'appareil, tous les deux ou trois mois. Le geste prend une minute quand le trou n'est pas encore bouché.",
+    "## Réparer, appeler ou remplacer ?",
+    "Si l'eau s'accompagne d'une perte de froid, d'un bruit nouveau ou d'une épaisse couche de givre, le diagnostic change. Un appareil de moins de deux ans relève de la garantie légale : écrivez au vendeur avant de toucher à quoi que ce soit. Entre deux et huit ans, une réparation se justifie presque toujours. Demandez si le réparateur porte le label QualiRépar : [le bonus réparation retire alors 25 euros](https://caf.fr/allocataires/caf-de-paris/offre-de-service/logement/aide-la-reparation-de-l-electromenager) de la facture d'un réfrigérateur hors garantie.",
+    {
+     "table": [
+      [
+       "Le signe",
+       "Ce que cela veut dire",
+       "La décision"
+      ],
+      [
+       "De l'eau, mais le froid est normal",
+       "Évacuation, bac ou joint",
+       "Réparer soi-même"
+      ],
+      [
+       "De l'eau et du givre épais",
+       "Porte mal fermée ou dégivrage en panne",
+       "Tester le joint, puis appeler"
+      ],
+      [
+       "De l'eau et plus de froid",
+       "Panne électrique ou de compresseur",
+       "Appeler un professionnel"
+      ],
+      [
+       "Une odeur chimique ou de brûlé",
+       "Danger possible",
+       "Débrancher, aérer, appeler"
+      ]
+     ],
+     "legende": "Que faire selon ce que vous observez."
+    },
+    "Locataire d'un meublé, prévenez le propriétaire si l'appareil lui appartient. L'entretien, comme le débouchage, est pour vous. Une pièce usée par l'âge est pour lui."
+   ],
+   "faq": [
+    [
+     "Un frigo qui fuit est-il dangereux ?",
+     "L'eau elle-même ne l'est pas. Elle le devient près d'une multiprise posée au sol. Débranchez l'appareil si la flaque s'en approche, et épongez."
+    ],
+    [
+     "Peut-on continuer à l'utiliser ?",
+     "Oui, si la température reste normale. Glissez un récipient et réparez dans les jours qui suivent, car l'eau abîme les plinthes et le parquet."
+    ],
+    [
+     "Faut-il dégivrer un frigo qui fuit ?",
+     "Un dégivrage complet aide si vous voyez du givre au fond ou si le conduit semble gelé. Sinon, déboucher l'évacuation suffit."
+    ],
+    [
+     "L'assurance prend-elle en charge les dégâts au sol ?",
+     "Un parquet abîmé par une fuite peut relever du dégât des eaux dans votre contrat. L'appareil lui-même n'est en général pas remboursé. Déclarez dans les cinq jours ouvrés."
+    ]
+   ],
+   "note": "Méthode générale, à compléter par la notice de votre appareil. En cas d'eau près d'une prise ou de fil abîmé, coupez le courant au tableau et appelez un professionnel.",
+   "verif": [
+    [
+     "L'eau sous le bac à légumes vient le plus souvent du trou d'évacuation bouché",
+     "https://www.liebherr.com/fr-fr/refrigerateurs-congelateurs/pourquoi-il-y-a-de-leau-dans-mon-refrigerateur-8295811",
+     "https://www.bosch-home.fr/nos-services/aide-en-ligne/congelateur-evacuation-eau",
+     "https://www.electrodepot.fr/conseils/pourquoi-de-leau-saccumule-t-elle-sous-le-bac-a-legumes-du-refrigerateur"
+    ],
+    [
+     "Le bac de récupération se trouve à l'arrière, au-dessus du compresseur, et peut être fendu ou déplacé",
+     "https://www.bosch-home.fr/nos-services/aide-en-ligne/bac-collecteur-refrigerateur",
+     "https://www.spareka.fr/comment-reparer/electromenager/refrigerateur/pourquoi-mon-refrigerateur-fuit",
+     "https://www.darty.com/darty-et-vous/maison/entretien-de-la-maison/entretien-des-appareils-menagers/pourquoi-mon-refrigerateur-fait-de-l-eau"
+    ],
+    [
+     "Un joint de porte usé laisse entrer l'humidité et crée de l'eau",
+     "https://www.liebherr.com/fr-fr/refrigerateurs-congelateurs/pourquoi-il-y-a-de-leau-dans-mon-refrigerateur-8295811",
+     "https://www.electrodepot.fr/conseils/pourquoi-de-leau-saccumule-t-elle-sous-le-bac-a-legumes-du-refrigerateur",
+     "https://labomaison.com/gros-electro/refrigerateur/pourquoi-y-a-t-il-de-leau-sous-le-bac-a-legumes-de-votre-refrigerateur-frigo"
+    ]
+   ],
+   "photo": {
+    "auteur": "Onur Burak Akın",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-refrigerator-filled-with-lots-of-fresh-fruits-and-vegetables-gC-cKJebRhg",
+    "alt": "L'intérieur d'un réfrigérateur ouvert, avec des salades, des oranges et des œufs",
+    "legende": "L'eau apparaît souvent sous le bac à légumes. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "attestation-sur-l-honneur-de-vie-commune",
+   "date": "2026-12-30",
+   "heure": "13:00",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Société",
+   "dossier": "papiers",
+   "recherche": "attestation sur l'honneur de vie commune",
+   "titre": "Attestation sur l'honneur de vie commune : le modèle à copier et les preuves à joindre",
+   "seo": "Attestation sur l'honneur de vie commune : modèle",
+   "desc": "Un modèle à recopier pour prouver que vous vivez en couple sans être mariés, les justificatifs acceptés, la solution de la mairie et ce que vous risquez.",
+   "chapo": "Une mutuelle, un employeur, une compagnie de train : tôt ou tard, quelqu'un demande de prouver que vous vivez à deux. Sans mariage ni pacs, il n'existe pas de document officiel unique. Une feuille signée par le couple suffit souvent. À condition d'être exacte.",
+   "visuel": {
+    "gros": "0 €",
+    "legende": "Le prix du certificat de la mairie, quand elle accepte de le délivrer"
+   },
+   "reponse": "L'attestation de vie commune est une déclaration sur papier libre, datée et signée par les deux membres du couple. Elle indique vos identités, votre adresse commune et la date depuis laquelle vous y vivez. Joignez un justificatif de domicile à vos deux noms, ou un pour chacun. Certaines mairies délivrent aussi un certificat gratuit, sans y être obligées.",
+   "corps": [
+    "## Le modèle à recopier",
+    "Commencez par le plus utile. Ce texte convient à la plupart des demandes. Remplacez les crochets, imprimez, signez tous les deux à la main.",
+    {
+     "lettre": "Attestation sur l'honneur de vie commune",
+     "lignes": [
+      "Nous soussignés,",
+      "[Prénom et nom], né(e) le [date] à [ville],",
+      "et [Prénom et nom], né(e) le [date] à [ville],",
+      "déclarons sur l'honneur vivre ensemble en union libre, de façon stable et continue, depuis le [date], à l'adresse suivante : [adresse complète].",
+      "Nous ne sommes ni mariés, ni liés par un pacte civil de solidarité.",
+      "Nous établissons cette attestation pour [motif : adhésion à une mutuelle, dossier de l'employeur, demande de logement].",
+      "Nous savons qu'une fausse déclaration nous expose à des sanctions pénales, prévues par l'article 441-7 du Code pénal.",
+      "Fait à [ville], le [date], en deux exemplaires.",
+      "[Signature de l'un] et [signature de l'autre]"
+     ]
+    },
+    "L'administration propose aussi [son propre modèle de déclaration de concubinage](https://www.service-public.gouv.fr/particuliers/vosdroits/R998), à remplir en ligne. Il dit la même chose. Si l'organisme fournit un formulaire à lui, utilisez-le : votre dossier passera plus vite.",
+    {
+     "alerte": "Pas de date embellie",
+     "texte": "La date de début compte autant que l'adresse. Si vous vivez ensemble depuis mars, n'écrivez pas janvier pour atteindre une année pleine. Une facture ou un bail suffit à révéler l'écart."
+    },
+    "## Les preuves qui font la différence",
+    "Une déclaration seule vaut parole contre parole. Ce sont les pièces jointes qui convainquent. L'idéal est un document à vos deux noms et à la même adresse : bail, quittance de loyer, facture d'électricité, avis d'impôt de colocataires. À défaut, [deux justificatifs individuels à la même adresse](https://www.justice.fr/fiche/certificat-vie-commune-concubinage) conviennent.",
+    "Beaucoup de couples découvrent à cette occasion que tout est au nom d'un seul. L'électricité chez l'un, internet chez le même, le bail aussi. Faites ajouter le second nom sur un contrat d'énergie : l'opération est gratuite, se fait par téléphone et règle la question pour les années suivantes.",
+    {
+     "table": [
+      [
+       "Document",
+       "À deux noms",
+       "Ce qu'il prouve"
+      ],
+      [
+       "Bail ou acte de propriété",
+       "Souvent",
+       "L'adresse commune et la date d'entrée"
+      ],
+      [
+       "Facture d'électricité ou de gaz",
+       "Possible sur demande",
+       "L'adresse, au jour de la facture"
+      ],
+      [
+       "Assurance habitation",
+       "Possible sur demande",
+       "Les occupants déclarés"
+      ],
+      [
+       "Relevé de téléphone mobile",
+       "Non",
+       "Une adresse individuelle, parfois refusée"
+      ],
+      [
+       "Témoignage d'un voisin",
+       "Sans objet",
+       "La vie commune, en complément"
+      ]
+     ],
+     "legende": "Les justificatifs du plus fort au plus fragile. Classement de la rédaction d'après les listes de mairies et du ministère de la Justice."
+    },
+    "Vous êtes hébergés par un proche ? Le justificatif vient alors de lui, avec sa pièce d'identité et une attestation d'hébergement pour chacun de vous.",
+    "## Le certificat de la mairie, quand il existe",
+    "Certaines communes délivrent un certificat de vie commune, aussi appelé certificat de concubinage. Il porte un tampon, ce qui rassure les guichets. Il est gratuit. Et il n'a, dit la fiche du ministère de la Justice, aucune valeur juridique particulière : la mairie constate une déclaration, elle ne crée pas un statut.",
+    "Surtout, rien n'oblige une commune à le proposer. Appelez avant de vous déplacer. [Nantes le précise](https://metropole.nantes.fr/services/administration-etat-civil/demarches/certificat-concubinage) sur la page où elle propose pourtant la démarche.",
+    {
+     "etapes": [
+      [
+       "Se renseigner",
+       "Demandez si le certificat est délivré, si un rendez-vous est nécessaire et si vous devez venir à deux."
+      ],
+      [
+       "Réunir les papiers",
+       "Une pièce d'identité chacun et un ou deux justificatifs de domicile à l'adresse commune."
+      ],
+      [
+       "Prévoir les témoins",
+       "Certaines communes demandent des témoins majeurs, sans lien de famille avec vous, munis de leur pièce d'identité."
+      ],
+      [
+       "Garder des copies",
+       "Un organisme peut exiger un document de moins de trois mois. Notez la date."
+      ]
+     ]
+    },
+    "[À L'Isle-Adam, par exemple](https://ville-isle-adam.fr/print/pdf/node/1813), chaque partenaire rédige une attestation sur l'honneur et joint un justificatif à son nom. La méthode ressemble à celle de ce guide, avec un guichet en plus. Quand la mairie refuse, la déclaration signée par les deux prend le relais : [Saint-Ouen l'écrit noir sur blanc](https://www.saint-ouen.fr/wp-content/uploads/2025/06/2022-68-CASO-vie-commune.pdf) dans la fiche remise aux habitants.",
+    "## À quoi sert ce papier, et à quoi il ne sert pas",
+    "Une mutuelle d'entreprise peut couvrir le partenaire d'un salarié. Un employeur peut accorder des jours pour un événement familial, si la convention inclut les concubins. Un bailleur social veut savoir qui habitera le logement. Un transporteur propose une carte à deux. Dans tous ces cas, l'attestation ouvre une porte.",
+    "Elle ne donne aucun des droits du mariage ou du pacs. Vivre ensemble depuis vingt ans ne rend pas héritier. Le survivant d'un couple en union libre ne touche rien sans testament, et il est alors taxé comme un étranger à la famille. Le Code civil définit le concubinage comme une union de fait, stable et continue, entre deux personnes de sexe différent ou de même sexe. Il ne va guère plus loin.",
+    {
+     "table": [
+      [
+       "Statut",
+       "Document officiel",
+       "Faut-il une attestation ?"
+      ],
+      [
+       "Mariage",
+       "Acte de mariage, livret de famille",
+       "Non"
+      ],
+      [
+       "Pacs",
+       "Récépissé ou extrait d'acte de naissance",
+       "Non"
+      ],
+      [
+       "Union libre",
+       "Aucun",
+       "Oui, avec des justificatifs"
+      ]
+     ],
+     "legende": "Union libre, pacs, mariage : ce que votre statut prouve tout seul."
+    },
+    "La Caisse d'allocations familiales suit une logique différente. Vous devez lui signaler votre vie de couple, avec ou sans attestation, car elle change le montant des aides. Ne pas le faire peut conduire à un remboursement sur plusieurs années.",
+    "## Une fausse déclaration coûte cher",
+    "Signer un texte inexact est un délit. [La fiche remise par la mairie de Cergy](https://www.cergy.fr/fileadmin/cergy.fr/3-SERVICES/PAPIERS_CITOYENNETE/DOCS/2017-07-papiersCitoyennete-ficheCertifVieCommune.pdf) reproduit l'article 441-7 du Code pénal : un an d'emprisonnement et 15 000 euros d'amende. [La préfecture du Haut-Rhin fait signer le même rappel](https://www.haut-rhin.gouv.fr/index.php/contenu/telechargement/15583/103560/file/Declaration%20de%20vie%20commune.pdf) aux couples qui demandent un titre de séjour. Les peines montent si la fausse attestation vise à obtenir de l'argent public ou un titre de séjour.",
+    "Les deux signataires sont responsables. Un ami qui accepte de « rendre service » en déclarant une adresse où il n'habite pas risque la même peine que celui qui en profite. Et l'organisme peut réclamer ce qu'il a versé.",
+    "L'oubli n'est pas une fraude, mais il y ressemble de loin. Si vous vous séparez, prévenez chaque organisme qui détient l'attestation. Aucune démarche n'est nécessaire pour annuler le certificat de la mairie. En revanche, la mutuelle, l'employeur et la Caisse d'allocations familiales doivent être informés vite, par écrit.",
+    "## Quand l'organisme refuse votre attestation",
+    "Demandez d'abord ce qui manque. Le refus vient souvent d'un détail : signature unique, justificatif trop vieux, adresse écrite de deux façons. Un numéro d'appartement oublié sur une facture suffit à bloquer un dossier traité par un logiciel.",
+    "Si l'on exige un certificat de mairie que votre commune ne délivre pas, répondez par écrit et joignez la page officielle. Elle précise que la déclaration sur l'honneur remplace ce certificat. Proposez en complément le témoignage d'un voisin.",
+    {
+     "lettre": "Témoignage à joindre au dossier",
+     "lignes": [
+      "Je soussigné(e) [prénom et nom], né(e) le [date] à [ville], demeurant [adresse], de nationalité [nationalité] et exerçant la profession de [profession],",
+      "atteste que [prénom et nom] et [prénom et nom] vivent ensemble au [adresse] depuis au moins le [date], à ma connaissance directe.",
+      "Je n'ai pas de lien de parenté avec eux. Je sais que cette attestation peut être produite devant une administration et qu'une fausse déclaration m'expose à des sanctions pénales.",
+      "Fait à [ville], le [date].",
+      "[Signature]",
+      "Pièce jointe : copie de ma pièce d'identité."
+     ]
+    },
+    "## Deux adresses, une seule vie",
+    "Un couple peut travailler dans deux villes et se retrouver le vendredi. La vie commune ne demande pas d'être ensemble tous les soirs, elle demande un foyer partagé et une relation stable. Expliquez la situation en une phrase dans l'attestation : « [Prénom] occupe un second logement à [ville] pour des raisons professionnelles. » Un bail étudiant ou une chambre louée près du travail ne contredit pas la déclaration, un silence qui se découvre plus tard si.",
+    "Vous emménagez tout juste ? Attendez la première facture ou le bail signé à deux. En location, relisez à cette occasion [ce que la clause de solidarité implique pour un couple](nq:guides/clause-de-solidarite-colocation.html) : chacun peut devoir tout le loyer. [Les Français quittent le domicile de leurs parents à 23,8 ans en moyenne](nq:chiffres/quitter-ses-parents-23-8-ans-en-france.html), et ce papier fait souvent partie des premiers qu'ils signent à deux.",
+    "## Préparer un exemplaire qui resservira",
+    "Gardez un fichier avec le texte, sans la date ni le motif. Rangez-le avec une copie des pièces d'identité et le dernier justificatif de domicile. Les demandes arrivent rarement seules : la mutuelle au printemps, l'employeur en été, le bailleur en septembre.",
+    "N'envoyez jamais plus que ce que l'on demande. Un relevé bancaire n'a rien à faire dans un dossier de carte de transport. Ajoutez sur chaque copie la mention du destinataire et la date, au stylo ou avec un outil de filigrane. Une pièce d'identité marquée « pour l'adhésion à la mutuelle, janvier 2027 » se réutilise mal ailleurs."
+   ],
+   "faq": [
+    [
+     "L'attestation doit-elle être écrite à la main ?",
+     "Non, un texte imprimé convient. Les signatures, elles, doivent être manuscrites et correspondre à celles des pièces d'identité."
+    ],
+    [
+     "Combien de temps est-elle valable ?",
+     "Aucune durée générale n'est prévue. Beaucoup d'organismes demandent un document de moins de trois mois. Refaites-la avec la date du jour."
+    ],
+    [
+     "Un seul des deux peut-il signer ?",
+     "Mieux vaut les deux. Le modèle officiel et les mairies demandent la signature de chacun, car la déclaration engage le couple."
+    ],
+    [
+     "Faut-il vivre ensemble depuis un an ?",
+     "Pas pour établir l'attestation. Certains avantages exigent en revanche une durée minimale. Elle figure dans le règlement de l'organisme."
+    ]
+   ],
+   "note": "Ce guide informe et ne remplace pas l'avis d'un juriste. Chaque organisme fixe sa liste de pièces : demandez-la avant d'envoyer votre dossier.",
+   "verif": [
+    [
+     "Le certificat de vie commune est gratuit et la mairie n'est pas obligée de le délivrer",
+     "https://www.justice.fr/fiche/certificat-vie-commune-concubinage",
+     "https://metropole.nantes.fr/services/administration-etat-civil/demarches/certificat-concubinage",
+     "https://www.blancmesnil.fr/print/pdf/node/658"
+    ],
+    [
+     "En cas de refus, une déclaration sur l'honneur signée par les deux concubins la remplace",
+     "https://www.justice.fr/fiche/certificat-vie-commune-concubinage",
+     "https://www.saint-ouen.fr/wp-content/uploads/2025/06/2022-68-CASO-vie-commune.pdf",
+     "https://www.aide-sociale.fr/attestation-vie-commune/"
+    ],
+    [
+     "Une fausse attestation est punie d'un an de prison et de 15 000 euros d'amende",
+     "https://www.cergy.fr/fileadmin/cergy.fr/3-SERVICES/PAPIERS_CITOYENNETE/DOCS/2017-07-papiersCitoyennete-ficheCertifVieCommune.pdf",
+     "https://www.haut-rhin.gouv.fr/index.php/contenu/telechargement/15583/103560/file/Declaration%20de%20vie%20commune.pdf",
+     "https://www.justice.gouv.fr/sites/default/files/2025-08/frais_justice_declaration_honneur_expert_medical.pdf"
+    ]
+   ],
+   "photo": {
+    "auteur": "Tom Crew",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/two-white-ceramic-mugs-INY4JowWde4",
+    "alt": "Deux tasses blanches posées côte à côte sur une table claire",
+    "legende": "Vivre ensemble se prouve rarement avec deux tasses. Photo d'illustration."
+   }
+  },
+  {
    "slug": "preavis-demission-cdi-moins-de-2-ans",
    "date": "2026-12-30",
    "heure": "12:55",
@@ -292,7 +1837,7 @@
     "L'employeur ne peut pas remplacer cette indemnité par un jour de repos. Une convention peut accorder un repos en plus, jamais à la place. Si vous êtes payé 13 euros de l'heure et que vous travaillez sept heures ce jour-là, la ligne doit afficher 91 euros de salaire et 91 euros d'indemnité, avant cotisations.",
     "En 2027, le 1er mai tombe un samedi. Les salariés du commerce et de la restauration sont les premiers concernés.",
     "## Pour les dix autres jours, ouvrez la convention collective",
-    "Le Code du travail laisse les branches décider. Certaines accordent une majoration de 50 ou de 100 %, d'autres un jour de repos, d'autres encore rien du tout. [Un mémo de la Capeb pour les entreprises du bâtiment](https://www.capeb.fr/www/capeb/media//aube/document/20190506-R%C3%A9mun%C3%A9ration%20des%20jours%20f%C3%A9ri%C3%A9s%20%28m%C3%A9mo%29.pdf) le dit franchement au sujet des cadres et des techniciens : leur convention ne prévoit rien, un jour férié travaillé est payé comme un jour ordinaire.",
+    "Le Code du travail laisse les branches décider. Certaines accordent une majoration de 50 ou de 100 %, d'autres un jour de repos, d'autres encore rien du tout. [Un mémo de la Capeb pour les entreprises du bâtiment](https://www.capeb.fr/www/capeb/media//aube/document/20190506-R%C3%A9mun%C3%A9ration%20des%20jours%20f%C3%A9ri%C3%A9s%20%28m%C3%A9mo%29.pdf) le dit franchement au sujet des cadres et des techniciens : leur convention ne prévoit rien, un jour férié travaillé est payé comme un jour ordinaire. Les ouvriers du même secteur, eux, sont payés double. Deux collègues d'un même chantier peuvent donc toucher une paie différente pour la même journée.",
     "Le nom de votre convention figure sur le bulletin de paie, souvent en haut, avec un numéro à quatre chiffres appelé IDCC. L'employeur doit aussi vous dire où la consulter.",
     {
      "etapes": [

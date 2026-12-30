@@ -41,7 +41,7 @@
     return [`Fin le ${dit(fin)} au soir`, `Le contrat s'arrête ce jour-là${c ? `, congés de ${c} jour${c > 1 ? 's' : ''} ajoutés` : ''}. L'employeur peut accepter une date plus proche si vous la demandez.`];
   });
   brancher('o-frigo', () => { const k = num('ok-kwh'), p = num('ok-prix'); return [`${euro(k * p)} par an`, `Soit ${nb(k / 365)} kWh et ${nb(k / 365 * p * 100, 0)} centimes par jour, hors abonnement.`]; });
-  if ($('ok-type')) $('ok-type').addEventListener('change', e => { if (+e.target.value) $('ok-kwh').value = e.target.value; });
+  if ($('ok-type')) $('ok-type').addEventListener('change', e => { if (+e.target.value) { $('ok-kwh').value = e.target.value; $('ok-kwh').dispatchEvent(new Event('input', { bubbles: true })); } });
   brancher('o-goutte', () => { const l = num('og-ml') / Math.max(1, num('og-min')) * 1.44; return [`${euro(l * .365 * num('og-prix'))} par an`, `La fuite laisse partir ${nb(l, l < 10 ? 1 : 0)} litre${l >= 2 ? 's' : ''} par jour, soit ${nb(l * .365, 1)} m³ par an.`]; });
   document.querySelectorAll('[data-copie]').forEach(b => { if (!navigator.clipboard) return; b.hidden = false; b.onclick = async () => { const t = [...b.parentNode.querySelectorAll('p')].map(p => p.textContent).join('\n\n').replace(/\u00a0/g, ' '); try { await navigator.clipboard.writeText(t); b.textContent = 'Lettre copiée'; } catch (e) { b.textContent = 'Sélectionnez le texte pour le copier'; } setTimeout(() => { b.textContent = 'Copier la lettre'; }, 2500); }; });
 }
