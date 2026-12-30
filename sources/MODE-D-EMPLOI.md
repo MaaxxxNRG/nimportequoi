@@ -80,6 +80,8 @@ Le site doit se lire de page en page, d'un format à l'autre. `node construire.m
 - **Rien de pertinent ?** Une liste vide, `"page": []`, dit que c'est voulu. Pas d'encart léger dans un article grave (rappel sanitaire, morts, violences).
 - `pages-du-site.txt` signale les pages « SANS ENCART », et `verifier.py` bloque les pages du dernier jour qui n'en ont pas, les adresses inconnues et les accroches trop longues.
 
+- **L'accueil** : toujours la racine (`./`, `../`), jamais `index.html`, sinon Google voit deux adresses pour la même page. `site.js` s'occupe du cas de l'aperçu Claude.
+
 ## 9. Écrire un savoir
 - Vulgariser la recherche : travaux publiés (revues à comité de lecture, thèses, méta-analyses, ouvrages universitaires, CNRS, Inserm, Muséum, NASA ; pour l'histoire, la langue ou les arts : Persée, Cairn, OpenEdition, HAL). La presse ne sert qu'en complément. Dire qui a cherché quoi, comment, ce qu'on a trouvé, les limites et les débats.
 - Sujet concret et surprenant, jamais traité dans `savoirs.json` ni dans Explained, d'un domaine différent des 7 derniers. Rien de morbide ni d'anxiogène, pas de conseil médical, politique et religion factuelles. `domaine` en un ou deux mots, de préférence un déjà présent.

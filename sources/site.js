@@ -2,6 +2,9 @@
 {
   const $ = i => document.getElementById(i), h = document.documentElement, R = document.body.dataset.racine;
   const iso = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(t), AUJ = iso(Date.now()), HIER = iso(Date.now() - 864e5);
+  // L'accueil n'a qu'une adresse, la racine du site. Dans l'aperçu Claude, la racine n'existe pas : les liens y visent index.html.
+  if (!/(^|\.)nimporte-quoi\.fr$/.test(location.hostname)) document.querySelectorAll('a[href="./"],a[href="../"]').forEach(a => a.setAttribute('href', R + 'index.html'));
+  else if (/\/index\.html$/.test(location.pathname)) history.replaceState(history.state, '', location.pathname.slice(0, -10) + location.search + location.hash);
   const maj = s => s[0].toUpperCase() + s.slice(1), dit = (d, o) => { const [a, m, j] = d.split('-').map(Number); return maj(new Date(a, m - 1, j).toLocaleDateString('fr-FR', o)); };
   document.querySelectorAll('time[data-d]').forEach(t => { if (t.dateTime === AUJ) t.textContent = "Aujourd'hui"; else if (t.dateTime === HIER) t.textContent = 'Hier'; });
   document.querySelectorAll('[data-h]').forEach(t => { if (t.dataset.h === HIER) t.textContent = 'Hier'; });

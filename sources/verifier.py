@@ -18,7 +18,9 @@ for p in pages:
     for u in re.findall(r'(?:href|src)="([^"]+)"', h):
         u = html.unescape(u)
         if re.match(r'[a-z]+:|#|//', u): continue
+        if re.fullmatch(r'(\.\./|\./|/)*index\.html(#.*)?', u): faute('lien vers index.html au lieu de la racine :', p)
         c = os.path.normpath(os.path.join(os.path.dirname(p), u))
+        if c == '.': continue  # l'accueil, à la racine du site
         if c not in connus: faute('lien cassé :', p, '->', u)
     for j in re.findall(r'ld\+json">(.*?)</script>', h, re.S): json.loads(j)
 for t, L in titres.items():
