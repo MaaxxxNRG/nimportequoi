@@ -1,6 +1,309 @@
 {
   "actus": [
     {
+      "date": "2026-12-30",
+      "heure": "06:18",
+      "slug": "indemnites-licenciement-impot-conseil-constitutionnel-budget-2027",
+      "sujet": "Politique",
+      "titre": "Indemnités de licenciement : seront-elles davantage imposées dès 2026 ? Les Sages se prononcent ce mercredi",
+      "seo": "Indemnité de licenciement : l'impôt 2027 devant les Sages",
+      "desc": "Le budget 2027 taxe la part des indemnités de licenciement au-delà de 48 060 euros, dès 2026. Le Conseil constitutionnel se prononce le 30 décembre.",
+      "chapo": "Le Conseil constitutionnel doit rendre mercredi 30 décembre ses décisions sur les budgets 2027 de l'État et de la Sécurité sociale. La mesure la plus disputée concerne les indemnités de licenciement et de rupture conventionnelle : au-delà de 48 060 euros, elles deviendraient imposables, y compris pour des salariés déjà partis et déjà payés.",
+      "tendance": {
+        "recherche": "budget 2027 Conseil constitutionnel",
+        "volume": null,
+        "releve": null
+      },
+      "essentiel": [
+        "Le budget 2027 limite à 48 060 euros la part des indemnités de rupture exonérée d'impôt sur le revenu, contre 288 360 euros au plus aujourd'hui.",
+        "La règle s'appliquerait aux sommes perçues dès 2026, ce que contestent la gauche, la droite, une partie du bloc central et le Premier ministre lui-même.",
+        "Le Conseil constitutionnel, saisi onze fois sur les deux budgets, doit se prononcer mercredi 30 décembre.",
+        "Le rachat de l'électricité solaire et la pénalité pour rendez-vous médical manqué sont aussi contestés."
+      ],
+      "corps": [
+        "Un salarié quitte son entreprise au printemps 2026 avec 90 000 euros d'indemnité. Il signe, touche la somme et la croit exonérée d'impôt, car la loi le prévoit à cette date. Avec le budget adopté le 18 décembre, 41 940 euros de ce chèque deviendraient imposables. Le calcul figure dans le recours déposé par des députés devant le Conseil constitutionnel. Il résume la question posée aux Sages : peut-on changer la règle une fois l'argent versé ?",
+        "Leur réponse est attendue ce mercredi, selon une source proche du dossier citée par l'AFP. Le calendrier ne laisse guère de marge : l'État et la Sécurité sociale ont besoin de leurs budgets avant le 1er janvier.",
+        "## Le plafond exonéré d'impôt serait divisé par six",
+        "Aujourd'hui, une indemnité de licenciement ou de rupture conventionnelle peut échapper à l'impôt sur le revenu jusqu'à six fois le plafond annuel de la Sécurité sociale, soit 288 360 euros en 2026. Dans un plan de sauvegarde de l'emploi, l'exonération est même totale. Le nouveau texte ne garde qu'une limite, un seul plafond annuel : 48 060 euros pour 2026, puis 48 900 euros pour 2027. Seule la part qui dépasse serait imposée.",
+        {
+          "table": [
+            [
+              "Indemnité perçue en 2026",
+              "Part imposable avec le nouveau plafond"
+            ],
+            [
+              "40 000 euros",
+              "0 euro"
+            ],
+            [
+              "90 000 euros",
+              "41 940 euros"
+            ],
+            [
+              "150 000 euros",
+              "101 940 euros"
+            ]
+          ],
+          "legende": "Différence entre l'indemnité et le plafond de 48 060 euros. Les deux derniers exemples sont ceux du recours des députés ; le premier est un calcul de N'importe quoi"
+        },
+        "Le gouvernement, par la voix de David Amiel, assure qu'environ 95 % des salariés touchent moins que ce plafond et resteraient donc totalement exonérés. Le syndicat CFE-CGC répond avec un cas concret : un salarié payé 3 500 euros par mois, parti après vingt-cinq ans d'ancienneté dans un plan de sauvegarde de l'emploi avec un an de congé de mobilité, verrait son indemnité imposée de plus de 5 000 euros.",
+        "## Le Premier ministre a lui-même saisi les Sages",
+        "La contestation dépasse les clivages habituels. À l'Assemblée, le [recours transmis le 21 décembre](https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-3.pdf) par Gabriel Attal réunit des députés de son groupe, Ensemble pour la République, mais aussi des Démocrates, d'Horizons, de la Droite républicaine, du groupe Liot et des non-inscrits. Ils dénoncent un « effet rétroactif de l'imposition nouvelle » et une recherche « tous azimuts » de recettes.",
+        "Au Sénat, les présidents des groupes socialiste, communiste et écologiste attaquent la même disposition. Et le chef du gouvernement avait prévenu les députés dès le 18 décembre, jour de l'adoption définitive par l'article 49.3. « Je saisirai moi-même le Conseil constitutionnel », avait déclaré Sébastien Lecornu. Il demande aux Sages de vérifier si le nouveau plafond peut viser des indemnités déjà perçues.",
+        "L'enjeu financier est connu. D'après un rapport du Sénat repris par les députés, l'application dès 2026 rapporterait 190 millions d'euros, sur les 380 millions attendus en 2027. Les sénateurs avaient voté un report aux ruptures décidées à partir du 1er janvier 2027. Le texte final ne l'a pas retenu.",
+        "## Le budget de la Sécurité sociale a retenu une autre date",
+        "C'est l'un des arguments relevés par [le cabinet d'avocats Capstan](https://www.capstan.fr/articles/3199-indemnites-de-rupture-les-principaux-arguments-invoques-devant-le-conseil-constitutionnel/), spécialisé en droit du travail. Le budget de la Sécurité sociale instaure le même plafond pour les cotisations, mais seulement pour les ruptures qui prennent effet à compter du 1er janvier 2027. Pour un même départ en 2026, l'ancienne règle vaudrait donc pour les cotisations et la nouvelle pour l'impôt.",
+        "Les opposants critiquent aussi un seuil unique, qui traite de la même façon un départ négocié et la réparation d'un licenciement jugé injustifié. Or ces situations n'ont rien de comparable, comme le montre l'affaire récente [d'un cadre dont la cour d'appel de Lyon a annulé le licenciement](nq:actus/licenciement-video-maison-patron-messenger-cour-appel-lyon.html).",
+        "## Le solaire et la « taxe lapin » sont aussi sur la table",
+        "Les Sages examinent sept recours contre le budget de l'État et quatre contre celui de la Sécurité sociale, un total record d'après MoneyVox. Parmi les mesures visées figure la résiliation anticipée de contrats d'achat d'électricité solaire signés à la suite de tarifs de 2006 et de 2010, et garantis vingt ans. Leur coût actuel approche 1,8 milliard d'euros par an, et le gouvernement juge qu'ils pèsent trop sur les finances publiques. Des sénateurs de droite comme de gauche invoquent le respect des contrats.",
+        "Les parlementaires de gauche demandent aussi la censure de la « taxe lapin », une pénalité pour les patients qui manquent un rendez-vous médical sans prévenir à temps. Le Conseil avait déjà écarté une première version en février 2025, faute de règles assez précises dans la loi. La nouvelle fixe un montant maximal et prévoit des motifs d'excuse. Elle s'ajouterait à [la hausse envisagée du forfait hospitalier](nq:actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html).",
+        "## Une censure pourrait ne porter que sur l'année 2026",
+        "Le Conseil a plusieurs options. Il peut valider l'article, le supprimer, ou l'accompagner d'une réserve qui en limite la portée. Il peut aussi n'écarter que l'application aux sommes de 2026 et laisser le plafond vivre à partir de 2027. Une censure partielle n'empêcherait pas, en principe, la promulgation du reste du budget.",
+        "D'ici là, un salarié parti cette année a intérêt à garder la preuve de la date de rupture, celle du versement et le détail des sommes reçues. La réponse, elle, ne se fera sentir qu'au printemps, au moment de remplir la déclaration de revenus."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "48 060 €",
+        "haut": "La part exonérée d'impôt en 2026",
+        "bas": "Jusqu'à 288 360 € avec l'ancienne règle",
+        "alt": "Avec le budget 2027, l'exonération d'impôt des indemnités de rupture serait limitée à 48 060 euros, contre 288 360 euros au plus avec l'ancienne règle",
+        "avant": "Le plafond exonéré d'impôt serait divisé par six"
+      },
+      "sources": [
+        [
+          "Saisine 2026-919 DC par des députés, loi de finances pour 2027",
+          "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-3.pdf",
+          "Conseil constitutionnel, 21 décembre 2026"
+        ],
+        [
+          "Saisine 2026-919 DC par des sénateurs, loi de finances pour 2027",
+          "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinesen-2.pdf",
+          "Conseil constitutionnel, 21 décembre 2026"
+        ],
+        [
+          "Budgets : les décisions du Conseil constitutionnel attendues mercredi",
+          "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi",
+          "MoneyVox, décembre 2026"
+        ],
+        [
+          "Budgets 2027 : les mesures dans le viseur du Conseil constitutionnel",
+          "https://echosplus.com/2026/12/29/budgets-2027-les-mesures-dans-le-viseur-du-conseil-constitutionnel/",
+          "Echos Plus, avec l'AFP, 29 décembre 2026"
+        ],
+        [
+          "Indemnités de rupture : les principaux arguments invoqués devant le Conseil constitutionnel",
+          "https://www.capstan.fr/articles/3199-indemnites-de-rupture-les-principaux-arguments-invoques-devant-le-conseil-constitutionnel/",
+          "Capstan Avocats, décembre 2026"
+        ],
+        [
+          "Indemnités de rupture : Lecornu saisit le Conseil constitutionnel sur l'impôt dès 48 060 euros",
+          "https://www.toutsurmesfinances.com/actualites/a/indemnites-de-rupture-lecornu-va-saisir-le-conseil-constitutionnel-sur-l-impot-des-48-060-euros",
+          "ToutSurMesFinances, décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Andrea Fontalvo",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/a-large-building-with-a-lot-of-trees-in-front-of-it-geRKzNl2pjc",
+        "alt": "La façade de pierre du Palais-Royal, à Paris, au bout d'une allée de tilleuls taillés",
+        "legende": "Le jardin du Palais-Royal, à Paris. Le Conseil constitutionnel siège dans une aile de ce palais. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "heure": "06:18",
+      "slug": "paracetamol-fabrique-en-france-roussillon-prix-boite-2027",
+      "sujet": "Économie",
+      "titre": "Paracétamol : une usine de l'Isère doit relancer en 2027 la production arrêtée en France depuis 2008",
+      "seo": "Paracétamol fabriqué en France : le prix va-t-il changer ?",
+      "desc": "Seqens relance à Roussillon, en Isère, la fabrication du principe actif du paracétamol. L'État promet que le prix de la boîte ne changera pas.",
+      "chapo": "Le gouvernement a annoncé lundi 28 décembre un accord entre le chimiste Seqens et les laboratoires UPSA et Opella, qui vend le Doliprane. Dès l'été 2027, l'usine de Roussillon, en Isère, doit fournir le principe actif du paracétamol, dont la production s'y était arrêtée en 2008. Les industriels toucheront 6 centimes de plus par boîte, mais le patient ne paiera pas davantage, assure l'État.",
+      "tendance": {
+        "recherche": "paracétamol",
+        "volume": null,
+        "releve": null
+      },
+      "essentiel": [
+        "Le chimiste Seqens doit livrer à l'été 2027 les premiers lots de paracétamol produits à Roussillon, en Isère.",
+        "UPSA et Opella s'engagent à acheter ce principe actif français pendant cinq ans.",
+        "L'État a apporté 42 millions d'euros et vise 80 % du paracétamol vendu en France avec un principe actif français d'ici 2028.",
+        "Les industriels toucheront 6 centimes de plus par boîte. Le gouvernement assure que le patient ne paiera pas davantage."
+      ],
+      "corps": [
+        "Sur la boîte de Doliprane, d'Efferalgan ou de Dafalgan, la mention d'une usine française ne dit pas tout. Les comprimés sont bien fabriqués dans l'Hexagone. La poudre blanche qui soulage la douleur et fait baisser la fièvre, elle, vient surtout de Chine et d'Inde. C'est ce maillon que la France veut récupérer.",
+        "Il ne s'agit pas d'un médicament comme un autre. Plus de 430 millions de boîtes de paracétamol sont vendues chaque année dans le pays, ce qui en fait la molécule la plus vendue et la plus remboursée, selon [le site spécialisé Pharmactu](https://pharmactu.fr/articles/paracetamol-principe-actif-francais-roussillon-ete-2027-accord-upsa-opella), qui cite les communiqués du ministère de l'Économie et de Seqens.",
+        "## L'usine doit livrer ses premiers lots à l'été 2027",
+        "À Roussillon, au sud de Lyon, la ligne de production est déjà construite. Elle pourra fournir 15 000 tonnes par an, soit près de la moitié des besoins du marché européen, d'après l'industriel. Les premières ventes sont prévues en juillet 2027. Il faudra d'abord que les clients et les autorités de santé valident la qualité du produit, une étape dont dépend tout le calendrier.",
+        "Le projet remonte à juin 2020. En pleine crise du Covid-19, la France découvrait sa dépendance à des usines lointaines. L'État a depuis versé 42 millions d'euros à ce chantier, sur un investissement total de plus de 100 millions. L'usine doit créer 50 emplois directs. « La relocalisation de la production de médicaments est un combat que je porte depuis des années », a réagi le ministre de l'Économie, Roland Lescure.",
+        "## Deux laboratoires promettent d'acheter français pendant cinq ans",
+        "Construire l'usine ne suffisait pas. Le paracétamol produit en France coûte plus cher que celui importé d'Asie, et un fabricant sans clients aurait vite fermé. L'accord annoncé lundi règle ce point : UPSA, qui commercialise l'Efferalgan et le Dafalgan, et Opella s'engagent à s'approvisionner à Roussillon pendant cinq ans.",
+        "« Cet accord est une étape déterminante », se félicite Pascal Villemagne, le patron de Seqens, dans [L'Essor Isère](https://mesinfos.fr/38150-roussillon/paracetamol-quelle-date-de-lancement-pour-la-production-du-principe-actif-en-isere-346080.html). Le ministre de l'Industrie, Sébastien Martin, rappelle que le paracétamol « est dans toutes les armoires à pharmacie ». L'objectif affiché est qu'en 2028, 80 % des ventes françaises reposent sur un principe actif produit sur le territoire.",
+        "## Le prix payé par le patient ne doit pas changer",
+        "En échange de cet engagement, l'État revalorise la boîte de 6 centimes à partir de l'été 2027. Cette somme va aux industriels et « ne sera pas répercutée sur le patient », promet le gouvernement. Le coup de pouce suppose que les laboratoires gardent leur production en France et utilisent bien du paracétamol français. Ceux qui continueraient à l'importer verraient au contraire leur prix baisser de 5 centimes. Entre les deux, l'écart atteint donc 11 centimes par boîte.",
+        "Qui paiera la différence ? Les documents que nous avons consultés ne le détaillent pas. L'ordre de grandeur, en revanche, se calcule. Si 80 % des 430 millions de boîtes bénéficiaient des 6 centimes, la facture approcherait 20 millions d'euros par an.",
+        "## Les pénuries de l'hiver 2022-2023 restent dans les mémoires",
+        "Le gouvernement justifie cet effort par un souvenir précis. Pendant l'hiver 2022-2023, l'approvisionnement des pharmacies en paracétamol avait connu de fortes tensions. La demande grimpe avec les virus de saison, et [toutes les régions de l'Hexagone sont en épidémie de grippe](nq:actus/grippe-epidemie-france-noel-urgences-pic.html) depuis le bulletin du 23 décembre.",
+        "Produire la molécule en Isère raccourcit la chaîne. Cela ne supprime pas tous les risques : une usine peut tomber en panne, et le paracétamol n'est qu'un cas parmi d'autres. L'État a dressé une liste de 193 médicaments stratégiques. Il dit soutenir 43 projets industriels, qui portent sur 185 produits.",
+        "## Les promesses écologiques varient selon les communiqués",
+        "Seqens met en avant un procédé de fabrication en continu, présenté comme plus propre que les méthodes asiatiques. Les chiffres demandent toutefois à être précisés. Le ministère évoque une consommation d'énergie divisée par quatre et 95 % de déchets en moins. L'Essor Isère mentionne 64 % d'énergie et 54 % de déchets en moins. Les bases de comparaison ne sont pas indiquées, et aucune mesure indépendante n'est citée.",
+        "Au comptoir, rien ne change avant l'été. Ensuite, la molécule restera la même : les doses maximales et les précautions inscrites sur la notice continueront de s'appliquer. Le vrai test viendra plus tard, vers 2032, quand les cinq ans d'achats garantis prendront fin."
+      ],
+      "infographie": {
+        "type": "mot",
+        "haut": "Le prix versé aux industriels",
+        "gros": "+ 6 centimes",
+        "bas": "Le patient ne doit rien payer de plus",
+        "alt": "Les industriels recevront 6 centimes de plus par boîte de paracétamol français, et le patient ne doit rien payer de plus selon l'État",
+        "avant": "Le prix payé par le patient ne doit pas changer"
+      },
+      "sources": [
+        [
+          "Paracétamol : un principe actif fabriqué en France dans les boîtes à partir de l'été 2027",
+          "https://pharmactu.fr/articles/paracetamol-principe-actif-francais-roussillon-ete-2027-accord-upsa-opella",
+          "Pharmactu, 28 décembre 2026"
+        ],
+        [
+          "Paracétamol : la production assurée dès juillet 2027 par Seqens en Isère",
+          "https://mesinfos.fr/38150-roussillon/paracetamol-quelle-date-de-lancement-pour-la-production-du-principe-actif-en-isere-346080.html",
+          "L'Essor Isère, décembre 2026"
+        ],
+        [
+          "Isère : 80 % du paracétamol vendu en France contiendra un principe actif produit à Roussillon d'ici 2028",
+          "https://www.grenoblemag.com/article/4042/isere-80-paracetamol-vendu-france-contiendra-principe-actif-produit-roussillon-ici-2028",
+          "Grenoble Mag, 28 décembre 2026"
+        ],
+        [
+          "Paracétamol : la France veut relocaliser sa production",
+          "https://echosplus.com/2026/12/28/paracetamol-la-france-veut-relocaliser-80-de-ses-approvisionnements-en-principe-actif-dici-a-2028/",
+          "Echos Plus, 28 décembre 2026"
+        ],
+        [
+          "Paracétamol : l'État revalorise de 6 centimes la boîte",
+          "https://refrance.fr/paracetamol-letat-revalorise-de-6-centimes-la-boite-pour-relancer-a-roussillon-la-fabrication-du-principe-actif/",
+          "Refrance, décembre 2026"
+        ],
+        [
+          "Le Doliprane made in France arrive bientôt, allez-vous payer votre boîte plus cher ?",
+          "https://www.presse-citron.net/le-doliprane-made-in-france-arrive-bientot-allez-vous-payer-votre-boite-plus-cher/",
+          "Presse-citron, décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Zulfugar Karimov",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/hand-holding-blister-packs-of-white-pills-dWUCuIEKjeg",
+        "alt": "Une main tient trois plaquettes de comprimés blancs devant un mur en marbre",
+        "legende": "Les comprimés sont déjà fabriqués en France, mais leur principe actif est surtout importé. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "heure": "06:18",
+      "slug": "iss-panne-refroidissement-reparee-trois-sorties-pompe",
+      "sujet": "Physique",
+      "titre": "Station spatiale internationale : la panne de refroidissement est réparée après trois sorties en six jours",
+      "seo": "ISS : la panne de refroidissement réparée en trois sorties",
+      "desc": "Deux astronautes ont fini de remplacer la pompe de l'ISS mardi 29 décembre. Le circuit de refroidissement, en panne depuis le 21, fonctionne de nouveau.",
+      "chapo": "La Station spatiale internationale a retrouvé mardi 29 décembre son second circuit de refroidissement, à l'arrêt depuis huit jours. L'Américain Anil Menon et le Canadien Joshua Kutryk ont dû sortir trois fois dans le vide, dont une la veille de Noël, pour changer une pompe de 354 kilos. Une pince coincée avait bousculé leur programme.",
+      "tendance": {
+        "recherche": "ISS",
+        "volume": null,
+        "releve": null
+      },
+      "essentiel": [
+        "L'un des deux circuits de refroidissement externes de la station s'est arrêté le 21 décembre, quand sa pompe à ammoniac est tombée en panne.",
+        "Anil Menon et Joshua Kutryk l'ont remplacée en trois sorties, les 24, 27 et 29 décembre.",
+        "La nouvelle pompe tourne normalement depuis mardi, selon la Nasa.",
+        "L'équipage est resté en sécurité, selon la Nasa, mais les équipements non essentiels étaient éteints. Ils seront rallumés dans les prochains jours."
+      ],
+      "corps": [
+        "Des flocons ont voltigé autour de la Station spatiale internationale mardi. Une dizaine, à peine. Ils n'étaient pas faits d'eau mais d'ammoniac gelé, libéré lors d'une purge pendant que deux astronautes branchaient une pompe neuve. Aucun n'a touché leurs combinaisons, rapporte le site spécialisé Spaceflight Now, qui a suivi l'opération en direct.",
+        "À 18 h 28, heure de Paris, la pompe s'est mise à tourner. Une heure plus tard, Anil Menon, de la Nasa, et Joshua Kutryk, de l'Agence spatiale canadienne, regagnaient l'intérieur après 6 heures et 27 minutes dehors. [La Nasa l'a confirmé dans la foulée](https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/) : le circuit, appelé « boucle B », fonctionne normalement.",
+        "## Une surtension a arrêté la pompe le 21 décembre",
+        "La panne remonte au lundi 21 décembre. Un disjoncteur saute après un pic de tension et coupe l'alimentation de la pompe. Les équipes au sol tentent de la relancer. Au deuxième essai, elle ne tourne même plus, raconte la chaîne américaine CBS News. Le module rendait service depuis une vingtaine d'années.",
+        "La station possède deux circuits de ce type, remplis d'ammoniac. Ils évacuent vers l'espace la chaleur des machines et des occupants. Avec un seul, elle tient, à condition de se rationner. L'équipage a donc éteint les appareils non essentiels, surtout dans les modules Harmony, Columbus et Kibo, et raccordé certains équipements au circuit encore valide. Les systèmes de survie, eux, sont restés allumés, comme les congélateurs qui gardent les échantillons scientifiques.",
+        "Le danger se trouvait ailleurs. Si le second circuit avait lâché à son tour, presque toute l'activité de la partie américaine aurait pu s'arrêter, et un retour anticipé sur Terre aurait été envisagé.",
+        "## Une pince coincée a gâché la sortie de la veille de Noël",
+        "La première sortie a lieu le 24 décembre. Menon et Kutryk doivent débrancher la pompe hors service, reliée à la station par quatre conduites d'ammoniac. Ils en libèrent deux. Sur la troisième, une pince refuse de céder. Après 6 heures et 20 minutes, ils rentrent sans avoir touché à la quatrième.",
+        {
+          "table": [
+            [
+              "Sortie",
+              "Ce que les astronautes ont fait"
+            ],
+            [
+              "24 décembre",
+              "Deux conduites sur quatre détachées, une pince bloquée"
+            ],
+            [
+              "27 décembre",
+              "Ancienne pompe retirée, pompe de rechange mise en place"
+            ],
+            [
+              "29 décembre",
+              "Quatre conduites raccordées, pompe remise en route"
+            ]
+          ],
+          "legende": "Les trois sorties d'Anil Menon et de Joshua Kutryk, d'après la Nasa"
+        },
+        "La suite, prévue le 26 décembre, est repoussée au lendemain. Cette fois, le bloc défectueux est retiré et son remplaçant prend sa place. Il restait à le raccorder et à ranger l'ancien, d'où la troisième sortie. Mardi, c'est un raccord rapide qui s'est grippé. Il a été débloqué avec une clé Allen.",
+        "## La station gardait trois pompes de rechange à bord",
+        "Dans le vide, l'engin ne pèse plus rien, mais il garde toute son inertie : une fois lancé, il faut l'arrêter. Il mesure 1,75 mètre de long et affiche 354 kilos sur Terre. La station en avait trois de rechange avant Noël.",
+        "L'ammoniac complique encore le travail. Ce produit toxique ne doit pas entrer dans la station avec les combinaisons. Les astronautes gardent donc du temps, en fin de sortie, pour s'en débarrasser en cas de contact, et cette marge raccourcit d'autant les heures consacrées aux réparations. Il faut aussi compter avec la lumière : la station fait le tour de la Terre en une heure et demie environ, et passe à chaque fois du plein soleil à la nuit. Ces variations jouent sur la pression dans les conduites.",
+        "Car l'opération a des précédents. C'est la troisième fois que des astronautes remplacent une pompe de ce type en panne, [rappelle CBS News](https://cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair). Il avait fallu trois sorties en 2010, puis deux en 2013. Le patron de la Nasa, Jared Isaacman, en a plaisanté sur X : ce circuit, a-t-il écrit, « semble prendre plaisir à perturber les fêtes ».",
+        "## La station tournera au ralenti quelques jours encore",
+        "Tout ne repart pas d'un coup. La Nasa prévoit plusieurs jours pour rétablir le courant dans les équipements et les expériences mis en sommeil depuis le 21 décembre. L'agence n'a pas précisé, à ce stade, si des recherches ont été perdues. L'origine exacte du pic de tension n'est pas non plus détaillée dans ses messages.",
+        "La mission de mardi était la 289e sortie consacrée à l'assemblage ou à l'entretien de la station, dont la construction a commencé en 1998. Pour Menon, c'était la huitième, pour Kutryk la cinquième. La station, elle, approche de la retraite : elle doit plonger vers 2030 dans le Pacifique Sud, près [du point Nemo, l'endroit le plus isolé de la planète](nq:savoirs/le-point-nemo-l-endroit-le-plus-isole-de-la-planete.html). D'ici là, il lui reste deux pompes en réserve."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "354 kg",
+        "haut": "La pompe changée dans le vide",
+        "bas": "C'est le troisième remplacement après une panne",
+        "alt": "La pompe remplacée à l'extérieur de la Station spatiale internationale pèse 354 kilos sur Terre ; c'est le troisième remplacement de ce type après une panne",
+        "avant": "La station gardait trois pompes de rechange à bord"
+      },
+      "sources": [
+        [
+          "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+          "Nasa, 29 décembre 2026"
+        ],
+        [
+          "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+          "Nasa, décembre 2026"
+        ],
+        [
+          "As it happened: Third spacewalk to complete repairs to space station cooling system",
+          "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+          "Spaceflight Now, 29 décembre 2026"
+        ],
+        [
+          "Christmas Eve spacewalk, space station cooling system repair",
+          "https://cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair",
+          "CBS News, décembre 2026"
+        ],
+        [
+          "Astronauts conduct third spacewalk to fix International Space Station pump",
+          "https://www.cp24.com/news/world/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump/",
+          "AFP, via CP24, 29 décembre 2026"
+        ],
+        [
+          "ISS spacewalk: stuck clamp delays cooling pump repair",
+          "https://azat.tv/en/iss-spacewalk-stuck-clamp-cooling-pump-repair/",
+          "Azat TV, 24 décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Nasa",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/nasa-astronaut-performs-extravehicular-activity-gYwfpVI2JzM",
+        "alt": "Un astronaute en combinaison blanche travaille à l'extérieur de la station, au-dessus de la Terre",
+        "legende": "Une sortie de l'astronaute Franklin Chang-Diaz pendant la construction de la station. Photo d'archive, d'illustration."
+      }
+    },
+    {
       "date": "2026-12-29",
       "heure": "16:47",
       "slug": "ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027",

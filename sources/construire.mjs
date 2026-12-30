@@ -44,7 +44,7 @@ const slug = t => { const c = t.split(/ : | ?\? |, | sans /)[0]; if (c.split(' '
 const f = (type, id, date, sujet, titre, chapo, d) => ({ type, id, date, sujet, titre, chapo, d, theme: themeDe(sujet), page: `${FORMATS[type][0]}/${d.slug || slug(type === 'objet' ? d.nom : titre)}.html` });
 /* titres.json : un titre en phrase complète (et une description) pour les chiffres et les épisodes, dont les textes viennent d'ailleurs. L'adresse de la page, elle, ne bouge pas */
 const TITRES = existsSync(new URL('./titres.json', import.meta.url)) ? JSON.parse(lire('titres.json')) : {};
-const complet = (d, t, k, titre) => { const o = TITRES[k]?.[t]; return { ...d, slug: d.slug || slug(titre), ...(o?.desc ? { desc: o.desc } : {}), ...(o?.inter && d.prose ? { prose: d.prose.map(p => p?.h && o.inter[p.h] ? { ...p, h: o.inter[p.h] } : p) } : {}) }; };
+const complet = (d, t, k, titre) => { const o = TITRES[k]?.[t]; return { ...d, slug: d.slug || o?.slug || slug(titre), ...(o?.desc ? { desc: o.desc } : {}), ...(o?.inter && d.prose ? { prose: d.prose.map(p => p?.h && o.inter[p.h] ? { ...p, h: o.inter[p.h] } : p) } : {}) }; };
 const TOUT = [
   ...JSON.parse(lire('actus.json')).actus.filter(a => a.date <= AUJ).map(a => f('actu', 'actu-' + a.slug, a.date, a.sujet, a.titre, a.chapo, a)),
   ...window.EPISODES.filter(e => e.status === 'en ligne' && e.date <= AUJ).map(e => f('episode', 'episode-' + e.n, e.date, e.theme, TITRES.podcast?.[e.n]?.titre || e.title, e.hook, complet(e, e.n, 'podcast', e.title))),

@@ -1,4 +1,19 @@
 {
+ "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html": [
+  ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un départ de l'entreprise pose aussi la question du chômage : les règles viennent de changer."],
+  ["chiffres/smic-476-de-moins-qu-en-allemagne.html", "Ce que gagne un salarié au salaire minimum, des deux côtés du Rhin."]
+ ],
+ "actus/paracetamol-fabrique-en-france-roussillon-prix-boite-2027.html": [
+  ["savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html", "Une pilule sans aucun principe actif peut parfois soulager, même quand le patient le sait."],
+  ["chiffres/grippe-43-des-seniors-pas-vaccines.html", "L'hiver, la demande de médicaments suit les virus, et le vaccin reste boudé."]
+ ],
+ "actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html": [
+  ["savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html", "À 400 kilomètres, la station reste une voisine. La Lune, elle, prend ses distances."]
+ ],
+ "savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html": [
+  ["savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html", "La glace garde un autre secret : ce qui la rend si glissante."],
+  ["actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html", "Le bulletin du 28 décembre annonçait peut-être quelques flocons pour le Nouvel An."]
+ ],
  "actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html": [
   ["actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html", "Autre changement attendu début 2027 : ce que les patients paieront à l'hôpital."],
   ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un décret paru le 29 décembre encadre aussi la suspension des allocations chômage."]
@@ -16,7 +31,8 @@
   ["actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html", "À partir du 1er janvier 2027, certaines ordonnances ne seront plus remboursées du tout."]
  ],
  "actus/licenciement-video-maison-patron-messenger-cour-appel-lyon.html": [
-  ["actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html", "Du changement aussi pour les salariés qui règlent leurs courses avec leurs titres."]
+  ["actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html", "Du changement aussi pour les salariés qui règlent leurs courses avec leurs titres."],
+  ["actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html", "L'impôt sur les indemnités de licenciement se joue devant le Conseil constitutionnel fin 2026."]
  ],
  "actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html": [
   ["savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html", "Pourquoi on dérape sur une plaque de verglas : la réponse apprise à l'école ne tient pas."],
@@ -214,7 +230,8 @@
   ["actus/revendre-cadeaux-noel-2026-annonces-impots-retour.html", "Dans la vraie vie, beaucoup de paquets finissent en petites annonces."]
  ],
  "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html": [
-  ["savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html", "Encore un geste banal qui a occupé des physiciens pendant des années."]
+  ["savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html", "Encore un geste banal qui a occupé des physiciens pendant des années."],
+  ["savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html", "Avant de glisser, la glace tombe du ciel sous des formes très différentes."]
  ],
  "savoirs/en-hiver-les-yeux-des-rennes-virent-de-l-or-au-bleu-profond.html": [
   ["savoirs/le-poulpe-a-trois-coeurs.html", "Une autre anatomie qui paraît extravagante et répond à un vrai problème."]
@@ -265,7 +282,8 @@
   ["savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html", "La forêt solidaire, autre récit que les chercheurs discutent."]
  ],
  "savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html": [
-  ["savoirs/a-l-aveugle-les-violonistes-ne-reconnaissent.html", "Quand on cache l'étiquette, les certitudes vacillent aussi chez les musiciens."]
+  ["savoirs/a-l-aveugle-les-violonistes-ne-reconnaissent.html", "Quand on cache l'étiquette, les certitudes vacillent aussi chez les musiciens."],
+  ["actus/paracetamol-fabrique-en-france-roussillon-prix-boite-2027.html", "En France, le vrai médicament le plus vendu contient une poudre importée. Cela doit changer en 2027."]
  ],
  "savoirs/le-pain-ne-rassit-pas-parce-qu-il-seche.html": [
   ["savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html", "La cuisine cache d'autres réactions chimiques."]
@@ -312,7 +330,8 @@
   ["savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html", "La musique fait frissonner. Rend-elle plus intelligent ?"]
  ],
  "savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html": [
-  ["savoirs/la-pleine-lune-parait-enorme-a-l-horizon.html", "Et pourtant, certains soirs, elle paraît immense."]
+  ["savoirs/la-pleine-lune-parait-enorme-a-l-horizon.html", "Et pourtant, certains soirs, elle paraît immense."],
+  ["actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html", "Bien plus près de nous, une autre voisine de la Terre est tombée en panne à Noël 2026."]
  ],
  "savoirs/la-carte-de-la-langue-est-un-mythe-ne-d-un-graphique-mal-lu.html": [
   ["savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html", "Une autre erreur que les images ont installée dans les têtes."]
@@ -336,6 +355,7 @@
   ["savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html", "Une autre légende de l'histoire des machines."]
  ],
  "savoirs/le-point-nemo-l-endroit-le-plus-isole-de-la-planete.html": [
+  ["actus/iss-panne-refroidissement-reparee-trois-sorties-pompe.html", "Fin décembre 2026, deux astronautes ont dû réparer d'urgence la station qui survole ce point."],
   ["savoirs/l-everest-grandit-encore-et-une-riviere-voisine-l-aide-peut.html", "De l'endroit le plus isolé au point le plus haut."]
  ],
  "savoirs/le-poulpe-a-trois-coeurs.html": [

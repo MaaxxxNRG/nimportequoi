@@ -4,20 +4,23 @@
    "titre": "Tabac : le paquet de Marlboro passe à 14 € en 2027",
    "inter": {
     "Et ailleurs en Europe ?": "Combien coûte un paquet ailleurs en Europe ?"
-   }
+   },
+   "slug": "tabac-2027-le-marlboro-passe-a-14"
   },
   "2026-12-28": {
    "titre": "Le logement pèse 28 % du budget des ménages",
    "inter": {
     "Logement : quelle part du budget en 2025 ?": "Quelle part du budget le logement a-t-il prise en 2025 ?"
-   }
+   },
+   "slug": "le-logement-28-du-budget-des-menages"
   },
   "2026-12-27": {
    "titre": "Le prix du gaz a augmenté de 57 % en un an",
    "desc": "Le prix repère du gaz est passé de 136,88 € à 214,37 € le MWh entre janvier 2026 et janvier 2027, soit 57 % de hausse en un an.",
    "inter": {
     "Pourquoi le prix du gaz augmente autant ?": "Pourquoi le prix du gaz augmente-t-il autant ?"
-   }
+   },
+   "slug": "prix-du-gaz-57-en-un-an"
   },
   "2026-12-26": {
    "titre": "Grippe : 43 % des seniors n'étaient pas vaccinés l'hiver dernier",
@@ -25,85 +28,118 @@
    "inter": {
     "Combien de seniors vaccinés contre la grippe ?": "Combien de seniors sont vaccinés contre la grippe ?",
     "Pourquoi la grippe inquiète cet hiver ?": "Pourquoi la grippe inquiète-t-elle cet hiver ?"
-   }
+   },
+   "slug": "grippe-43-des-seniors-pas-vaccines"
   },
   "2026-12-25": {
-   "titre": "En décembre, on achète 78 % de livres en plus"
+   "titre": "En décembre, on achète 78 % de livres en plus",
+   "slug": "noel-78-de-livres"
   },
   "2026-12-24": {
-   "titre": "Le jour de Noël, il naît 22 % de bébés en moins"
+   "titre": "Le jour de Noël, il naît 22 % de bébés en moins",
+   "slug": "noel-22-de-bebes-en-moins"
   },
   "2026-12-23": {
-   "titre": "Le prix du timbre a augmenté de 146 % depuis 2015"
+   "titre": "Le prix du timbre a augmenté de 146 % depuis 2015",
+   "slug": "prix-du-timbre-146-depuis-2015"
   },
   "2026-12-22": {
    "titre": "Les routes ont fait 72 morts de moins en novembre",
    "inter": {
     "Combien de morts sur les routes en novembre ?": "Combien de personnes sont mortes sur les routes en novembre ?"
-   }
+   },
+   "slug": "routes-72-morts-de-moins-en-novembre"
   },
   "2026-12-21": {
-   "titre": "Le patrimoine d'Emmanuel Macron en trois dates"
+   "titre": "Le patrimoine d'Emmanuel Macron en trois dates",
+   "slug": "macron-son-patrimoine-en-trois-dates"
   },
   "2026-12-20": {
    "titre": "Le temps passé aux urgences a augmenté de 55 minutes en dix ans",
    "inter": {
     "Et ailleurs : combien de temps aux urgences en Angleterre ?": "Combien de temps passe-t-on aux urgences en Angleterre ?"
-   }
+   },
+   "slug": "urgences-55-minutes-en-dix-ans"
   },
   "2026-12-19": {
    "titre": "Les tomates et les courgettes ont pris 24 % en un an",
    "inter": {
     "Et pour le repas de Noël, et ailleurs en Europe ?": "Qu'en est-il du repas de Noël et du reste de l'Europe ?"
-   }
+   },
+   "slug": "tomates-et-courgettes-24-en-un-an"
   },
   "2026-12-18": {
-   "titre": "Le plein de gazole coûte 18 € de plus qu'il y a un an"
+   "titre": "Le plein de gazole coûte 18 € de plus qu'il y a un an",
+   "slug": "plein-de-gazole-18"
   },
   "2026-12-17": {
-   "titre": "Les jeunes Français quittent leurs parents à 23,8 ans"
+   "titre": "Les jeunes Français quittent leurs parents à 23,8 ans",
+   "slug": "quitter-ses-parents-23-8-ans-en-france"
   },
   "2026-12-16": {
-   "titre": "Se chauffer est deux fois plus difficile en France qu'en Allemagne"
+   "titre": "Se chauffer est deux fois plus difficile en France qu'en Allemagne",
+   "slug": "chauffage-deux-fois-pire-qu-en-allemagne"
   },
   "2026-12-15": {
-   "titre": "Le passe Navigo a augmenté de 24 % depuis 2020"
+   "titre": "Le passe Navigo a augmenté de 24 % depuis 2020",
+   "slug": "passe-navigo-24-depuis-2020"
   },
   "2026-12-14": {
-   "titre": "L'électricité coûte 11 centimes de moins qu'en Allemagne"
+   "titre": "L'électricité coûte 11 centimes de moins qu'en Allemagne",
+   "slug": "electricite-11-centimes-de-moins-qu-en-allemagne"
   },
   "2026-12-13": {
-   "titre": "Le Smic est inférieur de 476 € au salaire minimum allemand"
+   "titre": "Le Smic est inférieur de 476 € au salaire minimum allemand",
+   "slug": "smic-476-de-moins-qu-en-allemagne"
   },
   "2026-12-12": {
-   "titre": "Le nombre de cyclistes tués a augmenté de 37 % depuis 2019"
+   "titre": "Le nombre de cyclistes tués a augmenté de 37 % depuis 2019",
+   "slug": "37-de-cyclistes-tues-depuis-2019"
   },
   "2026-12-11": {
-   "titre": "35 journalistes ont été tués en un an"
+   "titre": "35 journalistes ont été tués en un an",
+   "slug": "35-journalistes-tues-en-un-an"
   },
   "2026-12-09": {
-   "titre": "Esclavage : 134 députés ont voté pour, aucun n'a voté contre"
+   "titre": "Esclavage : 134 députés ont voté pour, aucun n'a voté contre",
+   "slug": "134-pour-0-contre-sur-l-esclavage"
   },
   "2026-12-08": {
-   "titre": "Les cas de virus du Nil ont atteint un record en 2026"
+   "titre": "Les cas de virus du Nil ont atteint un record en 2026",
+   "slug": "record-de-cas-de-virus-du-nil"
   },
   "2026-12-07": {
-   "titre": "Maths : les élèves français perdent 16 points au test PISA"
+   "titre": "Maths : les élèves français perdent 16 points au test PISA",
+   "slug": "maths-les-eleves-perdent-16-points"
   },
   "2026-12-05": {
-   "titre": "Cinéma : 2026 a déjà dépassé 2025"
+   "titre": "Cinéma : 2026 a déjà dépassé 2025",
+   "slug": "cinema-2026-depasse-deja-2025"
   },
   "2026-12-03": {
-   "titre": "La Défense recevrait 6,7 milliards de plus en 2027"
+   "titre": "La Défense recevrait 6,7 milliards de plus en 2027",
+   "slug": "defense-6-7-milliards-au-projet-2027"
   },
   "2026-12-02": {
-   "titre": "La France compte plus de décès que de naissances"
+   "titre": "La France compte plus de décès que de naissances",
+   "slug": "plus-de-deces-que-de-naissances"
   },
   "2026-12-01": {
-   "titre": "Saint-Lazare est la première porte d'entrée du métro"
+   "titre": "Saint-Lazare est la première porte d'entrée du métro",
+   "slug": "saint-lazare-premiere-porte-du-metro"
   },
   "2026-11-30": {
-   "titre": "En France, on travaille en moyenne 1 498 heures par an"
+   "titre": "En France, on travaille en moyenne 1 498 heures par an",
+   "slug": "1-498-heures-de-travail-par-an"
+  },
+  "2026-12-10": {
+   "slug": "les-prix-des-logements-reculent-en-france"
+  },
+  "2026-12-06": {
+   "slug": "le-chomage-remonte-dans-la-zone-euro"
+  },
+  "2026-12-04": {
+   "slug": "la-france-exporte-un-record-d-electricite"
   }
  },
  "podcast": {
