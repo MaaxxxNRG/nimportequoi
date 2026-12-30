@@ -49,3 +49,9 @@ for a in json.load(open(os.path.join(I, 'actus.json'), encoding='utf-8'))['actus
     if os.path.exists(une) and not os.path.exists(une[:-5] + '-p.webp'): petite(Image.open(une).convert('RGB'), une)
     if a.get('infographie') and src and (force or not os.path.exists(info)):
         im = Image.new('RGB', (W, H), ROSE); globals()[a['infographie']['type']](ImageDraw.Draw(im), a['infographie']); im.save(info, quality=90); print(info)
+# Les guides de la Toolbox : photos/<slug>.jpg -> img/guide/<slug>.webp
+DG = os.path.join(I, 'img', 'guide'); os.makedirs(DG, exist_ok=True)
+for a in json.load(open(os.path.join(I, 'guides.json'), encoding='utf-8'))['guides'] if os.path.exists(os.path.join(I, 'guides.json')) else []:
+    if len(sys.argv) > 1 and sys.argv[1] != a['slug']: continue
+    une = os.path.join(DG, a['slug'] + '.webp'); src = next((x for e in ('jpg', 'jpeg', 'png', 'webp') if os.path.exists(x := os.path.join(I, 'photos', a['slug'] + '.' + e))), None)
+    if src and (len(sys.argv) > 1 or not os.path.exists(une)): garder(Image.open(src), une)

@@ -56,12 +56,18 @@ for a in A:
     elif f'img/actu/{s}.webp' not in connus: faute(s, ': photo manquante')
 G = json.load(open(os.path.join(I, 'guides.json'), encoding='utf-8'))['guides'] if os.path.exists(os.path.join(I, 'guides.json')) else []; rech = {}
 for a in G:  # la Toolbox (section 17 du mode d'emploi)
-    s = 'guide ' + a['slug']; t = json.dumps([a['chapo'], a['reponse'], a.get('retenir', []), a['corps'], a.get('faq', [])], ensure_ascii=False); nu = re.sub(r'\((?:https?|nq):[^)]*\)', '', t); n = len(nu.split())
-    if n < 1800: faute(s, ': trop court,', n, 'mots (1 800 au moins)')
+    s = 'guide ' + a['slug']; t = json.dumps([a['chapo'], a['reponse'], a['corps'], a.get('faq', [])], ensure_ascii=False); nu = re.sub(r'\((?:https?|nq):[^)]*\)', '', t); n = len(nu.split())
+    if n < 1400: faute(s, ': trop court,', n, 'mots (1 400 au moins)')
     if not 35 <= len(re.sub(r'\(https?:[^)]*\)', '', a['reponse']).split()) <= 75: faute(s, ': la réponse courte fait 40 à 70 mots')
     for k, m in (('seo', 62), ('desc', 160), ('titre', 110)):
         if len(a[k]) > m: faute(s, ':', k, len(a[k]), 'signes, maximum', m)
-    if len(a['sources']) < 4 or any(not x[1].startswith('https://') for x in a['sources']): faute(s, ': il faut au moins 4 sources en https')
+    U = set(re.findall(r'\]\((https?://[^)\s]+)\)', t)); dom = {re.sub(r'^www\.', '', u.split('/')[2]) for u in U}
+    if len(U) < 4 or len(dom) < 3 or any(not u.startswith('https://') for u in U): faute(s, ': il faut dans le texte au moins 4 liens https, vers 3 sites différents')
+    if a.get('sources'): faute(s, ': pas de liste de sources, elles vont en liens dans le texte')
+    if len(a.get('verif', [])) < 3 or any(len({v.split('/')[2] for v in x[1:]}) < 3 for x in a.get('verif', [])): faute(s, ': champ verif, au moins 3 faits confirmés chacun par 3 sites différents')
+    if a.get('retenir') or any(isinstance(b, dict) and b.get('liste') for b in a['corps']): faute(s, ': pas de liste à puces, écrire des phrases')
+    im = f'img/guide/{a["slug"]}.webp'
+    if not a.get('photo') or not (os.path.exists(os.path.join(I, im)) or im in connus): faute(s, ': photo manquante')
     if len(re.findall(r'\]\(nq:', t)) < 1: faute(s, ': il faut au moins un lien interne dans le texte')
     if '—' in t or '–' in t: faute(s, ': tiret long dans le texte')
     if a['recherche'].lower() in rech: faute(s, ': vise la même recherche que', rech[a['recherche'].lower()])

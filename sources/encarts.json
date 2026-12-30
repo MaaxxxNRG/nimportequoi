@@ -465,6 +465,10 @@
   [
    "chiffres/smic-476-de-moins-qu-en-allemagne.html",
    "Et combien rapporte un mois au salaire minimum, de chaque côté du Rhin."
+  ],
+  [
+   "guides/jour-ferie-travaille-recuperer.html",
+   "Travailler un jour férié ne donne pas toujours droit à un repos."
   ]
  ],
  "objets/le-bouchon-de-champagne.html": [
@@ -885,6 +889,10 @@
   [
    "chiffres/le-chomage-remonte-dans-la-zone-euro.html",
    "En octobre 2026, le taux de chômage français dépassait la moyenne de la zone euro."
+  ],
+  [
+   "guides/preavis-demission-cdi-moins-de-2-ans.html",
+   "Vous pensez démissionner ? Vérifiez d'abord la durée de votre préavis."
   ]
  ],
  "savoirs/l-eau-gazeuse-pique-la-langue.html": [
@@ -903,12 +911,120 @@
   [
    "chiffres/le-logement-28-du-budget-des-menages.html",
    "Le loyer pèse lourd : voici la part du logement dans le budget des ménages."
+  ],
+  [
+   "guides/etat-des-lieux-de-sortie-obligatoire.html",
+   "Le préavis court ? Préparez l'état des lieux de sortie avant le dernier jour."
   ]
  ],
  "guides/chasse-d-eau-qui-coule-en-continu.html": [
   [
    "objets/la-chasse-d-eau.html",
    "Le mécanisme démonté pièce par pièce, pour voir où l'eau s'échappe."
+  ],
+  [
+   "guides/evier-bouche-locataire-ou-proprietaire.html",
+   "L'évier se vide mal lui aussi ? Voici qui doit payer le débouchage."
+  ]
+ ],
+ "guides/etat-des-lieux-de-sortie-obligatoire.html": [
+  [
+   "guides/depot-de-garantie-delai-restitution.html",
+   "Les clés sont rendues ? Calculez la date limite et la pénalité de retard."
+  ]
+ ],
+ "guides/depot-de-garantie-delai-restitution.html": [
+  [
+   "guides/etat-des-lieux-de-sortie-obligatoire.html",
+   "Sans ce document, le propriétaire perd sa meilleure preuve pour garder votre argent."
+  ],
+  [
+   "chiffres/le-logement-28-du-budget-des-menages.html",
+   "La part du logement dans les dépenses des ménages, en graphique."
+  ]
+ ],
+ "guides/clause-de-solidarite-colocation.html": [
+  [
+   "guides/preavis-location-1-mois-ou-3-mois.html",
+   "Votre préavis dure un ou trois mois : vérifiez avant d'envoyer votre congé."
+  ]
+ ],
+ "guides/garant-location-apres-30-ans.html": [
+  [
+   "chiffres/quitter-ses-parents-23-8-ans-en-france.html",
+   "À quel âge les jeunes Français quittent-ils le domicile familial ? La réponse surprend."
+  ],
+  [
+   "guides/clause-de-solidarite-colocation.html",
+   "À plusieurs, la caution peut couvrir la dette d'un autre : ce que dit la loi."
+  ]
+ ],
+ "guides/evier-bouche-locataire-ou-proprietaire.html": [
+  [
+   "guides/chasse-d-eau-qui-coule-en-continu.html",
+   "Dans les toilettes aussi, un test simple désigne la pièce en cause et le payeur."
+  ]
+ ],
+ "guides/virement-bancaire-pendant-les-fetes.html": [
+  [
+   "actus/livret-a-taux-fevrier-2027-hausse-inflation.html",
+   "Votre épargne, elle, pourrait rapporter un peu plus dès le mois de février."
+  ],
+  [
+   "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
+   "Trois jours sans virement, ce n'est rien : un jour, le calendrier en a perdu dix."
+  ]
+ ],
+ "guides/ticket-restaurant-dimanche.html": [
+  [
+   "actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html",
+   "La loi est parue : ce qui change pour vos courses au supermarché en 2027."
+  ]
+ ],
+ "guides/solde-de-tout-compte-sous-reserve-de-mes-droits.html": [
+  [
+   "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html",
+   "Votre indemnité de licenciement sera-t-elle davantage imposée ? Les Sages se prononcent."
+  ]
+ ],
+ "guides/periode-d-essai-cdd-6-mois.html": [
+  [
+   "guides/preavis-demission-cdi-moins-de-2-ans.html",
+   "Votre CDD devient un CDI ? Voici comment en partir le jour où vous le voudrez."
+  ],
+  [
+   "chiffres/le-chomage-remonte-dans-la-zone-euro.html",
+   "L'emploi ralentit chez nos voisins aussi : le chômage européen en un graphique."
+  ]
+ ],
+ "guides/arret-maladie-pendant-les-conges.html": [
+  [
+   "actus/grippe-epidemie-france-noel-urgences-pic.html",
+   "L'épidémie de grippe a gagné tout l'Hexagone avant Noël : les chiffres des urgences."
+  ],
+  [
+   "guides/jour-ferie-travaille-recuperer.html",
+   "Et le jour férié travaillé, se récupère-t-il ? La réponse étonne souvent."
+  ]
+ ],
+ "guides/jour-ferie-travaille-recuperer.html": [
+  [
+   "chiffres/1-498-heures-de-travail-par-an.html",
+   "Combien d'heures travaille-t-on en France dans une année ? La comparaison avec les voisins."
+  ],
+  [
+   "guides/ticket-restaurant-dimanche.html",
+   "Un jour férié au travail, et la carte repas refusée : l'exception à connaître."
+  ]
+ ],
+ "guides/preavis-demission-cdi-moins-de-2-ans.html": [
+  [
+   "guides/solde-de-tout-compte-sous-reserve-de-mes-droits.html",
+   "Le jour du départ, une mention manuscrite peut garder la porte ouverte."
+  ],
+  [
+   "chiffres/smic-476-de-moins-qu-en-allemagne.html",
+   "Avant de négocier votre prochain salaire, regardez l'écart avec l'Allemagne."
   ]
  ]
 }

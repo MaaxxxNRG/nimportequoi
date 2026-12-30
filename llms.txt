@@ -104,6 +104,18 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Toolbox
 
+- [Préavis de démission en CDI de moins de 2 ans : durée](https://nimporte-quoi.fr/guides/preavis-demission-cdi-moins-de-2-ans): La loi ne fixe pas la durée du préavis de démission. Où la trouver, ce que prévoient Syntec, la restauration et la métallurgie, et la date de départ.
+- [Jour férié travaillé : est-il payé ou récupéré ?](https://nimporte-quoi.fr/guides/jour-ferie-travaille-recuperer): Sauf le 1er mai, la loi ne donne ni salaire double ni repos en échange d'un jour férié travaillé.
+- [Arrêt maladie pendant les congés : récupérer ses jours](https://nimporte-quoi.fr/guides/arret-maladie-pendant-les-conges): Depuis un arrêt de septembre 2025, les congés passés malade se reportent. Les délais à respecter, le compteur de quinze mois et la lettre à envoyer.
+- [Période d'essai d'un CDD de 6 mois : durée et calcul](https://nimporte-quoi.fr/guides/periode-d-essai-cdd-6-mois): Un CDD de six mois permet deux semaines d'essai, pas un jour de plus. Le calcul jour par jour, la rupture, le délai à respecter et un calculateur.
+- [Solde de tout compte « sous réserve de mes droits »](https://nimporte-quoi.fr/guides/solde-de-tout-compte-sous-reserve-de-mes-droits): Signature simple, réserve ou refus : trois choix, trois délais pour contester un solde de tout compte.
+- [Ticket restaurant le dimanche : a-t-on le droit en 2027 ?](https://nimporte-quoi.fr/guides/ticket-restaurant-dimanche): Le dimanche et les jours fériés restent fermés en 2027, sauf si vous travaillez ces jours-là et que l'employeur l'a prévu. Ce qui change en 2028.
+- [Virement bancaire pendant les fêtes : les jours bloqués](https://nimporte-quoi.fr/guides/virement-bancaire-pendant-les-fetes): Du 1er au 3 janvier 2027, les virements classiques entre banques s'arrêtent.
+- [Évier bouché : à la charge du locataire ou du propriétaire](https://nimporte-quoi.fr/guides/evier-bouche-locataire-ou-proprietaire): Graisse dans le siphon, tuyau vétuste, colonne d'immeuble : c'est la cause du bouchon qui désigne le payeur.
+- [Garant de location après 30 ans : quelles solutions ?](https://nimporte-quoi.fr/guides/garant-location-apres-30-ans): Visale couvre certains salariés de plus de 30 ans, jusqu'à 1 710 euros nets par mois. Conditions, plafonds de loyer, délais et solutions de rechange.
+- [Colocation, clause de solidarité : qui paie au départ ?](https://nimporte-quoi.fr/guides/clause-de-solidarite-colocation): Un colocataire part, le loyer reste. Bail unique et clause de solidarité : jusqu'à quand il doit payer, combien au maximum, et comment en sortir plus…
+- [Caution du logement : combien de temps pour la rendre ?](https://nimporte-quoi.fr/guides/depot-de-garantie-delai-restitution): Un mois si le logement est rendu en bon état, deux mois sinon. Le calcul de la pénalité de 10 %, les retenues permises et la lettre pour réclamer.
+- [État des lieux de sortie : est-il obligatoire ou pas ?](https://nimporte-quoi.fr/guides/etat-des-lieux-de-sortie-obligatoire): Un propriétaire absent, un locataire qui refuse de signer, aucun rendez-vous : qui perd quoi sans état des lieux de sortie, et comment se protéger.
 - [Préavis de location : 1 mois ou 3 mois ? Règles et lettre](https://nimporte-quoi.fr/guides/preavis-location-1-mois-ou-3-mois): Logement vide ou meublé, zone tendue, mutation, perte d'emploi : les cas où le préavis tombe à un mois, le calcul de la date de fin et la lettre à…
 - [Chasse d'eau qui coule : trouver la cause et réparer](https://nimporte-quoi.fr/guides/chasse-d-eau-qui-coule-en-continu): L'eau coule sans arrêt dans les toilettes ? Un test de deux minutes désigne la pièce en cause : flotteur, robinet ou joint.
 

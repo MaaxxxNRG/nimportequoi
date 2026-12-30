@@ -1,10 +1,2287 @@
 {
  "guides": [
   {
+   "slug": "preavis-demission-cdi-moins-de-2-ans",
+   "date": "2026-12-30",
+   "heure": "12:55",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Emploi",
+   "dossier": "travail",
+   "recherche": "preavis demission cdi moins de 2 ans",
+   "titre": "Préavis de démission avec moins de deux ans d'ancienneté : de huit jours à trois mois selon la convention",
+   "seo": "Préavis de démission en CDI de moins de 2 ans : durée",
+   "desc": "La loi ne fixe pas la durée du préavis de démission. Où la trouver, ce que prévoient Syntec, la restauration et la métallurgie, et la date de départ.",
+   "chapo": "« Moins de deux ans, c'est un mois. » La phrase circule partout, et elle mélange deux situations. Un mois, c'est ce que la loi prévoit quand l'employeur licencie. Pour une démission, le Code du travail ne donne aucun chiffre. Voici où se cache le vôtre.",
+   "visuel": {
+    "gros": "8 jours à 3 mois",
+    "legende": "L'écart entre deux métiers, à ancienneté égale"
+   },
+   "reponse": "Aucune durée légale générale n'existe pour le préavis de démission. Avec moins de deux ans d'ancienneté, il faut lire la convention collective, puis le contrat, puis les usages. Le résultat va de huit jours pour un employé de restaurant récent à trois mois pour un cadre. Le préavis part du jour où l'employeur reçoit la lettre ou se la voit présenter.",
+   "corps": [
+    "## D'où vient l'idée du « un mois »",
+    "Le Code du travail contient bien un tableau avec le seuil de deux ans. Il concerne le licenciement : un mois de préavis entre six mois et deux ans d'ancienneté, deux mois ensuite. Des dizaines de pages le recopient sous un titre qui parle de démission. L'erreur est compréhensible, elle peut vous coûter trois semaines de salaire ou un nouvel emploi.",
+    "[Service Public est net](https://www.service-public.gouv.fr/particuliers/vosdroits/F2883) : pour une démission, la loi ne fixe pas la durée. Elle dépend de la convention collective ou d'un accord, du contrat de travail et, à défaut, des usages de la profession. Seules quelques catégories ont une règle dans la loi.",
+    {
+     "table": [
+      [
+       "Votre situation",
+       "Préavis avant deux ans d'ancienneté"
+      ],
+      [
+       "VRP, première année",
+       "1 mois"
+      ],
+      [
+       "VRP, deuxième année",
+       "2 mois"
+      ],
+      [
+       "Journaliste",
+       "1 mois"
+      ],
+      [
+       "Alsace-Moselle, salarié payé au mois",
+       "15 jours"
+      ],
+      [
+       "Alsace-Moselle, cadre et assimilé",
+       "6 semaines"
+      ]
+     ],
+     "legende": "Les rares cas où un texte général fixe la durée. Source : Service Public, consulté le 30 décembre 2026."
+    },
+    "## Ce que prévoient trois grandes conventions",
+    "Les écarts sont spectaculaires. Prenons trois salariés entrés il y a dix-huit mois.",
+    "Le premier est serveur. [La convention des hôtels, cafés et restaurants](https://code.travail.gouv.fr/contribution/1979-quelle-est-la-duree-du-preavis-en-cas-de-demission) lui impose quinze jours. S'il était parti avant six mois, huit jours auraient suffi. Le deuxième est développeur dans une société de conseil, couverte par la convention Syntec. Technicien, il doit un mois. Cadre, il en doit trois, et ce dès sa première année. Le troisième travaille dans la métallurgie, où [la durée dépend du groupe d'emploi et non de l'ancienneté](https://www.juritravail.com/Actualite/convention-de-la-metallurgie-quel-preavis-applicable/Id/235171).",
+    {
+     "table": [
+      [
+       "Convention",
+       "Catégorie",
+       "Ancienneté",
+       "Durée"
+      ],
+      [
+       "Hôtels, cafés, restaurants",
+       "Employé",
+       "Moins de 6 mois",
+       "8 jours"
+      ],
+      [
+       "Hôtels, cafés, restaurants",
+       "Employé",
+       "De 6 mois à 2 ans",
+       "15 jours"
+      ],
+      [
+       "Hôtels, cafés, restaurants",
+       "Agent de maîtrise",
+       "De 6 mois à 2 ans",
+       "1 mois"
+      ],
+      [
+       "Hôtels, cafés, restaurants",
+       "Cadre",
+       "À partir de 6 mois",
+       "3 mois"
+      ],
+      [
+       "Syntec",
+       "Employé, technicien",
+       "Moins de 2 ans",
+       "1 mois"
+      ],
+      [
+       "Syntec",
+       "Ingénieur, cadre",
+       "Toutes",
+       "3 mois"
+      ]
+     ],
+     "legende": "Préavis de démission avec moins de deux ans d'ancienneté. Sources : Code du travail numérique, PayFit et Éditions Tissot, 2026."
+    },
+    "Une mise en garde au passage. En vérifiant les chiffres de la restauration, nous avons trouvé des pages qui donnent un mois pour un employé de moins de deux ans, au lieu de quinze jours. Elles recopient la durée prévue en cas de licenciement. Fiez-vous au site du ministère.",
+    "## Trouver votre durée en cinq minutes",
+    {
+     "etapes": [
+      [
+       "Prendre un bulletin de paie",
+       "Le nom de la convention et son numéro, l'IDCC, y figurent. Notez aussi votre catégorie : employé, technicien, agent de maîtrise ou cadre."
+      ],
+      [
+       "Ouvrir le simulateur officiel",
+       "Le Code du travail numérique propose un calcul du préavis de démission selon la convention. C'est gratuit et sans inscription."
+      ],
+      [
+       "Relire le contrat",
+       "Cherchez le mot « préavis » ou « délai-congé ». Comparez avec la convention."
+      ],
+      [
+       "Garder la règle la plus courte",
+       "Pour une démission, le contrat peut prévoir moins que la convention, mais pas davantage."
+      ]
+     ]
+    },
+    "Ce dernier point mérite une explication. Votre contrat annonce deux mois, votre convention un seul ? [Lefebvre Dalloz résume la position des juges](https://open.lefebvre-dalloz.fr/droit-social/rupture-contrat-travail/execution-preavis-demission_t7563) : le contrat peut raccourcir le préavis fixé par la convention, il ne peut pas l'allonger. Un seul mois suffit donc. Seul un accord entre vous et l'employeur, au moment du départ, permet d'aller plus loin.",
+    "Si ni la convention, ni le contrat, ni l'usage ne disent quoi que ce soit, il n'y a pas de préavis obligatoire. Le cas reste rare. Prévenez quand même quelques jours avant : un départ brutal décidé pour nuire peut être reproché.",
+    "## Le jour où le compteur démarre",
+    "Le préavis ne part pas quand vous écrivez la lettre, ni quand vous l'annoncez à la machine à café. En main propre, il commence le jour de la remise. En recommandé, il commence le jour où La Poste présente la lettre pour la première fois, même si personne ne l'ouvre.",
+    {
+     "outil": "demission"
+    },
+    "Service Public donne un exemple avec un préavis d'un mois. Le recommandé est présenté le 8 décembre 2026 : le contrat court jusqu'au 7 janvier 2027 inclus. Le délai se compte de date à date, dimanches compris. Le mois civil n'a pas d'importance, inutile donc d'attendre le 1er.",
+    "Vous pouvez aussi annoncer votre départ longtemps à l'avance. Écrivez alors la date de début du préavis dans la lettre. Un salarié qui prévient en janvier pour partir fin mars rend service à tout le monde, et garde la main sur le calendrier.",
+    {
+     "alerte": "Ne démissionnez pas avant d'avoir signé ailleurs",
+     "texte": "Une démission ne se reprend pas, sauf si l'employeur accepte. Une promesse orale d'embauche ne protège personne. Attendez le contrat signé, avec la date d'arrivée, puis comptez votre préavis à partir de là."
+    },
+    "## Ce qui allonge le préavis, et ce qui ne change rien",
+    "Les congés déjà validés avant la démission suspendent le préavis. Deux semaines de vacances acceptées en juin et prises pendant le préavis repoussent donc la fin de deux semaines. L'employeur ne peut pas vous imposer des congés après avoir reçu la lettre pour vous éloigner plus vite. À l'inverse, vous pouvez vous mettre d'accord avec lui pour en poser sans rien repousser : faites-le écrire.",
+    "Un arrêt maladie ordinaire ne change rien. Le préavis continue et [se termine à la date prévue](https://www.service-public.gouv.fr/particuliers/vosdroits/F31679), même si vous n'avez pas remis les pieds au bureau. Un accident du travail ou une maladie professionnelle survenus pendant cette période le suspendent, eux, pour la durée de l'arrêt.",
+    "## Partir plus tôt",
+    "Demandez une dispense. L'employeur a le droit de refuser, mais il accepte souvent quand le dossier est prêt. Il existe deux façons de sortir plus vite, et leur prix diffère.",
+    {
+     "table": [
+      [
+       "La situation",
+       "Vous êtes payé pour les jours non faits ?"
+      ],
+      [
+       "Vous demandez la dispense, l'employeur accepte",
+       "Non"
+      ],
+      [
+       "L'employeur vous dispense de lui-même",
+       "Oui, comme si vous aviez travaillé"
+      ],
+      [
+       "Vous partez sans accord",
+       "Non, et l'employeur peut réclamer l'équivalent du préavis"
+      ]
+     ],
+     "legende": "Qui paie quand le préavis est écourté. Source : Service Public."
+    },
+    "La troisième ligne inquiète beaucoup de monde. Dans les faits, toutes les entreprises ne vont pas devant les prud'hommes pour quinze jours. Le risque existe pourtant, et il porte sur le salaire de la période restante. Une phrase bien tournée évite d'en arriver là.",
+    "Pour convaincre, apportez une date et un plan. « Je termine le projet vendredi 22, je forme Karim lundi et mardi, je propose de partir mercredi 27 » passe mieux que « je voudrais partir vite ». Le nouvel employeur accepte parfois de décaler l'arrivée d'une semaine : posez-lui la question aussi.",
+    {
+     "lettre": "Lettre de démission avec demande de préavis réduit",
+     "lignes": [
+      "[Prénom et nom], [adresse]",
+      "À [nom de l'entreprise], [adresse], à l'attention de [nom du responsable]",
+      "À [ville], le [date]",
+      "Objet : démission de mon poste de [intitulé]",
+      "Madame, Monsieur,",
+      "Je vous informe de ma décision de démissionner du poste de [intitulé] que j'occupe depuis le [date].",
+      "D'après la convention collective [nom], mon préavis est de [durée]. Il prendrait fin le [date].",
+      "Je souhaiterais toutefois quitter l'entreprise le [date], et vous remercie de m'indiquer par écrit si vous acceptez de me dispenser du reste du préavis. D'ici là, je m'engage à transmettre mes dossiers à la personne de votre choix.",
+      "Je vous remercie de préparer pour mon départ le certificat de travail, le solde de tout compte et l'attestation destinée à France Travail.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "N'expliquez pas pourquoi vous partez. La loi ne le demande pas, et une phrase amère reste dans le dossier.",
+    "## Des heures pour chercher un emploi ?",
+    "Certaines conventions accordent deux heures par jour pendant le préavis. La loi, non. Vérifiez si la vôtre les prévoit aussi en cas de démission, car beaucoup les réservent aux salariés licenciés. Elles sont parfois payées, parfois non.",
+    "## Avant le dernier jour",
+    "Récupérez vos bulletins de paie si l'entreprise les stocke en ligne, vos évaluations et les coordonnées des collègues qui comptent. Rendez le matériel contre un reçu. Faites le point sur les congés restants : ils sont payés. Le reçu que l'on vous fera signer mérite une lecture attentive, et [notre guide sur la réserve à écrire](nq:guides/solde-de-tout-compte-sous-reserve-de-mes-droits.html) tient sur l'écran d'un téléphone.",
+    "Côté chômage, une démission n'ouvre pas de droit immédiat, sauf dans des cas précis comme le déménagement pour suivre un conjoint muté. Renseignez-vous auprès de France Travail avant d'envoyer la lettre. Si vous louez un logement et partez avec elle, sachez aussi que [la démission ne réduit pas le préavis du bail](nq:guides/preavis-location-1-mois-ou-3-mois.html)."
+   ],
+   "faq": [
+    [
+     "L'ancienneté se calcule-t-elle à la lettre ou au départ ?",
+     "Les conventions retiennent en général l'ancienneté au jour où la démission est notifiée. À quelques jours du seuil des deux ans, vérifiez ce point : la durée peut doubler."
+    ],
+    [
+     "La période d'essai compte-t-elle dans l'ancienneté ?",
+     "Oui, l'ancienneté remonte au premier jour du contrat. Un CDD suivi d'un CDI dans la même entreprise s'y ajoute."
+    ],
+    [
+     "Peut-on commencer un nouvel emploi pendant le préavis ?",
+     "Oui, si l'employeur vous a dispensé de l'exécuter et si le nouveau poste ne lui fait pas concurrence. Sinon, vous restez lié jusqu'au dernier jour."
+    ],
+    [
+     "L'employeur peut-il refuser une démission ?",
+     "Non. C'est un droit du salarié, qui peut l'exercer à tout moment, même pendant un arrêt maladie."
+    ]
+   ],
+   "note": "Ce guide concerne les CDI du secteur privé, une fois la période d'essai terminée. Il informe et ne remplace pas l'avis d'un juriste.",
+   "verif": [
+    [
+     "La loi ne fixe pas la durée du préavis de démission, la convention collective le fait",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F2883",
+     "https://www.editions-tissot.fr/acheter-convention-collective/ccn-syntec-demission",
+     "https://www.juritravail.com/Actualite/preavis-demission/Id/119491"
+    ],
+    [
+     "Hôtels, cafés, restaurants, employé de six mois à deux ans : quinze jours",
+     "https://code.travail.gouv.fr/contribution/1979-quelle-est-la-duree-du-preavis-en-cas-de-demission",
+     "https://payfit.com/fr/ccn/hotellerie-cafe-restaurant/preavis-demission/",
+     "https://www.juritravail.com/Actualite/preavis-demission/Id/219861"
+    ],
+    [
+     "Syntec : un mois pour un employé de moins de deux ans, trois mois pour un cadre",
+     "https://payfit.com/fr/fiches-pratiques/syntec-preavis-demission",
+     "https://www.editions-tissot.fr/acheter-convention-collective/ccn-syntec-demission",
+     "https://alan.com/fr-fr/ressources/guides-pratiques/a/preavis-syntec"
+    ]
+   ],
+   "photo": {
+    "auteur": "kate.sade",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/empty-black-rolling-chairs-at-cubicles-2zZp12ChxhU",
+    "alt": "Deux rangées de postes de travail inoccupés, avec des fauteuils noirs",
+    "legende": "La durée du préavis dépend de la convention collective. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "jour-ferie-travaille-recuperer",
+   "date": "2026-12-30",
+   "heure": "12:50",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Emploi",
+   "dossier": "travail",
+   "recherche": "jour ferie travaille recuperer",
+   "titre": "Jour férié travaillé : pourquoi vous n'avez pas toujours droit à une récupération",
+   "seo": "Jour férié travaillé : est-il payé ou récupéré ?",
+   "desc": "Sauf le 1er mai, la loi ne donne ni salaire double ni repos en échange d'un jour férié travaillé. Ce que prévoit votre convention, et comment le vérifier.",
+   "chapo": "Travailler le 14 juillet pendant que les autres sont à la plage mérite bien un jour de repos. Beaucoup de salariés croient que la loi le garantit. Elle ne le fait que pour une date sur onze. Pour les autres, la réponse se trouve dans un document que presque personne n'ouvre.",
+   "visuel": {
+    "gros": "1 sur 11",
+    "legende": "Le nombre de jours fériés que la loi oblige à payer double"
+   },
+   "reponse": "La loi n'impose ni majoration ni repos de remplacement pour un jour férié travaillé, à l'exception du 1er mai, payé double. Pour les dix autres, tout dépend de la convention collective, d'un accord d'entreprise ou de l'usage. À l'inverse, l'employeur n'a pas le droit de vous faire rattraper un jour férié que vous n'avez pas travaillé.",
+   "corps": [
+    "## « Récupérer » veut dire deux choses opposées",
+    "La confusion vient du mot. Pour un salarié, récupérer signifie obtenir un jour de repos en échange d'un jour travaillé. Pour le Code du travail, la récupération est l'inverse : rattraper des heures qui n'ont pas été faites. Beaucoup de disputes de bureau naissent de ce malentendu, chacun citant un texte qui parle d'autre chose.",
+    "La loi interdit la seconde. [Un employeur ne peut pas vous demander de compenser un jour férié chômé](https://cms.law/fr/fra/a-la-une/a-l-approche-du-mois-de-mai-comment-gerer-les-ponts-et-les-jours-feries) en restant plus tard le lendemain. La règle est d'ordre public : ni votre contrat, ni un accord ne peuvent l'écarter. Elle ne dit rien, en revanche, du repos que vous espérez après avoir travaillé un jour férié.",
+    {
+     "table": [
+      [
+       "La situation",
+       "Salaire",
+       "Repos en échange"
+      ],
+      [
+       "1er mai travaillé",
+       "Doublé",
+       "Non prévu par la loi"
+      ],
+      [
+       "Autre jour férié travaillé",
+       "Normal",
+       "Non prévu par la loi"
+      ],
+      [
+       "Jour férié chômé, plus de trois mois d'ancienneté",
+       "Maintenu",
+       "Sans objet"
+      ],
+      [
+       "Jour férié qui tombe un jour de repos",
+       "Aucun supplément",
+       "Aucun jour en plus"
+      ]
+     ],
+     "legende": "Ce que prévoit la loi, avant de regarder la convention collective. Sources : ministère de la Justice (janvier 2026) et CFDT."
+    },
+    "La dernière ligne déçoit chaque année ceux qui comptent les ponts. Un 15 août qui tombe un dimanche est perdu pour qui ne travaille pas le dimanche.",
+    "## Le 1er mai est à part",
+    "C'est le seul jour férié que la loi oblige à chômer, pour tous les salariés. Seules les activités qui ne peuvent pas s'interrompre y échappent, comme les hôpitaux, les transports ou la sécurité. Celui qui travaille touche alors [le double de sa rémunération](https://www.justice.fr/fiche/jours-feries-ponts-secteur-prive). Son salaire du jour, plus une indemnité du même montant.",
+    "L'employeur ne peut pas remplacer cette indemnité par un jour de repos. Une convention peut accorder un repos en plus, jamais à la place. Si vous êtes payé 13 euros de l'heure et que vous travaillez sept heures ce jour-là, la ligne doit afficher 91 euros de salaire et 91 euros d'indemnité, avant cotisations.",
+    "En 2027, le 1er mai tombe un samedi. Les salariés du commerce et de la restauration sont les premiers concernés.",
+    "## Pour les dix autres jours, ouvrez la convention collective",
+    "Le Code du travail laisse les branches décider. Certaines accordent une majoration de 50 ou de 100 %, d'autres un jour de repos, d'autres encore rien du tout. [Un mémo de la Capeb pour les entreprises du bâtiment](https://www.capeb.fr/www/capeb/media//aube/document/20190506-R%C3%A9mun%C3%A9ration%20des%20jours%20f%C3%A9ri%C3%A9s%20%28m%C3%A9mo%29.pdf) le dit franchement au sujet des cadres et des techniciens : leur convention ne prévoit rien, un jour férié travaillé est payé comme un jour ordinaire.",
+    "Le nom de votre convention figure sur le bulletin de paie, souvent en haut, avec un numéro à quatre chiffres appelé IDCC. L'employeur doit aussi vous dire où la consulter.",
+    {
+     "etapes": [
+      [
+       "Trouver le numéro",
+       "Cherchez « convention collective » ou « IDCC » sur votre dernier bulletin."
+      ],
+      [
+       "Poser la question au bon site",
+       "Le Code du travail numérique, service gratuit du ministère, adapte sa réponse sur les jours fériés à votre convention."
+      ],
+      [
+       "Lire les accords de l'entreprise",
+       "Un accord maison peut prévoir mieux. Demandez-le aux représentants du personnel ou aux ressources humaines."
+      ],
+      [
+       "Regarder les années passées",
+       "Si tout le monde a toujours eu un repos après un jour férié, il s'agit peut-être d'un usage. L'employeur ne peut pas le supprimer sans prévenir."
+      ]
+     ]
+    },
+    "[La page du Code du travail numérique](https://code.travail.gouv.fr/contribution/jours-feries-et-ponts-dans-le-secteur-prive) évite de fouiller deux cents articles. Tapez le nom de la convention, la réponse s'affiche avec sa source.",
+    {
+     "alerte": "Un accord oral ne vaut pas grand-chose le mois suivant",
+     "texte": "« Tu récupéreras quand ce sera plus calme » : demandez un message écrit, avec la date du repos ou le montant de la prime. Sans trace, la promesse disparaît avec le responsable qui l'a faite."
+    },
+    "## Peut-on refuser de travailler un jour férié ?",
+    "En dehors du 1er mai, un jour férié est un jour comme un autre si l'entreprise a décidé d'ouvrir. L'accord collectif fixe les jours chômés. À défaut, l'employeur décide. Refuser de venir sans raison valable peut donc être sanctionné.",
+    "Il existe des protections. Les moins de 18 ans ne travaillent pas les jours fériés, sauf dans certains secteurs comme la restauration, la boulangerie ou le spectacle. Une clause du contrat ou de la convention peut limiter le nombre de jours fériés travaillés dans l'année. Et l'usage compte : si votre service a toujours été fermé le lundi de Pâques, un changement soudain se discute.",
+    "La meilleure période pour négocier est le mois de janvier. Les onze dates sont connues. Proposez une rotation, avec un tableau : qui travaille le 14 juillet, qui prend Noël. Une équipe qui arrive avec une solution obtient souvent plus qu'un salarié seul la veille.",
+    {
+     "table": [
+      [
+       "Date",
+       "Jour",
+       "Utile ?"
+      ],
+      [
+       "1er janvier",
+       "Vendredi",
+       "Oui"
+      ],
+      [
+       "29 mars, lundi de Pâques",
+       "Lundi",
+       "Oui"
+      ],
+      [
+       "1er mai",
+       "Samedi",
+       "Non"
+      ],
+      [
+       "6 mai, Ascension",
+       "Jeudi",
+       "Oui, avec un pont possible"
+      ],
+      [
+       "8 mai",
+       "Samedi",
+       "Non"
+      ],
+      [
+       "17 mai, lundi de Pentecôte",
+       "Lundi",
+       "Oui, sauf journée de solidarité"
+      ],
+      [
+       "14 juillet",
+       "Mercredi",
+       "Oui"
+      ],
+      [
+       "15 août",
+       "Dimanche",
+       "Non"
+      ],
+      [
+       "1er novembre",
+       "Lundi",
+       "Oui"
+      ],
+      [
+       "11 novembre",
+       "Jeudi",
+       "Oui, avec un pont possible"
+      ],
+      [
+       "25 décembre",
+       "Samedi",
+       "Non"
+      ]
+     ],
+     "legende": "Les jours fériés de 2027 et ce qu'ils valent pour un salarié du lundi au vendredi. Calendrier vérifié par la rédaction."
+    },
+    "L'Alsace et la Moselle ajoutent le Vendredi saint et le 26 décembre. Sept jours sur onze tombent en semaine dans le reste de l'Hexagone. L'année ne sera pas généreuse.",
+    "## Le jour férié chômé : gardez votre salaire",
+    "Quand l'entreprise ferme, votre paie ne bouge pas si vous avez au moins trois mois d'ancienneté. [PayFit rappelle la condition](https://payfit.com/fr/fiches-pratiques/travail-jour-ferie/), qui surprend les nouveaux arrivés. Avant trois mois, un jour férié chômé peut être déduit, sauf si la convention est plus favorable. Le 1er mai échappe à cette règle : il est payé à tous, sans condition d'ancienneté.",
+    "Un jour férié ne se retire pas non plus de vos congés. Si vous posez la semaine du 14 juillet, ce mercredi n'est pas décompté quand il est chômé dans l'entreprise. Vérifiez le nombre de jours pris sur le bulletin.",
+    "## Le pont, lui, peut se rattraper",
+    "Voici où le patron a parfois raison. Quand un jour férié tombe un jeudi et que l'entreprise ferme aussi le vendredi, les heures de ce vendredi sont des heures perdues au sens de la loi. [Service Public explique qu'elles peuvent être rattrapées](https://www.service-public.gouv.fr/particuliers/actualites/A13714) dans les douze mois avant ou après, si l'employeur le décide. Elles sont payées au tarif normal, sans majoration.",
+    "La limite est d'une heure de plus par jour et de huit heures par semaine. L'inspection du travail doit être informée. Un salarié qui refuse de rattraper un pont s'expose à une sanction : [des juges ont déjà validé un licenciement](https://www.editions-tissot.fr/actualite/droit-du-travail/recuperation-d-heures-perdues-l-absence-injustifiee-d-un-salarie-peut-justifier-un-licenciement) pour une absence de ce genre.",
+    "Le jeudi férié ne se rattrape pas, le vendredi du pont peut l'être. Si votre employeur demande quatorze heures pour les deux jours, il en réclame sept de trop.",
+    "## La journée de solidarité brouille les comptes",
+    "Une fois par an, chaque salarié doit sept heures de travail sans salaire supplémentaire. Beaucoup d'entreprises choisissent le lundi de Pentecôte. Travailler ce jour-là ne donne donc droit à rien de plus, même si la convention majore les jours fériés, tant que l'on reste dans les sept heures.",
+    "L'employeur peut choisir une autre date ou supprimer un jour de RTT. Il doit vous le dire à l'avance. Si vous avez changé d'entreprise dans l'année et déjà fait cette journée, signalez-le avec votre ancien bulletin : les heures demandées une seconde fois se paient.",
+    "## Comment réclamer un jour férié oublié",
+    "Une majoration qui manque sur la paie est souvent un oubli. Le logiciel ne sait pas toujours qui était présent. Écrivez dès réception du bulletin.",
+    {
+     "lettre": "Demande de régularisation d'un jour férié travaillé",
+     "lignes": [
+      "[Prénom et nom], [service]",
+      "À [nom du responsable ou des ressources humaines]",
+      "À [ville], le [date]",
+      "Objet : jour férié travaillé du [date]",
+      "Madame, Monsieur,",
+      "J'ai travaillé le [date], jour férié, de [heure] à [heure], selon le planning joint.",
+      "Mon bulletin de paie de [mois] ne mentionne [ni majoration, ni repos]. Or [l'article … de la convention collective / l'accord d'entreprise du … / l'article L. 3133-6 du Code du travail pour le 1er mai] prévoit [la contrepartie].",
+      "Je vous remercie de régulariser cette situation sur la prochaine paie [ou de me proposer une date de repos].",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "Gardez les plannings. Vous avez trois ans pour réclamer un salaire, et un relevé d'heures signé par le chef d'équipe vaut mieux qu'un souvenir. Si vous quittez l'entreprise, contrôlez cette ligne avant de signer [le solde de tout compte](nq:guides/solde-de-tout-compte-sous-reserve-de-mes-droits.html).",
+    "Votre carte de repas suit une autre logique encore : [elle est refusée les jours fériés](nq:guides/ticket-restaurant-dimanche.html), sauf si l'employeur l'a ouverte pour ceux qui travaillent."
+   ],
+   "faq": [
+    [
+     "Un jour férié pendant un arrêt maladie est-il récupéré ?",
+     "Non. L'arrêt couvre toute la période, jours fériés compris. Il n'y a pas de jour à reprendre plus tard."
+    ],
+    [
+     "Les heures d'un jour férié comptent-elles comme supplémentaires ?",
+     "Seulement si elles vous font dépasser la durée légale de la semaine. Un jour férié chômé ne compte pas, en général, comme du temps de travail effectif pour ce calcul."
+    ],
+    [
+     "Et si le jour férié tombe sur mon jour de repos à temps partiel ?",
+     "Rien n'est prévu par la loi. Certaines conventions donnent un repos en échange, surtout dans le commerce. Vérifiez la vôtre."
+    ],
+    [
+     "L'intérimaire a-t-il droit au jour férié payé ?",
+     "Oui, si les salariés de l'entreprise où il travaille en bénéficient. Aucune ancienneté ne lui est demandée pour cela."
+    ]
+   ],
+   "note": "Ce guide concerne les salariés du secteur privé. La fonction publique et plusieurs professions ont leurs propres textes. Il informe et ne remplace pas l'avis d'un juriste.",
+   "verif": [
+    [
+     "Seul le 1er mai est obligatoirement payé double quand il est travaillé",
+     "https://www.justice.fr/fiche/jours-feries-ponts-secteur-prive",
+     "https://www.cfdt.fr/mes-droits/actualites-juridiques/duree-et-organisation-du-travail/jours-feries-et-ponts-vous-avez-des-questions-nous-avons-les-reponses",
+     "https://culture-rh.com/?p=2591"
+    ],
+    [
+     "Les heures perdues à cause d'un jour férié chômé ne se rattrapent pas",
+     "https://cms.law/fr/fra/a-la-une/a-l-approche-du-mois-de-mai-comment-gerer-les-ponts-et-les-jours-feries",
+     "https://www.cfdt.fr/mes-droits/actualites-juridiques/duree-et-organisation-du-travail/jours-feries-et-ponts-vous-avez-des-questions-nous-avons-les-reponses",
+     "https://www.editions-tissot.fr/actualite/droit-du-travail/recuperation-d-heures-perdues-l-absence-injustifiee-d-un-salarie-peut-justifier-un-licenciement"
+    ],
+    [
+     "Pas de perte de salaire pour un jour férié chômé à partir de trois mois d'ancienneté",
+     "https://www.justice.fr/fiche/jours-feries-ponts-secteur-prive",
+     "https://payfit.com/fr/fiches-pratiques/travail-jour-ferie/",
+     "https://travail-industrie.com/code-du-travail/l3133-3"
+    ]
+   ],
+   "photo": {
+    "auteur": "Kyrie Kim",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/white-calendar-on-white-textile-jqxB3C0YNG0",
+    "alt": "Un petit calendrier blanc à spirale, ouvert sur le chiffre 1",
+    "legende": "Seul le 1er mai est payé double par la loi. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "arret-maladie-pendant-les-conges",
+   "date": "2026-12-30",
+   "heure": "12:45",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Emploi",
+   "dossier": "travail",
+   "recherche": "arret maladie pendant congés",
+   "titre": "Malade pendant vos congés : vous pouvez récupérer les jours, à condition de prévenir l'employeur",
+   "seo": "Arrêt maladie pendant les congés : récupérer ses jours",
+   "desc": "Depuis un arrêt de septembre 2025, les congés passés malade se reportent. Les délais à respecter, le compteur de quinze mois et la lettre à envoyer.",
+   "chapo": "Quarante de fièvre à la montagne, une cheville cassée au deuxième jour de plage : longtemps, ces congés étaient perdus. La Cour de cassation a changé d'avis en septembre 2025. Les jours peuvent revenir, mais seulement si l'arrêt de travail arrive chez l'employeur.",
+   "visuel": {
+    "gros": "15 mois",
+    "legende": "Le temps minimal pour reprendre les jours reportés, après l'information de l'employeur"
+   },
+   "reponse": "Un salarié placé en arrêt maladie pendant ses congés payés a droit au report des jours qui coïncident avec l'arrêt, depuis une décision de la Cour de cassation du 10 septembre 2025. Il doit consulter un médecin et transmettre l'arrêt à son employeur. Celui-ci l'informe à son retour, et quinze mois s'ouvrent alors pour reprendre les jours.",
+   "corps": [
+    "## La règle a changé le 10 septembre 2025",
+    "Pendant près de trente ans, la réponse française était sèche. Un salarié qui tombait malade une fois parti en vacances avait, aux yeux des juges, pris ses congés. Tant pis pour lui. Cette position datait de 1996 et résistait aux décisions européennes, qui disaient le contraire.",
+    "[Le 10 septembre 2025, la Cour de cassation a basculé](https://www.info.gouv.fr/actualite/reporter-ses-conges-en-cas-d-arret-maladie-pendant-ses-vacances). Son raisonnement tient en une phrase : la maladie empêche de se reposer. Les congés servent au repos, l'arrêt maladie sert à guérir. Les deux ne se confondent pas. Le salarié peut donc reprendre plus tard les jours qui ont coïncidé avec son arrêt.",
+    "La Commission européenne avait mis la France en demeure trois mois plus tôt. [Le Code du travail numérique](https://code.travail.gouv.fr/fiche-service-public/arret-maladie-et-conges-payes-annuels), le site officiel du ministère, a adapté sa fiche une semaine après l'arrêt. La règle est donc acquise, même si des services de paie l'ignorent encore.",
+    "Une situation proche était déjà protégée. Si vous tombez malade avant le départ, les congés sont reportés de plein droit. Vous ne partez pas, et l'employeur fixe une nouvelle période à votre retour.",
+    {
+     "table": [
+      [
+       "Quand la maladie commence",
+       "Les congés",
+       "Ce qu'il faut faire"
+      ],
+      [
+       "Avant le premier jour de congé",
+       "Reportés en entier",
+       "Envoyer l'arrêt, fixer de nouvelles dates au retour"
+      ],
+      [
+       "Pendant les congés, avec un arrêt",
+       "Reportés pour les jours couverts par l'arrêt",
+       "Envoyer l'arrêt dans les 48 heures"
+      ],
+      [
+       "Pendant les congés, sans consulter",
+       "Perdus",
+       "Rien n'est possible sans arrêt"
+      ],
+      [
+       "Un enfant ou un conjoint est malade",
+       "Perdus, sauf accord plus favorable",
+       "Voir la convention collective"
+      ]
+     ],
+     "legende": "Ce que deviennent vos jours. Sources : info.gouv.fr, Code du travail numérique et CFDT."
+    },
+    "## Sans arrêt de travail, pas de report",
+    "C'est la condition qui fait échouer la plupart des demandes. Passer trois jours au lit avec du paracétamol ne suffit pas. Il faut un avis d'arrêt, signé par un médecin, pour des dates précises. Une ordonnance ou un certificat qui dit « état grippal » ne remplace pas ce document.",
+    "[Village de la justice souligne ce point dans son analyse](https://www.village-justice.com/articles/maladie-pendant-les-conges-payes-cour-cassation-reconnait-enfin-droit-report,54503.html) : la salariée qui a obtenu gain de cause avait bien notifié ses arrêts à son employeur. Les juges s'appuient sur cette notification, pas sur la maladie elle-même.",
+    "Le délai habituel est de 48 heures, pour l'employeur comme pour l'Assurance maladie. En vacances, il passe vite. [Selectra conseille de s'y tenir](https://selectra.info/finance/actualites/marche/conges-payes-report-arret-maladie), parce qu'il commande aussi vos indemnités.",
+    {
+     "etapes": [
+      [
+       "Consulter le jour même",
+       "Un médecin sur place, une maison médicale, une téléconsultation. Demandez l'arrêt pendant le rendez-vous, il ne se rattrape pas ensuite."
+      ],
+      [
+       "Vérifier les dates",
+       "L'arrêt doit couvrir les jours où vous étiez incapable de travailler. Les jours d'avant la consultation ne sont en principe pas repris."
+      ],
+      [
+       "Prévenir l'employeur",
+       "Un courriel aux ressources humaines avec l'avis en pièce jointe, dans les 48 heures. Demandez un accusé de réception."
+      ],
+      [
+       "Prévenir l'Assurance maladie",
+       "L'envoi est souvent électronique. S'il est en papier, postez les volets le jour même."
+      ],
+      [
+       "Donner votre adresse de séjour",
+       "Un contrôle peut avoir lieu. Si vous restez sur votre lieu de vacances, l'adresse doit figurer sur l'arrêt."
+      ]
+     ]
+    },
+    {
+     "alerte": "À l'étranger, demandez un document détaillé",
+     "texte": "Un arrêt établi hors de France peut être accepté, mais il doit être lisible et complet : nom du médecin, dates, incapacité de travailler. Contactez votre caisse avant de rentrer. Les règles changent selon le pays, et un séjour hors de l'Union européenne complique le paiement des indemnités."
+    },
+    "## Combien de jours vous récupérez",
+    "Seuls les jours de congé qui tombent pendant l'arrêt reviennent dans votre compteur. Prenons deux semaines de vacances, du lundi 15 au samedi 27 février 2027. Vous êtes arrêté du mercredi 17 au mardi 23. Dans une entreprise qui compte en jours ouvrables, du lundi au samedi, six jours sont récupérés : du mercredi au samedi, puis le lundi et le mardi. Si elle compte en jours ouvrés, du lundi au vendredi, il y en a cinq.",
+    "L'arrêt ne prolonge pas les vacances. À la fin de la période prévue, vous reprenez le travail, sauf si l'arrêt court encore. Rester une semaine de plus à la mer « pour compenser » serait une absence injustifiée. Les jours récupérés se posent plus tard, avec l'accord de l'employeur, comme n'importe quel congé.",
+    "La paie change aussi. Les jours d'arrêt ne sont plus payés comme des congés. Ils suivent le régime de la maladie : indemnités de la Sécurité sociale, délai de carence, complément de l'employeur selon votre ancienneté et votre convention. Un arrêt court peut donc réduire votre salaire du mois. Pour un ou deux jours de fièvre, certains préfèrent ne rien déclarer. Le calcul vous appartient, une fois que vous le connaissez.",
+    "## Quinze mois pour les reprendre, si l'employeur a fait son travail",
+    "Les congés reportés n'attendent pas éternellement. La loi prévoit quinze mois au minimum, et un accord d'entreprise peut accorder davantage. Le point important est le départ de ce délai.",
+    "À votre retour, l'employeur a un mois pour vous dire combien de jours il vous reste et jusqu'à quand les prendre. [Les Éditions Tissot, qui s'adressent aux employeurs, le détaillent](https://www.editions-tissot.fr/actualite/droit-du-travail/salarie-malade-pendant-ses-conges-le-ministere-du-travail-precise-vos-obligations) : l'information peut passer par le bulletin de paie ou par tout moyen qui donne une date certaine. Les quinze mois courent à partir du jour où vous la recevez.",
+    "Tant que l'employeur ne dit rien, le compteur reste donc à l'arrêt. Un silence vous protège. S'il a rempli son devoir et que les quinze mois passent, les jours restants sont perdus.",
+    "Regardez votre prochain bulletin. Le solde de congés doit augmenter du nombre de jours concernés. Dans le cas contraire, écrivez sans attendre.",
+    {
+     "lettre": "Demande de report de congés après un arrêt maladie",
+     "lignes": [
+      "[Prénom et nom], [service]",
+      "À [nom du responsable ou des ressources humaines]",
+      "À [ville], le [date]",
+      "Objet : report de mes congés payés",
+      "Madame, Monsieur,",
+      "J'étais en congés payés du [date] au [date]. Pendant cette période, j'ai été placé en arrêt maladie du [date] au [date]. Je vous ai transmis cet arrêt le [date].",
+      "[Nombre] jours de congé ont coïncidé avec l'arrêt. Selon la décision de la Cour de cassation du 10 septembre 2025 (pourvoi n° 23-22.732), le salarié a droit au report de ces jours.",
+      "Je vous remercie de les remettre dans mon compteur et de m'indiquer la date limite pour les prendre. Je souhaiterais les poser du [date] au [date], si l'organisation du service le permet.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "## Que répondre à un employeur qui refuse",
+    "Le refus vient souvent d'un vieux réflexe ou d'un logiciel mal réglé. Envoyez [la page officielle du gouvernement](https://www.info.gouv.fr/actualite/reporter-ses-conges-en-cas-d-arret-maladie-pendant-ses-vacances) avec votre demande. Elle est courte, datée et difficile à contredire.",
+    "Si le blocage continue, adressez une lettre recommandée. Les représentants du personnel peuvent poser la question pour tout le monde, car votre cas n'est sûrement pas isolé. L'inspection du travail renseigne gratuitement. En dernier recours, le conseil de prud'hommes tranche. D'après le Code du travail numérique, un employeur qui refuse à tort s'expose à des dommages et intérêts.",
+    "Un départ de l'entreprise ne fait pas disparaître les jours. Ils sont payés avec les autres congés non pris, sur le dernier bulletin. Vérifiez la ligne avant de signer quoi que ce soit : [notre guide sur le solde de tout compte](nq:guides/solde-de-tout-compte-sous-reserve-de-mes-droits.html) donne la méthode.",
+    "## La règle peut valoir pour des congés plus anciens",
+    "La décision interprète le droit existant, elle ne crée pas une loi nouvelle. Elle peut donc être invoquée pour des congés plus anciens, dans la limite des délais pour agir. Pour une somme de la nature d'un salaire, ce délai est de trois ans. Il faut évidemment que l'arrêt ait été transmis à l'époque. Un salarié toujours en poste a surtout intérêt à demander le rétablissement de ses jours, preuves à l'appui, sans attendre un litige.",
+    "[Force ouvrière a publié l'histoire de la salariée](https://www.force-ouvriere.fr/conges-payes-et-maladie-20183) à l'origine de l'affaire. La cour d'appel lui avait donné raison dès décembre 2023. Son employeur s'est pourvu en cassation, et c'est ce pourvoi qui a changé la règle pour tous.",
+    "## Les fonctionnaires suivent d'autres textes",
+    "Les agents publics ont leurs propres textes, influencés eux aussi par le droit européen. Le report y existait avant 2025, avec des limites différentes. Adressez-vous à votre service du personnel, et n'utilisez pas la lettre ci-dessus telle quelle.",
+    "En pleine épidémie, la question n'a rien de théorique. [La grippe a rempli les urgences avant Noël](nq:actus/grippe-epidemie-france-noel-urgences-pic.html), et beaucoup de congés de fin d'année ont tourné court. Pour ceux qui ont un arrêt en main, il reste à l'envoyer."
+   ],
+   "faq": [
+    [
+     "Peut-on sortir pendant un arrêt pris en vacances ?",
+     "L'avis d'arrêt précise si les sorties sont autorisées et à quelles heures. Les règles sont les mêmes qu'à la maison. Une randonnée postée sur les réseaux sociaux peut suffire à lancer un contrôle."
+    ],
+    [
+     "Les RTT sont-ils reportés de la même façon ?",
+     "La décision porte sur les congés payés. Pour les jours de RTT, tout dépend de l'accord de votre entreprise."
+    ],
+    [
+     "L'employeur peut-il imposer les dates de reprise des jours ?",
+     "Oui, dans les conditions habituelles : il organise les départs, en respectant un délai et l'ordre des départs. Il ne peut pas vous imposer de les prendre pendant l'arrêt."
+    ],
+    [
+     "Un accident du travail pendant les congés change-t-il la règle ?",
+     "Un accident survenu en vacances est un accident de la vie privée. Il ouvre un arrêt maladie ordinaire, et le report s'applique de la même façon."
+    ]
+   ],
+   "note": "Ce guide concerne les salariés du secteur privé et ne remplace pas l'avis d'un juriste. Pour votre santé et la durée de l'arrêt, seul un médecin peut décider.",
+   "verif": [
+    [
+     "Report des congés qui coïncident avec un arrêt maladie, depuis le 10 septembre 2025",
+     "https://www.info.gouv.fr/actualite/reporter-ses-conges-en-cas-d-arret-maladie-pendant-ses-vacances",
+     "https://code.travail.gouv.fr/fiche-service-public/arret-maladie-et-conges-payes-annuels",
+     "https://www.cfdt.fr/mes-droits/actualites-juridiques/les-normes-en-droit-du-travail/conges-payes-malade-pendant-vos-vacances-avez-vous-droit-a-un-report-de-vos-conges"
+    ],
+    [
+     "L'arrêt doit avoir été notifié à l'employeur",
+     "https://www.info.gouv.fr/actualite/reporter-ses-conges-en-cas-d-arret-maladie-pendant-ses-vacances",
+     "https://www.village-justice.com/articles/maladie-pendant-les-conges-payes-cour-cassation-reconnait-enfin-droit-report,54503.html",
+     "https://www.cfdt.fr/mes-droits/actualites-juridiques/les-normes-en-droit-du-travail/conges-payes-malade-pendant-vos-vacances-avez-vous-droit-a-un-report-de-vos-conges"
+    ],
+    [
+     "Quinze mois pour reprendre les jours, à partir de l'information donnée par l'employeur",
+     "https://www.editions-tissot.fr/actualite/droit-du-travail/salarie-malade-pendant-ses-conges-le-ministere-du-travail-precise-vos-obligations",
+     "https://www.tourmag.com/Tout-savoir-sur-le-nouveau-droit-au-report-des-conges-payes_a128583.html",
+     "https://selectra.info/finance/actualites/marche/conges-payes-report-arret-maladie"
+    ]
+   ],
+   "photo": {
+    "auteur": "Elena Leya",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-cup-of-tea-with-a-spoon-next-to-it-V-1DQFYW_9Q",
+    "alt": "Une tasse de thé et une cuillère posées sur une table",
+    "legende": "Des vacances passées au lit peuvent se reprendre plus tard. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "periode-d-essai-cdd-6-mois",
+   "date": "2026-12-30",
+   "heure": "12:40",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Emploi",
+   "dossier": "travail",
+   "recherche": "période d'essai cdd 6 mois",
+   "titre": "Période d'essai d'un CDD de six mois : deux semaines au maximum, week-ends compris",
+   "seo": "Période d'essai d'un CDD de 6 mois : durée et calcul",
+   "desc": "Un CDD de six mois permet deux semaines d'essai, pas un jour de plus. Le calcul jour par jour, la rupture, le délai à respecter et un calculateur.",
+   "chapo": "Un contrat de six mois et une période d'essai d'un mois : la clause existe dans beaucoup de CDD, et elle est fausse. La loi s'arrête à deux semaines. La différence compte le jour où l'employeur annonce que « l'essai n'est pas concluant ». Voici comment calculer la date exacte.",
+   "visuel": {
+    "gros": "14 jours",
+    "legende": "L'essai le plus long possible pour un CDD de six mois"
+   },
+   "reponse": "La période d'essai d'un CDD de six mois ou moins se calcule à raison d'un jour par semaine de contrat, sans dépasser deux semaines. Un CDD de six mois permet donc quatorze jours calendaires au maximum, dimanches et jours fériés compris. Elle ne se renouvelle pas. Au-delà de six mois de contrat, la limite passe à un mois.",
+   "corps": [
+    "## Le calcul tient en une ligne",
+    "Comptez les semaines du contrat. Chacune donne un jour d'essai. Arrêtez-vous à quatorze, même si le contrat compte vingt-six semaines. [La fiche de Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643), vérifiée le 12 août 2026, donne cette règle pour tous les CDD qui ne dépassent pas six mois.",
+    "Le plafond est atteint vite. À partir de quatorze semaines, soit un peu plus de trois mois, tous les contrats jusqu'à six mois donnent le même résultat. Un CDD de quatre, cinq ou six mois permet donc le même essai : deux semaines.",
+    {
+     "table": [
+      [
+       "Durée du contrat",
+       "Semaines entières",
+       "Essai maximal"
+      ],
+      [
+       "1 mois",
+       "4",
+       "4 jours"
+      ],
+      [
+       "2 mois",
+       "8",
+       "8 jours"
+      ],
+      [
+       "3 mois",
+       "12 ou 13",
+       "12 ou 13 jours"
+      ],
+      [
+       "4 à 6 mois",
+       "17 à 26",
+       "14 jours"
+      ],
+      [
+       "Plus de 6 mois",
+       "Plus de 26",
+       "1 mois"
+      ]
+     ],
+     "legende": "Durée maximale de l'essai selon la longueur du CDD. Calcul de la rédaction d'après l'article L. 1242-10 du Code du travail."
+    },
+    {
+     "outil": "essai"
+    },
+    "Un détail divise les sites spécialisés. Pour un contrat de trois mois, certains annoncent douze jours, d'autres treize. Tout dépend de la façon de compter : trois fois quatre semaines, ou les treize semaines réelles du calendrier. Le contrat écrit évite le débat. S'il indique un nombre de jours et que ce nombre ne dépasse pas le calcul, il s'applique.",
+    {
+     "alerte": "Une clause trop longue ne vaut rien au-delà du maximum",
+     "texte": "Un essai d'un mois écrit dans un CDD de six mois reste limité à deux semaines. L'employeur qui rompt au vingtième jour ne met plus fin à un essai : il rompt un CDD avant son terme, ce que la loi n'autorise que dans quelques cas."
+    },
+    "## Les dimanches comptent, les temps partiels aussi",
+    "La période d'essai se compte en jours calendaires. [Les Éditions Tissot insistent](https://www.editions-tissot.fr/actualite/droit-du-travail/periode-d-essai-decompter-de-maniere-calendaire-pas-en-jours-travailles) : on ne regarde pas les jours réellement travaillés. Un essai de deux semaines qui débute un lundi se termine le dimanche de la semaine suivante, à minuit. Service Public donne un exemple : commencé le 3 mai, il finit le 16 mai.",
+    "Un salarié à temps partiel n'a pas un essai plus long. Travailler deux jours par semaine pendant deux semaines ne donne que quatre journées pour convaincre, et c'est la règle. À l'employeur de faire vite.",
+    "Le compteur démarre le premier jour de travail, sans exception. Une journée de formation ou d'accueil dans l'entreprise compte. Un essai « à partir de la semaine prochaine, quand le responsable sera rentré » n'existe pas.",
+    "## Le contrat doit prévoir l'essai",
+    "La période d'essai ne se devine pas. Elle doit figurer dans le contrat, avec sa durée. Si le document n'en parle pas, il n'y en a pas, et vous êtes engagé jusqu'au terme dès la première heure.",
+    "Regardez aussi la convention collective. Elle peut prévoir moins, jamais plus. [Dans le bâtiment, par exemple](https://www.editions-tissot.fr/actualite/droit-du-travail/la-periode-dessai-dans-le-btp-ne-pas-se-tromper-avec-les-differents-delais), certains contrats longs d'ouvriers sont limités à trois semaines d'essai au lieu d'un mois. Pour un CDD de six mois, la limite reste de deux semaines.",
+    "Le renouvellement est interdit, même si vous donnez votre accord. C'est une différence majeure avec le CDI. Un employeur qui vous fait signer une « prolongation d'essai » au treizième jour vous demande de signer un papier sans valeur.",
+    "### Le CDD sans date de fin précise",
+    "Un remplacement peut courir « jusqu'au retour de Mme Martin ». Le contrat indique alors une durée minimale, et l'essai se calcule sur elle. [PayFit donne la même méthode](https://payfit.com/fr/fiches-pratiques/calculer-periode-essai/) : un remplacement d'au moins dix semaines permet dix jours d'essai, même si l'absence dure finalement un an.",
+    "## La rupture : libre, mais pas sans délai",
+    "Pendant l'essai, chacun peut arrêter sans se justifier et sans indemnité. L'employeur n'a pas de motif à donner. Il ne peut pas pour autant se servir de l'essai pour autre chose que juger votre travail. Une rupture décidée à cause d'une grossesse, d'un accent ou d'une baisse de commandes peut être jugée abusive par le conseil de prud'hommes.",
+    "Un délai de prévenance s'applique dès que la période d'essai prévue au contrat dure au moins une semaine. Il dépend du temps que vous avez passé dans l'entreprise.",
+    {
+     "table": [
+      [
+       "Présence dans l'entreprise",
+       "L'employeur rompt",
+       "Le salarié rompt"
+      ],
+      [
+       "Moins de 8 jours",
+       "24 heures",
+       "24 heures"
+      ],
+      [
+       "De 8 jours à 1 mois",
+       "48 heures",
+       "48 heures"
+      ],
+      [
+       "De 1 à 3 mois",
+       "2 semaines",
+       "48 heures"
+      ]
+     ],
+     "legende": "Délai à respecter pour rompre l'essai d'un CDD. Source : Service Public, août 2026."
+    },
+    "Pour un CDD de six mois, les deux premières lignes suffisent, puisque l'essai s'arrête à quatorze jours. Le délai ne prolonge pas l'essai. Un employeur qui vous prévient le treizième jour au soir ne peut pas vous garder deux jours de plus : il doit vous payer la partie du délai qu'il n'a pas respectée, congés compris.",
+    "Et si les deux semaines passent sans un mot ? Le contrat continue, tout simplement. Personne n'a de lettre à envoyer pour confirmer.",
+    "## Partir pendant l'essai quand on est salarié",
+    "L'essai sert aussi à celui qui travaille. Des horaires qui n'ont rien à voir avec l'annonce, une ambiance irrespirable, une meilleure offre ailleurs : vous pouvez partir sans donner de raison. Après la fin de l'essai, quitter un CDD devient beaucoup plus compliqué.",
+    "Aucune forme n'est imposée. Écrivez quand même, pour dater la décision.",
+    {
+     "lettre": "Rupture de la période d'essai par le salarié",
+     "lignes": [
+      "[Prénom et nom], [adresse]",
+      "À [nom de l'entreprise], [adresse]",
+      "À [ville], le [date]",
+      "Objet : rupture de ma période d'essai",
+      "Madame, Monsieur,",
+      "J'ai commencé mon contrat à durée déterminée au poste de [intitulé] le [date]. Je vous informe de ma décision de mettre fin à ma période d'essai.",
+      "Conformément au délai de prévenance de [24 ou 48] heures, mon contrat prendra fin le [date] au soir.",
+      "Je vous remercie de me remettre à cette date mon dernier bulletin de paie, mon certificat de travail et l'attestation destinée à France Travail.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "Donnez-la en main propre contre une signature, ou envoyez-la par courriel avec accusé de réception. Pensez au chômage avant de partir : la rupture à votre initiative ne donne pas droit à l'allocation, sauf exceptions. [Les contrôles se durcissent par ailleurs](nq:actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html) en cas de soupçon de fraude.",
+    "## L'employeur rompt : ce que vous touchez",
+    "Vous êtes payé pour chaque jour travaillé, plus les congés acquis. Si le délai de prévenance n'est pas respecté, l'indemnité correspondante s'ajoute. En revanche, la rupture pendant l'essai n'ouvre pas droit aux salaires qui restaient jusqu'au terme du contrat.",
+    "La situation s'inverse si l'essai était déjà terminé. La rupture d'un CDD avant son terme n'est permise que dans des cas limités, comme un accord entre les deux parties, une faute grave, une inaptitude constatée par le médecin du travail ou une embauche en CDI ailleurs. Hors de ces cas, l'employeur doit en principe verser au moins les salaires dus jusqu'à la fin prévue. Pour un contrat de six mois arrêté au bout de trois semaines, l'enjeu dépasse cinq mois de paie.",
+    {
+     "etapes": [
+      [
+       "Vérifier la date",
+       "Entrez le premier jour de travail et le dernier jour du contrat dans le calculateur ci-dessus. Comparez avec le jour où l'on vous a prévenu."
+      ],
+      [
+       "Réunir les preuves",
+       "Contrat, messages, badge, planning. Un SMS daté suffit souvent à établir le jour de l'annonce."
+      ],
+      [
+       "Écrire à l'employeur",
+       "Une lettre recommandée rappelle la durée maximale et demande les salaires jusqu'au terme."
+      ],
+      [
+       "Demander conseil",
+       "Un syndicat, un point-justice ou l'inspection du travail aident gratuitement. Vous avez un an pour contester la rupture devant les prud'hommes."
+      ]
+     ]
+    },
+    "Au moment du départ, on vous présentera un reçu à signer. [Notre guide sur le solde de tout compte](nq:guides/solde-de-tout-compte-sous-reserve-de-mes-droits.html) explique pourquoi une petite mention manuscrite peut compter.",
+    "## Un CDI après le CDD : l'essai déjà fait se déduit",
+    "Beaucoup de CDD servent d'antichambre. Si l'entreprise vous garde en CDI à la fin du contrat, elle ne peut pas repartir de zéro. La durée du CDD se retire de la période d'essai prévue au CDI. Après six mois sur le même poste, il ne reste rien à essayer dans la plupart des cas.",
+    "Demandez que l'ancienneté depuis le premier jour du CDD figure sur le nouveau contrat. Elle comptera pour les congés, les primes et, plus tard, [le préavis de démission](nq:guides/preavis-demission-cdi-moins-de-2-ans.html)."
+   ],
+   "faq": [
+    [
+     "Six mois exactement, est-ce deux semaines ou un mois ?",
+     "Deux semaines. Le plafond d'un mois ne concerne que les contrats prévus pour plus de six mois."
+    ],
+    [
+     "Une absence pour maladie prolonge-t-elle l'essai ?",
+     "La fiche officielle ne détaille pas ce point. Les tribunaux admettent en général que l'essai soit prolongé d'autant, puisqu'il sert à juger le travail. Demandez une confirmation écrite de la nouvelle date."
+    ],
+    [
+     "L'employeur peut-il rompre l'essai par SMS ?",
+     "Aucune forme n'est imposée par la loi, sauf si la convention collective en prévoit une. Demandez un écrit, qui fixera la date et le délai de prévenance."
+    ],
+    [
+     "Peut-on refuser une période d'essai ?",
+     "Oui, avant de signer. Elle n'est pas obligatoire. Si vous avez déjà travaillé dans l'entreprise au même poste, l'argument est solide."
+    ]
+   ],
+   "note": "Ce guide concerne les CDD du secteur privé. L'intérim et l'apprentissage ont leurs propres règles. Il informe et ne remplace pas l'avis d'un juriste.",
+   "verif": [
+    [
+     "Un jour par semaine, deux semaines au plus jusqu'à six mois, un mois au-delà",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643",
+     "https://www.cfdt.fr/mes-droits/fiches-droits/la-periode-dessai-cdd",
+     "https://www.editions-tissot.fr/actualite/droit-du-travail/periode-d-essai-decompter-de-maniere-calendaire-pas-en-jours-travailles"
+    ],
+    [
+     "Le décompte se fait en jours calendaires",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643",
+     "https://www.editions-tissot.fr/actualite/droit-du-travail/periode-d-essai-decompter-de-maniere-calendaire-pas-en-jours-travailles",
+     "https://www.shine.fr/blog/fonctionnement-periode-essai-cdd/"
+    ],
+    [
+     "Délai de prévenance de 24 heures, puis 48 heures à partir de huit jours de présence",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643",
+     "https://payfit.com/fr/fiches-pratiques/calculer-periode-essai/",
+     "https://www.legalstart.fr/fiches-pratiques/recruter-un-salarie/periode-essai-cdd/"
+    ]
+   ],
+   "photo": {
+    "auteur": "Adolfo Félix",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/office-workspace-with-white-desks-PG8NyM_Mcts",
+    "alt": "Un grand bureau partagé vide, avec des rangées de tables blanches",
+    "legende": "L'essai commence le premier jour de travail. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "solde-de-tout-compte-sous-reserve-de-mes-droits",
+   "date": "2026-12-30",
+   "heure": "12:35",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Emploi",
+   "dossier": "travail",
+   "recherche": "solde de tout compte sous réserve de mes droits",
+   "titre": "Signer un solde de tout compte « sous réserve de mes droits » : ce que cette mention change vraiment",
+   "seo": "Solde de tout compte « sous réserve de mes droits »",
+   "desc": "Signature simple, réserve ou refus : trois choix, trois délais pour contester un solde de tout compte. Ce que disent les textes et la lettre à envoyer.",
+   "chapo": "L'employeur tend un papier, un stylo et un chèque. Faut-il signer ? Une petite phrase écrite à la main circule entre collègues : « sous réserve de mes droits ». Elle protège, mais moins par magie que par ce qu'elle empêche. Voici ce que valent la signature, la réserve et le refus.",
+   "visuel": {
+    "gros": "6 mois",
+    "legende": "Le délai pour contester un reçu signé sans réserve"
+   },
+   "reponse": "Vous n'êtes jamais obligé de signer un reçu pour solde de tout compte, et l'employeur doit vous payer même si vous refusez. Une signature sans réserve vous laisse six mois pour contester les sommes inscrites. Avec la mention « sous réserve de mes droits », ou sans signature, ce délai court ne joue plus : restent les délais ordinaires, d'un à trois ans.",
+   "corps": [
+    "## Le papier que l'on vous tend n'est pas un quitus",
+    "Le solde de tout compte est la liste des sommes versées à la fin du contrat : dernier salaire, congés non pris, préavis payé, prime, indemnité de rupture. L'employeur la prépare et vous en remet un exemplaire. Le nom impressionne, comme si tout s'arrêtait là. Le document ne fait pourtant que dire ce qui a été payé.",
+    "Son poids vient de votre signature. Un reçu signé, daté et établi en deux exemplaires devient « libératoire » au bout de six mois. En clair, l'employeur est à l'abri d'une réclamation sur les sommes qui y figurent. [La fiche du ministère de la Justice](https://www.justice.fr/fiche/solde-compte) précise la portée de cet effet : seules les sommes écrites sont concernées.",
+    "La nuance compte. Si le reçu mentionne « indemnité de congés payés : 640 euros » et que vous découvrez une erreur dix mois plus tard, la porte est fermée. S'il ne dit pas un mot des heures supplémentaires, elle reste ouverte.",
+    "## Trois choix, trois conséquences",
+    {
+     "table": [
+      [
+       "Ce que vous faites",
+       "Délai de six mois",
+       "Ce qu'il vous reste"
+      ],
+      [
+       "Signer sans rien ajouter",
+       "Oui, pour les sommes inscrites",
+       "Dénoncer par lettre recommandée dans les six mois"
+      ],
+      [
+       "Signer « sous réserve de mes droits »",
+       "Non",
+       "Les délais ordinaires, de un à trois ans"
+      ],
+      [
+       "Ne pas signer",
+       "Non",
+       "Les délais ordinaires, de un à trois ans"
+      ]
+     ],
+     "legende": "Ce que change votre décision au moment du départ. Sources : ministère de la Justice, Code du travail numérique et Éditions Tissot."
+    },
+    "Ne pas signer et signer avec une réserve mènent donc au même endroit. [Un avocat le dit sans détour sur Village de la justice](https://www.village-justice.com/articles/dois-signer-mon-solde-tout-compte,35007.html) : il vaut mieux ne pas signer, et la réserve sert surtout quand l'employeur refuse de donner les documents sans signature.",
+    "Ce chantage est illégal. Le refus n'entraîne aucune sanction et ne permet pas de retenir l'argent. Dans un bureau, un vendredi à 18 heures, la théorie aide peu. La mention manuscrite permet alors de repartir avec son chèque, son certificat de travail et son attestation pour France Travail, sans rien céder.",
+    "## Comment écrire la réserve pour qu'elle compte",
+    "Écrivez-la à la main, au-dessus de la signature, avant de signer. Une phrase suffit : « Reçu sous réserve de mes droits. » Ajoutez la date et gardez votre exemplaire, avec la même mention. Une réserve portée sur un seul des deux documents se perd vite.",
+    "Les juges regardent si l'accord du salarié était complet. [Les Éditions Tissot, qui conseillent les employeurs, l'admettent](https://www.editions-tissot.fr/actualite/droit-du-travail/solde-de-tout-compte-contenu-remise-et-consequences) : un reçu qui porte des réserves générales, comme « avec réserves » ou « sous toutes réserves », n'a pas d'effet libératoire. [LégiSocial cite dans le même sens un arrêt de 1985](https://www.legisocial.fr/paie-remuneration/bulletin-paie-salaire/les-consequences-si-le-salarie-signe-ou-pas-le-recu-pour-solde-de-tout-compte.html). Inutile donc de chercher une formule savante. Évitez en revanche de viser une seule ligne : une réserve limitée à une somme précise laisse le reçu produire ses effets sur toutes les autres. N'ajoutez pas « bon pour accord », qui dirait le contraire.",
+    "La mention ne réclame rien à elle seule. Elle garde la porte ouverte. Si une somme manque, il faudra l'écrire dans une lettre, avec le montant et le calcul.",
+    {
+     "alerte": "La réserve n'arrête pas le temps",
+     "texte": "Beaucoup de salariés pensent être protégés pour toujours. C'est faux. Les délais pour saisir les prud'hommes courent, réserve ou pas. Une réclamation sur la rupture du contrat doit être portée devant le conseil dans les douze mois."
+    },
+    "## Les délais qui comptent vraiment",
+    "Après une réserve ou un refus, tout dépend de ce que vous contestez. Un an pour la rupture elle-même, par exemple le montant de l'indemnité de licenciement ou son motif. Deux ans pour l'exécution du contrat, comme des frais professionnels jamais remboursés. Trois ans pour le salaire, ce qui inclut les heures supplémentaires et les primes.",
+    "Des articles anciens parlent encore de cinq ans pour les salaires. Ce délai a été réduit à trois ans en 2013.",
+    "La Cour de cassation a fermé un raisonnement tentant dans [un arrêt du 14 novembre 2024](https://www.dalloz-actualite.fr/document/soc-14-nov-2024-f-b-n-21-22540). Un salarié soutenait que, faute d'avoir signé, aucun délai n'avait commencé pour lui. Réponse des juges : l'absence de signature n'a aucun effet sur la prescription, qui court normalement. [La CFDT en a tiré la leçon](https://www.cfdt.fr/mes-droits/actualites-juridiques/la-rupture-du-contrat-de-travail/solde-de-tout-compte-les-consequences-en-cas-dabsence-de-signature-du-salarie) pour ses adhérents. Ne pas signer protège du délai de six mois, et de rien d'autre.",
+    {
+     "table": [
+      [
+       "Ce que vous réclamez",
+       "Reçu signé sans réserve",
+       "Reçu non signé ou avec réserve"
+      ],
+      [
+       "Une somme inscrite sur le reçu",
+       "Six mois",
+       "Le délai ordinaire ci-dessous"
+      ],
+      [
+       "La rupture du contrat, l'indemnité de licenciement",
+       "Six mois si la somme y figure",
+       "Un an"
+      ],
+      [
+       "Des frais non remboursés",
+       "Six mois si la somme y figure",
+       "Deux ans"
+      ],
+      [
+       "Du salaire, des heures supplémentaires",
+       "Six mois si la somme y figure",
+       "Trois ans"
+      ]
+     ],
+     "legende": "Combien de temps pour agir. Source : ministère de la Justice, fiche mise à jour le 30 janvier 2026."
+    },
+    "## Vous avez déjà signé ? La lettre à envoyer",
+    "Rien n'est perdu pendant six mois. Il suffit de dénoncer le reçu par lettre recommandée avec avis de réception. [Le Code du travail numérique précise](https://code.travail.gouv.fr/modeles-de-courriers/comment-denoncer-un-recu-pour-solde-de-tout-compte) que vous n'avez pas à donner de raison. Mentionner la somme contestée aide pourtant l'employeur à corriger une simple erreur.",
+    {
+     "lettre": "Dénonciation d'un reçu pour solde de tout compte",
+     "lignes": [
+      "[Prénom et nom], [adresse]",
+      "À [nom de l'entreprise], [adresse], à l'attention de [nom du dirigeant ou des ressources humaines]",
+      "Lettre recommandée avec avis de réception",
+      "À [ville], le [date]",
+      "Objet : dénonciation du reçu pour solde de tout compte",
+      "Madame, Monsieur,",
+      "Mon contrat de travail a pris fin le [date]. J'ai signé le reçu pour solde de tout compte le [date].",
+      "Par la présente, je dénonce ce reçu, comme le permet l'article L. 1234-20 du Code du travail.",
+      "[Facultatif] Je conteste en particulier la somme de [montant] euros versée au titre de [nature]. D'après mon calcul, joint à ce courrier, elle devrait être de [montant] euros. Je vous remercie de me verser la différence sous quinze jours.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "Envoyez-la bien avant la date limite. En cas de litige, la preuve d'envoi et l'avis de réception seront les premières pièces demandées. Un courriel ne remplace pas le recommandé.",
+    "## Ce qu'il faut vérifier sur la feuille",
+    {
+     "etapes": [
+      [
+       "Le dernier salaire",
+       "Il s'arrête au dernier jour du contrat, préavis compris. Comparez avec un bulletin d'un mois complet."
+      ],
+      [
+       "Les congés non pris",
+       "Le nombre de jours figure sur votre avant-dernier bulletin. Regardez aussi les jours acquis pendant le mois du départ."
+      ],
+      [
+       "Les heures et les primes",
+       "Heures supplémentaires des dernières semaines, treizième mois au prorata si votre convention le prévoit, commissions sur les ventes signées avant le départ."
+      ],
+      [
+       "L'indemnité de rupture",
+       "Elle dépend de l'ancienneté et de la convention collective. En cas de licenciement, sa fiscalité peut bouger en 2027."
+      ],
+      [
+       "Les retenues",
+       "Une avance, un ordinateur non rendu, une absence. Chaque ligne négative doit s'expliquer."
+      ]
+     ]
+    },
+    "Sur l'indemnité de licenciement, [le budget 2027 prévoyait une mesure fiscale contestée](nq:actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html), examinée par le Conseil constitutionnel. Vérifiez la règle en vigueur au moment de votre départ.",
+    "Refaites les calculs le soir même, au calme. L'erreur la plus banale ne vient pas de la malveillance. Elle vient d'un logiciel de paie qui n'a pas reçu la dernière semaine d'heures ou d'un compteur de congés arrêté trop tôt.",
+    "## Quand et comment l'argent doit arriver",
+    "Le document est remis à la fin du contrat. Si vous êtes dispensé de préavis, l'employeur peut le donner le jour du départ. Il doit le tenir à votre disposition dans l'entreprise, sans être obligé de l'envoyer : allez le chercher, ou demandez par écrit qu'on vous l'adresse.",
+    "L'argent peut arriver par virement ou par chèque. Un reçu signé avant d'avoir vu la somme sur votre compte pose un problème évident. Ajoutez alors « sous réserve d'encaissement », à côté de la première mention.",
+    "Si rien n'arrive, une lettre recommandée fixe un délai de huit jours. Ensuite, le conseil de prud'hommes peut être saisi en référé, une procédure rapide pour les sommes que personne ne conteste sérieusement. L'aide d'un défenseur syndical est gratuite, et vous n'êtes pas obligé de prendre un avocat.",
+    "## L'employeur peut-il se tromper en votre faveur ?",
+    "Oui, et il peut réclamer. L'effet libératoire ne protège que lui, pas vous. S'il a versé 300 euros de trop, il dispose de trois ans pour les demander. Ne dépensez pas une somme que vous savez fausse. Signalez-la, et proposez un remboursement en plusieurs fois si nécessaire.",
+    "Le calendrier de votre départ joue aussi sur le montant final. [Notre guide sur le préavis de démission](nq:guides/preavis-demission-cdi-moins-de-2-ans.html) aide à fixer la date exacte de fin de contrat, celle qui commande tout le reste."
+   ],
+   "faq": [
+    [
+     "L'employeur peut-il garder mon chèque si je refuse de signer ?",
+     "Non. Les sommes sont dues à la fin du contrat, avec ou sans signature. Demandez-les par écrit et gardez une trace du refus."
+    ],
+    [
+     "Que vaut un reçu signé sans date ?",
+     "Peu de chose. Les juges estiment que le délai de six mois ne peut pas commencer sans date certaine. L'employeur ne peut donc pas s'en prévaloir."
+    ],
+    [
+     "Peut-on signer avant la fin du contrat ?",
+     "Mieux vaut éviter. Un reçu signé alors que le salarié est encore dans l'entreprise a déjà été jugé sans effet libératoire."
+    ],
+    [
+     "Faut-il signer pour toucher le chômage ?",
+     "Non. France Travail demande l'attestation de l'employeur, pas le solde de tout compte. Les deux documents doivent vous être remis en même temps."
+    ]
+   ],
+   "note": "Ce guide concerne les salariés du secteur privé. Il informe et ne remplace pas l'avis d'un avocat ou d'un défenseur syndical. L'inspection du travail et les maisons de justice renseignent gratuitement.",
+   "verif": [
+    [
+     "La signature est facultative et l'employeur ne peut pas retenir l'argent en cas de refus",
+     "https://www.justice.fr/fiche/solde-compte",
+     "https://code.travail.gouv.fr/modeles-de-courriers/comment-denoncer-un-recu-pour-solde-de-tout-compte",
+     "https://www.village-justice.com/articles/dois-signer-mon-solde-tout-compte,35007.html"
+    ],
+    [
+     "Six mois pour dénoncer un reçu signé, sans avoir à donner de motif",
+     "https://code.travail.gouv.fr/modeles-de-courriers/comment-denoncer-un-recu-pour-solde-de-tout-compte",
+     "https://www.force-ouvriere.fr/le-solde-de-tout-compte-a-quoi-ca-sert-a",
+     "https://www.justice.fr/fiche/solde-compte"
+    ],
+    [
+     "Un reçu signé avec des réserves générales n'a pas d'effet libératoire",
+     "https://www.editions-tissot.fr/actualite/droit-du-travail/solde-de-tout-compte-contenu-remise-et-consequences",
+     "https://www.legisocial.fr/paie-remuneration/bulletin-paie-salaire/les-consequences-si-le-salarie-signe-ou-pas-le-recu-pour-solde-de-tout-compte.html",
+     "https://www.village-justice.com/articles/dois-signer-mon-solde-tout-compte,35007.html"
+    ]
+   ],
+   "photo": {
+    "auteur": "Signature Pro",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/person-writing-on-white-paper-wB9iWZKwljw",
+    "alt": "Deux mains tiennent un stylo et une feuille à signer sur un bureau en bois",
+    "legende": "Signer le reçu n'est jamais obligatoire. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "ticket-restaurant-dimanche",
+   "date": "2026-12-30",
+   "heure": "12:30",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Emploi",
+   "dossier": "travail",
+   "recherche": "ticket restaurant dimanche",
+   "titre": "Ticket restaurant le dimanche : refusé en 2027 pour presque tout le monde, accepté pour tous en 2028",
+   "seo": "Ticket restaurant le dimanche : a-t-on le droit en 2027 ?",
+   "desc": "Le dimanche et les jours fériés restent fermés en 2027, sauf si vous travaillez ces jours-là et que l'employeur l'a prévu. Ce qui change en 2028.",
+   "chapo": "La carte passe le samedi midi et refuse de payer le dimanche. Ce n'est pas une panne. Le Code du travail interdit les titres-restaurant ce jour-là, sauf pour une partie des salariés. Une loi du 23 décembre 2026 va tout ouvrir, mais pas avant le 1er janvier 2028.",
+   "visuel": {
+    "gros": "2028",
+    "legende": "L'année où tous les salariés pourront payer le dimanche"
+   },
+   "reponse": "En 2027, un titre-restaurant ne paie rien le dimanche ni les jours fériés. Une seule exception existe : l'employeur peut autoriser ces jours pour les salariés qui travaillent à ce moment-là, et il doit le décider avant d'émettre les titres. À partir du 1er janvier 2028, tous les salariés pourront s'en servir sept jours sur sept.",
+   "corps": [
+    "## Pourquoi la carte refuse le dimanche",
+    "Le titre-restaurant a été inventé pour le repas d'une journée de travail. Le Code du travail en tire une conséquence simple. [Son article R. 3262-8](https://code.travail.gouv.fr/code-du-travail/r3262-8) dit que les titres ne sont pas utilisables les dimanches et jours fériés. La carte applique la règle toute seule : le terminal du restaurateur envoie la date, l'émetteur refuse.",
+    "Avec des titres en papier, la caissière fait le tri. Certains commerçants acceptent par habitude ou par gentillesse. Ils prennent un risque, car l'organisme qui les rembourse peut contester un titre utilisé un jour interdit.",
+    "Le lundi de Pâques, l'Ascension, le 14 juillet et tous les autres jours fériés suivent la même règle que le dimanche. Le samedi, en revanche, est un jour ouvrable. La carte passe, que vous travailliez ou non.",
+    "## L'exception : vous travaillez ce jour-là",
+    "L'interdiction tombe si deux conditions sont réunies. Vous travaillez le dimanche ou le jour férié, et votre employeur a décidé d'ouvrir ces jours aux salariés concernés. Le fait de travailler ne suffit pas. Une infirmière de garde ou un vendeur de meubles peuvent voir leur carte refusée si leur entreprise n'a rien demandé.",
+    "La décision doit être prise avant l'émission des titres. Sur un carnet en papier, elle apparaît en toutes lettres. Pour une carte, l'employeur informe les salariés par le moyen de son choix, et l'émetteur règle les comptes un par un. [La fiche de Service Public](https://www.service-public.gouv.fr/particuliers/actualites/A15911) rappelle que l'usage reste réservé aux personnes concernées.",
+    {
+     "table": [
+      [
+       "Le jour",
+       "Vous ne travaillez pas",
+       "Vous travaillez"
+      ],
+      [
+       "Du lundi au samedi",
+       "Oui",
+       "Oui"
+      ],
+      [
+       "Dimanche en 2027",
+       "Non",
+       "Oui, si l'employeur l'a prévu"
+      ],
+      [
+       "Jour férié en 2027",
+       "Non",
+       "Oui, si l'employeur l'a prévu"
+      ],
+      [
+       "Dimanche ou jour férié en 2028",
+       "Oui",
+       "Oui"
+      ]
+     ],
+     "legende": "Votre carte passera-t-elle ? Sources : Code du travail, Service Public et L'expertise droit social, décembre 2026."
+    },
+    "Votre employeur n'a jamais entendu parler de cette option ? C'est fréquent. Un message au service des ressources humaines suffit souvent, d'autant que la modification ne coûte rien à l'entreprise.",
+    {
+     "lettre": "Demande d'ouverture le dimanche, à envoyer à l'employeur",
+     "lignes": [
+      "Bonjour,",
+      "Je travaille régulièrement le dimanche [et les jours fériés], et ma carte titre-restaurant est refusée ces jours-là.",
+      "L'article R. 3262-8 du Code du travail permet à l'employeur d'autoriser l'utilisation des titres le dimanche et les jours fériés pour les salariés qui travaillent pendant ces jours.",
+      "Serait-il possible de demander à [nom de l'émetteur] d'ouvrir cette option pour les salariés concernés, à partir de la prochaine émission ?",
+      "Merci d'avance pour votre réponse.",
+      "[Prénom et nom], [service]"
+     ]
+    },
+    "## Ce que change la loi du 23 décembre 2026",
+    "Le Parlement a adopté la réforme le 14 décembre, et la loi est parue juste avant Noël. [Nous l'avons détaillée à sa publication](nq:actus/titres-restaurant-2027-courses-supermarche-loi-promulguee.html). Elle sauve d'abord les courses : pâtes, riz, viande crue ou farine restent payables en titres en 2027, alors que la tolérance devait s'arrêter le 31 décembre 2026.",
+    "Le dimanche attendra un an de plus. L'ouverture à tous les salariés, sept jours sur sept, concerne les titres de 2028. Le papier disparaîtra le même jour. Contrairement à ce qu'on lit parfois, les carnets restent donc valables pendant toute l'année 2027. [L'expertise droit social explique d'où vient la confusion](https://www.lexpertise-droit-social.fr/veille/reforme-titres-restaurant/) : une annonce ministérielle de 2025 évoquait mars 2027, et les députés ne l'ont pas suivie.",
+    {
+     "table": [
+      [
+       "La règle",
+       "En 2027",
+       "À partir du 1er janvier 2028"
+      ],
+      [
+       "Dimanche et jours fériés",
+       "Fermés, sauf décision de l'employeur",
+       "Ouverts à tous"
+      ],
+      [
+       "Plafond par jour",
+       "25 €",
+       "Deux plafonds, plus élevé au restaurant qu'au magasin"
+      ],
+      [
+       "Courses alimentaires",
+       "Autorisées",
+       "Autorisées, sauf produits exclus par décret"
+      ],
+      [
+       "Titres en papier",
+       "Acceptés",
+       "Supprimés"
+      ]
+     ],
+     "legende": "Le calendrier de la réforme. Sources : loi du 23 décembre 2026, Économie Matin et L'expertise droit social."
+    },
+    "Le montant des futurs plafonds n'est pas connu. La loi dit seulement que celui du restaurant dépassera l'autre de 20 à 50 %. Des chiffres circulent déjà ; aucun n'est officiel.",
+    "## Combien, où et avec quoi",
+    "Le plafond de 25 euros vaut par jour, et non par titre. Avec une valeur moyenne d'environ 9,40 euros, il permet de régler deux repas complets. Au restaurant comme au supermarché, la limite est la même. Vous complétez le reste avec votre carte bancaire. Avec un titre en papier, le commerçant n'a pas le droit de rendre la monnaie.",
+    "La zone compte aussi. [Le ministère de l'Économie rappelle](https://www.economie.gouv.fr/node/3220986) que les titres s'utilisent dans le département de votre lieu de travail et dans ceux qui le touchent, sauf si l'employeur a prévu autre chose pour les salariés en déplacement. En vacances à l'autre bout du pays, un refus au comptoir peut donc être normal, même un mardi.",
+    "Les achats doivent rester alimentaires. L'alcool et les confiseries sont écartés par la commission qui contrôle le dispositif. La nourriture pour animaux ou la lessive aussi, bien entendu. À partir du 1er mars 2027, un commerçant qui accepte un titre pour autre chose que de la nourriture s'expose à une amende pouvant aller jusqu'à 15 000 euros. Attendez-vous à des caisses plus strictes.",
+    "## Vos titres de 2026 : la vraie date limite est un samedi",
+    "Voici où la règle du dimanche peut vous coûter de l'argent. Les titres de 2026 restent valables jusqu'à la fin de février 2027. Or le 28 février 2027 tombe un dimanche. Pour la plupart des salariés, [le dernier jour pratique est donc le samedi 27](https://selectra.info/finance/actualites/marche/titres-restaurant-2026-date-limite-echange).",
+    "Pour les carnets en papier, les commerçants doivent se faire rembourser à temps et beaucoup les refusent dès la fin de janvier. Dépensez-les en premier, avant le samedi 30 janvier. De toute façon, le Code du travail impose d'épuiser les titres de l'année écoulée avant d'entamer les nouveaux.",
+    {
+     "etapes": [
+      [
+       "Regarder son solde",
+       "Ouvrez l'application ou comptez les titres. Séparez ce qui date de 2026."
+      ],
+      [
+       "Planifier les dépenses",
+       "À 25 euros par jour, un reliquat de 150 euros demande six jours différents, hors dimanches. Les courses alimentaires comptent."
+      ],
+      [
+       "Rendre ce qui reste",
+       "Les titres périmés s'échangent gratuitement auprès de l'employeur jusqu'à la mi-mars. Faites la demande par écrit, sans attendre."
+      ],
+      [
+       "Vérifier le crédit",
+       "L'échange se fait en titres de 2027, pour la même valeur. Contrôlez votre solde en avril."
+      ]
+     ]
+    },
+    "Après la mi-mars, le salarié peut perdre la valeur des titres, alors qu'il en a payé une partie : l'employeur en finance entre 50 et 60 %, et vous le reste.",
+    {
+     "alerte": "Un titre-restaurant ne se prête pas",
+     "texte": "Il est personnel. Payer le déjeuner dominical d'un proche avec la carte d'une collègue qui travaille ce jour-là n'est pas autorisé, même si le terminal accepte."
+    },
+    "## Que faire quand le paiement est refusé",
+    "Avant d'accuser la carte, vérifiez l'ordre des causes. Le jour d'abord : dimanche ou férié. Le montant ensuite, car les 25 euros incluent ce que vous avez déjà dépensé le matin. L'établissement enfin, qui doit être agréé. Un nouveau restaurant attend parfois plusieurs semaines son affiliation.",
+    "Si tout semble en règle, demandez à l'émetteur la raison exacte du refus. Elle est enregistrée à chaque tentative. Et prévoyez un autre moyen de paiement le dimanche : jusqu'au 31 décembre 2027, il vous en faudra un."
+   ],
+   "faq": [
+    [
+     "Peut-on utiliser un ticket restaurant un samedi en congés ?",
+     "Oui. Le samedi est un jour ouvrable et rien n'oblige à travailler ce jour-là pour payer. Seuls les dimanches et les jours fériés sont fermés."
+    ],
+    [
+     "Les livraisons de repas passent-elles le dimanche ?",
+     "Non, pas en 2027. La date de la commande compte, quel que soit le moyen d'achat. La règle vaut pour les applications comme pour le comptoir."
+    ],
+    [
+     "L'employeur est-il obligé de donner des titres-restaurant ?",
+     "Non, la loi ne l'impose pas. En revanche, un avantage prévu par un accord ou installé par l'usage ne se retire pas du jour au lendemain."
+    ],
+    [
+     "Les agents publics suivent-ils la même règle ?",
+     "Oui, pour l'essentiel. Le dimanche et les jours fériés sont fermés, sauf décision de l'administration pour ceux qui travaillent."
+    ]
+   ],
+   "note": "Règles relevées le 30 décembre 2026. Des décrets doivent encore préciser les plafonds de 2028 et la liste des produits exclus.",
+   "verif": [
+    [
+     "Dimanche et jours fériés interdits, sauf décision de l'employeur pour ceux qui travaillent",
+     "https://code.travail.gouv.fr/code-du-travail/r3262-8",
+     "https://www.service-public.gouv.fr/particuliers/actualites/A15911",
+     "https://www.lexpertise-droit-social.fr/veille/reforme-titres-restaurant/"
+    ],
+    [
+     "Ouverture à tous les salariés le 1er janvier 2028",
+     "https://www.lexpertise-droit-social.fr/veille/reforme-titres-restaurant/",
+     "https://mcetv.ouest-france.fr/2026/tickets-restaurant-plafond-25-euros-2027/",
+     "https://opcodirect.fr/blog/titres-restaurant"
+    ],
+    [
+     "Plafond maintenu à 25 euros par jour en 2027",
+     "https://www.toutsurmesfinances.com/argent/a/titres-restaurant-les-regles-dobtention-et-dutilisation",
+     "https://www.service-public.gouv.fr/particuliers/actualites/A15911",
+     "https://www.lexpertise-droit-social.fr/veille/reforme-titres-restaurant/"
+    ]
+   ],
+   "photo": {
+    "auteur": "Fabien Maurin",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-row-of-tables-outside-of-a-restaurant-jURmmN-jrro",
+    "alt": "Une rangée de tables et de chaises vides devant la vitrine d'un restaurant",
+    "legende": "Le dimanche, la plupart des titres-restaurant sont refusés. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "virement-bancaire-pendant-les-fetes",
+   "date": "2026-12-30",
+   "heure": "12:25",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Économie",
+   "dossier": "argent",
+   "recherche": "virement bancaire pendant les fetes",
+   "titre": "Virement bancaire pendant les fêtes : les jours où rien ne passe, et comment payer quand même",
+   "seo": "Virement bancaire pendant les fêtes : les jours bloqués",
+   "desc": "Du 1er au 3 janvier 2027, les virements classiques entre banques s'arrêtent. Le calendrier de l'année, les solutions immédiates et les plafonds à vérifier.",
+   "chapo": "Un loyer à payer le 1er, un salaire attendu le 31, un cousin à rembourser : le Nouvel An tombe mal pour les virements. Entre deux banques, les opérations classiques s'arrêtent du 1er au 3 janvier 2027. D'autres pauses suivront en mars. Voici les dates, et la solution qui marche même la nuit du réveillon.",
+   "visuel": {
+    "gros": "3 jours",
+    "legende": "L'arrêt des virements classiques entre banques, du 1er au 3 janvier 2027"
+   },
+   "reponse": "Les virements classiques entre deux banques ne sont pas traités du vendredi 1er au dimanche 3 janvier 2027. Ils reprennent le lundi 4. Le virement instantané, gratuit quand le virement ordinaire l'est, fonctionne tous les jours et arrive en moins de dix secondes. Les transferts entre deux comptes d'une même banque ne sont pas concernés non plus.",
+   "corps": [
+    "## Pourquoi tout s'arrête le 1er janvier",
+    "Votre banque n'envoie pas les billets par la poste, mais elle a besoin d'un guichet commun pour régler ses comptes avec les autres. Ce guichet s'appelle TARGET. Il est exploité par la Banque centrale européenne et ferme tous les week-ends, ainsi que quelques jours fériés choisis à l'échelle de l'Europe.",
+    "Un virement classique envoyé un jour de fermeture n'est ni perdu ni refusé. Il attend. [MoneyVox a publié le détail pour ce Nouvel An](https://www.moneyvox.fr/banque/actualites/111903/les-virements-interbancaires-seront-bloquees-autour-du-nouvel-an) : fermeture du vendredi 1er au dimanche 3 janvier 2027 inclus. La première journée utile est le lundi 4.",
+    "La pause paraît longue parce que le jour férié tombe un vendredi et se colle au week-end. En semaine, un 1er janvier isolé ne ferait perdre qu'une journée.",
+    "## Quand votre argent arrivera, selon le moment de l'envoi",
+    "Un virement classique prend en général un jour ouvré. Il faut donc compter le jour d'envoi, l'heure limite de votre banque et les jours de fermeture. Un ordre donné à 22 heures est traité le lendemain, si le lendemain est ouvert.",
+    {
+     "table": [
+      [
+       "Ordre donné",
+       "Virement classique",
+       "Virement instantané"
+      ],
+      [
+       "Mercredi 30 décembre, en journée",
+       "Jeudi 31 décembre en principe",
+       "Dans les dix secondes"
+      ],
+      [
+       "Jeudi 31 décembre, avant l'heure limite",
+       "Le jour même au mieux, sinon lundi 4 janvier",
+       "Dans les dix secondes"
+      ],
+      [
+       "Jeudi 31 décembre au soir",
+       "À partir du lundi 4 janvier",
+       "Dans les dix secondes"
+      ],
+      [
+       "Du 1er au 3 janvier",
+       "À partir du lundi 4 janvier, parfois le mardi 5",
+       "Dans les dix secondes"
+      ]
+     ],
+     "legende": "Un virement entre deux banques, autour du Nouvel An. Estimation de la rédaction d'après le calendrier de la Fédération bancaire française ; l'heure limite varie selon la banque."
+    },
+    "Le salaire mérite un mot. La plupart des employeurs préparent la paie plusieurs jours à l'avance, et la vôtre a sans doute déjà été envoyée. Si elle n'est pas visible le 31 au soir, elle n'arrivera pas avant le 4. Prévenez votre conseiller si un prélèvement important tombe entre les deux.",
+    "## Le virement instantané ne connaît pas les jours fériés",
+    "C'est la solution à retenir. Il passe par d'autres systèmes, [ouverts jour et nuit toute l'année, comme le rappelle le CIC](https://www.cic.fr/fr/associations/comptes/calendrier-jours-feries.html). L'argent arrive en dix secondes au plus, un dimanche comme un 25 décembre.",
+    "Il ne coûte pas plus cher. Depuis le 9 janvier 2025, une règle européenne interdit aux banques de facturer l'instantané au-dessus du virement ordinaire. Comme celui-ci est gratuit en ligne presque partout, l'autre l'est aussi. Wero, l'application de paiement entre particuliers, repose sur le même principe : un numéro de téléphone remplace l'IBAN.",
+    "Deux limites peuvent vous bloquer un soir de réveillon. La première est le plafond : chaque banque en fixe un, par opération ou par jour, et il peut être inférieur à votre loyer. Le relever prend parfois un délai de sécurité. La deuxième est l'ajout d'un bénéficiaire. Certaines banques attendent un jour ou plus avant d'autoriser un envoi vers un nouveau compte. Ajoutez-le aujourd'hui, même si vous payez plus tard.",
+    {
+     "alerte": "La nuit du 31, certaines banques coupent aussi l'instantané",
+     "texte": "Le Crédit Mutuel annonce dans son calendrier une interruption du virement instantané en ligne du jeudi 31 décembre à 18 heures au vendredi 1er janvier à 6 heures. MoneyVox cite aussi le CIC. Consultez la page de votre banque avant de compter sur la dernière minute."
+    },
+    "[Ce calendrier du Crédit Mutuel](https://www.creditmutuel.fr/fr/professionnels/comptes/calendrier-jours-feries.html) montre que la promesse « 24 heures sur 24 » souffre des exceptions. Elles restent rares et courtes.",
+    {
+     "alerte": "Un virement instantané ne s'annule pas",
+     "texte": "L'argent est parti pour de bon en quelques secondes. Vérifiez le nom du destinataire que votre banque affiche avant de valider. Une fausse urgence, un faux conseiller ou un propriétaire pressé qui change d'IBAN la veille d'un jour férié sont des scénarios d'escroquerie classiques. Appelez la personne sur un numéro que vous connaissez déjà."
+    },
+    "## Tous les jours bloqués en 2027",
+    "La plupart des jours fériés français n'ont aucun effet sur les virements. L'Ascension, le 14 juillet ou le 11 novembre sont des jours normaux pour les banques européennes. À l'inverse, le Vendredi saint, travaillé presque partout en France, arrête tout.",
+    {
+     "table": [
+      [
+       "Date",
+       "Ce qui se passe"
+      ],
+      [
+       "Vendredi 1er janvier",
+       "Trois jours d'arrêt avec le week-end"
+      ],
+      [
+       "Vendredi 26 mars, Vendredi saint",
+       "Début d'un arrêt de quatre jours"
+      ],
+      [
+       "Lundi 29 mars, lundi de Pâques",
+       "Reprise le mardi 30 mars"
+      ],
+      [
+       "Samedi 1er mai",
+       "Aucun effet de plus, c'est un samedi"
+      ],
+      [
+       "Samedi 25 décembre",
+       "Aucun effet de plus, c'est un samedi"
+      ],
+      [
+       "Dimanche 26 décembre",
+       "Aucun effet de plus, c'est un dimanche"
+      ]
+     ],
+     "legende": "Jours de fermeture du système européen en 2027, en plus des week-ends. Source : Comité français d'organisation et de normalisation bancaires, repris par MoneyVox et Meilleurtaux."
+    },
+    "[Trois dates seulement comptent donc vraiment en 2027](https://banque.meilleurtaux.com/banque-en-ligne/actualites/2026-decembre/virements-bancaires-les-jours-de-fermeture-en-2027.html). La plus piégeuse est celle de Pâques, parce qu'elle précède de peu la fin du mois. Un loyer dû le 1er avril doit partir avant le jeudi 25 mars au soir, ou à partir du mardi 30.",
+    "Pour Noël 2026, la pause a duré du 25 au 27 décembre. Un virement émis le 24 au soir a pu arriver le lundi 28 ou le mardi 29. S'il manque encore, demandez à l'expéditeur la preuve d'émission, avec la date et la référence : elle suffit à votre banque pour lancer une recherche.",
+    "## Loyer, facture, prélèvement : ce que vous risquez",
+    "Un propriétaire ne peut pas vous reprocher un jour férié, mais le bail fixe une date. Si le loyer est dû le 1er janvier et que le virement est parti le 31 au soir, il arrivera le 4. Envoyez-lui un message avec la preuve d'émission. Ce geste évite une relance, et parfois des frais de rejet de son côté.",
+    "Les prélèvements suivent la même règle. Une échéance fixée au 1er janvier sera présentée le lundi 4. Le piège est là : votre solde semble intact pendant trois jours, puis plusieurs opérations tombent le même matin. Additionnez ce qui doit sortir avant de dépenser ce que l'écran affiche.",
+    "[Le loyer pèse déjà lourd dans le budget des ménages](nq:chiffres/le-logement-28-du-budget-des-menages.html). Pour l'automatiser, programmez le virement permanent au 28 plutôt qu'au 1er. Deux ou trois jours d'avance absorbent presque toutes les fermetures de l'année.",
+    "## Et la carte, le chèque, les espèces ?",
+    "La carte bancaire fonctionne normalement : le commerçant est payé un peu plus tard, vous n'y voyez rien. Les distributeurs aussi, à condition d'être approvisionnés. Le chèque reste une fausse bonne idée pour une urgence, puisque son encaissement attend l'ouverture des agences et du système bancaire.",
+    "Un transfert entre deux comptes de la même banque échappe aux fermetures. L'argent ne quitte pas la maison. Si votre propriétaire et vous avez le même établissement, un virement ordinaire peut donc passer un dimanche. La règle vaut aussi pour vos propres comptes, du livret vers le compte courant, dans la limite des horaires de la banque.",
+    "Vers l'étranger, [les quarante pays de l'espace européen de paiement](https://www.moneyvox.fr/banque/actualites/111903/les-virements-interbancaires-seront-bloquees-autour-du-nouvel-an) suivent le même calendrier et les mêmes tarifs, frais de change mis à part. Au-delà, comptez plusieurs jours de plus et renseignez-vous sur les frais.",
+    "## La marche à suivre si vous lisez ceci le 31 au soir",
+    {
+     "etapes": [
+      [
+       "Ouvrir le virement instantané",
+       "Dans votre application, l'option apparaît souvent sous la forme d'une case à cocher au moment de valider. Sans elle, le virement sera classique."
+      ],
+      [
+       "Vérifier le plafond",
+       "Il s'affiche en général dans les réglages des paiements. Si la somme dépasse, envoyez-en une partie maintenant et le reste demain."
+      ],
+      [
+       "Contrôler le nom",
+       "La banque compare le nom saisi et celui du compte destinataire. Un message d'alerte mérite un appel avant de valider."
+      ],
+      [
+       "Garder la preuve",
+       "Enregistrez l'avis d'exécution en PDF et envoyez-le au destinataire. Il verra que l'argent est parti, et quand."
+      ]
+     ]
+    },
+    "Si rien ne passe, prévenez la personne et payez lundi. Un message écrit le soir même vaut mieux qu'une excuse le 4."
+   ],
+   "faq": [
+    [
+     "Un virement peut-il arriver un samedi ?",
+     "Un virement classique entre deux banques, non, puisque le règlement s'arrête le week-end. Un virement instantané ou un transfert dans la même banque, oui."
+    ],
+    [
+     "Pourquoi mon virement est-il daté du 31 alors qu'il arrive le 4 ?",
+     "La date d'émission est celle où votre banque a enregistré l'ordre. Le compte du destinataire est crédité quand les deux banques ont réglé l'opération."
+    ],
+    [
+     "Peut-on annuler un virement programmé pour un jour férié ?",
+     "Oui, tant qu'il n'a pas été exécuté. Modifiez la date dans l'application, au plus tard la veille du jour prévu."
+    ],
+    [
+     "Les remboursements de l'Assurance maladie sont-ils retardés ?",
+     "Ils passent par des virements classiques. Un versement attendu entre le 1er et le 3 janvier sera donc visible à partir du 4."
+    ]
+   ],
+   "note": "Dates relevées le 30 décembre 2026. Chaque banque fixe sa propre heure limite et peut prévoir une maintenance : vérifiez dans votre application avant une échéance.",
+   "verif": [
+    [
+     "Arrêt du 1er au 3 janvier 2027, reprise le lundi 4 janvier",
+     "https://www.moneyvox.fr/banque/actualites/111903/les-virements-interbancaires-seront-bloquees-autour-du-nouvel-an",
+     "https://www.24matins.fr/virements-bancaires-en-fin-dannee-les-jours-ou-tout-risque-de-glisser-1425188",
+     "https://www.mediaterranee.com/0342026-noel-et-le-nouvel-suspendront-les-virements-classiques-entre-banques.html"
+    ],
+    [
+     "Six jours de fermeture en 2027, dont trois en semaine : 1er janvier, 26 et 29 mars",
+     "https://www.moneyvox.fr/banque/actualites/111496/virements-bancaires-classiques-voici-les-jours-ou-ils-seront-suspendus-en-2027",
+     "https://banque.meilleurtaux.com/banque-en-ligne/actualites/2026-decembre/virements-bancaires-les-jours-de-fermeture-en-2027.html",
+     "https://www.top10banques.com/guides/virements-bloques-en-2027-les-dates-a-connaitre-pour-ne-pas-etre-pris-de-court"
+    ],
+    [
+     "Les virements instantanés continuent tous les jours",
+     "https://www.moneyvox.fr/banque/actualites/111903/les-virements-interbancaires-seront-bloquees-autour-du-nouvel-an",
+     "https://www.cic.fr/fr/associations/comptes/calendrier-jours-feries.html",
+     "https://www.top10banques.com/guides/virements-bloques-en-2027-les-dates-a-connaitre-pour-ne-pas-etre-pris-de-court"
+    ]
+   ],
+   "photo": {
+    "auteur": "CARTIST",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/10-euro-on-brown-wooden-table-B5NMSjIJGn4",
+    "alt": "Des billets de 5 et 20 euros en désordre, vus de près",
+    "legende": "Un virement classique attend l'ouverture du système européen de règlement. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "evier-bouche-locataire-ou-proprietaire",
+   "date": "2026-12-30",
+   "heure": "12:20",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "louer",
+   "recherche": "evier bouche a la charge du locataire ou proprietaire",
+   "titre": "Évier bouché en location : le locataire paie, sauf dans quatre situations",
+   "seo": "Évier bouché : à la charge du locataire ou du propriétaire",
+   "desc": "Graisse dans le siphon, tuyau vétuste, colonne d'immeuble : c'est la cause du bouchon qui désigne le payeur. Les preuves à réunir et la lettre à envoyer.",
+   "chapo": "L'eau stagne, le plombier demande 150 euros et chacun regarde l'autre. En location, un évier bouché se règle avec une question simple : d'où vient le bouchon ? Le locataire paie dans la plupart des cas. Il existe pourtant quatre situations où la facture change de camp.",
+   "visuel": {
+    "gros": "Qui paie ?",
+    "legende": "L'origine du bouchon décide, pas l'endroit où l'eau remonte"
+   },
+   "reponse": "Déboucher un évier fait partie des réparations locatives : le locataire paie quand le bouchon vient de l'usage ou d'un manque d'entretien. Le propriétaire paie si le tuyau est vétuste ou mal conçu, ou en cas de force majeure. Si le bouchon se trouve dans la colonne commune, la facture revient à la copropriété.",
+   "corps": [
+    "## La règle : déboucher, c'est de l'entretien",
+    "Un texte de 1987 sert encore d'arbitre. Le décret du 26 août 1987 dresse la liste des réparations que le locataire doit prendre à sa charge. Au chapitre de la plomberie, il cite [le dégorgement des canalisations d'eau et le remplacement des joints et des colliers](https://www.service-public.gouv.fr/particuliers/vosdroits/F31697). Un évier bouché entre donc dans la liste.",
+    "La logique est celle de l'usage. Les graisses de cuisson, le marc de café, les grains de riz et le savon finissent dans le siphon, puis dans le tuyau. Celui qui cuisine est aussi celui qui peut l'éviter. Peu importe que le bouchon se forme en trois mois ou en trois ans.",
+    "Le mot « locatif » trompe parfois. Il ne veut pas dire que le propriétaire paie parce qu'il loue. Il veut dire que la réparation revient au locataire.",
+    "## Les quatre cas où vous ne payez pas",
+    "[Un cabinet d'avocats parisien rappelle](https://kohenavocats.fr/2026/10/09/wc-bouche-location-debouchage-locataire-bailleur-recours-2026/) que les tribunaux appliquent toujours cette liste, avec des exceptions. Elles tiennent toutes à la cause du bouchon.",
+    "La première est la vétusté. Un tuyau en fonte ou en plomb se couvre de dépôts avec les décennies et finit par ne plus laisser passer qu'un filet. Le locataire n'y est pour rien. La deuxième est la malfaçon : une pente trop faible, un coude mal placé, un raccord écrasé derrière un meuble. Le signe qui ne trompe pas est la répétition. Un évier qui se bouche tous les deux mois malgré des précautions a un problème de conception.",
+    "La troisième tient au lieu. Si le bouchon se trouve dans la colonne qui dessert tout l'immeuble, [la réparation concerne la copropriété](https://www.smartloc.fr/blog/canalisation-bouchee-locataire-proprietaire/). Il faut alors prévenir le syndic. La quatrième est la force majeure, comme un refoulement après une inondation.",
+    {
+     "table": [
+      [
+       "Ce que constate le plombier",
+       "Qui paie"
+      ],
+      [
+       "Graisses, restes de repas, savon dans le siphon",
+       "Le locataire"
+      ],
+      [
+       "Objet tombé dans l'évacuation",
+       "Le locataire"
+      ],
+      [
+       "Tuyau entartré ou rongé par l'âge",
+       "Le propriétaire"
+      ],
+      [
+       "Pente insuffisante, raccord défectueux",
+       "Le propriétaire"
+      ],
+      [
+       "Bouchon dans la colonne commune",
+       "La copropriété, prévenue par le syndic"
+      ],
+      [
+       "Bouchon formé avant votre arrivée",
+       "Le propriétaire"
+      ]
+     ],
+     "legende": "Qui paie le débouchage, selon la cause. Sources : Service Public, SeLoger, Smartloc et Mesdépanneurs.fr, 2026."
+    },
+    "La dernière ligne concerne les nouveaux locataires. Si l'évier se bouche dans les premières semaines, le dépôt date sans doute de l'occupant précédent. Signalez-le aussitôt par écrit. Six mois plus tard, l'argument ne tiendra plus.",
+    "## Trois indices aident à situer le bouchon sans outil",
+    "Avant d'appeler qui que ce soit, observez l'eau. Elle donne presque toujours la réponse.",
+    "Si seul l'évier se vide mal, le bouchon est proche, dans le siphon ou dans le tuyau qui suit. Si la douche ou le lavabo ralentissent aussi, il se trouve plus loin, sur l'évacuation du logement. Et si l'eau remonte chez vous quand un voisin vide sa baignoire, ou si les toilettes gargouillent sans raison, la colonne de l'immeuble est probablement en cause. N'essayez pas de la déboucher vous-même : prévenez le syndic ou le gardien, et votre propriétaire en copie.",
+    "Demandez aussi à l'étage du dessous. Deux logements bouchés le même jour, l'un au-dessus de l'autre, règlent la question du payeur.",
+    "## Ce que vous pouvez faire avant d'appeler",
+    "Un bouchon de cuisine cède souvent à la main. Prévoyez vingt minutes, un seau et une vieille éponge.",
+    {
+     "alerte": "Aucun mélange de produits",
+     "texte": "Ne versez jamais un déboucheur chimique sur un autre produit, ni sur de l'eau de Javel. Le mélange de Javel et d'un acide dégage un gaz toxique. Si un déboucheur a déjà été versé, ne dévissez pas le siphon et dites-le au plombier : le liquide brûle la peau et les yeux."
+    },
+    {
+     "etapes": [
+      [
+       "Vider l'évier",
+       "Écopez l'eau stagnante avec un bol. Posez le seau sous le siphon."
+      ],
+      [
+       "Essayer la ventouse",
+       "Bouchez le trop-plein avec un chiffon humide, laissez deux centimètres d'eau et pompez une quinzaine de fois sans décoller la ventouse."
+      ],
+      [
+       "Démonter le siphon",
+       "Dévissez à la main les deux bagues, sans pince. Videz le contenu dans le seau, nettoyez à l'eau chaude et au savon."
+      ],
+      [
+       "Passer un furet",
+       "Si le siphon est propre, le bouchon est plus loin. Poussez le câble en tournant, puis retirez-le doucement."
+      ],
+      [
+       "Remonter et vérifier",
+       "Remettez les joints dans le même sens, faites couler l'eau et passez un papier sec sous les raccords."
+      ]
+     ]
+    },
+    "Pas de siphon démontable, de l'eau dans le meuble, une odeur d'égout ou un tuyau qui casse entre les doigts : arrêtez-vous là. Un raccord abîmé par une manœuvre trop forte serait à votre charge.",
+    "## Le plombier peut vous donner raison, à condition d'écrire",
+    "Le débat se gagne sur la facture. Demandez au professionnel d'y noter trois informations : l'endroit du bouchon, sa nature et l'état du tuyau. « Débouchage évier, 140 euros » ne sert à rien. « Canalisation en fonte de 40 mm, section réduite de moitié par la corrosion, au-delà du raccord mural » change tout.",
+    "SeLoger situe [un débouchage courant entre 100 et 150 euros](https://edito.seloger.com/materiaux-equipements/travaux/responsabilite-curage-canalisations-revient-proprietaire-locataire). Exigez un devis avant l'intervention et l'accord du propriétaire si la cause vous semble venir de l'installation. Faire réparer de votre propre chef, puis envoyer la note, est la meilleure façon de ne pas être remboursé.",
+    "Une urgence fait exception. Si l'eau sale déborde et menace le logement du dessous, coupez l'arrivée, limitez les dégâts et prévenez le propriétaire dans l'heure, avec des photos. Ne signez pas pour des travaux lourds un dimanche soir : un débouchage provisoire suffit.",
+    "## La lettre au propriétaire quand le tuyau est en cause",
+    {
+     "lettre": "Demande de prise en charge d'une canalisation",
+     "lignes": [
+      "[Prénom et nom], [adresse du logement]",
+      "À [nom du propriétaire ou de l'agence], [adresse]",
+      "À [ville], le [date]",
+      "Objet : évacuation de l'évier du logement situé [adresse complète]",
+      "Madame, Monsieur,",
+      "L'évier de la cuisine ne s'évacue plus depuis le [date]. J'ai nettoyé le siphon, sans résultat.",
+      "Le plombier intervenu le [date] a constaté que [tuyau entartré, corrodé, pente insuffisante, bouchon situé dans la colonne commune]. Son rapport est joint à ce courrier.",
+      "Cette panne ne vient pas de l'usage du logement. Le décret n° 87-712 du 26 août 1987 et l'article 7 de la loi du 6 juillet 1989 ne mettent pas à la charge du locataire les réparations dues à la vétusté, à une malfaçon ou à la force majeure.",
+      "Je vous demande donc de faire réparer l'installation dans les meilleurs délais et de me rembourser la somme de [montant] euros, facture jointe.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "Envoyez-la en recommandé si un premier message est resté sans réponse. Joignez les photos, la facture et, si l'incident se répète, les dates des bouchons précédents.",
+    "## Si personne ne veut payer",
+    "Le propriétaire doit prouver que la dégradation vient de vous, et vous devez prouver que l'installation est en cause : dans les faits, le rapport du plombier tranche. S'il manque, demandez une seconde visite à frais partagés, que celui qui a tort remboursera.",
+    "La commission départementale de conciliation examine gratuitement ce genre de litige. Son avis n'oblige personne, mais il pèse devant le juge. Pendant ce temps, continuez à payer le loyer en entier. Retenir 150 euros vous mettrait en faute.",
+    "Pensez aussi au départ. Un évier bouché le jour de [l'état des lieux de sortie](nq:guides/etat-des-lieux-de-sortie-obligatoire.html) finit presque toujours en retenue sur le dépôt de garantie, au tarif de l'artisan choisi par le propriétaire. Dix minutes avec une ventouse la semaine précédente coûtent moins cher.",
+    "## Comment éviter le prochain bouchon",
+    "L'huile de friture est la première responsable. Elle coule chaude, puis fige dans le tuyau comme une bougie. Versez-la dans une bouteille vide et jetez-la, ou déposez-la en déchetterie. Essuyez les poêles avec un papier avant de les laver. Une grille à un euro dans la bonde arrête le riz et les épluchures.",
+    "Le marc de café divise les familles : certains jurent qu'il nettoie les tuyaux. Mélangé aux graisses, il forme surtout une pâte compacte. Sa place est au compost. Une fois par mois, une bouilloire d'eau très chaude, mais pas bouillante si vos tuyaux sont en plastique, suffit à entretenir le siphon. Pour les toilettes, [notre guide sur la chasse d'eau](nq:guides/chasse-d-eau-qui-coule-en-continu.html) explique qui paie quelle pièce."
+   ],
+   "faq": [
+    [
+     "L'assurance habitation rembourse-t-elle un débouchage ?",
+     "Rarement. Elle couvre les dégâts causés par l'eau, pas le bouchon. Certains contrats incluent une assistance plomberie : relisez cette page avant d'appeler un dépanneur."
+    ],
+    [
+     "Le propriétaire peut-il facturer un curage annuel ?",
+     "Le curage d'une colonne commune passe par les charges, si le bail et la loi le permettent. Une intervention dans votre logement doit correspondre à un problème réel."
+    ],
+    [
+     "Qui paie si l'évier fuit au lieu d'être bouché ?",
+     "Un joint ou un collier revient au locataire. Un évier fendu par l'âge ou une canalisation percée par la corrosion reviennent au propriétaire."
+    ],
+    [
+     "Et si deux locataires se succèdent en quelques jours ?",
+     "L'état des lieux d'entrée fait foi. Faites couler l'eau dans chaque évier ce jour-là et notez une évacuation lente, même légère."
+    ]
+   ],
+   "note": "Ce guide concerne la résidence principale. Il informe et ne remplace pas l'avis d'un juriste. L'Adil de votre département répond gratuitement aux locataires et aux propriétaires.",
+   "verif": [
+    [
+     "Le dégorgement des canalisations d'eau figure parmi les réparations locatives",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697",
+     "https://blog.qoridor.fr/article/canalisation-bouchee-locataire-ou-proprietaire",
+     "https://kohenavocats.fr/2026/10/09/wc-bouche-location-debouchage-locataire-bailleur-recours-2026/"
+    ],
+    [
+     "Vétusté, malfaçon et force majeure reviennent au propriétaire",
+     "https://www.mesdepanneurs.fr/blog/canalisation-bouchee-locataire-ou-proprietaire",
+     "https://www.gererseul.com/canalisation-bouchee-locataire-ou-proprietaire/",
+     "https://edito.seloger.com/conseils-d-experts/louer/plomberie-paie-reparations-entre-locataire-proprietaire-article-33930.html"
+    ],
+    [
+     "Un bouchon dans la colonne commune relève de la copropriété",
+     "https://www.mesdepanneurs.fr/blog/canalisation-bouchee-locataire-ou-proprietaire",
+     "https://www.smartloc.fr/blog/canalisation-bouchee-locataire-proprietaire/",
+     "https://edito.seloger.com/materiaux-equipements/travaux/responsabilite-curage-canalisations-revient-proprietaire-locataire"
+    ]
+   ],
+   "photo": {
+    "auteur": "Henry Kobutra",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-sink-with-a-faucet-Wch5uxE6ncM",
+    "alt": "Un évier de cuisine noir sous une fenêtre, avec sa bonde et son robinet",
+    "legende": "Graisses et restes de repas causent la plupart des bouchons d'évier. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "garant-location-apres-30-ans",
+   "date": "2026-12-30",
+   "heure": "12:15",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "louer",
+   "recherche": "garant location pour les plus de 30 ans",
+   "titre": "Louer sans garant après 30 ans : la garantie gratuite que vous pouvez demander, et les autres solutions",
+   "seo": "Garant de location après 30 ans : quelles solutions ?",
+   "desc": "Visale couvre certains salariés de plus de 30 ans, jusqu'à 1 710 euros nets par mois. Conditions, plafonds de loyer, délais et solutions de rechange.",
+   "chapo": "Passé 30 ans, demander à ses parents de se porter garants devient gênant, parfois impossible. La garantie publique Visale s'arrête en principe à cet âge, avec des exceptions que beaucoup de locataires ignorent. Elles ont été élargies en janvier 2026.",
+   "visuel": {
+    "gros": "1 710 €",
+    "legende": "Le salaire net mensuel maximal pour obtenir Visale après 30 ans, sans changer d'emploi"
+   },
+   "reponse": "Après 30 ans, la garantie gratuite Visale reste ouverte aux salariés du privé qui gagnent 1 710 euros nets par mois ou moins, à ceux qui viennent d'être embauchés ou mutés, et aux saisonniers. La demande se fait avant de signer le bail. Les autres peuvent proposer un proche, un organisme payant ou une caution bancaire.",
+   "corps": [
+    "## Visale s'ouvre après 30 ans dans trois cas",
+    "Visale est une caution gratuite accordée par Action Logement. Si le locataire ne paie plus, l'organisme rembourse le propriétaire, puis réclame l'argent au locataire. Avant 30 ans, presque tout le monde y a droit. À partir du trente et unième anniversaire, il faut entrer dans l'un des trois cas prévus par [la fiche de Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F18493).",
+    "Le premier vise les salaires modestes. Un salarié du privé, y compris agricole, peut demander la garantie si son salaire net mensuel ne dépasse pas 1 710 euros. [Le seuil était de 1 500 euros jusqu'au 5 janvier 2026](https://www.service-public.gouv.fr/particuliers/actualites/A17759). Le type de contrat importe peu : CDI, CDD, intérim, contrat aidé ou période d'essai.",
+    "Le deuxième vise les débuts et les déménagements professionnels, sans plafond de salaire. Un salarié qui vient de signer peut faire sa demande dans les six mois qui suivent l'embauche. La mutation ouvre le même délai. Une promesse d'embauche suffit aussi, si la prise de poste a lieu dans les trois mois.",
+    "Le troisième concerne les saisonniers, à tout âge, avec un contrat qui porte la mention « saisonnier » ou une promesse d'embauche.",
+    {
+     "table": [
+      [
+       "Votre situation",
+       "Condition",
+       "Quand demander"
+      ],
+      [
+       "Salarié du privé, 1 710 € nets ou moins",
+       "Le bulletin de paie fait foi",
+       "Avant de signer le bail"
+      ],
+      [
+       "Salarié du privé, au-dessus de 1 710 €",
+       "Embauche ou mutation récente",
+       "Dans les six mois"
+      ],
+      [
+       "Pas encore en poste",
+       "Promesse d'embauche, loyer inférieur à la moitié des ressources",
+       "Dans les trois mois avant la prise de poste"
+      ],
+      [
+       "Saisonnier",
+       "Contrat saisonnier ou promesse",
+       "Avant de signer le bail"
+      ]
+     ],
+     "legende": "Visale après 30 ans, cas par cas. Source : Service Public, consulté le 30 décembre 2026."
+    },
+    "Les absents de ce tableau sont nombreux. Un fonctionnaire de 35 ans, un indépendant de 42 ans, un retraité ou un demandeur d'emploi n'y figurent pas. Pour eux, la suite de ce guide compte davantage.",
+    "## Le loyer ne doit pas dépasser un plafond",
+    "Le logement aussi doit convenir. En Île-de-France, le loyer, charges comprises, ne dépasse pas 1 940 euros. Ailleurs, le plafond dépend de la commune : 1 575 euros dans les villes les plus chères, 1 365 euros dans les autres. [Le Journal du Net donne les mêmes montants](https://www.journaldunet.com/patrimoine/guide-de-l-immobilier/1500051-garantie-visale-2026-quelles-conditions-pour-faire-une-demande/). Beaucoup de sites affichent encore les anciens chiffres, bien plus bas.",
+    "Pour une promesse d'embauche, le loyer ne doit pas représenter plus de la moitié des ressources prises en compte. Dans tous les cas, le visa délivré indique un loyer maximal. Un appartement à 20 euros de trop est refusé, même si le propriétaire est d'accord.",
+    "Le bailleur ne peut pas être un parent ou un enfant du locataire. Et en colocation, l'organisation change à partir de trois : chacun fait alors sa propre demande.",
+    "## La garantie couvre trois ans, et non toute la durée du bail",
+    "La réforme du 6 janvier 2026 a élargi l'accès et réduit la durée. Les impayés de loyer et de charges sont couverts dans la limite de 36 mois, et seulement s'ils surviennent pendant les trois premières années du bail. [Meilleurtaux insiste sur ce changement](https://www.meilleurtaux.com/credit-immobilier/actualites/2026-fevrier/visale-change-en-2026-la-couverture-limitee-a-3-ans.html), car des propriétaires croient encore à une garantie sans fin. Une nouvelle demande sera nécessaire ensuite. Les contrats signés avant cette date gardent les anciennes règles.",
+    "Dans le parc privé, les dégradations sont prises en charge jusqu'à deux mois de loyer. Le mobilier abîmé ne l'est pas.",
+    "Ces chiffres sont votre meilleur argument face à un bailleur qui hésite. Un parent garant peut perdre son emploi ou contester. Action Logement paie, puis se retourne contre le locataire.",
+    {
+     "alerte": "Visale n'efface pas la dette",
+     "texte": "L'organisme avance l'argent, il ne l'offre pas. Le locataire rembourse selon un échéancier, qu'il peut demander à aménager dans les deux mois. S'il ne le respecte pas, Action Logement peut demander au juge la fin du bail."
+    },
+    "## La demande prend quelques jours, à condition de la faire avant la visite",
+    "L'erreur la plus courante consiste à attendre d'avoir trouvé un logement. Le visa se demande sans adresse, dès le début des recherches, et rend le dossier plus solide.",
+    {
+     "etapes": [
+      [
+       "Créer un compte",
+       "Sur le site officiel visale.fr, gratuit. Un site qui réclame de l'argent pour cette garantie n'est pas le bon."
+      ],
+      [
+       "Envoyer les justificatifs",
+       "Pièce d'identité, contrat de travail ou promesse d'embauche, bulletins de paie. Des documents complets évitent un aller-retour."
+      ],
+      [
+       "Recevoir le visa",
+       "Service Public annonce quelques jours ouvrés. Il mentionne le loyer maximal."
+      ],
+      [
+       "Le remettre au propriétaire",
+       "Il crée son propre espace, entre le numéro du visa et valide l'acte de cautionnement."
+      ],
+      [
+       "Signer le bail en dernier",
+       "Le cautionnement doit exister avant la signature. Dans l'autre sens, la garantie est perdue."
+      ]
+     ]
+    },
+    "Le propriétaire peut refuser Visale. Aucune loi ne l'oblige à accepter cette caution plutôt qu'une autre. Beaucoup la refusent par méconnaissance. Joignez à votre dossier un petit texte clair, comme celui-ci.",
+    {
+     "lettre": "Message au propriétaire pour présenter Visale",
+     "lignes": [
+      "Madame, Monsieur,",
+      "Mon dossier pour le logement situé [adresse] comprend un visa Visale, délivré par Action Logement le [date], pour un loyer maximal de [montant] euros charges comprises.",
+      "Cette caution est gratuite pour vous. Elle couvre les loyers et charges impayés pendant les trois premières années du bail, dans la limite de 36 mois, ainsi que les dégradations jusqu'à deux mois de loyer.",
+      "Il vous suffit de créer un espace bailleur sur visale.fr et d'y entrer le numéro de visa [numéro] avant la signature du bail.",
+      "Je reste à votre disposition pour en parler.",
+      "Cordialement,",
+      "[Prénom et nom], [téléphone]"
+     ]
+    },
+    "## Si Visale vous est refusée",
+    "Un proche reste la solution la plus simple. Il n'est pas obligé d'être de la famille : une sœur, un oncle, un ami ou un ancien collègue conviennent, si leurs revenus rassurent le bailleur. L'engagement est lourd et doit être limité dans le temps. En colocation, vérifiez aussi [ce que devient la caution quand quelqu'un part](nq:guides/clause-de-solidarite-colocation.html).",
+    "Des sociétés privées se portent garantes contre paiement. [Meilleurtaux cite Cautioneo et GarantMe](https://www.meilleurtaux.com/credit-immobilier/actualites/2026-fevrier/visale-change-en-2026-la-couverture-limitee-a-3-ans.html), et situe leur prix entre 4,1 et 4,5 % du loyer annuel charges comprises. Pour un loyer de 700 euros, cela représente entre 344 et 378 euros par an. Cette somme n'est jamais rendue. Lisez les conditions de renouvellement avant de signer : le coût revient chaque année, tant que le bail court.",
+    "La caution bancaire est plus exigeante. La banque bloque plusieurs mois de loyer sur un compte et s'engage à payer à votre place. Il faut disposer de l'épargne, et des frais s'ajoutent. La formule convient à un indépendant qui a de la trésorerie et des revenus irréguliers. Demandez le montant bloqué et les frais avant de la proposer.",
+    {
+     "table": [
+      [
+       "Solution",
+       "Ce qu'elle coûte",
+       "Pour qui"
+      ],
+      [
+       "Visale",
+       "Rien",
+       "Salariés modestes, embauchés ou mutés récemment, saisonniers"
+      ],
+      [
+       "Un proche",
+       "Rien, mais son patrimoine est engagé",
+       "Ceux dont un ami ou un parent a des revenus stables"
+      ],
+      [
+       "Un organisme privé",
+       "4,1 à 4,5 % du loyer annuel",
+       "Indépendants, fonctionnaires, salaires au-dessus du seuil"
+      ],
+      [
+       "Une caution bancaire",
+       "Une épargne bloquée et des frais",
+       "Ceux qui ont une épargne et des revenus irréguliers"
+      ]
+     ],
+     "legende": "Quatre façons de rassurer un propriétaire après 30 ans. Prix des organismes privés : Meilleurtaux, février 2026."
+    },
+    "## Un bon dossier peut suffire",
+    "Un garant n'est pas exigé par la loi. C'est une demande du propriétaire, qui cherche à se protéger d'un impayé. Un candidat en CDI dont le loyer pèse moins d'un tiers des revenus s'en passe souvent, surtout hors des grandes villes. Présentez un dossier net : trois bulletins de paie, le dernier avis d'impôt, trois quittances et un mot du bailleur précédent. Ces quittances prouvent mieux que tout que vous payez à l'heure.",
+    "Certains proposent plusieurs mois de loyer d'avance. Évitez : le dépôt de garantie est plafonné, à un mois de loyer hors charges pour un logement vide, et une avance déguisée crée des litiges. [Notre guide sur le dépôt de garantie](nq:guides/depot-de-garantie-delai-restitution.html) rappelle ces limites.",
+    "Méfiez-vous enfin d'un piège connu. Aucun propriétaire sérieux ne réclame un virement avant la visite, même pour « réserver ». Un loyer trop bas, un bailleur à l'étranger et une demande pressante doivent vous faire fuir. Le site DossierFacile, un service public gratuit, permet de composer un dossier vérifié avec un filigrane qui limite la réutilisation de vos papiers."
+   ],
+   "faq": [
+    [
+     "L'âge se regarde-t-il au moment de la demande ou du bail ?",
+     "Service Public retient l'âge du locataire à la signature du bail. Un candidat de 30 ans qui signe après son trente et unième anniversaire passe donc dans la catégorie des plus de 30 ans."
+    ],
+    [
+     "Un fonctionnaire de plus de 30 ans a-t-il droit à Visale ?",
+     "Les conditions citent les salariés du secteur privé et du secteur agricole, ainsi que les saisonniers. Un agent public de plus de 30 ans n'y figure pas. Son employeur propose parfois sa propre aide au logement."
+    ],
+    [
+     "Peut-on demander Visale après avoir signé le bail ?",
+     "Non. Le visa et l'acte de cautionnement doivent exister avant la signature."
+    ],
+    [
+     "Le loyer maximal comprend-il les charges ?",
+     "Oui. Les plafonds de 1 940, 1 575 et 1 365 euros s'entendent charges comprises."
+    ]
+   ],
+   "note": "Conditions relevées le 30 décembre 2026. Elles changent presque chaque année : vérifiez votre cas sur le simulateur de Visale avant de vous engager. Ce guide informe et ne constitue pas un conseil financier.",
+   "verif": [
+    [
+     "Seuil de salaire porté de 1 500 à 1 710 euros nets pour les plus de 30 ans depuis le 6 janvier 2026",
+     "https://www.service-public.gouv.fr/particuliers/actualites/A17759",
+     "https://www.actionlogement.fr/actualites/nouvelles-conditions-visale-locataires",
+     "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-fevrier/visale-change-en-2026-la-couverture-limitee-a-3-ans.html"
+    ],
+    [
+     "Les impayés ne sont couverts que pendant les trois premières années du bail",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F18493",
+     "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-fevrier/visale-change-en-2026-la-couverture-limitee-a-3-ans.html",
+     "https://www.pap.fr/locataire/constituer-dossier/visale-nouveau-dispositif-de-protection-des-risques-locatifs/a18264"
+    ],
+    [
+     "Plafonds de loyer de 1 940, 1 575 et 1 365 euros selon la zone",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F18493",
+     "https://www.journaldunet.com/patrimoine/guide-de-l-immobilier/1500051-garantie-visale-2026-quelles-conditions-pour-faire-une-demande/",
+     "https://e-immobilier.credit-agricole.fr/index.php/conseils/habiter/loyers-impayes-la-garantie-visale-evolue"
+    ]
+   ],
+   "photo": {
+    "auteur": "Wyatt Simpson",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-tall-building-with-many-windows-and-balconies-3v0aQxhZtVk",
+    "alt": "La façade d'un immeuble en pierre avec des balcons, derrière des arbres",
+    "legende": "Un immeuble de style haussmannien. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "clause-de-solidarite-colocation",
+   "date": "2026-12-30",
+   "heure": "12:10",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "louer",
+   "recherche": "colocation bail unique avec clause de solidarité",
+   "titre": "Clause de solidarité en colocation : ce que vous risquez de payer quand un colocataire s'en va",
+   "seo": "Colocation, clause de solidarité : qui paie au départ ?",
+   "desc": "Un colocataire part, le loyer reste. Bail unique et clause de solidarité : jusqu'à quand il doit payer, combien au maximum, et comment en sortir plus tôt.",
+   "chapo": "Trois amis, un seul bail, une petite phrase page quatre : « les colocataires sont tenus solidairement ». Elle autorise le propriétaire à réclamer tout le loyer à un seul d'entre eux, y compris à celui qui est parti. La loi limite pourtant cet engagement dans le temps.",
+   "visuel": {
+    "gros": "6 mois",
+    "legende": "La durée maximale de la solidarité après la fin du préavis, sans remplaçant"
+   },
+   "reponse": "Avec un bail unique et une clause de solidarité, le propriétaire peut réclamer la totalité du loyer à n'importe quel colocataire. Celui qui part reste tenu jusqu'à la fin de son préavis, puis pendant six mois au maximum. Il est libéré plus tôt si un remplaçant figure au bail.",
+   "corps": [
+    "## Ce que la clause permet au propriétaire",
+    "Sans clause de solidarité, chacun doit sa part. Si le loyer est de 1 200 euros et que vous êtes trois, le propriétaire peut vous réclamer 400 euros, pas davantage. Avec la clause, il choisit. Il peut demander les 1 200 euros au plus solvable, au plus poli ou au seul qui réponde au téléphone. À vous, ensuite, de vous faire rembourser par les autres.",
+    "[La Matmut résume la différence](https://www.matmut.fr/assurance/habitation/conseils/clause-solidarite-colocation) : la solidarité autorise le bailleur à solliciter n'importe quel colocataire pour la dette d'un autre. Elle couvre le loyer et les charges. Elle s'étend souvent aux réparations locatives, selon la rédaction du bail.",
+    "La clause n'est pas automatique. Si le mot « solidaire » ou « solidarité » n'apparaît nulle part dans votre bail unique, elle ne se devine pas. Relisez aussi l'acte signé par votre garant, qui contient sa propre clause.",
+    {
+     "table": [
+      [
+       "Votre contrat",
+       "Un colocataire ne paie plus",
+       "Un colocataire s'en va"
+      ],
+      [
+       "Bail unique avec solidarité",
+       "Le propriétaire peut réclamer sa part aux autres",
+       "Il reste tenu jusqu'à six mois après son préavis"
+      ],
+      [
+       "Bail unique sans solidarité",
+       "Chacun ne doit que sa part",
+       "Son engagement finit avec son préavis"
+      ],
+      [
+       "Un contrat par personne",
+       "Aucun effet sur les autres",
+       "Aucun effet sur les autres"
+      ]
+     ],
+     "legende": "Bail unique ou contrats séparés : ce qui change. Sources : Matmut, Ornikar et MACSF."
+    },
+    "Le contrat séparé paraît donc plus sûr. Il a un revers : le propriétaire choisit seul qui prendra la chambre libre. Avec un bail unique, le groupe garde la main sur les candidats.",
+    "## Le départ se passe en deux temps",
+    "Celui qui veut partir donne congé pour lui-même. Les autres n'ont rien à signer, et le bail continue avec eux. Son préavis dure un mois en meublé, trois mois en location vide, et un mois en location vide si la commune est en zone tendue ou si sa situation figure dans la loi. [Notre guide sur le préavis](nq:guides/preavis-location-1-mois-ou-3-mois.html) donne la liste et la lettre.",
+    "À la fin de ce préavis, deux scénarios. Si une nouvelle personne figure au bail, la solidarité du partant s'arrête ce jour-là. Si personne ne le remplace, elle continue et s'éteint au plus tard six mois après. Ce délai vient de l'article 8-1 de la loi du 6 juillet 1989, ajouté par la loi Alur. Avant elle, un colocataire pouvait rester engagé jusqu'à la fin du bail, parfois pendant des années.",
+    "Les six mois s'ajoutent au préavis, ils ne le remplacent pas. C'est l'erreur la plus répandue. En location vide hors zone tendue, le total monte à neuf mois.",
+    {
+     "alerte": "Une clause qui dit « un an » ne s'applique pas",
+     "texte": "Certains baux prévoient encore une solidarité d'un an ou jusqu'au terme du contrat. La loi fixe un plafond de six mois après la date d'effet du congé. Au-delà, le propriétaire ne peut plus rien réclamer au colocataire parti pour les loyers à venir."
+    },
+    "## Combien cela peut coûter, au pire",
+    "Le risque se calcule facilement, parce qu'il porte sur le loyer entier et non sur votre part. [JeChange a fait le compte](https://www.jechange.fr/assurance/habitation/news/colocation-bail-unique-clause-solidarite-six-mois-apres-depart) pour un loyer total de 1 200 euros : après un préavis de trois mois et sans remplaçant, l'exposition maximale atteint 10 800 euros. Avec un remplaçant inscrit au bail, elle retombe à 3 600 euros.",
+    {
+     "outil": "coloc"
+    },
+    "Ce montant suppose que plus personne ne paie, ce qui reste rare. Dans la vraie vie, vos anciens colocataires règlent leur loyer et on ne vous demande rien. Le risque grimpe quand l'un d'eux perd son emploi ou que la chambre reste vide. Les autres paient alors un tiers de plus, puis se lassent.",
+    "Une limite joue en votre faveur. [La MACSF cite un arrêt de la Cour de cassation du 8 avril 2021](https://www.macsf.fr/vie-pratique/habitation/la-solidarite-entre-colocataires) : seules les dettes nées avant la fin des six mois peuvent être réclamées à l'ancien colocataire. Un loyer impayé du septième mois ne le concerne pas, même si la lettre arrive avec les autres. En revanche, une dette née pendant la période peut être réclamée plus tard, dans la limite de trois ans.",
+    "## Un remplaçant vous libère plus vite",
+    "Le meilleur moyen tient en un mot : remplaçant. Encore faut-il qu'il soit accepté par le propriétaire et inscrit sur le bail. Une personne qui emménage et paie sa part sans rien signer ne vous libère pas.",
+    {
+     "etapes": [
+      [
+       "Prévenir tôt",
+       "Annoncez votre départ aux autres et au propriétaire avant même d'envoyer le congé. Chaque semaine gagnée sert à trouver quelqu'un."
+      ],
+      [
+       "Chercher vous-même",
+       "Vous êtes le premier intéressé. Proposez deux ou trois dossiers complets, avec les revenus et le garant."
+      ],
+      [
+       "Obtenir l'avenant",
+       "Le propriétaire ajoute le nouveau venu au bail par un document signé de tous. Demandez-en une copie, elle prouve la date à laquelle votre engagement s'arrête."
+      ],
+      [
+       "Écrire la fin",
+       "Demandez un message ou une lettre qui confirme que vous n'êtes plus tenu de rien à partir de cette date, garant compris."
+      ]
+     ]
+    },
+    "Le propriétaire peut refuser un candidat, à condition que ce ne soit pas pour une raison discriminatoire. S'il refuse tout le monde sans explication, gardez les échanges : ils montreront, en cas de litige, que vous avez fait le nécessaire.",
+    {
+     "lettre": "Demande d'avenant pour un remplaçant",
+     "lignes": [
+      "[Prénom et nom], [adresse du logement]",
+      "À [nom du propriétaire ou de l'agence], [adresse]",
+      "À [ville], le [date]",
+      "Objet : remplacement d'un colocataire, logement situé [adresse complète]",
+      "Madame, Monsieur,",
+      "Je vous ai donné congé par lettre reçue le [date]. Mon préavis prend fin le [date].",
+      "Mes colocataires et moi vous proposons [prénom et nom] pour reprendre ma chambre à compter du [date]. Son dossier est joint à ce courrier.",
+      "Si cette candidature vous convient, je vous remercie d'établir un avenant au bail qui mentionne son arrivée et mon départ. Conformément à l'article 8-1 de la loi du 6 juillet 1989, ma solidarité et celle de mon garant prendront fin à la date d'effet de mon congé.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "## Le garant part avec vous",
+    "Les parents qui se sont portés caution posent toujours la même question : jusqu'à quand ? [SeLoger répond en citant la loi](https://edito.seloger.com/conseils-d-experts/louer/colocation-un-colocataire-donne-conge-se-passe-t-garant-article-43830.html) : la solidarité du colocataire sortant et celle de son garant s'éteignent en même temps. Six mois au plus après le congé, ou dès l'arrivée du remplaçant.",
+    "Il existe un piège. Un garant peut s'être engagé pour plusieurs colocataires à la fois. Dans ce cas, l'acte doit désigner celui dont le départ met fin à l'engagement, précise [Légifiscal](https://www.legifiscal.fr/placements/immobilier/fiche-4-colocation.html). Vérifiez ce nom : si c'est votre frère qui reste et vous qui partez, la caution de vos parents continue.",
+    "Pas de garant dans la famille ? [Notre guide sur les solutions après 30 ans](nq:guides/garant-location-apres-30-ans.html) compare la garantie publique et les services payants.",
+    "## La règle change pour les couples mariés ou pacsés",
+    "La colocation, au sens de la loi, exclut les couples mariés ou pacsés au moment de la signature. Eux relèvent d'autres règles, plus lourdes. Un couple en union libre, en revanche, est traité comme deux colocataires : la limite de six mois s'applique après une séparation, si le bail contient une clause de solidarité.",
+    "Le détail compte pour celui qui quitte le logement. Tant qu'il n'a pas envoyé son propre congé, le délai de six mois ne démarre pas. Partir avec ses valises ne suffit pas.",
+    "## Le dépôt de garantie attend la fin du bail",
+    "Le propriétaire le rend à la fin du bail, quand le dernier colocataire s'en va. Celui qui part avant ne peut donc pas, en règle générale, exiger sa part tout de suite. L'usage veut que le remplaçant la lui verse directement. Faites signer un papier qui dit combien, à quelle date, et que les droits sur le dépôt passent au nouveau venu.",
+    "Profitez du départ pour photographier la chambre et les pièces communes. Sans état des lieux intermédiaire, les dégâts de l'année suivante pourraient se mélanger aux vôtres. [Le délai pour récupérer le dépôt](nq:guides/depot-de-garantie-delai-restitution.html) ne commencera qu'avec la remise de toutes les clés.",
+    "## Avant de signer, trois phrases à chercher dans le bail",
+    "Commencez par la clause de solidarité elle-même, et lisez ce qu'elle couvre : loyer seul, charges, réparations. Regardez ensuite la durée annoncée après un départ, qui ne peut pas dépasser six mois. Cherchez enfin comment un remplaçant est accepté. Un bail qui prévoit une réponse du propriétaire sous quinze jours évite bien des loyers payés dans le vide.",
+    "Demandez aussi à chacun son numéro et celui de son garant. Personne n'aime le faire le jour où l'on partage la première pizza. C'est pourtant ce jour-là que les relations sont les meilleures."
+   ],
+   "faq": [
+    [
+     "La clause de solidarité est-elle obligatoire en colocation ?",
+     "Non. Elle doit être écrite dans le bail. Presque tous les propriétaires l'ajoutent quand le bail est unique, parce qu'elle les protège d'un impayé."
+    ],
+    [
+     "Peut-on demander à la retirer ?",
+     "Oui, avant la signature. Le propriétaire n'est pas obligé d'accepter. Des contrats séparés, un par chambre, donnent le même résultat."
+    ],
+    [
+     "Que faire si un colocataire refuse de payer sa part ?",
+     "Si le bail est solidaire, réglez le loyer pour éviter une procédure contre tout le groupe, puis réclamez-lui la somme par écrit. Un conciliateur de justice peut intervenir gratuitement."
+    ],
+    [
+     "La solidarité existe-t-elle avec un bail mobilité ?",
+     "Non. La loi Élan de 2018 écarte la solidarité entre colocataires pour ce contrat de courte durée."
+    ]
+   ],
+   "note": "Ce guide vise les colocations de résidence principale dont le bail a été signé après le 27 mars 2014. Il informe et ne remplace pas l'avis d'un juriste. L'Adil de votre département peut relire votre bail gratuitement.",
+   "verif": [
+    [
+     "La solidarité s'arrête au plus tard six mois après la fin du préavis",
+     "https://www.pap.fr/locataire/signer-contrat/colocation-cest-quoi-la-clause-de-solidarite/a27031",
+     "https://www.macsf.fr/vie-pratique/habitation/la-solidarite-entre-colocataires",
+     "https://www.fnaim.fr/3394-bail-de-colocation-quelles-sont-les-precautions.htm"
+    ],
+    [
+     "Un remplaçant inscrit au bail libère le colocataire sortant à la fin de son préavis",
+     "https://www.pap.fr/locataire/signer-contrat/colocation-cest-quoi-la-clause-de-solidarite/a27031",
+     "https://edito.seloger.com/conseils-d-experts/louer/colocation-un-colocataire-donne-conge-se-passe-t-garant-article-43830.html",
+     "https://www.ornikar.com/assurance-habitation/documents/bail-solidaire-colocation"
+    ],
+    [
+     "L'engagement du garant s'éteint en même temps que celui du colocataire parti",
+     "https://edito.seloger.com/conseils-d-experts/louer/colocation-un-colocataire-donne-conge-se-passe-t-garant-article-43830.html",
+     "https://www.legifiscal.fr/placements/immobilier/fiche-4-colocation.html",
+     "https://www.123loger.com/blog/colocation-droits-colocataires-clause-solidarite-sortie-bail/"
+    ]
+   ],
+   "photo": {
+    "auteur": "engin akyurt",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/two-cups-of-coffee-on-a-white-table-t16HUOz9fjI",
+    "alt": "Deux tasses de café côte à côte sur une table ronde",
+    "legende": "En colocation, on partage aussi les dettes. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "depot-de-garantie-delai-restitution",
+   "date": "2026-12-30",
+   "heure": "12:05",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "louer",
+   "recherche": "caution logement combien de temps pour la rendre",
+   "titre": "Caution du logement : le propriétaire a un ou deux mois pour la rendre, puis il paie une pénalité",
+   "seo": "Caution du logement : combien de temps pour la rendre ?",
+   "desc": "Un mois si le logement est rendu en bon état, deux mois sinon. Le calcul de la pénalité de 10 %, les retenues permises et la lettre pour réclamer.",
+   "chapo": "Les clés sont rendues, le compte en banque attend. La caution d'un logement, que la loi appelle dépôt de garantie, doit revenir dans un délai précis. Passé ce délai, chaque mois commencé coûte 10 % du loyer au propriétaire. Encore faut-il avoir donné sa nouvelle adresse.",
+   "visuel": {
+    "gros": "1 ou 2 mois",
+    "legende": "Le délai pour rendre le dépôt de garantie, à partir de la remise des clés"
+   },
+   "reponse": "Le propriétaire a un mois pour rendre le dépôt de garantie si l'état des lieux de sortie correspond à celui d'entrée, et deux mois s'il signale des différences. Le délai part du jour où vous rendez les clés. Au-delà, il doit ajouter 10 % du loyer hors charges par mois de retard commencé.",
+   "corps": [
+    "## Le compte à rebours part de la remise des clés",
+    "Pas de la fin du bail, pas du dernier loyer, pas du jour du déménagement. Le délai commence quand les clés changent de main. Elles peuvent être données en main propre au propriétaire ou à l'agence, ou envoyées par lettre recommandée avec avis de réception. [La fiche de Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F31269), vérifiée le 9 juin 2026, ne reconnaît que ces deux façons de faire.",
+    "L'erreur classique consiste à laisser le trousseau au gardien ou dans la boîte aux lettres. Rien ne prouve alors la date. Demandez un reçu, même deux lignes sur une feuille : « Reçu ce jour trois clés et un badge du logement situé… », avec la date et une signature.",
+    "Les agences remettent souvent les clés au moment de l'état des lieux de sortie. Dans ce cas, le document porte les deux informations. Vérifiez que le nombre de clés y figure.",
+    "## Un mois ou deux : la comparaison des deux états des lieux décide",
+    "Si le logement est rendu comme il a été reçu, le propriétaire dispose d'un mois. S'il a noté des différences à la sortie, il dispose de deux mois, le temps d'obtenir des devis. La règle est la même pour un logement vide ou meublé.",
+    "Une nuance échappe à beaucoup de locataires. Le délai de deux mois ne permet pas de garder l'argent sans raison pendant deux mois. Il sert à chiffrer les dégâts notés dans le document de sortie. Un propriétaire qui signe « bon état partout », puis invoque deux mois pour réfléchir, est en retard dès le trente-deuxième jour.",
+    "Et si aucun état des lieux de sortie n'a été fait ? [PAP range ce cas dans le délai d'un mois](https://www.pap.fr/bailleur/fin-bail/que-risque-un-proprietaire-qui-ne-restitue-pas-le-depot-de-garantie-dans-les-delais/a28597), puisqu'aucune dégradation n'a été constatée. [Notre guide sur l'état des lieux de sortie](nq:guides/etat-des-lieux-de-sortie-obligatoire.html) explique qui y perd.",
+    {
+     "outil": "depot"
+    },
+    "Prenons un loyer de 750 euros sans les charges et des clés rendues le 12 janvier 2027, avec un état des lieux conforme. La limite tombe le 12 février. Si le virement n'arrive que le 20 avril, trois mois de retard ont commencé. La pénalité atteint 225 euros, qui s'ajoutent au dépôt.",
+    {
+     "table": [
+      [
+       "Loyer hors charges",
+       "Un jour de retard",
+       "Trois mois commencés",
+       "Six mois commencés"
+      ],
+      [
+       "500 €",
+       "50 €",
+       "150 €",
+       "300 €"
+      ],
+      [
+       "750 €",
+       "75 €",
+       "225 €",
+       "450 €"
+      ],
+      [
+       "1 000 €",
+       "100 €",
+       "300 €",
+       "600 €"
+      ]
+     ],
+     "legende": "Ce que coûte le retard au propriétaire, selon le loyer sans les charges. Calcul de la rédaction : 10 % par mois commencé."
+    },
+    "La première colonne surprend, et elle est exacte : un seul jour de retard ouvre un mois complet, puisque la loi compte les mois commencés.",
+    {
+     "alerte": "Pas d'adresse, pas de pénalité",
+     "texte": "Si le retard vient du fait que vous n'avez pas communiqué votre nouvelle adresse, la majoration ne s'applique pas. Écrivez-la dans la lettre de congé, puis sur l'état des lieux, et joignez votre RIB."
+    },
+    "## Ce que le propriétaire a le droit de garder",
+    "Il peut déduire les loyers et les charges impayés, ainsi que le coût des réparations liées à des dégradations. Il ne peut pas se servir du dépôt pour refaire une peinture défraîchie par dix ans d'usage : la vétusté reste à sa charge.",
+    "Chaque euro retenu doit être justifié. Les états des lieux, des photos, un constat de commissaire de justice, un devis ou une facture font l'affaire. Une ligne « remise en état : 300 euros » sans pièce jointe ne suffit pas. Demandez le détail par écrit, poste par poste.",
+    "Le devis pose souvent question. Le propriétaire n'est pas obligé d'avoir déjà fait les travaux pour retenir une somme, et le devis est cité parmi les pièces acceptées. Son montant doit en revanche correspondre au dégât noté. Remplacer tout le parquet d'un salon à cause d'une lame abîmée se conteste, devis concurrent à l'appui.",
+    "### Le cas de l'immeuble en copropriété",
+    "Les charges définitives ne sont connues qu'après l'approbation des comptes de l'immeuble, parfois un an après votre départ. Le propriétaire peut alors garder une provision, plafonnée à 20 % du dépôt, et seulement si des documents la justifient. Il doit rendre le solde dans le mois qui suit l'approbation définitive des comptes.",
+    "[PAP le rappelle à ses lecteurs bailleurs](https://www.pap.fr/bailleur/fin-bail/depot-de-garantie-le-seul-cas-ou-le-proprietaire-peut-legalement-le-garder-plus-de-2-mois/a30926) : c'est la seule raison légale de garder une partie de l'argent au-delà de deux mois. Ni des travaux en cours, ni un impayé, ni une procédure ne prolongent le délai pour le reste.",
+    "Rien n'empêche de solder les comptes tout de suite, d'un commun accord. Beaucoup de propriétaires acceptent une régularisation estimée sur l'année précédente. Pour un écart de vingt ou trente euros, tout le monde gagne un an de tranquillité.",
+    "## Combien le dépôt pouvait-il valoir au départ ?",
+    "Avant de réclamer, vérifiez le montant versé. Pour un logement vide, il ne dépasse pas un mois de loyer sans les charges. [Pour un meublé, le plafond est de deux mois](https://pap.fr/bailleur/fin-bail/la-restitution-du-depot-de-garantie/a3299). Le bail mobilité n'en autorise aucun. Une somme trop élevée se récupère aussi, et le bail suffit à le démontrer.",
+    "Le dépôt n'est pas révisé pendant la location, même si le loyer augmente. On vous rend donc la somme d'origine, sans intérêts.",
+    "Autre surprise fréquente : le logement a été vendu entre-temps. Le dépôt suit alors le logement. C'est le nouveau propriétaire qui doit vous le rendre, même si l'ancien ne lui a rien transmis. À eux de s'arranger. De la même façon, quand l'agence change, la nouvelle reprend le dossier.",
+    "## Le dernier loyer se paie, même en cas de conflit",
+    "La tentation est grande : ne pas payer le dernier mois et laisser le dépôt le couvrir. La fiche officielle l'interdit. Vous vous mettez en impayé, vous donnez au propriétaire un motif de retenue, et vous perdez toute chance de réclamer la pénalité de retard. Si vos relations sont mauvaises, protégez-vous autrement : photos, recommandés, témoins.",
+    "Le calcul du dernier loyer dépend de la fin du préavis, qui tombe rarement un 31. [Notre guide sur le préavis d'un ou trois mois](nq:guides/preavis-location-1-mois-ou-3-mois.html) contient un calculateur qui donne la date et la somme due.",
+    "## La lettre à envoyer dès le lendemain de la date limite",
+    "Un message aimable règle beaucoup de retards. Laissez-lui trois ou quatre jours. Ensuite, passez au recommandé : c'est la mise en demeure, elle prouve que vous avez réclamé et elle fixe la somme.",
+    {
+     "lettre": "Mise en demeure de rendre le dépôt de garantie",
+     "lignes": [
+      "[Prénom et nom], [nouvelle adresse]",
+      "À [nom du propriétaire ou de l'agence], [adresse]",
+      "À [ville], le [date]",
+      "Objet : restitution du dépôt de garantie du logement situé [adresse complète]",
+      "Lettre recommandée avec avis de réception",
+      "Madame, Monsieur,",
+      "J'ai quitté le logement cité en objet et rendu les clés le [date]. L'état des lieux de sortie [est conforme à celui d'entrée / signale les points suivants : …].",
+      "Vous deviez me rendre le dépôt de garantie de [montant] euros avant le [date limite], en application de l'article 22 de la loi du 6 juillet 1989. À ce jour, je n'ai rien reçu.",
+      "Le même article prévoit une majoration de 10 % du loyer mensuel hors charges pour chaque mois de retard commencé. Elle s'élève aujourd'hui à [montant] euros.",
+      "Je vous demande de me verser la somme totale de [montant] euros sous huit jours, sur le compte dont vous trouverez le RIB ci-joint. À défaut, je saisirai la commission départementale de conciliation, puis le juge.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "Joignez une copie du reçu des clés, des deux états des lieux et du RIB. Gardez les originaux.",
+    "## Si la lettre reste sans réponse",
+    "En dessous de 5 000 euros, donc dans la quasi-totalité des cas, il faut tenter une conciliation avant d'aller devant le juge. La commission départementale de conciliation et le conciliateur de justice sont gratuits. La commission réunit des représentants des propriétaires et des locataires ; elle convoque les deux parties et propose un accord.",
+    "Si l'accord échoue, le juge des contentieux de la protection prend le relais, au tribunal dont dépend le logement. Vous avez trois ans pour le saisir, à partir du jour où le dépôt aurait dû être rendu. L'Agence départementale d'information sur le logement, l'Adil, relit gratuitement votre dossier avant.",
+    "[Selectra souligne un point utile](https://selectra.info/finance/actualites/marche/depot-garantie-delai-restitution-penalite) : la majoration est fixée par la loi. Vous n'avez donc pas à prouver que le retard vous a causé un tort. La date des clés et celle du virement suffisent.",
+    "Beaucoup de propriétaires ignorent ce montant de bonne foi. Leur envoyer le calcul, avec le lien vers la fiche officielle, débloque souvent la situation sans autre courrier."
+   ],
+   "faq": [
+    [
+     "Le propriétaire peut-il rendre la caution en plusieurs fois ?",
+     "Il doit rendre tout ce qui n'est pas justifié dans le délai. Seule la provision pour charges de copropriété, limitée à 20 % du dépôt, peut attendre l'approbation des comptes."
+    ],
+    [
+     "Caution et dépôt de garantie, est-ce la même chose ?",
+     "Dans le langage courant, oui. En droit, la caution est la personne qui s'engage à payer à votre place, et le dépôt de garantie est la somme versée à la signature."
+    ],
+    [
+     "Que faire si le dépôt a été versé en espèces ?",
+     "Le bail, un reçu ou la quittance du premier mois peuvent prouver le versement. Le locataire a le droit d'exiger un reçu au moment du paiement : pensez-y pour le prochain logement."
+    ],
+    [
+     "Un colocataire qui part récupère-t-il sa part ?",
+     "Pas tant que le bail continue avec les autres, en règle générale. Le dépôt est rendu à la fin de la location. Les colocataires s'arrangent entre eux, par écrit, avec le remplaçant."
+    ]
+   ],
+   "note": "Ce guide concerne la résidence principale, louée vide ou meublée. Le bail mobilité interdit tout dépôt de garantie. Il informe et ne remplace pas l'avis d'un juriste.",
+   "verif": [
+    [
+     "Un mois si les états des lieux concordent, deux mois sinon",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269",
+     "https://www.pap.fr/bailleur/fin-bail/que-risque-un-proprietaire-qui-ne-restitue-pas-le-depot-de-garantie-dans-les-delais/a28597",
+     "https://www.justice.fr/fiche/depot-garantie-bail-habitation"
+    ],
+    [
+     "Pénalité de 10 % du loyer hors charges par mois de retard commencé",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269",
+     "https://www.pap.fr/bailleur/fin-bail/que-risque-un-proprietaire-qui-ne-restitue-pas-le-depot-de-garantie-dans-les-delais/a28597",
+     "https://selectra.info/finance/actualites/marche/depot-garantie-delai-restitution-penalite"
+    ],
+    [
+     "Le délai court à partir de la remise des clés",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269",
+     "https://www.pap.fr/bailleur/fin-bail/que-risque-un-proprietaire-qui-ne-restitue-pas-le-depot-de-garantie-dans-les-delais/a28597",
+     "https://stephanelarue.com/restitution-du-depot-de-garantie-1-ou-2-mois-10-pourcent-du-loyer-par-mois-de-retard/"
+    ]
+   ],
+   "photo": {
+    "auteur": "Markus Spiske",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/euro-banknote-collection-on-wooden-surface-ms6N-gBtbCQ",
+    "alt": "Des billets de 10, 50 et 100 euros étalés sur une table en bois",
+    "legende": "Le dépôt de garantie d'un logement vide vaut un mois de loyer au plus. Photo d'illustration."
+   }
+  },
+  {
+   "slug": "etat-des-lieux-de-sortie-obligatoire",
+   "date": "2026-12-30",
+   "heure": "12:00",
+   "maj": null,
+   "verifie": "2026-12-30",
+   "sujet": "Logement",
+   "dossier": "louer",
+   "recherche": "etat des lieux de sortie obligatoire ou pas",
+   "titre": "État des lieux de sortie : ce qui arrive si personne ne le fait",
+   "seo": "État des lieux de sortie : est-il obligatoire ou pas ?",
+   "desc": "Un propriétaire absent, un locataire qui refuse de signer, aucun rendez-vous : qui perd quoi sans état des lieux de sortie, et comment se protéger.",
+   "chapo": "Le propriétaire ne répond plus, l'agence annule, le locataire est déjà parti. L'état des lieux de sortie manque plus souvent qu'on ne le croit, et son absence ne coûte pas la même chose aux deux camps. Voici ce que dit la règle, cas par cas, et quoi faire avant de rendre les clés.",
+   "visuel": {
+    "gros": "81 €",
+    "legende": "La part de chacun si un commissaire de justice s'en charge, jusqu'à 50 m²"
+   },
+   "reponse": "L'état des lieux de sortie sert à comparer le logement avec son état d'entrée. Personne n'est puni s'il manque, mais le propriétaire perd alors sa meilleure preuve pour retenir de l'argent. En cas d'absence ou de refus, l'un ou l'autre peut appeler un commissaire de justice, dont le coût se partage par moitié.",
+   "corps": [
+    "## Que risque-t-on sans état des lieux de sortie ?",
+    "La question se pose toujours au pire moment, quand les cartons sont dans le camion. Le texte officiel ne prévoit ni amende ni sanction pour un état des lieux de sortie oublié. Il répond à une autre question : qui devra prouver l'état du logement en cas de dispute ?",
+    "Pour le propriétaire, l'enjeu est direct. Retenir une partie du dépôt de garantie suppose de montrer que le logement s'est dégradé pendant la location. Sans document de sortie, la comparaison avec l'entrée tombe. [SeLoger le résume ainsi](https://edito.seloger.com/conseils-d-experts/louer/etat-des-lieux-de-sortie-que-faire-si-le-proprietaire-ne-vient-pas-article-28975.html) : aucune réparation ne peut être retenue contre le locataire, et le propriétaire absent se pénalise lui-même.",
+    "Le locataire, lui, a intérêt à ce document quand le logement est propre. Une feuille signée qui dit « bon état » ferme la discussion. Sans elle, un propriétaire de mauvaise foi peut toujours envoyer des photos prises trois semaines plus tard, et il faudra les contester.",
+    {
+     "table": [
+      [
+       "Situation",
+       "Conséquence",
+       "Ce qu'il faut faire"
+      ],
+      [
+       "Le propriétaire ne vient pas",
+       "Le locataire qui rend les clés en recommandé est censé avoir rendu un logement en bon état",
+       "Envoyer les clés en recommandé avec avis de réception"
+      ],
+      [
+       "Le locataire ne vient pas",
+       "Le propriétaire n'a pas de preuve valable s'il remplit le document seul",
+       "Appeler un commissaire de justice"
+      ],
+      [
+       "L'un des deux refuse de signer",
+       "Le document n'a pas la valeur d'un accord",
+       "Noter des réserves, sinon appeler un commissaire de justice"
+      ],
+      [
+       "Il manque aussi celui d'entrée",
+       "Le logement est présumé remis en bon état, sauf si le propriétaire a refusé de le faire",
+       "Rassembler photos et courriels de l'époque"
+      ]
+     ],
+     "legende": "Ce qui se passe quand l'état des lieux de sortie manque. Sources : Service Public (mars 2026), PAP et Dalloz actualité."
+    },
+    "## Le propriétaire ne vient pas au rendez-vous",
+    "C'est le cas le plus fréquent chez les particuliers qui louent sans agence. Gardez d'abord une trace du rendez-vous : un message, un courriel, une lettre. La fiche officielle conseille de fixer la date par lettre recommandée, et ce conseil prend tout son sens ici, parce qu'il faudra peut-être montrer que vous étiez là.",
+    "Si personne ne se présente, ne laissez pas les clés dans la boîte aux lettres. Ce geste ne prouve ni la date, ni le nombre de clés rendues. [Service Public indique une autre voie](https://www.service-public.gouv.fr/particuliers/vosdroits/F33671) : le locataire peut renvoyer les clés par lettre recommandée avec avis de réception, et il est alors considéré comme ayant rendu le logement en bon état. La règle est très favorable, encore faut-il garder le bordereau.",
+    "Le même envoi déclenche un second compte à rebours. Le délai pour récupérer votre argent court à partir de la remise des clés, et non du jour où vous avez déménagé : le calcul est détaillé dans [notre guide sur le dépôt de garantie](nq:guides/depot-de-garantie-delai-restitution.html).",
+    {
+     "etapes": [
+      [
+       "Photographier chaque pièce",
+       "Prenez les murs, les sols, les plafonds, l'intérieur des placards et des appareils. Une vidéo continue, filmée de la porte d'entrée jusqu'à la dernière pièce, se conteste moins facilement que dix photos isolées."
+      ],
+      [
+       "Relever les compteurs",
+       "Eau, électricité, gaz. Photographiez aussi les numéros de série, qui rattachent l'image au logement."
+      ],
+      [
+       "Faire venir un témoin",
+       "Un voisin ou un ami qui n'habite pas là peut écrire ce qu'il a vu, avec la date, et joindre une copie de sa pièce d'identité."
+      ],
+      [
+       "Envoyer les clés",
+       "Recommandé avec avis de réception, dans une enveloppe matelassée. La lettre compte les clés, rappelle le rendez-vous manqué et donne votre nouvelle adresse."
+      ]
+     ]
+    },
+    {
+     "lettre": "Lettre pour rendre les clés après un rendez-vous manqué",
+     "lignes": [
+      "[Prénom et nom], [nouvelle adresse]",
+      "À [nom du propriétaire ou de l'agence], [adresse]",
+      "À [ville], le [date]",
+      "Objet : remise des clés du logement situé [adresse complète]",
+      "Madame, Monsieur,",
+      "Nous étions convenus de faire l'état des lieux de sortie du logement cité en objet le [date] à [heure]. J'étais présent, et personne ne s'est présenté pour vous représenter.",
+      "Vous trouverez dans ce pli les [nombre] clés et badges qui m'avaient été remis à l'entrée. Les compteurs indiquaient ce jour-là : eau [chiffre], électricité [chiffre], gaz [chiffre].",
+      "Le logement est vide et propre. Je tiens à votre disposition les photos prises le [date].",
+      "Merci de me rendre le dépôt de garantie de [montant] euros à ma nouvelle adresse, indiquée ci-dessus, dans le délai prévu par la loi du 6 juillet 1989.",
+      "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+      "[Signature]"
+     ]
+    },
+    "## Le locataire est parti ou refuse de signer",
+    "Côté propriétaire, le réflexe consiste souvent à faire le tour du logement seul, à noter les dégâts et à envoyer la facture. C'est une erreur coûteuse. [Dalloz actualité rapporte la position des juges](https://www.dalloz-actualite.fr/flash/des-dangers-de-l-etat-des-lieux-de-sortie-unilateral) : un état des lieux établi par le bailleur seul, sans commissaire de justice, alors que l'absence du locataire vient de sa propre négligence à le convoquer, ne prouve pas les dégradations.",
+    "Même prudence avec un proche. Un père venu signer pour son enfant déjà parti ne l'engage que s'il a une procuration. [PAP cite une décision récente](https://www.pap.fr/actualites/etat-des-lieux-attention-a-qui-signe-a-la-place-du-locataire-on-vous-dit-pourquoi/a28960) où la signature du parent, faute de mandat, n'a pas suffi. Une procuration tient en trois lignes sur papier libre, avec la copie des deux pièces d'identité. Demandez-la avant le rendez-vous.",
+    "Quand les deux sont présents mais en désaccord sur une rayure ou une tache, le document reste possible. Chacun écrit sa version dans la case des observations, puis signe. Une réserve n'est pas un aveu : elle dit que vous avez vu la même chose et que vous n'en tirez pas la même conclusion. [PAP conseille cette voie](https://www.pap.fr/bailleur/fin-bail/le-locataire-refuse-de-signer-letat-des-lieux-vos-vrais-recours/a28639) avant toute autre, parce qu'elle évite des frais.",
+    "## Le commissaire de justice tranche, et la note se partage",
+    "Le commissaire de justice a remplacé l'huissier. Il peut établir le constat même si l'une des parties ne vient pas, et ses constatations s'imposent alors aux deux. Il doit prévenir chacun par lettre recommandée au moins sept jours avant. Un constat dressé sans cette convocation perd sa force, d'où l'intérêt de donner une adresse valable en partant.",
+    "Le tarif est réglementé, donc identique d'une étude à l'autre. Il additionne le constat, les lettres de convocation et le déplacement.",
+    {
+     "table": [
+      [
+       "Surface du logement",
+       "Constat",
+       "Lettres et trajet",
+       "Total",
+       "Part de chacun"
+      ],
+      [
+       "Jusqu'à 50 m²",
+       "132,82 €",
+       "29,34 €",
+       "162,16 €",
+       "81,08 €"
+      ],
+      [
+       "De 50 à 150 m²",
+       "154,74 €",
+       "29,34 €",
+       "184,08 €",
+       "92,04 €"
+      ],
+      [
+       "Plus de 150 m²",
+       "232,12 €",
+       "29,34 €",
+       "261,46 €",
+       "130,73 €"
+      ]
+     ],
+     "legende": "Prix d'un constat locatif dans l'Hexagone, taxes comprises. Source : Service Public, tarifs vérifiés le 10 mars 2026. Totaux et moitiés calculés par la rédaction."
+    },
+    "Ce partage vaut quand le recours au professionnel était nécessaire, à cause d'une absence ou d'un refus. Pour un dépôt de 800 euros, dépenser 81 euros se défend. Pour une rayure à 40 euros sur un plan de travail, moins.",
+    {
+     "alerte": "L'agence ne peut rien vous facturer à la sortie",
+     "texte": "À l'entrée, une partie des honoraires d'agence peut revenir au locataire. À la sortie, non : la visite faite avec l'agent immobilier ne lui coûte rien, et une clause du bail qui dirait l'inverse est réputée non écrite."
+    },
+    "La règle figure noir sur blanc dans [la fiche du ministère de la Justice sur les frais](https://www.justice.fr/fiche/on-faire-payer-frais-etat-lieux-locataire). Si une ligne « frais d'état des lieux de sortie » apparaît sur votre décompte, réclamez-en le remboursement par écrit.",
+    "## Ce que doit contenir un document valable",
+    "Un état des lieux griffonné sur une page peut suffire, à condition que l'essentiel y soit. Il porte la date, l'adresse du logement, le nom et le domicile des deux parties, le relevé des compteurs individuels, le détail des clés rendues et la description de chaque pièce, du sol au plafond. S'y ajoutent, à la sortie, la nouvelle adresse du locataire et la date de l'état des lieux d'entrée. Les deux signatures ferment le tout.",
+    "La forme doit permettre la comparaison. Le plus simple est un formulaire à deux colonnes, « entrée » et « sortie », ou deux documents présentés de la même façon. Papier ou tablette, peu importe, pourvu que chacun reparte avec son exemplaire le jour même.",
+    "Méfiez-vous des adjectifs. « État moyen » ne veut rien dire six mois plus tard. « Trois trous de cheville rebouchés au-dessus du radiateur, peinture écaillée sur 10 centimètres » se vérifie. Demandez aussi de la lumière : la fiche officielle exige un bon éclairage, ce qui exclut la visite de 18 heures en décembre dans un appartement où l'électricité est déjà coupée.",
+    "## L'usure normale ne se paie pas",
+    "La plupart des disputes portent là-dessus. Une moquette tassée après huit ans, une peinture jaunie, un joint noirci : c'est le temps qui a travaillé, et le propriétaire ne peut rien retenir pour cela. Un trou dans une porte ou une plaque de cuisson fendue relèvent d'une dégradation.",
+    "Entre les deux, une grille de vétusté aide à trancher. Elle fixe la durée de vie des équipements et la part qui reste à payer selon l'âge. Le bail peut en prévoir une dès la signature. Regardez dans les annexes : si elle existe, elle s'applique aux deux.",
+    "Les petites réparations oubliées comptent aussi, comme un joint de robinet ou [un évier bouché](nq:guides/evier-bouche-locataire-ou-proprietaire.html). Mieux vaut les faire pendant [le préavis](nq:guides/preavis-location-1-mois-ou-3-mois.html), au prix d'un joint, que les voir chiffrées par un artisan choisi par quelqu'un d'autre.",
+    "## Il manque aussi l'état des lieux d'entrée",
+    "Sans point de départ, la comparaison change de sens. Si le propriétaire a refusé de le faire malgré une demande écrite, c'est à lui de prouver que le logement était en bon état au début. Si personne n'y a pensé, ou si le locataire a refusé, le logement est présumé avoir été remis en bon état de réparations locatives. Le locataire doit alors apporter la preuve contraire : photos du jour de l'emménagement, échanges de messages, annonce de location enregistrée.",
+    "## Le désaccord persiste : l'ordre des recours",
+    "Commencez par une lettre recommandée qui expose les faits et joint les pièces. Elle est facultative, mais elle fixe votre position. Passez ensuite à la conciliation, qui est obligatoire pour un litige de 5 000 euros ou moins et gratuite devant la commission départementale ou un conciliateur de justice. Certains sites donnent encore un seuil de 4 000 euros ; celui de Service Public, vérifié en mars 2026, est de 5 000.",
+    "En dernier lieu vient le juge des contentieux de la protection, au tribunal dont dépend le logement. Vous avez trois ans pour agir à partir du jour où le litige apparaît. Un dossier bien daté, avec photos, lettres et bordereaux, règle souvent l'affaire avant l'audience."
+   ],
+   "faq": [
+    [
+     "Peut-on faire l'état des lieux avant la fin du préavis ?",
+     "Oui, si les deux parties sont d'accord et si le logement est vide. Le loyer reste dû jusqu'à la fin du préavis, sauf si un nouveau locataire s'installe avant."
+    ],
+    [
+     "Le propriétaire peut-il ajouter des dégâts après la signature ?",
+     "Le document signé fait foi pour les deux. Une remarque ajoutée plus tard sans votre accord n'a pas la même valeur, d'où l'importance de garder votre exemplaire."
+    ],
+    [
+     "Faut-il que le ménage soit fait ?",
+     "Oui. Un logement sale peut justifier une retenue pour nettoyage, facture ou devis à l'appui. Le four, le réfrigérateur et les vitres sont les premiers endroits regardés."
+    ],
+    [
+     "Un état des lieux sur téléphone est-il valable ?",
+     "Oui, le format électronique est accepté, à condition que le document soit remis à chacun au moment de la signature."
+    ]
+   ],
+   "note": "Ce guide concerne la résidence principale, louée vide ou meublée. Il informe et ne remplace pas l'avis d'un juriste. Tarifs relevés le 30 décembre 2026 pour l'Hexagone ; l'outre-mer a les siens.",
+   "verif": [
+    [
+     "Le constat d'un commissaire de justice se paie par moitié et s'annonce au moins 7 jours avant",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F33671",
+     "https://www.pap.fr/bailleur/fin-bail/faire-appel-a-un-huissier-sans-prevenir-le-locataire-le-proprietaire-prend-il-un-risque/a30830",
+     "https://www.legalplace.fr/guides/locataire-absent-etat-des-lieux-de-sortie/"
+    ],
+    [
+     "Un état des lieux dressé par le propriétaire seul ne prouve rien contre le locataire",
+     "https://www.dalloz-actualite.fr/flash/des-dangers-de-l-etat-des-lieux-de-sortie-unilateral",
+     "https://www.pap.fr/bailleur/fin-bail/le-locataire-refuse-de-signer-letat-des-lieux-vos-vrais-recours/a28639",
+     "https://www.legalplace.fr/guides/locataire-absent-etat-des-lieux-de-sortie/"
+    ],
+    [
+     "Les frais d'agence ne peuvent pas être facturés au locataire pour la sortie",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F33671",
+     "https://www.justice.fr/fiche/on-faire-payer-frais-etat-lieux-locataire",
+     "https://www.legalplace.fr/guides/etat-lieux-commissaire/"
+    ]
+   ],
+   "photo": {
+    "auteur": "Maria Ziegler",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/keys-on-hand-jJnZg7vBfMs",
+    "alt": "Un trousseau de clés posé dans une main ouverte, devant une porte d'entrée",
+    "legende": "La remise des clés met fin à la location. Photo d'illustration."
+   }
+  },
+  {
    "slug": "preavis-location-1-mois-ou-3-mois",
    "date": "2026-12-30",
    "heure": "11:20",
-   "maj": null,
+   "maj": "2026-12-30 13:30",
    "verifie": "2026-12-30",
    "sujet": "Logement",
    "dossier": "louer",
@@ -18,11 +2295,6 @@
     "legende": "Le préavis du locataire, selon le logement et la situation"
    },
    "reponse": "Le préavis du locataire est d'un mois pour un logement meublé et de trois mois pour un logement vide. Il descend à un mois en location vide si le logement est en zone tendue ou si votre situation figure dans la loi : mutation, perte d'emploi, premier emploi, santé, RSA, AAH, logement social, violences. Le motif doit être écrit dans la lettre.",
-   "retenir": [
-    "Le délai part du jour où le propriétaire reçoit la lettre, pas du jour où vous la postez.",
-    "Sans motif écrit et sans justificatif joint, le préavis reste de trois mois, même si vous aviez droit à un seul.",
-    "En zone tendue, aucun document n'est exigé : l'adresse du logement et la demande du délai réduit suffisent."
-   ],
    "corps": [
     "## La règle dépend d'abord du type de location",
     "Regardez l'en-tête de votre bail. S'il est signé pour un logement meublé, la question est réglée : le préavis est d'un mois, partout en France, quel que soit votre motif de départ. Vous n'avez rien à justifier. La règle vaut aussi pour le bail étudiant de neuf mois.",
@@ -123,25 +2395,12 @@
     "Si le logement est en péril ou insalubre, le départ peut être immédiat. Il faut d'abord avoir signalé les désordres au propriétaire et engagé des démarches pour obtenir les travaux. Gardez chaque courrier, chaque photo datée et chaque rapport : en cas de désaccord, c'est ce dossier que le juge regardera.",
     "## Ces situations ne donnent pas droit au préavis réduit",
     "La liste de la loi est fermée. Certaines raisons de partir paraissent évidentes et n'y figurent pourtant pas.",
-    {
-     "liste": [
-      "Démissionner ou abandonner son poste, même pour suivre un conjoint.",
-      "Partir à la retraite.",
-      "Arriver en fin de droits au chômage.",
-      "Déplacer ou arrêter une activité indépendante ou libérale.",
-      "Acheter un logement, se séparer sans violences ou avoir un enfant : aucun de ces motifs n'apparaît dans les fiches officielles."
-     ]
-    },
+    "Démissionner ou abandonner son poste, même pour suivre un conjoint, ne suffit pas. Partir à la retraite non plus, ni arriver en fin de droits au chômage, ni déplacer une activité indépendante. Acheter un logement, se séparer sans violences ou avoir un enfant n'apparaissent pas davantage dans les fiches officielles.",
     "Dans tous ces cas, deux solutions restent. Vérifiez d'abord la zone tendue, qui marche quel que soit votre motif. Sinon, négociez : un propriétaire qui a déjà un candidat a tout intérêt à vous laisser partir plus tôt. Faites-lui écrire et signer la date convenue, un accord oral ne vaut rien le jour où il l'oublie.",
     "## La date de fin se calcule de date à date",
     "Un mois de préavis ne fait ni 30 ni 31 jours. Il va du jour de réception au même jour du mois suivant, à minuit. Une lettre reçue le 5 septembre libère le 5 octobre avec un mois de préavis, et le 5 décembre avec trois, selon [l'exemple donné par le ministère de la Justice](https://www.justice.fr/fiche/calculer-delai-preavis-cas-conge-donne-locataire).",
-    {
-     "liste": [
-      "Si ce jour n'existe pas, c'est le dernier jour du mois qui compte. Un préavis d'un mois commencé le 30 janvier finit le 28 février, ou le 29 les années bissextiles.",
-      "Les week-ends et les jours fériés comptent. Une fin qui tombe un dimanche reste ce dimanche.",
-      "Un mois en cours n'est pas dû en entier. Si le préavis finit le 12 février 2027, vous payez 12 jours sur 28."
-     ]
-    },
+    "Quand ce jour n'existe pas, le dernier jour du mois compte : un préavis d'un mois commencé le 30 janvier finit le 28 février, ou le 29 les années bissextiles. Les week-ends et les jours fériés sont inclus. Une fin qui tombe un dimanche reste ce dimanche.",
+    "Le mois en cours n'est pas dû en entier. Si le préavis finit le 12 février 2027, vous payez 12 jours sur 28.",
     "Prenons un loyer de 800 euros, charges comprises, et une lettre reçue le 12 janvier 2027. Avec un mois de préavis, le bail finit le 12 février et la dernière échéance est de 342,86 euros (800 × 12 ÷ 28). Avec trois mois, il finit le 12 avril. La différence atteint deux mois de loyer, soit 1 600 euros : voilà ce que vaut une phrase bien placée dans une lettre.",
     "## Le mode d'envoi décide du jour de départ",
     "Quatre façons d'envoyer la lettre sont valables. Elles n'ont pas les mêmes risques.",
@@ -201,13 +2460,33 @@
     },
     "### Les phrases à utiliser pour un autre motif",
     {
-     "liste": [
-      "Mutation : « Je suis muté à [ville] à compter du [date]. Vous trouverez ci-joint l'attestation de mon employeur. »",
-      "Perte d'emploi : « Mon contrat de travail a pris fin le [date]. Vous trouverez ci-joint [la lettre de licenciement, la convention de rupture ou le certificat de travail]. »",
-      "Santé : « Mon état de santé n'est plus compatible avec l'occupation de ce logement. Vous trouverez ci-joint un certificat médical. »",
-      "Logement social : « Un logement social m'a été attribué le [date]. Vous trouverez ci-joint la décision d'attribution. »",
-      "Logement meublé : « Ce logement étant loué meublé, le préavis est d'un mois. » Rien d'autre n'est nécessaire."
-     ]
+     "table": [
+      [
+       "Motif",
+       "Phrase à écrire"
+      ],
+      [
+       "Mutation",
+       "« Je suis muté à [ville] à compter du [date]. Vous trouverez ci-joint l'attestation de mon employeur. »"
+      ],
+      [
+       "Perte d'emploi",
+       "« Mon contrat de travail a pris fin le [date]. Vous trouverez ci-joint [la lettre de licenciement, la convention de rupture ou le certificat de travail]. »"
+      ],
+      [
+       "Santé",
+       "« Mon état de santé n'est plus compatible avec l'occupation de ce logement. Vous trouverez ci-joint un certificat médical. »"
+      ],
+      [
+       "Logement social",
+       "« Un logement social m'a été attribué le [date]. Vous trouverez ci-joint la décision d'attribution. »"
+      ],
+      [
+       "Logement meublé",
+       "« Ce logement étant loué meublé, le préavis est d'un mois. » Rien d'autre n'est nécessaire."
+      ]
+     ],
+     "legende": "Modèles de phrases proposés par la rédaction."
     },
     "Si vous êtes plusieurs sur le bail, chacun donne son propre congé. Un colocataire ou un conjoint qui part seul peut rester tenu du loyer pendant quelques mois si le bail contient une clause de solidarité : relisez-la avant d'envoyer la lettre.",
     "## Le loyer reste dû jusqu'au dernier jour, avec une exception",
@@ -285,41 +2564,31 @@
     ]
    ],
    "note": "Ce guide concerne la résidence principale, en location vide ou meublée. Il informe et ne remplace pas l'avis d'un juriste. Le bail mobilité, les logements de fonction et les locations saisonnières suivent d'autres règles.",
-   "sources": [
+   "photo": {
+    "auteur": "Dina Badamshina",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-room-filled-with-lots-of-boxes-and-plants-j7vbBmTHmjY",
+    "alt": "Des cartons de déménagement empilés et des plantes vertes dans un salon",
+    "legende": "Avant les cartons, il y a la lettre de préavis. Photo d'illustration."
+   },
+   "verif": [
     [
-     "Préavis et formalités du congé donné par le locataire",
+     "Un mois de préavis en meublé, trois mois en vide, un mois en zone tendue ou pour un motif prévu par la loi",
      "https://www.service-public.gouv.fr/particuliers/vosdroits/F1168",
-     "Service Public, vérifié le 16 avril 2026"
+     "https://www.jechange.fr/assurance/habitation/news/colocation-bail-unique-clause-solidarite-six-mois-apres-depart",
+     "https://www.justice.fr/fiche/calculer-delai-preavis-cas-conge-donne-locataire"
     ],
     [
-     "Comment calculer le délai de préavis en cas de congé donné par le locataire ?",
-     "https://www.justice.fr/fiche/calculer-delai-preavis-cas-conge-donne-locataire",
-     "Ministère de la Justice, avril 2026"
-    ],
-    [
-     "Décret n° 2026-831 du 25 août 2026, taxe sur la vacance des locaux d'habitation",
-     "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054761859",
-     "Légifrance, août 2026"
-    ],
-    [
-     "Annexe du décret n° 2013-392 du 10 mai 2013, liste des communes",
-     "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031327191/",
-     "Légifrance"
-    ],
-    [
-     "Préavis réduit pour le congé d'un logement situé en zone tendue (Cour de cassation, 11 janvier 2024)",
+     "En zone tendue, l'adresse du logement et la demande suffisent, sans autre document (Cour de cassation, 11 janvier 2024)",
      "https://www.lemondedudroit.fr/droit-civil/280-immobilier-construction/90880-preavis-reduit-pour-le-conge-d-un-logement-situe-en-zone-tendue.html",
-     "Le Monde du droit, janvier 2024"
-    ],
-    [
-     "Justification d'un préavis réduit en zone tendue",
      "https://www.dalloz-actualite.fr/flash/justification-d-un-preavis-reduit-en-zone-tendue-l-esprit-plutot-que-lettre",
-     "Dalloz actualité, 18 janvier 2024"
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F1168"
     ],
     [
-     "Zone tendue à Bordeaux : les deux tableaux du décret",
+     "Deux listes de communes, une seule ouvre droit au préavis réduit",
+     "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031327191/",
      "https://www.realgroup.fr/zone-tendue-bordeaux/",
-     "Real Group, octobre 2026"
+     "https://www.service-public.fr/simulateur/calcul/zones-tendues"
     ]
    ]
   },
@@ -327,7 +2596,7 @@
    "slug": "chasse-d-eau-qui-coule-en-continu",
    "date": "2026-12-30",
    "heure": "11:20",
-   "maj": null,
+   "maj": "2026-12-30 13:30",
    "verifie": "2026-12-30",
    "sujet": "Logement",
    "dossier": "maison",
@@ -341,11 +2610,6 @@
     "legende": "Ce que peut perdre par jour une chasse d'eau qui coule en continu"
    },
    "reponse": "Ouvrez le réservoir et regardez le niveau de l'eau. Si elle passe par-dessus le tube central, le trop-plein, le remplissage ne s'arrête plus : réglez le flotteur, puis nettoyez ou changez le robinet flotteur. Si le niveau reste sous ce tube et que l'eau coule quand même dans la cuvette, le joint du fond est en cause : nettoyez-le ou remplacez-le.",
-   "retenir": [
-    "Fermez le petit robinet d'arrêt près des toilettes dès maintenant : la fuite s'arrête et l'eau reste disponible ailleurs dans le logement.",
-    "Commencez par le réglage et le vinaigre blanc, qui ne coûtent presque rien. Une pièce neuve vaut entre 5 et 80 euros.",
-    "Un locataire paie les joints et le flotteur. Un propriétaire paie ce qui lâche parce que l'installation est trop vieille."
-   ],
    "corps": [
     "## Couper l'eau d'abord, chercher ensuite",
     "Un robinet d'arrêt se trouve sur le tuyau qui alimente les toilettes, au mur ou sous le réservoir. Tournez-le dans le sens des aiguilles d'une montre jusqu'à la butée. Certains modèles se manœuvrent d'un quart de tour, au tournevis plat. S'il est grippé, n'insistez pas avec une pince : il peut casser. Fermez plutôt l'arrivée générale du logement.",
@@ -556,15 +2820,8 @@
     "Trois situations justifient l'appel : l'eau coule hors des toilettes, le robinet d'arrêt ne ferme plus, ou la réparation demande d'ouvrir un mur.",
     "Travaux.com situe [le remplacement d'un mécanisme entre 120 et 280 euros](https://www.travaux.com/plomberie/articles/chasse-deau-qui-fuit) pose comprise, et une intervention sur un WC suspendu entre 150 et 400 euros. Une fois l'eau coupée, rien ne presse : demandez deux devis et refusez les tarifs d'urgence. Un professionnel doit annoncer ses prix avant de commencer.",
     "## Éviter que la fuite revienne",
-    {
-     "liste": [
-      "Deux fois par an, versez un verre de vinaigre blanc dans le réservoir le soir et tirez la chasse le matin.",
-      "Évitez les blocs colorés à poser dans le réservoir : la couleur masque les fuites et leurs résidus encrassent les joints.",
-      "Manœuvrez le robinet d'arrêt de temps en temps, pour qu'il ne se grippe pas.",
-      "Faites le test du colorant une fois par an, ou quand la facture d'eau augmente sans raison.",
-      "Si l'eau est très calcaire chez vous, gardez un joint d'avance."
-     ]
-    }
+    "Deux fois par an, versez un verre de vinaigre blanc dans le réservoir le soir et tirez la chasse le matin. Évitez les blocs colorés à poser dedans : la couleur masque les fuites, et leurs résidus encrassent les joints.",
+    "Manœuvrez le robinet d'arrêt de temps en temps pour qu'il ne se grippe pas, et refaites le test du colorant une fois par an, ou quand la facture d'eau augmente sans raison. Si l'eau est très calcaire chez vous, gardez un joint d'avance."
    ],
    "faq": [
     [
@@ -589,46 +2846,31 @@
     ]
    ],
    "note": "Prix relevés en décembre 2026, à titre indicatif. Si vous avez un doute sur l'arrivée d'eau ou sur l'étanchéité d'un mur, faites intervenir un professionnel.",
-   "sources": [
+   "photo": {
+    "auteur": "Giorgio Trovato",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/white-ceramic-toilet-bowl-with-cover-876NP3npUMc",
+    "alt": "Une cuvette de toilettes blanche, abattant relevé, avec son réservoir et son robinet d'arrêt",
+    "legende": "Le robinet d'arrêt se trouve sur le tuyau, près du sol. Photo d'illustration."
+   },
+   "verif": [
     [
-     "Comment réparer une chasse d'eau",
-     "https://www.castorama.fr/idees-et-conseils/comment-reparer-une-chasse-d-eau/CF_CPRD_npcart_100473.art",
-     "Castorama"
+     "Une chasse d'eau qui coule en continu perd environ 600 litres par jour",
+     "https://www.inc-conso.fr/content/leau-du-robinet-dans-la-salle-de-bains",
+     "https://media.castorama.fr/is/content/Castorama/4051202562113_ran_FR_CFpdf",
+     "https://www.travaux.com/plomberie/articles/chasse-deau-qui-fuit"
     ],
     [
-     "Chasse d'eau qui fuit : causes et solutions",
-     "https://www.travaux.com/plomberie/articles/chasse-deau-qui-fuit",
-     "Travaux.com, 2026"
-    ],
-    [
-     "Rapport national de l'observatoire des services d'eau et d'assainissement, synthèse",
-     "https://www.services.eaufrance.fr/cms/uploads/Rapport_SISPEA_2024_resume_e9750182ae.pdf",
-     "Eaufrance, juin 2026, données 2024"
-    ],
-    [
-     "Relever son compteur le soir et le matin pour trouver une fuite (débits du Centre d'information sur l'eau)",
-     "https://www.jechange.fr/assurance/habitation/news/relever-compteur-eau-soir-matin-test-fuite-avant-facture",
-     "JeChange, 2026"
-    ],
-    [
-     "Fuites d'eau : comment remédier au gaspillage dans son logement",
-     "https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/",
-     "UFC-Que Choisir"
-    ],
-    [
-     "Fuites d'eau en copropriété",
-     "https://www.ista.com/fr/contact-assistance/barometre-eau/fuites-eau-copropriete/",
-     "ista, baromètre 2026"
-    ],
-    [
-     "Entretien courant et réparations locatives à la charge du locataire",
+     "Joints, flotteurs et joints cloche sont à la charge du locataire",
      "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697",
-     "Service Public, vérifié le 21 mai 2025"
+     "https://edito.seloger.com/node/11692",
+     "https://www.bailfacile.fr/guides/plomberie-locataire-ou-proprietaire"
     ],
     [
-     "Facturation de l'eau en cas de fuite après compteur, question écrite",
-     "https://www.senat.fr/questions/base/2020/qSEQ200415704.html",
-     "Sénat, avril 2020"
+     "Eau qui déborde dans le trop-plein : flotteur ; eau qui passe dessous : joint",
+     "https://www.castorama.fr/idees-et-conseils/comment-reparer-une-chasse-d-eau/CF_CPRD_npcart_100473.art",
+     "https://www.travaux.com/plomberie/articles/chasse-deau-qui-fuit",
+     "https://nimporte-quoi.fr/objets/la-chasse-d-eau"
     ]
    ]
   }
