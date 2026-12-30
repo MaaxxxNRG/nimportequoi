@@ -2,6 +2,122 @@
   "actus": [
     {
       "date": "2026-12-30",
+      "heure": "16:58",
+      "slug": "frequentation-cinema-2026-190-millions-entrees",
+      "sujet": "Cinéma",
+      "titre": "Cinéma : la fréquentation remonte à 190 millions d'entrées en 2026, et le mois d'août fait un tiers du rebond",
+      "seo": "Fréquentation des cinémas en 2026 : 190 millions d'entrées",
+      "desc": "Les cinémas français ont réuni 189,8 millions d'entrées en 2026, 18,9 % de plus qu'en 2025. C'est leur meilleure année depuis 2019, mais l'automne a calé.",
+      "chapo": "Les salles françaises ont enregistré 189,8 millions d'entrées en 2026, selon l'estimation publiée mercredi 30 décembre par le Centre national du cinéma (CNC). La fréquentation progresse de 18,9 % en un an et atteint son plus haut niveau depuis 2019. Le détail mois par mois montre pourtant un rebond très inégal : l'été a tiré toute l'année, et l'automne n'a presque rien ajouté.",
+      "tendance": {
+        "recherche": "fréquentation cinéma 2026",
+        "volume": null,
+        "releve": null
+      },
+      "essentiel": [
+        "Les cinémas français totalisent 189,8 millions d'entrées en 2026, contre 159,6 millions en 2025, selon le CNC.",
+        "Le mois d'août, avec 20,9 millions d'entrées, représente à lui seul 35 % de la hausse annuelle.",
+        "De septembre à décembre, la fréquentation n'a progressé que de 2,5 % sur un an.",
+        "Seize films français ont dépassé le million d'entrées, contre six en 2025."
+      ],
+      "corps": [
+        "En août 2025, les cinémas français avaient vendu 10,3 millions de billets. En août 2026, ils en ont vendu 20,9 millions. Le mois a doublé, et aucun mois d'août n'avait fait aussi bien depuis le début du suivi mensuel, en 1980. Pour comprendre l'année des salles, il faut partir de là.",
+        "Sur douze mois, le gain atteint 30,2 millions d'entrées. Août en apporte 10,6 millions, soit 35 % à lui seul. Sans lui, la hausse annuelle serait de 13 %, et non de 19 %.",
+        "## La fréquentation a calé après l'été",
+        "Les huit premiers mois ont tous battu ceux de 2025, avec des hausses d'un tiers en avril et en mai. Puis l'élan s'est brisé. Septembre, novembre et décembre font un peu moins bien que l'année précédente, et seul octobre sauve la fin d'année, d'après [les chiffres mensuels du CNC](https://www.cnc.fr/professionnels/communiques-de-presse/avec-190-millions-dentrees-dans-les-salles-francaises-lannee-2026-marque-une-reprise-de-la-frequentation-qui-setablit-au-plus-haut-depuis-2019_2726629).",
+        {
+          "table": [
+            [
+              "Période",
+              "2025",
+              "2026",
+              "Évolution"
+            ],
+            [
+              "Janvier à juillet",
+              "91,7 millions",
+              "109,9 millions",
+              "+19,8 %"
+            ],
+            [
+              "Août",
+              "10,3 millions",
+              "20,9 millions",
+              "+103,7 %"
+            ],
+            [
+              "Septembre à décembre",
+              "57,6 millions",
+              "59,0 millions",
+              "+2,5 %"
+            ],
+            [
+              "Année entière",
+              "159,6 millions",
+              "189,8 millions",
+              "+18,9 %"
+            ]
+          ],
+          "legende": "Regroupements de la rédaction à partir des entrées mensuelles du CNC. Certaines données récentes sont des estimations"
+        },
+        "La revue professionnelle Boxoffice Pro met en cause le manque de films porteurs à la rentrée. Même les fêtes n'ont pas créé d'écart : décembre finit à 21,2 millions d'entrées, comme l'an dernier, malgré la sortie d'« Avengers : Doomsday », [dont le public a fondu de 63 % dès la deuxième semaine](nq:actus/box-office-avengers-doomsday-jumanji-dune-noel-2026.html).",
+        "## Deux films de juillet ont rempli les salles tout l'été",
+        "« L'Odyssée », sorti le 15 juillet, a attiré 8,1 millions de spectateurs. « Spider-Man : Brand New Day », arrivé deux semaines plus tard, en a réuni 8,5 millions et termine en tête de l'année. À eux deux, ils pèsent près d'un billet sur onze vendu en 2026.",
+        "Les productions américaines reprennent ainsi la première place. Elles représentent 44,1 % des entrées, contre 34,5 % en 2025. Les films français montent aussi, de 37,5 à 40,5 %. Ce sont donc les films venus d'ailleurs qui reculent : leur part tombe de 28 à 15,4 %.",
+        "## Seize films français ont dépassé le million d'entrées",
+        "Ils n'étaient que six en 2025 et onze en 2024. « Marsupilami » mène la troupe avec 6 millions d'entrées. Les deux volets de « La Bataille De Gaulle » en cumulent autant, après un départ manqué que le bouche-à-oreille a rattrapé, raconte l'AFP. « Tombé du ciel » suit, à 2,4 millions.",
+        "Des films plus exigeants ont aussi trouvé leur public. « De la Comédie-Française », « Moulin » et l'américain « Marty Supreme », classés art et essai, ont chacun atteint le million. En tout, le cinéma français a attiré environ 76 millions de spectateurs.",
+        "La profession savoure. « 2026 est une grande année de cinéma, la meilleure depuis 2019 », se félicite Gaëtan Bruel, le président du CNC. La Fédération nationale des cinémas français, qui représente les exploitants, parle d'une « très bonne année » et met en avant l'argent investi pour moderniser les salles.",
+        "## Les salles restent loin de leur niveau d'avant la pandémie",
+        "Meilleure année depuis 2019 ne veut pas dire retour à 2019. Cette année-là, les cinémas avaient dépassé 213 millions d'entrées. Il en manque encore plus d'une sur dix. La moyenne des années 2010 s'établissait à 207,3 millions, [rappelle Boxoffice Pro](https://www.boxofficepro.fr/box-office-annuel-190-millions-entrees-france-2026/), et celle des années 2000 à 184,2 millions.",
+        "Un détail oblige aussi à comparer avec prudence. Le total de 2026 comprend les départements d'outre-mer, soit 3,3 millions d'entrées. Or l'année 2025, donnée jusqu'ici à 156,2 millions, apparaît désormais à 159,6 millions. Ce périmètre élargi explique vraisemblablement l'écart, et les chiffres d'aujourd'hui ne se superposent pas exactement à [ceux que le CNC publiait au début du mois](nq:chiffres/cinema-2026-depasse-deja-2025.html). La hausse de 18,9 %, elle, compare bien deux années calculées par le CNC dans le même tableau.",
+        "Reste la question de 2027. Le marché est devenu « bien plus imprévisible qu'avant », estime Cécile Lacoue, du CNC, citée par Boxoffice Pro. Les salles sauront vite à quoi s'en tenir : en janvier 2026, elles avaient accueilli 15,9 millions de spectateurs. En août, la marche sera plus haute encore."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "35 %",
+        "haut": "La part d'août dans la hausse",
+        "bas": "10,6 millions d'entrées de plus en un an",
+        "alt": "Le mois d'août explique 35 pour cent de la hausse des entrées au cinéma en 2026, avec 10,6 millions d'entrées de plus qu'en août 2025",
+        "avant": "La fréquentation a calé après l'été"
+      },
+      "sources": [
+        [
+          "Avec 190 millions d'entrées dans les salles françaises, l'année 2026 marque une reprise de la fréquentation",
+          "https://www.cnc.fr/professionnels/communiques-de-presse/avec-190-millions-dentrees-dans-les-salles-francaises-lannee-2026-marque-une-reprise-de-la-frequentation-qui-setablit-au-plus-haut-depuis-2019_2726629",
+          "CNC, 30 décembre 2026"
+        ],
+        [
+          "Les cinémas français ont enregistré la meilleure fréquentation depuis le Covid en 2026",
+          "https://www.boursorama.com/actualite-economique/actualites/les-cinemas-francais-ont-enregistre-la-meilleure-frequentation-depuis-le-covid-en-2026-0c7b47d9e2fcfb6321fe63e1baa930f7",
+          "AFP sur Boursorama, 30 décembre 2026"
+        ],
+        [
+          "Box-office annuel : près de 190 millions d'entrées en France en 2026",
+          "https://www.boxofficepro.fr/box-office-annuel-190-millions-entrees-france-2026/",
+          "Boxoffice Pro, 30 décembre 2026"
+        ],
+        [
+          "Box-office annuel : la FNCF salue le rôle essentiel des salles et du CNC",
+          "https://www.boxofficepro.fr/box-office-annuel-la-fncf-salue-le-role-essentiel-des-salles-et-du-cnc/",
+          "Boxoffice Pro, 30 décembre 2026"
+        ],
+        [
+          "Près de 190 millions d'entrées au cinéma en 2026, dont 20 millions en août",
+          "https://www.economiematin.fr/cinema-190-millions-entrees-2026-aout",
+          "Économie Matin, 30 décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Marius GIRE",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/a-person-sitting-in-a-chair-in-front-of-a-projection-screen-VuN3x0cKC4I",
+        "alt": "Un spectateur vu de dos, les mains croisées derrière la tête, seul face à un écran de cinéma encore vide",
+        "legende": "Les salles ont retrouvé du monde en 2026, surtout en été. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
       "heure": "16:51",
       "slug": "taxe-logement-vacant-residence-secondaire-1er-janvier-2027",
       "sujet": "Logement",
@@ -1510,7 +1626,7 @@
         "Additionnés, les dix premiers films ont attiré 3,3 millions de personnes, 22 % de moins que la semaine d'avant. Boxoffice Pro y voit le plus faible total depuis la pandémie pour ce week-end précis, une semaine après son plus haut. C'est aussi la première fois depuis 2022 que le dernier week-end de l'année fait moins bien que le précédent.",
         "Ce trou d'air n'efface pas l'année. [Dès la fin de novembre, 2026 avait dépassé tout 2025](nq:chiffres/cinema-2026-depasse-deja-2025.html), avec 165,55 millions d'entrées contre 156,2 millions, d'après le Centre national du cinéma. Les films américains ont repris 42 % des billets, les films français 41,3 %.",
         "Le grand écran garde donc un atout face aux plateformes, qui doivent composer avec [un public le téléphone à la main, le sujet d'un épisode de notre podcast](nq:podcast/netflix-nous-prend-il-pour-des-idiots.html).",
-        "Reste une barre à franchir : les 181,5 millions d'entrées de 2024. Il fallait pour cela près de 16 millions de billets en décembre. L'an dernier, le mois en avait compté environ 21 millions. Le Centre national du cinéma n'a pas encore donné son estimation."
+        "Restait une barre à franchir, l'année 2024. C'est fait : le Centre national du cinéma a annoncé mercredi 30 décembre [une fréquentation de 189,8 millions d'entrées pour 2026](nq:actus/frequentation-cinema-2026-190-millions-entrees.html), 2,5 % au-dessus de 2024. Décembre, lui, finit au même niveau que l'an dernier."
       ],
       "infographie": {
         "type": "mot",
@@ -1540,6 +1656,11 @@
           "Avec plus de 165 millions d'entrées fin novembre, la fréquentation dépasse déjà celle de l'année 2025",
           "https://www.cnc.fr/professionnels/communiques-de-presse/avec-plus-de-165-millions-dentree-fin-novembre-la-frequentation-depasse-deja-celle-de-lannee-2025_2711476",
           "CNC, 2 décembre 2026"
+        ],
+        [
+          "Avec 190 millions d'entrées dans les salles françaises, l'année 2026 marque une reprise de la fréquentation",
+          "https://www.cnc.fr/professionnels/communiques-de-presse/avec-190-millions-dentrees-dans-les-salles-francaises-lannee-2026-marque-une-reprise-de-la-frequentation-qui-setablit-au-plus-haut-depuis-2019_2726629",
+          "CNC, 30 décembre 2026"
         ]
       ],
       "photo": {
@@ -1548,7 +1669,8 @@
         "page": "https://unsplash.com/photos/empty-red-cinema-seats-in-theater-rPwcQk7v-Yo",
         "alt": "Des rangées de fauteuils de cinéma rouges, vides, dans la pénombre",
         "legende": "Une salle de cinéma à Shanghai. Photo d'illustration."
-      }
+      },
+      "maj": "2026-12-30 16:58"
     },
     {
       "date": "2026-12-28",
