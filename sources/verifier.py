@@ -21,7 +21,8 @@ for p in pages:
         if re.fullmatch(r'(\.\./|\./|/)*index\.html(#.*)?', u): faute('lien vers index.html au lieu de la racine :', p)
         c = os.path.normpath(os.path.join(os.path.dirname(p), u))
         if c == '.': continue  # l'accueil, à la racine du site
-        if c not in connus: faute('lien cassé :', p, '->', u)
+        if c.endswith('.html'): faute('adresse avec .html (le site écrit ses liens sans) :', p, '->', u)
+        if c not in connus and c + '.html' not in connus: faute('lien cassé :', p, '->', u)
     for j in re.findall(r'ld\+json">(.*?)</script>', h, re.S): json.loads(j)
 for t, L in titres.items():
     if len(L) > 1: faute('même titre de page :', t, L)

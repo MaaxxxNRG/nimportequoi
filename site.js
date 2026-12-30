@@ -2,9 +2,10 @@
 {
   const $ = i => document.getElementById(i), h = document.documentElement, R = document.body.dataset.racine;
   const iso = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(t), AUJ = iso(Date.now()), HIER = iso(Date.now() - 864e5);
-  // L'accueil n'a qu'une adresse, la racine du site. Dans l'aperçu Claude, la racine n'existe pas : les liens y visent index.html.
-  if (!/(^|\.)nimporte-quoi\.fr$/.test(location.hostname)) document.querySelectorAll('a[href="./"],a[href="../"]').forEach(a => a.setAttribute('href', R + 'index.html'));
-  else if (/\/index\.html$/.test(location.pathname)) history.replaceState(history.state, '', location.pathname.slice(0, -10) + location.search + location.hash);
+  // Une seule adresse par page, sans « .html », et la racine pour l'accueil. L'aperçu Claude ne connaît que les noms de fichiers : les liens y retrouvent leur extension.
+  const PUBLIC = /(^|\.)nimporte-quoi\.fr$/.test(location.hostname);
+  if (!PUBLIC) document.querySelectorAll('a[href]').forEach(a => { const u = a.getAttribute('href'), [c, x] = u.split('#'); if (!c || /^[a-z]+:|^\/\//.test(u)) return; if (/^(\.\.?\/)+$/.test(c)) a.setAttribute('href', R + 'index.html' + (x ? '#' + x : '')); else if (!/\.[a-z]+$/.test(c)) a.setAttribute('href', c + '.html' + (x ? '#' + x : '')); });
+  else if (/\.html$/.test(location.pathname)) history.replaceState(history.state, '', location.pathname.replace(/(index)?\.html$/, '') + location.search + location.hash);
   const maj = s => s[0].toUpperCase() + s.slice(1), dit = (d, o) => { const [a, m, j] = d.split('-').map(Number); return maj(new Date(a, m - 1, j).toLocaleDateString('fr-FR', o)); };
   document.querySelectorAll('time[data-d]').forEach(t => { if (t.dateTime === AUJ) t.textContent = "Aujourd'hui"; else if (t.dateTime === HIER) t.textContent = 'Hier'; });
   document.querySelectorAll('[data-h]').forEach(t => { if (t.dataset.h === HIER) t.textContent = 'Hier'; });
@@ -16,7 +17,7 @@
   M.onclick = () => ouvre(M.getAttribute('aria-expanded') !== 'true');
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && M.getAttribute('aria-expanded') === 'true') { ouvre(false); M.focus(); } });
   document.addEventListener('click', e => { if (!e.target.closest('header.nav')) ouvre(false); });
-  document.querySelectorAll('.hasard').forEach(b => b.onclick = () => { const L = (window.PAGES || []).filter(p => !location.pathname.endsWith(p)); location.href = R + L[Math.random() * L.length | 0]; });
+  document.querySelectorAll('.hasard').forEach(b => b.onclick = () => { const L = (window.PAGES || []).map(p => PUBLIC ? p.replace(/\.html$/, '') : p).filter(p => !location.pathname.endsWith(p)); location.href = R + L[Math.random() * L.length | 0]; });
 
   document.querySelector('.niv')?.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; document.querySelectorAll('.niv button').forEach(o => { const on = o === b; o.setAttribute('aria-pressed', on); $('n-' + o.dataset.n).hidden = document.querySelector(`[data-som="${o.dataset.n}"]`).hidden = !on; }); });
   document.querySelector('.som')?.addEventListener('click', e => { const b = e.target.closest('[data-sec]'); if (b) document.querySelectorAll('.texte:not([hidden]) h2')[b.dataset.sec].scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });

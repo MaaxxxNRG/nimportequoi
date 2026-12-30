@@ -81,6 +81,7 @@ Le site doit se lire de page en page, d'un format à l'autre. `node construire.m
 - `pages-du-site.txt` signale les pages « SANS ENCART », et `verifier.py` bloque les pages du dernier jour qui n'en ont pas, les adresses inconnues et les accroches trop longues.
 
 - **L'accueil** : toujours la racine (`./`, `../`), jamais `index.html`, sinon Google voit deux adresses pour la même page. `site.js` s'occupe du cas de l'aperçu Claude.
+- **Adresses sans « .html »** (demande de Max, 30 décembre 2026) : les fichiers gardent leur nom en .html, mais toutes les adresses du site (liens, adresse canonique, plans du site, flux, llms.txt) s'écrivent sans. `construire.mjs` les raccourcit tout seul et `verifier.py` bloque les oublis. Dans les sources (`nq:savoirs/xxx.html`, encarts, liens, themes), on continue d'écrire .html. Pour partager une page : https://nimporte-quoi.fr/actus/xxx, sans .html.
 
 ## 9. Écrire un savoir
 - Vulgariser la recherche : travaux publiés (revues à comité de lecture, thèses, méta-analyses, ouvrages universitaires, CNRS, Inserm, Muséum, NASA ; pour l'histoire, la langue ou les arts : Persée, Cairn, OpenEdition, HAL). La presse ne sert qu'en complément. Dire qui a cherché quoi, comment, ce qu'on a trouvé, les limites et les débats.
