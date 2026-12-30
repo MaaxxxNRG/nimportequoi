@@ -1,6 +1,40 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'sablier', date: '2026-12-30', nom: 'Le sablier', couleur: '#8fd6c4', duree: 16,
+  seo: "Comment marche un sablier ? Le mécanisme en 3D",
+  question: "Pourquoi un sablier presque vide coule-t-il aussi vite qu'un sablier plein ?",
+  court: "Parce que le sable n'est pas de l'eau. Dans un tonneau percé, plus il reste d'eau, plus elle jaillit vite. Dans un sablier, seuls les grains tout proches du col se laissent tomber. Ceux du dessus peuvent être mille ou un million, ils attendent leur tour.",
+  etapes: [
+    { t: 0, titre: "Tout le temps est en haut", txt: "Tu viens de retourner le sablier. Le sable remplit l'ampoule du haut, au-dessus d'un col à peine plus large que quelques grains." },
+    { t: .22, titre: "Le col fait la loi", txt: "Juste au-dessus du trou, en bleu, les grains perdent leurs appuis et tombent. Le débit dépend de la largeur du col et de la taille des grains, pas du sable empilé plus haut.", vue: { c: [0, .15, 0], z: .3, d: [.3, .2, 1] } },
+    { t: .5, titre: "Un entonnoir se creuse", txt: "La moitié du temps, la moitié du sable. En haut, la surface se creuse au milieu. En bas, un cône pousse, toujours avec la même pente." },
+    { t: .85, titre: "Il se vide, mais ne ralentit pas", txt: "Il ne reste qu'un fond de sable et le filet n'a pas faibli. Un seau d'eau percé, lui, ne laisserait déjà plus couler qu'un petit jet.", vue: { c: [0, .3, 0], z: .5, d: [.3, .2, 1] } },
+    { t: 1, titre: "Tu le retournes, et ça repart", txt: "Le dernier grain est passé. Ni ressort, ni pile : tu remontes ce moteur en le mettant la tête en bas." },
+  ],
+  texte: [
+    ["Les grains se tiennent entre eux", "Dans l'eau, le poids de tout ce qui est au-dessus pousse vers le trou. Dans le sable, les grains s'appuient les uns sur les autres et sur le verre, qui porte une partie de la charge. On a longtemps cru que cela suffisait à tout expliquer. En 2010, une équipe de physiciens a voulu vérifier : elle a appuyé plus fort sur des disques qui s'écoulaient par une ouverture. Le débit n'a pas bougé. C'est ce qui se passe au ras du trou qui compte."],
+    ["Le col ne doit pas être trop étroit", "Le sable doit passer sans se coincer. Pour un écoulement bien régulier, l'ouverture doit mesurer plus de cinq grains de large, environ. Plus étroit, les grains risquent de former une voûte et de tout bloquer. Il faut aussi un sable bien sec : dans les anciens sabliers, on scellait la jonction des deux ampoules à la cire pour le protéger de l'humidité."],
+    ["Le débit augmente un peu à la fin", "En regardant de très près, des chercheurs ont vu le débit augmenter un peu quand le réservoir se vide. L'air entraîné entre les grains y serait pour quelque chose. À l'œil, tu ne verras rien. Le sablier mesure donc bien une durée, mais il ne donne pas l'heure. Pour ça, il a fallu des horloges. Notre modèle a un verre opaque, un col et des grains grossis, pour que tu voies ce qui s'y passe."],
+  ],
+  pieces: {
+    verre: ["Ampoules", "Deux poires de verre soufflé, tête-bêche. Leur pente guide le sable jusqu'au dernier grain."],
+    bague: ["Bague", "Elle entoure le col, l'endroit le plus fragile. Autrefois, on y joignait deux ampoules séparées."],
+    reserve: ["Sable à passer", "Le temps qui reste. Sa surface se creuse au milieu, car les grains du centre partent les premiers."],
+    zone: ["Zone de chute", "Une petite coupole de grains, large comme le col. Ici, ils se lâchent et tombent."],
+    filet: ["Filet de sable", "Il garde le même débit du début à la fin, ou presque."],
+    tas: ["Tas", "Le temps écoulé. Quand la pente devient trop raide, une petite avalanche la remet d'aplomb."],
+    plateaux: ["Plateaux", "Deux socles identiques : le sablier tient debout dans les deux sens."],
+    montants: ["Montants", "Trois colonnes de bois qui protègent le verre."],
+  },
+  sources: [
+    ["Aguirre et coll., Pressure independence of granular flow through an aperture (2010)", "https://arxiv.org/pdf/1005.2884"],
+    ["Flow in an hourglass: particle friction and stiffness matter (2021)", "https://arxiv.org/pdf/2104.08186"],
+    ["Koivisto et Durian, The sands of time run faster near the end (2016)", "https://ar5iv.arxiv.org/html/1602.05627"],
+    ["École normale supérieure de Lyon, Musée des cadrans : le sablier", "https://www.ens-lyon.fr/RELIE/Cadrans/Musee/Pages/PagesVi/MuSable2.htm"],
+  ],
+},
+{
   id: 'bouchon-champagne', date: '2026-12-29', nom: 'Le bouchon de champagne', couleur: '#a9d8ff', duree: 14,
   seo: "Comment marche un bouchon de champagne ? Vue en 3D",
   question: "Pourquoi est-il impossible de remettre un bouchon de champagne ?",

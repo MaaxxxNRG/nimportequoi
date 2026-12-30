@@ -1,4 +1,8 @@
 {
+ "objets/le-sablier.html": [
+  ["savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html", "Mesurer le temps est une chose. Le ranger dans un calendrier a coûté dix jours à l'Europe."],
+  ["savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html", "D'autres grains minuscules, ceux du café, se déplacent aussi d'une drôle de façon."]
+ ],
  "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html": [
   ["actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html", "Un départ de l'entreprise pose aussi la question du chômage : les règles viennent de changer."],
   ["chiffres/smic-476-de-moins-qu-en-allemagne.html", "Ce que gagne un salarié au salaire minimum, des deux côtés du Rhin."]
@@ -289,7 +293,8 @@
   ["savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html", "La cuisine cache d'autres réactions chimiques."]
  ],
  "savoirs/pourquoi-une-goutte-de-cafe-seche-en-anneau.html": [
-  ["objets/la-cafetiere-italienne.html", "Avant la tache, il y a la cafetière : à démonter en 3D."]
+  ["objets/la-cafetiere-italienne.html", "Avant la tache, il y a la cafetière : à démonter en 3D."],
+  ["objets/le-sablier.html", "Des grains au sec se comportent encore autrement : dans un sablier, ils coulent toujours au même rythme."]
  ],
  "savoirs/les-vikings-n-ont-jamais-porte-de-casque-a-cornes.html": [
   ["podcast/non-coca-cola-n-a-pas-invente-le-pere-noel.html", "Le Père Noël a lui aussi droit à sa fausse histoire de costume."]
@@ -343,7 +348,8 @@
   ["savoirs/les-six-degres-de-separation.html", "Une autre expérience dont on a surtout retenu le slogan."]
  ],
  "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html": [
-  ["savoirs/nos-ancetres-dormaient-ils-en-deux-fois.html", "Le temps de nos ancêtres réserve d'autres surprises, la nuit."]
+  ["savoirs/nos-ancetres-dormaient-ils-en-deux-fois.html", "Le temps de nos ancêtres réserve d'autres surprises, la nuit."],
+  ["objets/le-sablier.html", "Avant les horloges, on mesurait déjà une durée avec du sable et un peu de verre."]
  ],
  "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html": [
   ["chiffres/noel-22-de-bebes-en-moins.html", "Dans la réalité, tous les jours de naissance ne se valent pas."]
@@ -373,5 +379,8 @@
  ],
  "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html": [
   ["chiffres/le-chomage-remonte-dans-la-zone-euro.html", "En octobre 2026, le taux de chômage français dépassait la moyenne de la zone euro."]
+ ],
+ "savoirs/l-eau-gazeuse-pique-la-langue.html": [
+  ["objets/le-bouchon-de-champagne.html", "Le même gaz, enfermé sous pression, peut chasser un bouchon d'un seul coup."]
  ]
 }
