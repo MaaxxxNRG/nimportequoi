@@ -244,8 +244,8 @@ footer p.grosse{text-wrap:balance}.sec>header .hasard{align-self:auto}.sec>heade
 #volet .hasard{margin-left:auto;font-weight:400;font-size:16px}#volet .hasard .ico{width:17px;height:17px}.bref{display:none}
 .loupe{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:0 -12px 0 -16px}.loupe svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.4}#menu{display:none}
 @media(hover:hover){#nav a:hover{box-shadow:0 2px 0 var(--fi,var(--f,var(--encre)))}}
-@media(max-width:1330px){#nav{gap:18px}.nav .large{gap:20px}#volet .hasard{font-size:0;gap:0;padding:0 8px}#volet .hasard .ico{width:20px;height:20px}}
-@media(max-width:1080px){.long{display:none}.bref{display:inline}}
+
+
 @media(max-width:900px){:root{--h:64px}.logo{font-size:36px}.nav .large{gap:0;justify-content:flex-end}.logo{margin-right:auto}.loupe{margin:0}#menu{display:block;font-weight:500;font-size:16px;line-height:44px;padding:0 0 0 10px;min-width:64px;text-align:right}
 #volet{display:none;position:absolute;left:0;right:0;top:100%;background:var(--fond);border-bottom:1px solid var(--trait);padding:4px var(--g) 18px;box-shadow:0 18px 24px -18px #0003}.nav:has(#menu[aria-expanded=true]) #volet{display:block}#nav{display:grid;gap:0}#nav a{font:400 30px/56px var(--titre);gap:12px;border-bottom:1px solid var(--trait);box-shadow:none!important}#nav .ico{width:22px;height:22px}#nav a[aria-current]{color:var(--mot)}.long{display:inline}.bref{display:none}#volet .hasard{font-size:17px;font-weight:600;gap:9px;padding:0;margin-top:10px}}
 /* Arrondis et traits */
@@ -325,4 +325,7 @@ footer{background:var(--pied);color:var(--encre);border-top:0;margin-top:72px}fo
 @media(max-width:560px){.champs{grid-template-columns:minmax(0,1fr)}}
 .saut{display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:600;line-height:44px}.saut a{text-underline-offset:5px;text-decoration-color:#8a68e0;text-decoration-thickness:2px}.dossier h2{scroll-margin-top:calc(var(--h) + 19px)}.dossier .rub{display:none}.sec:has(#s-toolbox) .rub{display:none}
 .autres{columns:3 300px;column-gap:32px;margin-top:26px}.autres li{break-inside:avoid;border-top:1px solid var(--trait)}.autres a{display:block;padding:11px 0;line-height:1.35;text-decoration:none}@media(hover:hover){.autres a:hover{text-decoration:underline;text-underline-offset:4px}}
-@media(min-width:1081px) and (max-width:1240px){.long{display:none}.bref{display:inline}}@media(min-width:901px) and (max-width:1040px){#nav .ico{display:none}}
+/* Menu sur ordinateur : noms courts partout, bouton au hasard sans texte quand la place manque. Les noms complets restent dans le menu du téléphone */
+@media(min-width:901px){.nav .long{display:none}.nav .bref{display:inline}.nav .logo{font-size:42px}.nav .large{gap:26px}#volet{gap:20px;min-width:0}#nav{gap:20px;flex:none}#nav a{font-size:15px;gap:6px}#nav .ico{width:16px;height:16px}#volet .hasard{flex:none;font-size:15px;white-space:nowrap}}
+@media(min-width:901px) and (max-width:1200px){#volet .hasard{font-size:0;gap:0;padding:0 8px}.nav .large{gap:20px}#volet{gap:10px}#nav{gap:18px}}
+@media(min-width:901px) and (max-width:1060px){#nav .ico{display:none}}
