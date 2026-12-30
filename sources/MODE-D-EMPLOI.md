@@ -3,7 +3,7 @@
 Tout le site se refabrique à partir d'`atelier.json` (sources, en base64) et des fichiers de données.
 
 ## 1. Préparer le dossier
-`atelier/atelier.json` contient `construire.mjs`, `mini.mjs`, `textes.js`, `planche.html`, `style.css`, `site.js`, `couvertures.py`, `vignette.py`, `verifier.py`, `partage.py`, `chiffres-urls.json`, `liens.json`, `titres.json`, `relire.py`, `titre.ttf` et ce fichier. À déplier dans un dossier vide. À côté, il faut aussi `actus.json`, `data.js`, `podcast.js`, `podcast-infos.js`, `savoirs.json` et `empreintes.json` (= `atelier/empreintes.json`, l'état du site en ligne).
+`atelier/atelier.json` contient `construire.mjs`, `mini.mjs`, `textes.js`, `planche.html`, `style.css`, `site.js`, `couvertures.py`, `vignette.py`, `verifier.py`, `partage.py`, `liens.json`, `titres.json`, `relire.py`, `titre.ttf` et ce fichier. À déplier dans un dossier vide. À côté, il faut aussi `actus.json`, `data.js`, `podcast.js`, `podcast-infos.js`, `savoirs.json` et `empreintes.json` (= `atelier/empreintes.json`, l'état du site en ligne).
 
 ## 2. Commandes
 - `python3 couvertures.py` : photos de Une et infographies (demande Pillow).
@@ -33,17 +33,15 @@ Dix sujets : Économie, Logement, Emploi, Politique, Société, Santé, Sciences
 - Chiffre Datactu, épisode, objet Explained, ou savoir dont le domaine est autre : ajoute la page dans `themes.json`, par exemple "objets/la-serrure.html": "logement". Pose-toi la question pour chaque nouvelle page. Valeurs : economie, logement, emploi, politique, societe, sante, sciences, nature, histoire, culture.
 
 ## 4. L'adresse publique
-Elle est écrite en haut de `construire.mjs` (`BASE`) : adresses canoniques, robots.txt, sitemap.xml, plan Google Actualités (sitemap-actus.xml, 48 heures) et flux RSS en dépendent. Le jour où le site change de domaine, changer cette seule ligne.
-
-Attention : hébergé dans un sous-dossier de github.io, `robots.txt` n'est pas lu par Google (il ne compte qu'à la racine d'un domaine). Les plans du site se déclarent dans la Search Console.
+https://nimporte-quoi.fr (depuis le 31 décembre 2026 ; avant : maaxxxnrg.github.io/nimportequoi, qui redirige tout seul). Elle est écrite en haut de `construire.mjs` (`BASE`). Le fichier `CNAME`, à la racine du dépôt, relie le site au domaine : ne le supprime et ne le modifie jamais. datactu.fr n'est plus un site : chacune de ses pages renvoie vers la page correspondante ici. Ne publie plus rien dans le dépôt datactu.
 
 ## 5. Référencement : ce qu'il faut remplir chaque jour
 - **Savoir** : ajouter `seo` juste après `titre`, le titre court pour Google (20 à 62 signes) avec les mots que les gens tapent, souvent une question : « Pourquoi les doigts se fripent dans l'eau ». Le `titre` affiché est une phrase complète. Si le chapô ne contient pas une ou deux phrases entières de 70 à 160 signes à son début, ajoute `desc`, la description pour Google.
 - **Objet Explained** : ajouter `seo: "Comment marche un … ? Le mécanisme en 3D",` juste avant `question` dans la fiche de `textes.js`.
-- **Titre du chiffre** : les titres de Datactu sont souvent abrégés (« Grippe : 43 % des seniors pas vaccinés »). Chaque jour, ajoute dans `titres.json`, sous `chiffres` et la date, un `titre` en phrase complète qui garde le même chiffre et le même sens (« Grippe : 43 % des seniors n'étaient pas vaccinés l'hiver dernier », 65 signes au plus), et `inter` {"intertitre d'origine": "intertitre complet"} si un intertitre est bancal. Ne modifie jamais data.js. Même chose pour un épisode sous `podcast` et son numéro (`desc`, 70 à 160 signes).
-- **Datactu** : copier `chiffre/urls.json` du dépôt datactu sous le nom `chiffres-urls.json`, en même temps que `podcast.js`. Les pages « chiffres » désignent ainsi leur original sur datactu.fr (canonical) et restent hors du plan du site, pour que les deux sites ne se concurrencent pas.
+- **Chiffre Datactu** : section 15. Tu l'écris toi-même ; son titre pour Google va dans `titres.json`, sous `chiffres` et la date, champ `seo`.
+- **Épisode** : `desc` (70 à 160 signes) dans `titres.json`, sous `podcast` et son numéro.
 - Une adresse de page ne change jamais. `maj` ne sert qu'à une vraie correction.
-- Dans le dépôt, `sources/` contient aussi `partage.py`, `chiffres-urls.json`, `liens.json`, `titres.json` et `relire.py` : copie-les avec les autres sources.
+- Dans le dépôt, `sources/` contient aussi `partage.py`, `liens.json`, `titres.json` et `relire.py` : copie-les avec les autres sources.
 Tout le reste est automatique : descriptions, données structurées, fil d'Ariane, images de partage (`partage.py`, lancé par `construire.mjs`), plan du site, page 404, llms.txt.
 
 ## 6. Fichiers réservés à GitHub
@@ -68,7 +66,7 @@ Max est journaliste et signe ces articles : ils doivent se lire comme un papier 
 Le site doit se lire de page en page, d'un format à l'autre. `node construire.mjs` écrit `pages-du-site.txt` : toutes les pages, leur format, leur thème et leur nombre de liens. Lance-le une première fois avant d'écrire, et choisis dans cette liste.
 - **Actualité** : un à trois liens internes dans le corps, vers une autre actu ou, mieux, un autre format (chiffre Datactu, savoir, objet, épisode). Le lien se pose sur des mots de la phrase qui annoncent ce qu'on va lire : « [tomates et courgettes ont pris 24 % en un an](nq:chiffres/…) ». Ouvre la page visée avant de la citer : le chiffre doit être exact, avec sa date.
 - **Savoir** : un ou deux liens dans `detaille` ou `analyse`, même syntaxe. **Explained** : un lien dans `texte` si un sujet s'y prête.
-- **Datactu et podcast** : leurs textes viennent d'ailleurs et ne se modifient pas. Pour eux, ajoute des paires dans `liens.json` : ["chiffres/xxx.html", "savoirs/yyy.html"].
+- **Datactu et podcast** : pas de lien dans leur texte. Pour eux, ajoute des paires dans `liens.json` : ["chiffres/xxx.html", "savoirs/yyy.html"].
 - `liens.json` sert aussi à toutes les autres pages : chaque jour, une à trois paires pour chaque nouvelle page, et une pour une ancienne page marquée « 0 lien(s) ». Un lien vaut dans les deux sens et passe en tête de « À lire aussi ».
 - Pertinence d'abord : même sujet, même mécanisme, même idée reçue, ou une suite logique pour le lecteur. Un simple mot en commun ne suffit pas. Rien de pertinent ? Pas de lien. Jamais vers une page datée du futur, ni de clin d'œil léger dans un article grave.
 
@@ -136,3 +134,46 @@ Tout est fabriqué par construire.mjs (fonction accueil) et style.css : il n'y a
 - Jamais deux articles sur la même recherche, le même jour ni la même semaine. Si un sujet du matin a évolué, on complète l'article en ligne et on remplit `maj` : on n'en écrit pas un deuxième.
 - Varier : 3 thèmes différents par édition, et pas plus de 3 articles du même thème dans la journée.
 - Les nouveaux articles vont en tête de actus.json, avec leur heure réelle. L'accueil met les 3 plus récents en avant, les autres passent dans « L'actu des derniers jours ».
+
+## 15. Écrire le chiffre Datactu
+Depuis le 31 décembre 2026, Datactu n'a plus son propre site : le chiffre du jour s'écrit ici, dans `data.js`, chaque matin, avant tout le reste (Max poste le carrousel avant 7 h).
+
+**Ligne éditoriale.** Un chiffre tiré d'une base de données publique, sur la France ou le monde, proche du quotidien des gens et qui fait réagir : prix, salaires, logement, transports, travail, santé, école, argent, loisirs, sécurité, couple, comparaisons avec nos voisins. Il parle à tout le monde sans explication. Jamais un sujet déjà dans data.js ; un thème différent de la veille.
+- **Un jour sur deux environ, l'actualité ou une recherche du moment** : actu des dernières 24 à 48 heures, Google Trends, calendrier (fêtes, soldes, impôts, hausses du 1er du mois). Cherche le chiffre officiel derrière l'info. Titre et premier intertitre reprennent les mots que les gens tapent. Pas de fait divers, pas de drame, rien qui pointe du doigt une personne ou un groupe. Si une actu du jour traite le même sujet, les deux pages ne visent pas la même recherche et se renvoient l'une à l'autre.
+- **L'angle** : le chiffre qui surprend, contredit une idée reçue ou compare. Accrocheur oui, trompeur jamais : pas de « record » ni de « jamais vu » sans vérification, pas de raccourci qui change le sens.
+- **Deux fois par semaine environ**, compare à l'année d'avant et à 5 ou 10 ans avant. Les écarts se calculent en code.
+- **Varie les graphiques** : une répartition en `parts`, une évolution en `line` ou `duel`, des territoires en `map` (la grande majorité renseignés), un classement en `bars` ou `strip`, plusieurs dates en `panels`.
+- **Politique** : une fois par semaine au plus hors actualité, strictement neutre, mêmes mots pour chaque camp ; pour un scrutin, date, intitulé exact, numéro et lien officiel.
+- **Sources** : Insee, Dares, Drees, Santé publique France, SSMSI, ONISR, SNCF, RATP, Banque de France, data.gouv.fr, Ademe, RTE, CRE, CNC, Arcom, Ined, Cnaf, Unédic, Eurostat, OCDE, Banque mondiale, Our World in Data, ONU, Assemblée nationale, Cour des comptes… Chaque chiffre affiché est confirmé par deux sources fiables, dont la source officielle. Rien d'inventé ni d'estimé. Une valeur ne se confirme pas ? Change de sujet.
+- **Vocabulaire** : jamais « métropole », « métropolitain » ni « France métropolitaine » pour la France, même si la source le dit. Écris « l'Hexagone » ou « France hexagonale ». Exceptions : une URL, le nom officiel d'une collectivité. Cherche « métropol » et « metropol » avant de publier.
+
+**L'entrée**, EN PREMIER dans `window.DAYS`, même structure que les autres (mais pas le style des anciens titres, souvent télégraphiques) : date, slug, kind, theme, field, src [source, jeu de données], title, lede, card, ig, data, prose, sources (4 à 6 {t, u, d}), caveat (limites et méthode, une ou deux phrases).
+- `slug` : l'adresse, 3 à 8 mots sans accents, avec les mots cherchés. Définitive. Pas déjà prise.
+- `title` : une phrase complète, sujet et verbe conjugué, 48 signes au plus (au-delà, elle déborde de la première slide) : « Le prix du gaz a augmenté de 57 % en un an ». Refusés : « Prix du gaz, +57 % en un an », « Grippe : 43 % des seniors pas vaccinés ». Espace insécable (U+00A0) entre un nombre et son unité.
+- `lede` : une phrase complète de 14 mots au plus, qui apporte autre chose que le titre. `card` : titre court pour les archives.
+- `prose`, 450 à 650 mots : 3 intertitres {h: "…"}, chacun suivi de 2 ou 3 paragraphes, 8 paragraphes au total. Les intertitres sont de vraies questions complètes, 12 mots au plus, qui nomment leur sujet (« Pourquoi le prix du gaz a-t-il autant augmenté ? », jamais « Et ailleurs ? »). Dans l'ordre : le fait et ce qu'il représente au quotidien ; l'évolution ; ce qui l'explique d'après les sources ; une comparaison ; ce que le chiffre ne dit pas.
+- `ig` = {ro: [[valeur, libellé] × 3], chartCaption, big (court et percutant), bigLabel, why (2 phrases, 40 mots environ)}. bigLabel est une phrase complète qui nomme son sujet et se comprend sans le chiffre. chartCaption ne décrit que ce que le graphique montre.
+- `field` = [jour, nuit] : Société ["#ff6a3d","#8a2a12"], Transports ["#ffd23f","#6e5600"], Travail ["#8fd3ff","#14435f"], Environnement ["#7ee08a","#1d5b2a"], Économie ["#c9a7ff","#3d2470"], Santé ["#ff9ec4","#6d1d42"], Éducation ["#ffb547","#6b3a00"], Culture ["#5fe0d2","#0e5049"], Logement ["#ffa38f","#6e2418"], Sport ["#b8f25c","#3b5a0c"], Politique ["#a9b8ff","#232f6b"], Monde ["#ffe08a","#5e4a08"].
+- Aucun chevron < ou > dans les textes. Liens en https.
+
+**Les formats** (`kind`) :
+- `duel`, deux séries annuelles continues : {start, a:[…], b:[…], aName, bName, diffName, note, prov?, break?, breakNote?}.
+- `bars`, deux valeurs par ligne, 10 lignes au plus : {unit, unitShort, legend:[tête, autres], extra?:{v,l}, years:[l1, l2], rows:[[nom, val1, val2]…]}. val2 en plein, val1 en pointillé.
+- `strip`, positions sur un axe : {unit, unitShort, years, min, max, focus:[4 noms], highlight, readout:[3 noms], avg:[v1, v2], avgLabel, othersLabel, rows:[[nom, v1|null, v2]…]}.
+- `panels`, un graphique par date, 2 à 4 : {unit, unitShort, totalLabel?, panels:[{label, sub?, note?, rows:[[nom, valeur|null]…]}…]}. Mêmes lignes partout, 8 au plus, noms de 24 signes au plus. totalLabel seulement si la somme a un sens, sinon "Somme des lignes" et une phrase dans caveat.
+- `parts`, un tout en 3 à 8 parts : {unit, unitShort, parts:[[nom, valeur]…], center?:{v (8 signes au plus), l}, note?}.
+- `line`, 1 à 4 séries : {unit, unitShort, x:[…], series:[{name (20 signes au plus), v:[…|null]}…], zero?, note?}.
+- `map` : {geo:"fr_reg"|"fr_dep"|"monde", unit, unitShort, values:{code: valeur}, scale?:"seq"|"div", mid?, highlight?, names?, high?, low?, note?}. Codes Insee (régions 11, 24, 27, 28, 32, 44, 52, 53, 75, 76, 84, 93, 94 ; départements "01"…"95", "2A", "2B") ou ISO à 3 lettres, présents dans geo.js. Les outre-mer ne sont pas dessinés : cite leurs valeurs dans le texte.
+- `bilan`, le 30 et le 31 décembre seulement, à la place du chiffre ordinaire : le 30 les bonnes nouvelles de l'année, le 31 les mauvaises. Huit chiffres sur huit sujets, dont un ou deux sur le monde, chacun une évolution mesurée et confirmée par deux sources. « Bonne » ou « mauvaise » est un constat que tout le monde partage : écarte ce qui relève du débat politique. theme "Bilan AAAA", src ["Bilan AAAA", "8 chiffres de l'année"], field ["#7ee08a","#1d5b2a"] le 30 et ["#ff6a3d","#8a2a12"] le 31. data = {tone:"pos"|"neg", year:"AAAA", items:[8 × {v (10 signes au plus), dir:"up"|"down" (le sens du chiffre), w (40 signes au plus), d (une phrase de 15 à 30 mots avec les valeurs et la période), s (source courte), u (lien officiel)}]}. ig.ro : 3 des 8 chiffres ; ig.chartCaption "". prose : introduction de 2 paragraphes, puis pour chaque chiffre un intertitre en phrase complète et un paragraphe de 60 à 90 mots, puis une conclusion ; 750 à 1 000 mots. Au moins 8 sources. caveat : les années de référence diffèrent.
+
+**Autour de l'entrée** : dans `titres.json`, sous `chiffres` et la date, `seo` (50 à 60 signes, la recherche au début : « Prix du passe Navigo 2027 : 93,40 € par mois ») et, si lede + le début du texte ne donnent pas une description de 70 à 160 signes en phrases entières, `desc`. Un ou deux encarts et des liens : section 8.
+
+**Contrôle en code** : data.js se charge ; tous les champs sont là ; séries de même longueur ; codes présents dans geo.js ; title 48 au plus, mots et paragraphes de prose comptés ; slug libre. Puis `python3 reseaux/reseaux.py <date> --controle` : regarde avec Read la slide 1 et la slide du graphique. Rien de coupé, titre sur 4 lignes au plus. Sinon, corrige data.js maintenant : la tâche des réseaux n'y touchera pas.
+
+## 16. Les visuels pour les réseaux
+Une tâche à part les prépare chaque matin, après l'édition. Elle ne publie rien : Max poste lui-même, pour ajouter une musique. L'édition n'a rien à faire de plus.
+- `python3 reseaux/reseaux.py AAAA-MM-JJ` lit data.js, savoirs.json, textes.js et objet3d/, et écrit dans `ig/AAAA-MM-JJ/` trois carrousels en 1080 × 1350 : Datactu (`slide-1.jpg`…, `story.jpg`, PDF), le savoir (`savoir-1.jpg` à `savoir-4.jpg` : le chiffre et le titre, `court` en deux slides, les sources) et Explained (`explained-1.jpg` à `explained-4.jpg` : la question, puis les étapes avec le modèle 3D rendu à chaque moment).
+- `python3 reseaux/deposer.py legendes.txt ig/AAAA-MM-JJ jours.json depot` contrôle les six légendes (longueurs, accroches, hashtags, phrases coupées) et prépare le dépôt du jour dans l'artefact privé « Réseaux sociaux » (slug 7dca4bc5-7c40-45bc-8546-74adda96efde) : images, légendes à copier, cases « posté ». 30 jours y sont gardés. Sa page est `reseaux/artefact.html`.
+- Pour que les slides restent lisibles : `court` d'un savoir commence par une phrase de 105 signes au plus quand c'est naturel ; un objet a 4 ou 5 étapes, titre de 40 signes au plus, texte de 200 signes au plus.
+- Le dossier `reseaux/` vit seulement dans le dépôt GitHub (`sources/reseaux/`), pas dans l'artefact du site. Les images des posts ne vont ni dans le dépôt, ni sur le site.
+- `reseaux/visuels.json`, facultatif, remplace un texte trop long sur les slides sans toucher au site : {"AAAA-MM-JJ": {"savoir": {"titre": "…", "legende": "…", "texte": ["slide 2", "slide 3"]}, "objet": {"question": "…", "etapes": [{"t": 0, "titre": "…", "txt": "…"}, …]}}}. `etapes` se donne en entier, avec les mêmes `t`.

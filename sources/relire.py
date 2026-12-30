@@ -53,6 +53,6 @@ for f in sorted(glob.glob(S + '/**/*.html', recursive=True)):
 for d, L in D.items():
     if len(L) > 1: B.append(f'même description : {L}')
 c = max(re.findall(r'"?date"?:\s*"(\d{4}-\d\d-\d\d)"', lis('data.js')) or [''])
-if c and c not in T.get('chiffres', {}): B.append(f'titres.json : pas de titre complet pour le chiffre du {c} (recopie celui de Datactu s\'il est déjà une phrase entière)')
+if c and c not in T.get('chiffres', {}): B.append(f'titres.json : pas de titre complet pour le chiffre du {c} (recopie title de data.js s\'il est déjà une phrase entière)')
 print(f'\n{len(vus)} page(s) relue(s), audit SEO sur tout le site\nBLOQUE : {len(B)}'); print(''.join('  ' + b + '\n' for b in B), end=''); print(f'RELIRE : {len(R)}'); print(''.join('  ' + r + '\n' for r in R), end='')
 sys.exit(bool(B))

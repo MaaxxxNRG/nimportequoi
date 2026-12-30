@@ -1,6 +1,6 @@
 // Fabrique le site : une vraie page par article, par format et par thème.
 // Usage : python3 couvertures.py && node construire.mjs [AAAA-MM-JJ]   (sortie dans ./site)
-// Quand le site aura son adresse publique : NQ_SITE=https://mon-domaine.fr node construire.mjs (adresses canoniques, plans du site, flux RSS)
+// Pour essayer une autre adresse publique : NQ_SITE=https://mon-domaine.fr node construire.mjs (adresses canoniques, plans du site, flux RSS)
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -12,8 +12,8 @@ const fr = s => String(s ?? '').replace(/ ([?!:;»%€])/g, '\u00a0$1').replace(
 const esc = s => fr(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tit = s => esc(s).replace(/[^\s<>&;]+-[^\s<>&;]+/g, '<span class="ns">$&</span>');
 const sur = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
-const BASE = (process.env.NQ_SITE ?? 'https://maaxxxnrg.github.io/nimportequoi').replace(/\/+$/, '');
-const LIENS = { chiffre: 'https://datactu.fr', savoir: 'https://claude.ai/artifact/68zmJc2KGDLtVLxSXrTJQm', objet: 'https://claude.ai/artifact/AEpAqvSq4U3djWyxMR1g8n' };
+const BASE = (process.env.NQ_SITE ?? 'https://nimporte-quoi.fr').replace(/\/+$/, '');
+const LIENS = { chiffre: 'https://nimporte-quoi.fr', savoir: 'https://claude.ai/artifact/68zmJc2KGDLtVLxSXrTJQm', objet: 'https://claude.ai/artifact/AEpAqvSq4U3djWyxMR1g8n' };
 
 /* ── Dates, à l'heure de Paris ── */
 const iso = t => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(t);
@@ -44,7 +44,7 @@ const slug = t => { const c = t.split(/ : | ?\? |, | sans /)[0]; if (c.split(' '
 const f = (type, id, date, sujet, titre, chapo, d) => ({ type, id, date, sujet, titre, chapo, d, theme: themeDe(sujet), page: `${FORMATS[type][0]}/${d.slug || slug(type === 'objet' ? d.nom : titre)}.html` });
 /* titres.json : un titre en phrase complète (et une description) pour les chiffres et les épisodes, dont les textes viennent d'ailleurs. L'adresse de la page, elle, ne bouge pas */
 const TITRES = existsSync(new URL('./titres.json', import.meta.url)) ? JSON.parse(lire('titres.json')) : {};
-const complet = (d, t, k, titre) => { const o = TITRES[k]?.[t]; return { ...d, slug: d.slug || o?.slug || slug(titre), ...(o?.desc ? { desc: o.desc } : {}), ...(o?.inter && d.prose ? { prose: d.prose.map(p => p?.h && o.inter[p.h] ? { ...p, h: o.inter[p.h] } : p) } : {}) }; };
+const complet = (d, t, k, titre) => { const o = TITRES[k]?.[t]; return { ...d, slug: d.slug || o?.slug || slug(titre), ...(o?.seo && !d.seo ? { seo: o.seo } : {}), ...(o?.desc ? { desc: o.desc } : {}), ...(o?.inter && d.prose ? { prose: d.prose.map(p => p?.h && o.inter[p.h] ? { ...p, h: o.inter[p.h] } : p) } : {}) }; };
 const TOUT = [
   ...JSON.parse(lire('actus.json')).actus.filter(a => a.date <= AUJ).map(a => f('actu', 'actu-' + a.slug, a.date, a.sujet, a.titre, a.chapo, a)),
   ...window.EPISODES.filter(e => e.status === 'en ligne' && e.date <= AUJ).map(e => f('episode', 'episode-' + e.n, e.date, e.theme, TITRES.podcast?.[e.n]?.titre || e.title, e.hook, complet(e, e.n, 'podcast', e.title))),
@@ -160,7 +160,7 @@ function corps(x) {
     const H = d.corps.filter(b => typeof b === 'string' && b.startsWith('## ')).map(b => b.slice(3));
     return `<section class="ess" aria-labelledby="ess"><h2 id="ess">L'essentiel</h2><ul>${d.essentiel.map(e => `<li>${riche(e)}</li>`).join('')}</ul></section><details class="plan"><summary>Dans cet article</summary><ol>${H.map(h => `<li><button data-va="${ancre(h)}">${esc(h)}</button></li>`).join('')}</ol></details>${poser(d.corps.map(b => (d.infographie && b === '## ' + d.infographie.avant ? `<figure class="info"><img src="${P}img/actu/${d.slug}-info.webp" alt="${esc(d.infographie.alt)}" width="1200" height="675" loading="lazy"></figure>` : '') + bloc(b)), encartsDe(x))}${d.faq?.length ? `<section class="faq"><h2>Les questions qu'on se pose</h2>${d.faq.map(([q, r]) => `<h3>${esc(q)}</h3><p>${riche(r)}</p>`).join('')}</section>` : ''}`;
   }
-  if (x.type === 'chiffre') return paras(d.prose || [], encartsDe(x)) + `<p class="note">${esc(d.caveat || '')}</p>` + srcs((d.sources || []).map(s => [s.t, s.u, s.d])) + `<p class="note" style="margin-top:22px">Ce chiffre vient de <a href="${LIENS.chiffre}">Datactu</a>.</p>`;
+  if (x.type === 'chiffre') return paras(d.prose || [], encartsDe(x)) + `<p class="note">${esc(d.caveat || '')}</p>` + srcs((d.sources || []).map(s => [s.t, s.u, s.d]));
   if (x.type === 'savoir') {
     const t = { court: "L'essentiel", detaille: 'Le détail', analyse: "L'analyse" }, K = Object.keys(t), min = k => Math.max(1, Math.round([].concat(d[k]).join(' ').split(/\s+/).length / 200)) + ' min', H = k => [].concat(d[k]).filter(p => p.startsWith('## '));
     return `<div class="som">${K.map((k, i) => `<div data-som="${k}"${i ? ' hidden' : ''}>${H(k).length ? `<p>Dans ce texte</p><ol>${H(k).map((p, n) => `<li><button data-sec="${n}">${esc(p.slice(3))}</button></li>`).join('')}</ol>` : ''}</div>`).join('')}</div><div class="corps"><div class="niv" role="group" aria-label="Niveau de lecture">${K.map((k, i) => `<button data-n="${k}" aria-pressed="${!i}">${t[k]} <small>${min(k)}</small></button>`).join('')}</div>` + K.map((k, i) => `<div class="texte" id="n-${k}"${i ? ' hidden' : ''}>${paras([].concat(d[k]), encartsDe(x).slice(0, i ? 2 : 1))}</div>`).join('') + srcs((d.sources || []).map(s => [s.titre, s.url, s.media])) + '</div>';
@@ -224,9 +224,8 @@ const mentions = () => `<div class="page"><header class="art"><h1>Mentions léga
 const court = (t, n) => { t = String(t).replace(/\s+/g, ' ').trim(); return t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[,;:.]$/, '') + '…'; };
 /* Des phrases entières tant qu'elles tiennent, sinon une coupe propre */
 const phrase = (t, n = 160) => { t = String(t).replace(/\s+/g, ' ').trim(); const P = t.match(/[^.?!]+[.?!]+(?=\s|$)|.+$/g) || [t]; let o = ''; for (const p of P) { if ((o + p).length > n) break; o += p; } return o.trim().length >= 70 || o.trim() === t ? o.trim() : court(t, n); };
-/* Le chiffre du jour est publié d'abord sur datactu.fr : c'est cette page-là que les moteurs doivent retenir. chiffres-urls.json = chiffre/urls.json du dépôt datactu */
-const URLS = existsSync(new URL('./chiffres-urls.json', import.meta.url)) ? JSON.parse(lire('chiffres-urls.json')) : {};
-const origine = x => x?.type === 'chiffre' && URLS[x.date] ? `${LIENS.chiffre}/chiffre/${URLS[x.date]}/` : '';
+/* Depuis le 31 décembre 2026, le chiffre du jour est publié ici et nulle part ailleurs : chaque page est sa propre adresse canonique */
+const origine = () => '';
 const nomPartage = x => !x ? 'site.jpg' : `${x.type}-${x.type === 'episode' ? x.d.n : x.type === 'savoir' ? x.d.n : x.type === 'chiffre' ? x.date : x.d.id}.jpg`;
 const EDITEUR = { '@type': 'Organization', '@id': BASE + '/#editeur', name: "N'importe quoi", url: BASE + '/', logo: { '@type': 'ImageObject', url: BASE + '/icones/icone-512.png', width: 512, height: 512 } };
 const RESEAUX = ['https://www.youtube.com/@npquoipodcast', 'https://www.instagram.com/dataactu/', 'https://www.tiktok.com/@datactu', 'https://open.spotify.com/show/3IyTiTmLybOb2QWcEpgfv9', 'https://podcasts.apple.com/fr/podcast/n-importe-quoi/id6846535528'];
@@ -315,7 +314,7 @@ if (BASE) {
   writeFileSync(new URL('404.html', S), habiller({ titre: 'Page introuvable', desc: "Cette page n'existe pas ou a changé d'adresse.", chemin: '404.html', cache: 1, vue: () => `<header class="titre"><h1>Cette page n'existe pas</h1><p>Elle a peut-être changé d'adresse. Voici de quoi lire quand même.</p></header><h2 class="cache">Les derniers articles</h2><div class="grille q4">${[de('actu')[0], de('savoir')[0], de('objet')[0], de('episode')[0]].map(x => art(x)).join('')}</div>` }));
   P = '';
   const l = x => `- [${x.d.seo || x.titre}](${BASE}/${x.page}): ${phrase(x.d.desc || x.chapo, 150)}`;
-  writeFileSync(new URL('llms.txt', S), `# N'importe quoi\n\n> Média en ligne en français : des articles d'actualité trois fois par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D et un podcast d'enquête. Chaque page cite ses sources.\n\nAuteur : Max, journaliste. À propos et contact : ${BASE}/a-propos.html\n\n${[['actu', 12], ['savoir', 60], ['objet', 40], ['episode', 40]].map(([t, n]) => `## ${FORMATS[t][1]}\n\n${de(t, n).map(l).join('\n')}`).join('\n\n')}\n\n## Datactu\n\n- [Le chiffre du jour](https://datactu.fr/): les chiffres et leurs graphiques sont publiés d'abord sur datactu.fr.\n`);
+  writeFileSync(new URL('llms.txt', S), `# N'importe quoi\n\n> Média en ligne en français : des articles d'actualité trois fois par jour, un chiffre, un savoir de culture générale, des objets expliqués en 3D et un podcast d'enquête. Chaque page cite ses sources.\n\nAuteur : Max, journaliste. À propos et contact : ${BASE}/a-propos.html\n\n${[['actu', 12], ['chiffre', 40], ['savoir', 60], ['objet', 40], ['episode', 40]].map(([t, n]) => `## ${FORMATS[t][1]}\n\n${de(t, n).map(l).join('\n')}`).join('\n\n')}\n`);
 }
 /* Le carnet d'adresses pour écrire des liens internes : une page par ligne, reliées ou non */
 writeFileSync(new URL('./pages-du-site.txt', import.meta.url), TOUT.map(x => `${x.page} | ${FORMATS[x.type][1]} | ${x.theme.nom} | ${x.type === 'objet' ? x.d.nom : x.titre} | ${RELIES.get(x.page).size} lien(s) | ${ENCARTS[x.page] ? encartsDe(x).length + ' encart(s)' : 'SANS ENCART'}`).join('\n') + '\n');
@@ -338,7 +337,7 @@ if (BASE) {
 }
 
 /* ── L'atelier : tout ce qu'il faut pour refaire le site ailleurs, et l'empreinte de chaque fichier pour ne renvoyer que ce qui a changé ── */
-const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'chiffres-urls.json', 'liens.json', 'encarts.json', 'themes.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
+const ici = f => new URL('./' + f, import.meta.url), sources = ['construire.mjs', 'mini.mjs', 'textes.js', 'planche.html', 'style.css', 'site.js', 'couvertures.py', 'vignette.py', 'verifier.py', 'partage.py', 'liens.json', 'encarts.json', 'themes.json', 'titres.json', 'relire.py', 'MODE-D-EMPLOI.md', 'titre.ttf'];
 writeFileSync(new URL('atelier/atelier.json', S), JSON.stringify(Object.fromEntries(sources.map(f => [f, readFileSync(ici(f)).toString('base64')]))));
 const sha = u => createHash('sha256').update(readFileSync(u)).digest('hex'), parcours = d => readdirSync(new URL(d, S), { withFileTypes: true }).flatMap(e => e.isDirectory() ? parcours(d + e.name + '/') : [d + e.name]);
 const EMP = 'atelier/empreintes.json', avant = existsSync(ici('empreintes.json')) ? JSON.parse(readFileSync(ici('empreintes.json'))) : {}, main = Object.fromEntries(parcours('./').map(f => f.slice(2)).filter(f => f !== EMP).sort().map(f => [f, sha(new URL(f, S))]));

@@ -1,14 +1,14 @@
 # N'importe quoi
 
-**[Lire le site](https://maaxxxnrg.github.io/nimportequoi/)**. On parle de tout. Jamais sans sources.
+**[Lire le site](https://nimporte-quoi.fr/)**. On parle de tout. Jamais sans sources.
 
 Un média en ligne en français, mis à jour chaque matin :
 
-- [Actualité](https://maaxxxnrg.github.io/nimportequoi/actus.html) : trois articles par jour sur ce que la France cherche
-- [Un savoir par jour](https://maaxxxnrg.github.io/nimportequoi/savoirs.html) : de la culture générale tirée de travaux de recherche
-- [Explained](https://maaxxxnrg.github.io/nimportequoi/objets.html) : comment marchent les objets du quotidien, en 3D
-- [Le podcast](https://maaxxxnrg.github.io/nimportequoi/podcast.html) : une question, une enquête, le lundi et le jeudi
-- [Datactu](https://datactu.fr/) : le chiffre du jour
+- [Actualité](https://nimporte-quoi.fr/actus.html) : trois articles par jour sur ce que la France cherche
+- [Un savoir par jour](https://nimporte-quoi.fr/savoirs.html) : de la culture générale tirée de travaux de recherche
+- [Explained](https://nimporte-quoi.fr/objets.html) : comment marchent les objets du quotidien, en 3D
+- [Le podcast](https://nimporte-quoi.fr/podcast.html) : une question, une enquête, le lundi et le jeudi
+- [Datactu](https://nimporte-quoi.fr/chiffres.html) : le chiffre du jour
 
 ## Dans ce dépôt
 

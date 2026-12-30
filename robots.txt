@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://maaxxxnrg.github.io/nimportequoi/sitemap.xml
-Sitemap: https://maaxxxnrg.github.io/nimportequoi/sitemap-actus.xml
+Sitemap: https://nimporte-quoi.fr/sitemap.xml
+Sitemap: https://nimporte-quoi.fr/sitemap-actus.xml

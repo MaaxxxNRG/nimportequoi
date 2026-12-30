@@ -27,9 +27,7 @@ for s in json.load(open(os.path.join(I, 'savoirs.json'), encoding='utf-8'))['sav
     if not 20 <= len(s.get('seo', '')) <= 62: faute('savoir', s['n'], ': il manque seo, le titre court pour Google (20 à 62 signes, les mots que les gens tapent)')
 for b in re.findall(r"\n  id: '([^']+)'(.*?)\n  question:", open(os.path.join(I, 'textes.js'), encoding='utf-8').read(), re.S):
     if 'seo:' not in b[1]: faute('objet', b[0], ': il manque seo avant question, du type « Comment marche un briquet ? Le mécanisme en 3D »')
-U = json.load(open(os.path.join(I, 'chiffres-urls.json'))) if os.path.exists(os.path.join(I, 'chiffres-urls.json')) else {}
-der_c = max(re.findall(r'"?date"?:\s*"(\d{4}-\d\d-\d\d)"', open(os.path.join(I, 'data.js'), encoding='utf-8').read()) or [''])
-if der_c and der_c not in U: faute('chiffres-urls.json ne connaît pas le chiffre du', der_c, ': recopie chiffre/urls.json du dépôt datactu')
+if any('datactu.fr' in re.sub(r'mailto:[^"]*"[^<]*', '', open(os.path.join(S, p), encoding='utf-8').read()) for p in pages): faute('un lien mène encore à datactu.fr, qui ne sert plus que de redirection')
 A = json.load(open(os.path.join(I, 'actus.json'), encoding='utf-8'))['actus']; der = A[0]['date']; vus = set()
 for a in A:
     s = a['slug']

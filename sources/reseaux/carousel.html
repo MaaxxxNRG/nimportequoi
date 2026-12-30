@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Datactu, carrousel Instagram</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · Carnival · Instagram carousel 1080x1350 · same tokens as the page */
+:root{
+  --fl:#ff6a3d;
+  --paper:#f7ecda; --card:#fff7e8; --ink:#1b1310; --ink-2:#4a3b33; --ink-3:#76665b;
+  --rule:#d9c7ab; --grid:#eadcc4; --s1:#2340d9; --s2:#e0245e; --s1-wash:rgb(35 64 217 / .13);
+  --f-head:"Big Shoulders Display", Impact, sans-serif; --f-body:"Golos Text", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;font-family:var(--f-body);color:var(--ink)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 0 40px;display:flex;flex-direction:column;padding:72px 80px 64px}
+.f{background:var(--fl)} .p{background:var(--paper)}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:500;font-size:30px}
+.mark{font-family:var(--f-head);font-weight:800;font-size:54px;text-transform:uppercase;line-height:1}
+.chip{display:inline-flex;gap:12px;align-items:center;background:var(--ink);color:var(--fl);font-weight:700;font-size:30px;padding:10px 18px;border-radius:5px;align-self:flex-start}
+.chip span{color:#f3e6cf;font-weight:500}
+.h{font-family:var(--f-head);font-weight:800;text-transform:uppercase;line-height:1.06;text-wrap:balance}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:500;font-size:28px;color:var(--ink-2)}
+.swipe{display:inline-flex;align-items:center;gap:14px;font-weight:700;color:var(--ink)}
+.swipe svg{width:40px;height:40px}
+.box{background:var(--card);border:4px solid var(--ink);border-radius:10px;box-shadow:12px 12px 0 var(--ink)}
+.ro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:auto}
+.ro div{background:var(--card);border:4px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink);padding:20px 22px}
+.ro b{display:block;font-family:var(--f-head);font-weight:800;font-size:64px;line-height:1;white-space:nowrap}
+.ro span{display:block;font-size:26px;font-weight:500;color:var(--ink-2);margin-top:8px}
+svg text{font-family:var(--f-body)}
+</style>
+</head>
+<body>
+<div id="out"></div>
+<script src="geo.js"></script>
+<script src="data.js"></script>
+<script>
+{
+const day=(window.DAYS.find(d=>"#"+d.date===location.hash))||window.DAYS[0];
+document.documentElement.style.setProperty("--fl",day.field[0]);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nb=t=>esc(t).replace(/(\d) (\d{3})/g,"$1&nbsp;$2").replace(/ (%|h\b)/g,"&nbsp;$1");
+const fmt=n=>Math.round(n).toLocaleString("fr-FR").replace(/ /g," ");
+const fmt1=n=>n.toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1});
+const date=new Date(day.date+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+const BIL=day.kind==="bilan",PAN=day.kind==="panels"?day.data.panels:null,N=BIL?(day.data.items||[]).length+2:PAN?4+PAN.length:5;
+function nice(lo,hi,t=5){const sp=hi-lo||1,raw=sp/t,mag=10**Math.floor(Math.log10(raw)),st=[1,2,2.5,5,10].map(k=>k*mag).find(k=>k>=raw);return{lo:Math.floor(lo/st)*st,hi:Math.ceil(hi/st)*st,step:st}}
+const tick=v=>{const a=Math.abs(v);return a>=1e6?(v/1e6).toLocaleString("fr-FR")+" M":a>=1e4?Math.round(v/1000)+" k":fmt(v)};
+const foot=(i,swipe)=>`<div class="foot"><span>${i}/${N}</span>${swipe?`<span class="swipe">Faites glisser <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>`:`<span style="font-weight:700;color:var(--ink)">nimporte-quoi.fr</span>`}</div>`;
+const top=`<div class="top"><span class="mark">Datactu</span><span>${esc(date)}</span></div>`;
+
+
+/* ---- nouveaux graphiques ---- */
+const rgbOf=c=>{const m=String(c).match(/[\d.]+/g);if(m&&String(c).startsWith("rgb"))return m.slice(0,3).map(Number);const h=String(c).replace("#","");return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))};
+const mixC=(a,b,t)=>{const A=rgbOf(a),B=rgbOf(b);return`rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(",")})`};
+const C={card:"#fff7e8",ink:"#1b1310",ink2:"#4a3b33",ink3:"#76665b",grid:"#eadcc4",s1:"#2340d9",s2:"#e0245e"};
+const PALC=[C.s1,C.s2,C.ink2,mixC(C.s1,C.card,.5),mixC(C.s2,C.card,.5),C.ink3,mixC(C.s1,C.ink,.45),mixC(C.s2,C.ink,.45)];
+const fmtV=v=>Math.abs(v)>=100||Number.isInteger(v)?fmt(v):fmt1(v);
+const uS=D=>D.unitShort?" "+D.unitShort:"";
+/* un panneau = un graphique en barres pour une date, même échelle pour toutes les dates */
+function panelSVG(pi){
+  const D=day.data,P=D.panels,p=P[pi],prev=pi>0?P[pi-1]:null,W=920;
+  const names=[];P.forEach(q=>q.rows.forEach(r=>{if(!names.includes(r[0]))names.push(r[0])}));
+  const val=(q,n)=>{const r=q&&q.rows.find(z=>z[0]===n);return r&&typeof r[1]==="number"?r[1]:null};
+  const max=nice(0,Math.max(...P.flatMap(q=>q.rows.map(r=>+r[1]||0))),5).hi||1;
+  const rh=names.length<=5?118:names.length<=7?92:68,bh=Math.round(rh*.46),fs=names.length<=7?30:26,ml=Math.max(...names.map(n=>n.length)),l=Math.round(Math.min(440,Math.max(200,ml*fs*.56+30))),iw=W-l-170,top=prev?60:10;
+  const vals=names.map(n=>val(p,n)||0),mx=Math.max(...vals);let g="";
+  if(prev){g+=`<rect x="${l}" y="8" width="34" height="22" rx="4" fill="${C.s1}"/><text x="${l+46}" y="27" font-size="24" font-weight="500" fill="${C.ink2}">${esc(p.label)}</text>`;const k2=l+46+String(p.label).length*13+44;g+=`<rect x="${k2}" y="8" width="34" height="22" rx="4" fill="none" stroke="${C.ink}" stroke-width="3" stroke-dasharray="6 5"/><text x="${k2+46}" y="27" font-size="24" font-weight="500" fill="${C.ink2}">${esc(prev.label)}</text>`}
+  names.forEach((n,i)=>{const v=val(p,n),pv=val(prev,n),cy=top+i*rh+rh/2,w=Math.max((v||0)/max*iw,v?3:0),w0=pv==null?0:Math.max(pv/max*iw,3);
+    g+=`<text x="${l-18}" y="${cy+9}" text-anchor="end" font-size="${fs}" font-weight="700" fill="${C.ink}">${esc(n)}</text>`;
+    if(w)g+=`<rect x="${l}" y="${cy-bh/2}" width="${w}" height="${bh}" rx="6" fill="${v===mx&&v>0?C.s2:C.s1}"/>`;
+    if(prev&&pv!=null)g+=`<rect x="${l}" y="${cy-bh/2-6}" width="${w0}" height="${bh+12}" rx="7" fill="none" stroke="${C.ink}" stroke-width="3" stroke-dasharray="7 6"/>`;
+    g+=`<text x="${l+Math.max(w,w0)+16}" y="${cy+10}" font-size="29" font-weight="700" fill="${C.ink}">${v==null?"–":nb(fmtV(v))}</text>`});
+  g+=`<line x1="${l}" x2="${l}" y1="${top}" y2="${top+names.length*rh}" stroke="${C.ink}" stroke-width="3"/>`;
+  return `<svg viewBox="0 0 ${W} ${top+names.length*rh+10}" width="100%" style="display:block;height:auto">${g}</svg>`;
+}
+function partsSVG(){
+  const D=day.data,parts=[...D.parts].sort((a,b)=>b[1]-a[1]),tot=parts.reduce((s,p)=>s+p[1],0),W=920,R=230,r0=R*.58,cx=W/2,cy=R+10,L=Math.min(parts.length,8),H=cy+R+40+Math.ceil(L/2)*56;
+  let g="",a=-Math.PI/2;const pt=(rr,t)=>`${(cx+rr*Math.cos(t)).toFixed(1)},${(cy+rr*Math.sin(t)).toFixed(1)}`;
+  parts.forEach((p,i)=>{const da=p[1]/tot*Math.PI*2,a1=a+da,lg=da>Math.PI?1:0;g+=`<path d="M${pt(R,a)}A${R},${R} 0 ${lg} 1 ${pt(R,a1-1e-4)}L${pt(r0,a1-1e-4)}A${r0},${r0} 0 ${lg} 0 ${pt(r0,a)}Z" fill="${PALC[i%8]}" stroke="${C.card}" stroke-width="4"/>`;a=a1});
+  const c=D.center||{v:fmtV(tot)+uS(D),l:"au total"};
+  g+=`<text x="${cx}" y="${cy+12}" text-anchor="middle" font-family="Big Shoulders Display" font-weight="800" font-size="${Math.round(Math.min(74,r0*1.7/Math.max(1,String(c.v).length*.5)))}" fill="${C.ink}">${nb(c.v)}</text><text x="${cx}" y="${cy+52}" text-anchor="middle" font-size="26" font-weight="500" fill="${C.ink2}">${esc(c.l)}</text>`;
+  parts.slice(0,8).forEach((p,i)=>{const col=i%2,row=Math.floor(i/2),x=col?470:20,y=cy+R+60+row*56;g+=`<rect x="${x}" y="${y-22}" width="28" height="28" rx="5" fill="${PALC[i%8]}"/><text x="${x+42}" y="${y}" font-size="28" font-weight="700" fill="${C.ink}">${esc(p[0])} <tspan font-weight="500" fill="${C.ink2}">${fmt1(p[1]/tot*100)} %</tspan></text>`});
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;height:auto">${g}</svg>`;
+}
+function lineSVG(){
+  const D=day.data,X=D.x,S=D.series,n=X.length,W=920,H=640,m={t:30,r:150,b:60,l:110},iw=W-m.l-m.r,ih=H-m.t-m.b,pal=[C.s2,C.s1,C.ink2,C.ink3];
+  const num=X.every(v=>/^\d{4}$/.test(String(v))),xs=num?X.map(Number):X.map((_,i)=>i),x=i=>m.l+(n===1?iw/2:(xs[i]-xs[0])/((xs[n-1]-xs[0])||1)*iw);
+  const all=S.flatMap(s=>s.v.filter(v=>typeof v==="number")),mn=Math.min(...all),NL=nice(D.zero===false?mn:Math.min(0,mn),Math.max(...all),5),y=v=>m.t+(1-(v-NL.lo)/(NL.hi-NL.lo))*ih;let g="";
+  const tk=v=>NL.step<1?v.toLocaleString("fr-FR",{maximumFractionDigits:NL.step<.1?2:1}):tick(v);
+  for(let v=NL.lo;v<=NL.hi+1e-9;v+=NL.step)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${C.grid}" stroke-width="2"/><text x="${m.l-16}" y="${y(v)+9}" text-anchor="end" font-size="26" fill="${C.ink3}">${tk(v)}</text>`;
+  {let lastX=1e9;for(let i=n-1;i>=0;i--){if(lastX-x(i)<80)continue;g+=`<text x="${x(i)}" y="${H-14}" text-anchor="middle" font-size="26" fill="${C.ink3}">${esc(X[i])}</text>`;lastX=x(i)}}
+  S.forEach((s,k)=>{let d="",pen=false;s.v.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?"L":"M")+x(i)+","+y(v);pen=true});
+    g+=`<path d="${d}" fill="none" stroke="${pal[k]}" stroke-width="${k?5:7}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    if(n<=12)s.v.forEach((v,i)=>{if(v!=null)g+=`<circle cx="${x(i)}" cy="${y(v)}" r="9" fill="${pal[k]}" stroke="${C.card}" stroke-width="3"/>`});
+    const li=s.v.map((v,i)=>v==null?-1:i).filter(i=>i>=0).pop();if(li!=null)g+=`<text x="${x(li)+18}" y="${y(s.v[li])+10}" font-size="30" font-weight="700" fill="${pal[k]}">${nb(fmtV(s.v[li]))}</text>`});
+  g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="${C.ink}" stroke-width="3"/>`;
+  let lg="";if(S.length>1){let lx=m.l;S.forEach((s,k)=>{lg+=`<rect x="${lx}" y="-34" width="34" height="10" rx="4" fill="${pal[k]}"/><text x="${lx+44}" y="-22" font-size="24" font-weight="500" fill="${C.ink2}">${esc(s.name)}</text>`;lx+=44+String(s.name).length*13+40})}
+  return `<svg viewBox="0 ${S.length>1?-44:0} ${W} ${H+(S.length>1?44:0)}" width="100%" style="display:block;height:auto">${lg}${g}</svg>`;
+}
+function mapSVG(){
+  const D=day.data,G=window.GEO&&window.GEO[D.geo];if(!G)return `<p style="font-size:30px">Carte indisponible</p>`;
+  const vals=Object.values(D.values).filter(v=>typeof v==="number"),lo=Math.min(...vals),hi=Math.max(...vals),div=D.scale==="div",mid=D.mid??0;
+  const col=v=>{if(typeof v!=="number")return C.grid;if(div){const t=v>=mid?(hi===mid?0:(v-mid)/(hi-mid)):(lo===mid?0:(mid-v)/(mid-lo));return mixC(C.card,v>=mid?C.s2:C.s1,.15+.85*Math.min(1,t))}return mixC(C.card,C.s1,.12+.88*(hi===lo?1:(v-lo)/(hi-lo)))};
+  let g="",hl="";G.f.forEach(([c,n,d])=>{const p=`<path d="${d}" fill="${col(D.values[c])}" stroke="${C.card}" stroke-width="${D.geo==="fr_dep"?1:1.6}" stroke-linejoin="round"/>`;if(c===D.highlight)hl=`<path d="${d}" fill="none" stroke="${C.ink}" stroke-width="5"/>`;g+=p});
+  const u=uS(D),LH=70,lgW=420,lx=(G.w-lgW)/2;
+  const grad=div?`<stop offset="0" stop-color="${col(lo)}"/><stop offset=".5" stop-color="${col(mid)}"/><stop offset="1" stop-color="${col(hi)}"/>`:`<stop offset="0" stop-color="${col(lo)}"/><stop offset="1" stop-color="${col(hi)}"/>`;
+  const leg=`<defs><linearGradient id="lg">${grad}</linearGradient></defs><rect x="${lx}" y="${G.h+22}" width="${lgW}" height="18" rx="5" fill="url(#lg)" stroke="${C.ink}" stroke-width="2"/><text x="${lx-14}" y="${G.h+39}" text-anchor="end" font-size="26" font-weight="700" fill="${C.ink}">${nb(fmtV(lo)+u)}</text><text x="${lx+lgW+14}" y="${G.h+39}" font-size="26" font-weight="700" fill="${C.ink}">${nb(fmtV(hi)+u)}</text>`;
+  return `<svg viewBox="0 0 ${G.w} ${G.h+LH}" width="100%" style="display:block;height:auto;max-height:820px">${g}${hl}${leg}</svg>`;
+}
+/* graphique statique, 920 x 700 */
+function chartSVG(){
+  if(day.kind==="bilan")return "";
+  if(day.kind==="parts")return partsSVG();if(day.kind==="line")return lineSVG();if(day.kind==="map")return mapSVG();if(day.kind==="panels")return panelSVG(day.data.panels.length-1);
+  const W=920,D=day.data;let H=700,g="";
+  if(day.kind==="duel"){
+    const n=D.a.length,m={t:30,r:40,b:60,l:110},iw=W-m.l-m.r,ih=H-m.t-m.b,NL=nice(Math.min(...D.a,...D.b),Math.max(...D.a,...D.b),5),lo=NL.lo,hi=NL.hi;
+    const x=i=>m.l+i/(n-1)*iw,y=v=>m.t+(1-(v-lo)/(hi-lo))*ih;
+    for(let v=lo;v<=hi;v+=NL.step)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)" stroke-width="2"/><text x="${m.l-16}" y="${y(v)+9}" text-anchor="end" font-size="26" fill="var(--ink-3)">${tick(v)}</text>`;
+    const ys=n>40?10:n>15?5:2;for(let yr=Math.ceil(D.start/ys)*ys;yr<=D.start+n-1;yr+=ys)g+=`<text x="${x(yr-D.start)}" y="${H-14}" text-anchor="middle" font-size="26" fill="var(--ink-3)">${yr}</text>`;
+    let ap=`M${x(0)},${y(D.a[0])}`;for(let i=1;i<n;i++)ap+=`L${x(i)},${y(D.a[i])}`;for(let i=n-1;i>=0;i--)ap+=`L${x(i)},${y(D.b[i])}`;
+    g+=`<path d="${ap}Z" fill="var(--s1-wash)"/>`;
+    const ln=(a,c)=>`<path d="${a.map((v,i)=>(i?"L":"M")+x(i)+","+y(v)).join("")}" fill="none" stroke="${c}" stroke-width="6" stroke-linejoin="round"/>`;
+    g+=ln(D.a,"var(--s1)")+ln(D.b,"var(--s2)");
+    g+=`<text x="${x(Math.round(n/2))}" y="${y(D.a[Math.round(n/2)])+50}" text-anchor="middle" font-size="32" font-weight="700" fill="var(--s1)">${esc(D.aName)}</text><text x="${x(Math.round(n/2))}" y="${y(D.b[Math.round(n/2)])-26}" text-anchor="middle" font-size="32" font-weight="700" fill="var(--s2)">${esc(D.bName)}</text>`;
+    g+=`<circle cx="${x(n-1)}" cy="${y(D.b[n-1])}" r="18" fill="none" stroke="var(--ink)" stroke-width="4"/><line x1="${x(n-1)}" x2="${x(n-1)}" y1="${y(D.b[n-1])-20}" y2="${y(hi-(hi-lo)*.12)}" stroke="var(--ink)" stroke-width="3"/><text x="${x(n-1)-12}" y="${y(hi-(hi-lo)*.12)+8}" text-anchor="end" font-size="30" font-weight="700" fill="var(--ink)">${D.start+n-1}${D.note?" : "+esc(D.note):""}</text>`;
+    g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="var(--ink)" stroke-width="3"/>`;
+  }else if(day.kind==="bars"){
+    /* hauteur adaptée au nombre de lignes : pas de grand vide dans l'encadré */
+    const rows=[...D.rows].sort((a,b)=>b[2]-a[2]),two=rows.every(r=>typeof r[1]==="number"),rh=rows.length<=5?118:rows.length<=7?92:68,bh=Math.round(rh*.46),fs=rows.length<=7?30:26,ml=Math.max(...rows.map(r=>String(r[0]).length)),l=Math.round(Math.min(480,Math.max(200,ml*fs*.56+30))),iw=W-l-110,max=nice(0,Math.max(...rows.map(r=>Math.max(r[2],two?r[1]:0))),5).hi,top=two?70:10;
+    if(two&&D.years){const k2=l+46+String(D.years[1]).length*13+44;g+=`<rect x="${l}" y="8" width="34" height="22" rx="4" fill="var(--s1)"/><text x="${l+46}" y="27" font-size="24" font-weight="500" fill="var(--ink-2)">${esc(D.years[1])}</text><rect x="${k2}" y="8" width="34" height="22" rx="4" fill="none" stroke="var(--ink)" stroke-width="3" stroke-dasharray="6 5"/><text x="${k2+46}" y="27" font-size="24" font-weight="500" fill="var(--ink-2)">${esc(D.years[0])}</text>`}
+    rows.forEach((r,i)=>{const yy=top+i*rh,w=Math.max(r[2]/max*iw,3),cy=yy+rh/2;
+      g+=`<text x="${l-18}" y="${cy+9}" text-anchor="end" font-size="${fs}" font-weight="700" fill="var(--ink)">${esc(r[0])}</text><rect x="${l}" y="${cy-bh/2}" width="${w}" height="${bh}" rx="6" fill="${i?"var(--s1)":"var(--s2)"}"/>`;
+      if(two){const w1=Math.max(r[1]/max*iw,3);g+=`<rect x="${l}" y="${cy-bh/2-6}" width="${w1}" height="${bh+12}" rx="7" fill="none" stroke="var(--ink)" stroke-width="3" stroke-dasharray="7 6"/>`}
+      g+=`<text x="${l+Math.max(w,two?Math.max(r[1]/max*iw,3):0)+16}" y="${cy+10}" font-size="29" font-weight="700" fill="var(--ink)">${fmt1(r[2])}</text>`});
+    H=top+rows.length*rh+10;
+    g+=`<line x1="${l}" x2="${l}" y1="${top}" y2="${top+rows.length*rh}" stroke="var(--ink)" stroke-width="3"/>`;
+  }else{
+    const m={l:30,r:30},iw=W-m.l-m.r,x=v=>m.l+(v-D.min)/(D.max-D.min)*iw,mid=420,placed=[],lab={},u=D.unitShort?" "+D.unitShort:"";[...D.focus].sort((a,b)=>D.rows.find(r=>r[0]===a)[2]-D.rows.find(r=>r[0]===b)[2]).forEach((nm,i)=>lab[nm]=i%2?310:250);const NS=nice(D.min,D.max,6);
+    for(let v=NS.lo;v<=D.max;v+=NS.step)if(v>=D.min)g+=`<line x1="${x(v)}" x2="${x(v)}" y1="160" y2="600" stroke="var(--grid)" stroke-width="2"/><text x="${x(v)}" y="650" text-anchor="middle" font-size="26" fill="var(--ink-3)">${fmt(v)}${u}</text>`;
+    g+=`<line x1="${x(D.avg[1])}" x2="${x(D.avg[1])}" y1="140" y2="600" stroke="var(--ink)" stroke-width="3" stroke-dasharray="8 8"/><text x="${x(D.avg[1])}" y="124" text-anchor="middle" font-size="26" font-weight="500" fill="var(--ink-2)">${esc(D.avgLabel||"moyenne")} ${fmt(D.avg[1])}${u}</text>`;
+    [...D.rows].sort((a,b)=>a[2]-b[2]).forEach(r=>{const cx=x(r[2]);let lane=0;for(const L of [0,-1,1,-2,2,-3,3,-4,4]){if(!placed.some(p=>Math.abs(p.x-cx)<30&&p.l===L)){lane=L;break}}placed.push({x:cx,l:lane});const cy=mid+lane*32,f=D.focus.includes(r[0]);
+      if(f)g+=`<line x1="${cx}" x2="${cx}" y1="${lab[r[0]]+12}" y2="${cy-20}" stroke="var(--ink-3)" stroke-width="2"/><text x="${cx}" y="${lab[r[0]]}" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">${esc(r[0])}</text>`;
+      g+=`<circle cx="${cx}" cy="${cy}" r="${f?16:12}" fill="${r[0]===D.highlight?"var(--s2)":f?"var(--ink)":"var(--s1)"}" stroke="var(--card)" stroke-width="4"/>`});
+    g+=`<line x1="${m.l}" x2="${W-m.r}" y1="600" y2="600" stroke="var(--ink)" stroke-width="3"/>`;
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;height:auto">${g}</svg>`;
+}
+const ro=day.ig.ro;
+
+const slides=[
+`<section class="slide f">${top}<div style="margin-top:110px"><span class="chip">${esc(day.src[0])} <span>${esc(day.theme)}</span></span></div>
+ <h1 class="h" style="font-size:168px;margin-top:40px">${nb(day.title)}</h1>
+ <p style="font-size:42px;font-weight:500;line-height:1.3;margin-top:44px;max-width:24ch">${nb(day.lede)}</p>${foot(1,true)}</section>`,
+`<section class="slide p">${top}<p class="h" style="font-size:300px;margin-top:120px;color:var(--s2)">${nb(day.ig.big)}</p>
+ <p style="font-size:44px;font-weight:500;line-height:1.3;margin-top:36px;max-width:26ch">${nb(day.ig.bigLabel)}</p>
+ <div class="ro" style="margin-bottom:56px">${ro.map(r=>`<div><b>${nb(r[0])}</b><span>${esc(r[1])}</span></div>`).join("")}</div>${foot(2,true)}</section>`,
+`<section class="slide f">${top}<div class="box" style="margin-top:auto;padding:40px 36px 30px">${chartSVG()}</div>
+ <p style="font-size:30px;font-weight:500;margin:40px 0 auto;max-width:40ch">${esc(day.ig.chartCaption)}</p>${foot(3,true)}</section>`,
+`<section class="slide p">${top}<h2 class="h" style="font-size:120px;margin-top:120px">Pourquoi c'est important</h2>
+ <p style="font-size:50px;font-weight:500;line-height:1.32;margin-top:56px;max-width:28ch">${nb(day.ig.why)}</p>${foot(4,true)}</section>`,
+`<section class="slide f">${top}<h2 class="h" style="font-size:150px;margin-top:120px">Les sources</h2>
+ <ul style="list-style:none;margin-top:56px;border-top:4px solid var(--ink)">${day.sources.slice(0,3).map(s=>`<li style="font-size:34px;font-weight:700;padding:24px 0;border-bottom:2px solid var(--ink);line-height:1.25">${esc(s.t)}</li>`).join("")}</ul>
+ <p style="font-size:34px;font-weight:500;margin-top:48px;max-width:34ch;line-height:1.35">Plus d'infos et toutes les sources sur <b style="font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px">nimporte-quoi.fr</b>. Abonnez-vous pour la donnée de demain.</p>${foot(5,false)}</section>`
+];
+/* un graphique par date : une slide par panneau, puis « pourquoi » et les sources */
+if(PAN){
+  const K=PAN.length,re=(html,i)=>html.replace(/<span>\d+\/\d+<\/span>/,`<span>${i}/${N}</span>`);
+  const ps=PAN.map((p,k)=>`<section class="slide ${k%2?"p":"f"}">${top}<div style="margin-top:56px"><span class="chip">${k+1} sur ${K} <span>${esc(p.label)}</span></span></div>
+ ${p.sub?`<p style="font-size:34px;font-weight:700;margin-top:22px;max-width:30ch;line-height:1.25">${nb(p.sub)}</p>`:""}
+ <div class="box" style="margin:auto 0 0;padding:40px 36px 30px">${panelSVG(k)}</div>
+ <p style="font-size:30px;font-weight:500;margin:34px 0 auto;max-width:40ch">${nb(p.note||(k===K-1?day.ig.chartCaption:""))}</p>${foot(3+k,true)}</section>`);
+  const rest=[slides[3],slides[4]];
+  slides.length=2;slides.push(...ps,re(rest[0],3+K),re(rest[1],4+K));
+}
+/* bilan de l'année : une couverture, un chiffre par slide, puis les sources (10 slides au plus) */
+if(BIL){
+  const its=day.data.items||[],K=its.length;
+  const arr=d=>d==="up"?'<svg viewBox="0 0 20 20" width="150" height="150" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M4 15 15 4M7 4h8v8"/></svg>':d==="down"?'<svg viewBox="0 0 20 20" width="150" height="150" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M4 5l11 11M15 8v8H7"/></svg>':"";
+  slides.length=0;
+  slides.push(`<section class="slide f">${top}<div style="margin-top:110px"><span class="chip">${esc(day.src[0])} <span>${esc(day.theme)}</span></span></div>
+ <h1 class="h" style="font-size:150px;margin-top:40px">${nb(day.title)}</h1>
+ <p style="font-size:42px;font-weight:500;line-height:1.3;margin-top:44px;max-width:24ch">${nb(day.lede)}</p>${foot(1,true)}</section>`);
+  its.forEach((it,i)=>{const bg=i%2?"f":"p";
+    const L=String(it.v).length,fs=L<=4?260:L<=6?220:L<=8?185:L<=10?150:120;
+    slides.push(`<section class="slide ${bg}">${top}<div style="margin:auto 0"><p style="font-family:var(--f-head);font-weight:800;font-size:56px;line-height:1;color:var(--ink-3)">${i+1} sur ${K}</p>
+ <div style="display:flex;align-items:center;gap:28px;margin-top:16px;color:${bg==="p"?"var(--s2)":"var(--ink)"}"><p class="h" style="font-size:${fs}px;line-height:.95;white-space:nowrap">${nb(it.v)}</p><span style="flex:none;display:flex">${arr(it.dir)}</span></div>
+ <h2 class="h" style="font-size:84px;margin-top:40px">${nb(it.w)}</h2>
+ <p style="font-size:42px;font-weight:500;line-height:1.32;margin-top:30px;max-width:30ch">${nb(it.d)}</p>
+ <p style="font-size:30px;font-weight:700;margin-top:36px">Source : ${esc(it.s)}</p></div>${foot(i+2,true)}</section>`)});
+  slides.push(`<section class="slide ${K%2?"p":"f"}">${top}<h2 class="h" style="font-size:130px;margin-top:100px">Les sources</h2>
+ <ul style="list-style:none;margin-top:40px;border-top:4px solid var(--ink)">${its.map((it,i)=>`<li style="font-size:30px;font-weight:700;padding:16px 0;border-bottom:2px solid var(--ink);line-height:1.2">${i+1}. ${esc(it.s)}</li>`).join("")}</ul>
+ <p style="font-size:32px;font-weight:500;margin-top:36px;max-width:34ch;line-height:1.35">Plus d'infos et toutes les sources sur <b style="font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px">nimporte-quoi.fr</b>. Abonnez-vous pour la donnée de demain.</p>${foot(N,false)}</section>`);
+}
+document.getElementById("out").innerHTML=slides.join("");
+}
+</script>
+</body>
+</html>

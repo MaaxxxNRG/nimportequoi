@@ -5,14 +5,16 @@
    "inter": {
     "Et ailleurs en Europe ?": "Combien coûte un paquet ailleurs en Europe ?"
    },
-   "slug": "tabac-2027-le-marlboro-passe-a-14"
+   "slug": "tabac-2027-le-marlboro-passe-a-14",
+   "seo": "Prix du paquet de cigarettes 2027 : le Marlboro à 14 €"
   },
   "2026-12-28": {
    "titre": "Le logement pèse 28 % du budget des ménages",
    "inter": {
     "Logement : quelle part du budget en 2025 ?": "Quelle part du budget le logement a-t-il prise en 2025 ?"
    },
-   "slug": "le-logement-28-du-budget-des-menages"
+   "slug": "le-logement-28-du-budget-des-menages",
+   "seo": "Part du logement dans le budget des ménages : 28 % en 2025"
   },
   "2026-12-27": {
    "titre": "Le prix du gaz a augmenté de 57 % en un an",
@@ -20,7 +22,8 @@
    "inter": {
     "Pourquoi le prix du gaz augmente autant ?": "Pourquoi le prix du gaz augmente-t-il autant ?"
    },
-   "slug": "prix-du-gaz-57-en-un-an"
+   "slug": "prix-du-gaz-57-en-un-an",
+   "seo": "Prix du gaz janvier 2027 : 214,37 € le MWh, +57 % en un an"
   },
   "2026-12-26": {
    "titre": "Grippe : 43 % des seniors n'étaient pas vaccinés l'hiver dernier",
@@ -29,11 +32,13 @@
     "Combien de seniors vaccinés contre la grippe ?": "Combien de seniors sont vaccinés contre la grippe ?",
     "Pourquoi la grippe inquiète cet hiver ?": "Pourquoi la grippe inquiète-t-elle cet hiver ?"
    },
-   "slug": "grippe-43-des-seniors-pas-vaccines"
+   "slug": "grippe-43-des-seniors-pas-vaccines",
+   "seo": "Vaccin contre la grippe : 43 % des seniors non vaccinés"
   },
   "2026-12-25": {
    "titre": "En décembre, on achète 78 % de livres en plus",
-   "slug": "noel-78-de-livres"
+   "slug": "noel-78-de-livres",
+   "seo": "Achats de Noël : 78 % de livres en plus en décembre 2024"
   },
   "2026-12-24": {
    "titre": "Le jour de Noël, il naît 22 % de bébés en moins",
@@ -66,83 +71,104 @@
    "inter": {
     "Et pour le repas de Noël, et ailleurs en Europe ?": "Qu'en est-il du repas de Noël et du reste de l'Europe ?"
    },
-   "slug": "tomates-et-courgettes-24-en-un-an"
+   "slug": "tomates-et-courgettes-24-en-un-an",
+   "seo": "Prix des tomates et courgettes en 2026 : +24 % en un an"
   },
   "2026-12-18": {
    "titre": "Le plein de gazole coûte 18 € de plus qu'il y a un an",
-   "slug": "plein-de-gazole-18"
+   "slug": "plein-de-gazole-18",
+   "seo": "Prix du plein de gazole en décembre 2026 : 98 € les 50 L"
   },
   "2026-12-17": {
    "titre": "Les jeunes Français quittent leurs parents à 23,8 ans",
-   "slug": "quitter-ses-parents-23-8-ans-en-france"
+   "slug": "quitter-ses-parents-23-8-ans-en-france",
+   "seo": "À quel âge quitte-t-on ses parents en France ? 23,8 ans"
   },
   "2026-12-16": {
    "titre": "Se chauffer est deux fois plus difficile en France qu'en Allemagne",
-   "slug": "chauffage-deux-fois-pire-qu-en-allemagne"
+   "slug": "chauffage-deux-fois-pire-qu-en-allemagne",
+   "seo": "Chauffage trop cher : 11,5 % des habitants en France"
   },
   "2026-12-15": {
    "titre": "Le passe Navigo a augmenté de 24 % depuis 2020",
-   "slug": "passe-navigo-24-depuis-2020"
+   "slug": "passe-navigo-24-depuis-2020",
+   "seo": "Prix du passe Navigo 2027 : 93,40 € par mois"
   },
   "2026-12-14": {
    "titre": "L'électricité coûte 11 centimes de moins qu'en Allemagne",
-   "slug": "electricite-11-centimes-de-moins-qu-en-allemagne"
+   "slug": "electricite-11-centimes-de-moins-qu-en-allemagne",
+   "seo": "Prix du kWh d'électricité 2026 : France et Allemagne"
   },
   "2026-12-13": {
    "titre": "Le Smic est inférieur de 476 € au salaire minimum allemand",
-   "slug": "smic-476-de-moins-qu-en-allemagne"
+   "slug": "smic-476-de-moins-qu-en-allemagne",
+   "seo": "Smic en Europe 2026 : 1 867 € en France, 2 343 € en Allemagne"
   },
   "2026-12-12": {
    "titre": "Le nombre de cyclistes tués a augmenté de 37 % depuis 2019",
-   "slug": "37-de-cyclistes-tues-depuis-2019"
+   "slug": "37-de-cyclistes-tues-depuis-2019",
+   "seo": "Cyclistes tués en France : 257 en un an, +37 % depuis 2019"
   },
   "2026-12-11": {
    "titre": "35 journalistes ont été tués en un an",
-   "slug": "35-journalistes-tues-en-un-an"
+   "slug": "35-journalistes-tues-en-un-an",
+   "seo": "Journalistes tués dans le monde : le bilan RSF 2026"
   },
   "2026-12-09": {
    "titre": "Esclavage : 134 députés ont voté pour, aucun n'a voté contre",
-   "slug": "134-pour-0-contre-sur-l-esclavage"
+   "slug": "134-pour-0-contre-sur-l-esclavage",
+   "seo": "Loi sur la réparation de l'esclavage : le vote des députés"
   },
   "2026-12-08": {
    "titre": "Les cas de virus du Nil ont atteint un record en 2026",
-   "slug": "record-de-cas-de-virus-du-nil"
+   "slug": "record-de-cas-de-virus-du-nil",
+   "seo": "Virus du Nil occidental en France : 237 cas en 2026"
   },
   "2026-12-07": {
    "titre": "Maths : les élèves français perdent 16 points au test PISA",
-   "slug": "maths-les-eleves-perdent-16-points"
+   "slug": "maths-les-eleves-perdent-16-points",
+   "seo": "PISA 2025 : la France perd 16 points en maths"
   },
   "2026-12-05": {
    "titre": "Cinéma : 2026 a déjà dépassé 2025",
-   "slug": "cinema-2026-depasse-deja-2025"
+   "slug": "cinema-2026-depasse-deja-2025",
+   "seo": "Entrées au cinéma en 2026 : plus de 165 millions en France"
   },
   "2026-12-03": {
    "titre": "La Défense recevrait 6,7 milliards de plus en 2027",
-   "slug": "defense-6-7-milliards-au-projet-2027"
+   "slug": "defense-6-7-milliards-au-projet-2027",
+   "seo": "Budget de la Défense 2027 : 73,2 milliards d'euros prévus"
   },
   "2026-12-02": {
    "titre": "La France compte plus de décès que de naissances",
-   "slug": "plus-de-deces-que-de-naissances"
+   "slug": "plus-de-deces-que-de-naissances",
+   "seo": "Naissances et décès en France : un solde négatif en 2025"
   },
   "2026-12-01": {
    "titre": "Saint-Lazare est la première porte d'entrée du métro",
-   "slug": "saint-lazare-premiere-porte-du-metro"
+   "slug": "saint-lazare-premiere-porte-du-metro",
+   "seo": "Station de métro la plus fréquentée de Paris : Saint-Lazare"
   },
   "2026-11-30": {
    "titre": "En France, on travaille en moyenne 1 498 heures par an",
-   "slug": "1-498-heures-de-travail-par-an"
+   "slug": "1-498-heures-de-travail-par-an",
+   "seo": "Temps de travail annuel en France : 1 498 heures (OCDE)"
   },
   "2026-12-10": {
-   "slug": "les-prix-des-logements-reculent-en-france"
+   "slug": "les-prix-des-logements-reculent-en-france",
+   "seo": "Prix des logements en France en 2026 : −0,8 % en un an"
   },
   "2026-12-06": {
-   "slug": "le-chomage-remonte-dans-la-zone-euro"
+   "slug": "le-chomage-remonte-dans-la-zone-euro",
+   "seo": "Taux de chômage en zone euro : 6,6 % en octobre 2026"
   },
   "2026-12-04": {
-   "slug": "la-france-exporte-un-record-d-electricite"
+   "slug": "la-france-exporte-un-record-d-electricite",
+   "seo": "Exportations d'électricité de la France : record en 2025"
   },
   "2026-12-30": {
-   "slug": "l-annee-2026-a-apporte-huit-bonnes-nouvelles"
+   "slug": "l-annee-2026-a-apporte-huit-bonnes-nouvelles",
+   "seo": "Bonnes nouvelles de 2026 : les 8 chiffres de l'année"
   }
  },
  "podcast": {

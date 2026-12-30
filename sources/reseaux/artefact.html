@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réseaux sociaux</title>
+<meta name="claude:search" content="Le bureau de publication de N'importe quoi. Chaque jour, trois carrousels prêts à poster sur Instagram et TikTok (Datactu, Un savoir par jour, Explained) : les images à enregistrer, les légendes à copier d'un geste, et des cases pour noter ce qui est posté. Fond crème, grands titres condensés, une couleur par carrousel. Calendrier éditorial, planning de posts.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..700&family=League+Gothic&display=swap">
+<style>
+:root{color-scheme:light dark;--fond:light-dark(#faf6ed,#1c1b1d);--encre:light-dark(#17161a,#f3efeb);--doux:light-dark(#625c55,#aea8a2);--trait:light-dark(#ddd5c5,#403d44);--orange:#ff5a1f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"League Gothic",Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+button,a.b{font:600 17px/1.2 "Golos Text",system-ui,sans-serif;min-height:50px;padding:12px 18px;border:2px solid var(--encre);border-radius:8px;background:transparent;color:var(--encre);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}button:active{transform:scale(.98)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:22px max(16px,4vw) 0}header h1{font-size:clamp(44px,8vw,72px)}
+#jours{display:flex;gap:8px;overflow-x:auto;padding:14px 0 18px}#jours button{flex:none;min-height:44px;padding:8px 14px}#jours [aria-pressed=true]{background:var(--encre);color:var(--fond)}
+</style>
+<header><h1 id="titre">Réseaux sociaux</h1><nav id="jours" aria-label="Choisir un jour"></nav></header>
+<style>
+section{--c:#ffd23f;--s:#17110c;padding-bottom:34px}.tete{background:var(--c);color:var(--s);padding:20px max(16px,4vw) 18px}.tete p{margin:0 0 4px;font-weight:600}.tete h2{font-size:clamp(32px,5.4vw,50px);max-width:24ch}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(16px,4vw);padding:16px max(16px,4vw)}figure{flex:none;width:min(66vw,290px);margin:0;scroll-snap-align:start}figure img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid var(--trait)}figure.st{width:min(47vw,206px)}figure button{width:100%;margin-top:8px;min-height:44px;font-size:15px;padding:8px;border-width:1px}
+.corps{padding:0 max(16px,4vw)}.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:14px}.cp{width:100%;background:var(--orange);border-color:var(--orange);color:#17110c}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0;font-size:16px;max-height:9.2em;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent);user-select:text;-webkit-user-select:text}.txt.o{max-height:none;-webkit-mask:none;mask:none}
+.plus{border:0;padding:6px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:16px}.poste{display:flex;align-items:center;gap:12px;min-height:48px;font-weight:600;cursor:pointer}.poste input{width:26px;height:26px;accent-color:var(--orange);margin:0}.aide{flex:1 0 100%;max-width:60ch}.aide summary{min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.aide p{margin:0 0 10px}figure img{-webkit-touch-callout:default}.pied{display:flex;flex-wrap:wrap;gap:10px}
+#dit{position:fixed;left:16px;right:16px;bottom:18px;margin:auto;max-width:460px;background:var(--encre);color:var(--fond);padding:14px 18px;border-radius:8px;font-weight:600;text-align:center}.vide{padding:10px max(16px,4vw) 60px;max-width:62ch}
+</style>
+<main id="vue"><p class="vide">Chargement des posts…</p></main>
+<p id="dit" role="status" hidden></p>
+<script>
+{
+const $=i=>document.getElementById(i),E=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+let J=[],faits={},db=null,dl=null,jour='',m;
+const dit=t=>{const d=$('dit');d.textContent=t;d.hidden=false;clearTimeout(m);m=setTimeout(()=>d.hidden=true,3200)};
+const date=(d,o)=>{const[a,b,c]=d.split('-').map(Number);return new Date(a,b-1,c).toLocaleDateString('fr-FR',o)},maj=t=>t[0].toUpperCase()+t.slice(1);
+const clair=h=>{const n=parseInt(h.slice(1),16);return((n>>16)*299+(n>>8&255)*587+(n&255)*114)/1000>140};
+async function copier(t,b,z){
+  try{await navigator.clipboard.writeText(t);dit('Légende copiée')}
+  catch{z.classList.add('o');const r=document.createRange();r.selectNodeContents(z);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch{}dit(ok?'Légende copiée':'Texte sélectionné : choisis « Copier »')}
+}
+const nomF=(p,n)=>`${({datactu:'1 Datactu',savoir:'2 Savoir',explained:'3 Explained'})[p.id]||p.nom} ${n}.jpg`;
+const tactile=matchMedia('(pointer:coarse)').matches;
+// L'appli iPhone n'accepte qu'un fichier par appui : tout le carrousel part donc dans un seul .zip (sans compression).
+const crc=(()=>{const T=Uint32Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n});return u=>{let c=~0;for(const x of u)c=T[(c^x)&255]^(c>>>8);return~c>>>0}})();
+function zipper(F){
+  const d=new Date(),h=d.getHours()<<11|d.getMinutes()<<5|d.getSeconds()>>1,j=d.getFullYear()-1980<<9|d.getMonth()+1<<5|d.getDate(),corps=[],index=[];let pos=0,ti=0;
+  for(const[nom,u]of F){
+    const n=new TextEncoder().encode(nom),bloc=(central)=>{const v=new DataView(new ArrayBuffer(central?46:30));let o=0;const s=x=>{v.setUint16(o,x,true);o+=2},l=x=>{v.setUint32(o,x,true);o+=4};
+      l(central?0x02014b50:0x04034b50);if(central)s(20);s(20);s(0x800);s(0);s(h);s(j);l(c);l(u.length);l(u.length);s(n.length);s(0);if(central){s(0);s(0);s(0);l(0);l(pos)}return v.buffer},c=crc(u);
+    index.push(bloc(true),n);ti+=46+n.length;corps.push(bloc(false),n,u);pos+=30+n.length+u.length;
+  }
+  const v=new DataView(new ArrayBuffer(22));v.setUint32(0,0x06054b50,true);v.setUint16(8,F.length,true);v.setUint16(10,F.length,true);v.setUint32(12,ti,true);v.setUint32(16,pos,true);
+  return new Blob([...corps,...index,v.buffer],{type:'application/zip'});
+}
+async function garder(L,titre){
+  try{
+    const F=await Promise.all(L.map(async([src,nom])=>{const r=await fetch(src);if(!r.ok)throw{code:'unavailable'};return[nom,new Uint8Array(await r.arrayBuffer())]}));
+    await dl.save(titre?{filename:titre,data:zipper(F)}:{filename:F[0][0],data:new Blob([F[0][1]],{type:'image/jpeg'})});
+    if(!tactile)dit(titre?'Carrousel enregistré':'Image enregistrée');
+  }catch(e){dit(e?.code==='declined'?'Enregistrement annulé':e?.code==='rate_limited'?'Attends quelques secondes, puis recommence':'Enregistrement impossible ici : garde le doigt appuyé sur l\'image')}
+}
+const cle=(p,r)=>`${jour}-${p.id}-${r}`;
+function legende(p,r,nom){
+  const t=p[r];if(!t)return'';
+  const z=E('p',{className:'txt',textContent:t}),plus=E('button',{className:'plus',textContent:'Tout lire'}),b=E('button',{className:'cp',textContent:`Copier la légende ${nom}`}),c=E('input',{type:'checkbox',id:cle(p,r),checked:!!faits[cle(p,r)],disabled:!db});
+  b.onclick=()=>copier(t,b,z);plus.onclick=()=>{plus.textContent=z.classList.toggle('o')?'Réduire':'Tout lire'};
+  c.onchange=async()=>{const k=c.id,v=c.checked;faits[k]=v;try{await db.doc('postes/'+k).set({fait:v,quand:Date.now()})}catch{faits[k]=!v;c.checked=!v;dit('Pas enregistré, réessaie')}};
+  return E('div',{},b,z,plus,E('label',{className:'poste'},c,`Posté sur ${nom}`));
+}
+function post(p){
+  const s=E('section');if(/^#[0-9a-f]{6}$/i.test(p.coul)){s.style.setProperty('--c',p.coul);s.style.setProperty('--s',clair(p.coul)?'#17110c':'#fff8ec')}
+  const L=p.images.map((x,i)=>[x,nomF(p,String(i+1).padStart(2,'0')),`Image ${i+1} sur ${p.images.length}`]);if(p.story)L.push([p.story,nomF(p,'story'),'Story']);
+  const rail=E('div',{className:'rail',tabIndex:0});rail.setAttribute('aria-label',`Images du carrousel ${p.nom}`);
+  for(const[src,nom,alt]of L){const st=alt==='Story',f=E('figure',{className:st?'st':''},E('img',{src,alt:`${p.nom}, ${alt.toLowerCase()}`,width:1080,height:st?1920:1350,loading:'lazy'}));const b=E('button',{className:'g',textContent:st?'Enregistrer la story':'Enregistrer',hidden:!dl});b.onclick=()=>garder([[src,nom]]);if(!tactile)f.append(b);rail.append(f)}
+  const tout=E('button',{className:'g cp',textContent:`Enregistrer les ${p.images.length} images${p.story?' et la story':''}`,hidden:!dl});tout.onclick=()=>garder(L,`${nomF(p,jour).replace('.jpg','')}.zip`);
+  const pied=E('div',{className:'pied'},tout);if(/^https:\/\//.test(p.page||''))pied.append(E('a',{className:'b',href:p.page,target:'_blank',rel:'noopener',textContent:'Voir la page'}));
+  if(tactile)pied.append(E('details',{className:'aide'},E('summary',{textContent:'Comment les avoir dans Photos ?'}),E('p',{textContent:'Une seule image : garde le doigt appuyé dessus, puis « Enregistrer dans Photos ».'}),E('p',{textContent:'Tout le carrousel : touche le bouton orange, puis « Carrousel vers Photos » dans le menu qui s\'ouvre. Ce raccourci se crée une seule fois dans l\'app Raccourcis, avec deux actions : « Extraire l\'archive », puis « Enregistrer dans l\'album photo ». Dans ses détails, active « Dans la feuille de partage ».'})));
+  s.append(E('div',{className:'tete'},E('p',{textContent:p.nom}),E('h2',{textContent:p.sujet.replace(/ ([?!:;%€»])/g,'\u00a0$1')})),rail,E('div',{className:'corps'},pied,E('div',{className:'deux'},legende(p,'instagram','Instagram'),legende(p,'tiktok','TikTok'))));return s;
+}
+function dessine(){
+  const j=J.find(x=>x.date===jour);if(!j){$('vue').replaceChildren(E('p',{className:'vide',textContent:'Rien à poster pour l\'instant. Les carrousels du jour arrivent ici chaque matin.'}));return}
+  $('titre').textContent=maj(date(jour,{weekday:'long',day:'numeric',month:'long'}).replace(/ 1 /,' 1er '));
+  $('jours').replaceChildren(...J.map(x=>{const b=E('button',{textContent:date(x.date,{weekday:'short',day:'numeric',month:'short'})});b.setAttribute('aria-pressed',x.date===jour);b.onclick=()=>{jour=x.date;history.replaceState(null,'','#jour-'+jour);dessine();scrollTo(0,0)};return b}));
+  $('vue').replaceChildren(...j.posts.map(post));
+}
+(async()=>{
+  try{const r=await fetch('jours.json',{cache:'no-cache'});J=await r.json()}catch{$('vue').replaceChildren(E('p',{className:'vide',textContent:'Les posts n\'ont pas pu être chargés. Ferme puis rouvre la page.'}));return}
+  const h=location.hash.replace('#jour-','');jour=J.some(x=>x.date===h)?h:J[0]?.date||'';dessine();
+  const c=window.claude;if(!c?.use)return;
+  c.use('downloads').then(x=>{dl=x;document.querySelectorAll('.g').forEach(b=>b.hidden=!x)}).catch(()=>{});
+  c.use('db').then(x=>{db=x;if(!x)return;x.collection('postes').onSnapshot(s=>{s.docs.forEach(d=>{faits[d.id]=!!d.data().fait});document.querySelectorAll('.poste input').forEach(i=>{i.disabled=false;i.checked=!!faits[i.id]})},()=>{})}).catch(()=>{});
+})();
+}
+</script>
+</body>
+</html>
