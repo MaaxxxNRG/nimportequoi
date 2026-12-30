@@ -2,6 +2,395 @@
   "actus": [
     {
       "date": "2026-12-30",
+      "heure": "11:47",
+      "slug": "tempete-eric-1er-janvier-2027-previsions-rafales-maree",
+      "sujet": "Environnement",
+      "titre": "Tempête Éric : des rafales à plus de 100 km/h menacent le Nord-Ouest le 1er janvier, mais la marée sera faible",
+      "seo": "Tempête Éric : quelles prévisions pour le 1er janvier 2027 ?",
+      "desc": "Une tempête, qui s'appellerait Éric, est possible sur le Nord-Ouest vendredi 1er janvier. Régions exposées, rafales, marée et vigilance : l'état des prévisions.",
+      "chapo": "Une tempête pourrait toucher la Bretagne et l'ouest de la Normandie vendredi 1er janvier 2027, avec des rafales supérieures à 100 km/h, selon Météo-France. Son nom, Éric, circule déjà. Il ne deviendra officiel que si la menace se confirme.",
+      "tendance": {
+        "recherche": "prévisions tempête eric",
+        "volume": "plus de 5 000 recherches",
+        "releve": "30 décembre 2026, 11 h 40"
+      },
+      "essentiel": [
+        "Météo-France juge possible une tempête vendredi 1er janvier 2027, avec des rafales de plus de 100 km/h dans le Nord-Ouest.",
+        "La probabilité est moyenne en Bretagne et dans l'ouest de la Normandie, faible dans la plus grande partie du pays.",
+        "Le coefficient de marée sera de 47 à Saint-Malo ce jour-là, un niveau qui limite le risque de submersion.",
+        "La carte de vigilance qui couvrira le 1er janvier est attendue jeudi 31 décembre vers 6 heures."
+      ],
+      "corps": [
+        "À Perros-Guirec, dans les Côtes-d'Armor, la plage de Trestraou attendra pour voir plonger les baigneurs du Nouvel An. Le bain du 1er janvier est annulé par sécurité. Anglet, au Pays basque, a renoncé au sien aussi, rapporte BFMTV. Les organisateurs n'ont pas attendu que la tempête soit certaine, et elle ne l'est pas encore.",
+        "Dans ses prévisions publiées mardi 29 décembre, Météo-France annonce l'arrivée possible d'une tempête hivernale par le nord-ouest. Le risque est jugé moyen en Bretagne et dans l'ouest de la Normandie. Il est faible dans la plus grande partie du pays, Île-de-France comprise. Une vigilance orange est envisagée.",
+        "## Les prévisionnistes annoncent de 100 à 160 km/h sur les côtes",
+        "Tous les prévisionnistes ne donnent pas le même chiffre. Météo-France s'en tient à des rafales de plus de 100 km/h dans le Nord-Ouest, et évoquait mardi des pointes à 110 km/h, surtout dans le Cotentin. La Chaîne Météo va jusqu'à 130 km/h sur les caps. Le modèle européen, cité par Meteored, simule 130 à 140 km/h sur la côte bretonne vendredi matin.",
+        "[Meteo-Paris](https://www.meteo-paris.com/actualites/deux-tempetes-a-plus-de-150-km-h-en-moins-de-3-jours-pour-debuter-l-annee-2027-en-france) n'exclut pas 160 km/h sur les points les plus exposés. Dans les terres, le site attend localement 90 à 100 km/h dans le Nord. L'écart entre ces valeurs dit surtout une chose : la trajectoire et le creusement de la dépression restent à préciser. Un décalage de sa route déplacerait aussi la zone des vents les plus forts.",
+        "La région se souvient d'un épisode bien plus violent. Les 8 et 9 janvier 2026, la tempête Goretti avait produit une rafale de 213 km/h à Gatteville, près de Barfleur, dans la Manche, rappelle Ouest-France. Aucune des prévisions citées ici n'approche ce niveau.",
+        "## Le nom d'Éric attend encore la vigilance orange",
+        "Éric est le cinquième prénom de la liste 2026-2027, après Adam, Bruna, Charles et Diane. Météo-France ne le distribue pas à la première averse. Une dépression [ne reçoit un nom](https://meteofrance.com/meteo-a-z/comment-choisit-on-le-nom-dune-tempete) que si elle risque de provoquer une vigilance orange pour le vent dans au moins un des six pays du groupe : France, Espagne, Portugal, Belgique, Luxembourg et Andorre.",
+        "C'est le service qui prévoit d'émettre cette alerte le premier qui baptise la tempête, puis prévient les autres. Le Royaume-Uni, l'Irlande et les Pays-Bas ont leur propre liste. Si l'un d'eux baptisait la dépression avant la France, elle garderait ce prénom-là, et Éric resterait disponible pour la suivante.",
+        "## Le coefficient de marée sera faible vendredi",
+        "Le calendrier offre une bonne nouvelle au littoral. Vendredi, la pleine mer est prévue à 13 h 19 à Saint-Malo, avec un coefficient de 47 et une hauteur de 9,56 mètres, d'après les tables de Météo Consult. L'échelle va de 20 à 120. Le 24 janvier, le coefficient grimpera à 107 et l'eau atteindra 12,68 mètres au même endroit.",
+        {
+          "table": [
+            [
+              "Pleine mer à Saint-Malo",
+              "Coefficient",
+              "Hauteur d'eau"
+            ],
+            [
+              "Vendredi 1er janvier, 13 h 19",
+              "47",
+              "9,56 m"
+            ],
+            [
+              "Lundi 4 janvier, 16 h 54",
+              "52",
+              "9,59 m"
+            ],
+            [
+              "Dimanche 24 janvier, 20 h 53",
+              "107",
+              "12,68 m"
+            ]
+          ],
+          "legende": "Horaires et hauteurs calculés sans l'effet du vent ni de la pression, d'après Météo Consult"
+        },
+        "La mer montera donc environ trois mètres moins haut que lors de la grande marée de janvier. Cela réduit le risque de voir l'eau passer par-dessus les digues. Cela ne rend pas le bord de mer plus sûr pour autant : les vagues peuvent balayer une jetée ou un sentier côtier quel que soit le coefficient.",
+        "Un nouveau coup de vent est possible entre lundi 4 et mardi 5 janvier, selon Meteo-Paris, qui le voit moins marqué que le premier. Les coefficients seront encore modestes.",
+        "## L'air froid précédera le vent",
+        "Avant vendredi, le pays doit traverser une journée d'averses. Jeudi 31 décembre, [du grésil et des orages sont attendus près des côtes](nq:actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html), avec des températures de quelques degrés. Au petit matin du 1er janvier, des plaques de verglas sont possibles, y compris en région parisienne. Ceux qui rentreront du réveillon à l'aube pourraient donc rencontrer une route glissante avant les bourrasques.",
+        "## Les assurés auront jusqu'au 8 janvier pour déclarer un dégât",
+        "Les dommages dus au vent relèvent de la garantie tempête du contrat d'habitation. Beaucoup d'assureurs la déclenchent à partir de 100 km/h, mais ce seuil figure dans les contrats, pas dans la loi. La Maif retient par exemple 90 km/h, selon JeChange. Le délai de déclaration est de cinq jours ouvrés. Comme le 1er janvier est férié, un dégât constaté vendredi peut être signalé jusqu'au vendredi 8.",
+        "D'ici là, mieux vaut rentrer le mobilier de jardin et les poubelles, garer la voiture loin des arbres et éviter le littoral. Pendant la tempête, on ne monte pas sur un toit. La première carte de vigilance à couvrir le 1er janvier est attendue jeudi vers 6 heures. On saura peut-être alors si Éric a gagné son nom."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "47",
+        "haut": "Coefficient de marée le 1er janvier",
+        "bas": "À Saint-Malo, il montera à 107 le 24",
+        "alt": "Le coefficient de marée sera de 47 à Saint-Malo le 1er janvier 2027, contre 107 le 24 janvier",
+        "avant": "Le coefficient de marée sera faible vendredi"
+      },
+      "sources": [
+        [
+          "Comment choisit-on le nom d'une tempête ?",
+          "https://meteofrance.com/meteo-a-z/comment-choisit-on-le-nom-dune-tempete",
+          "Météo-France"
+        ],
+        [
+          "Storm Éric: What to expect in Paris and the Île-de-France region",
+          "https://www.sortiraparis.com/en/news/in-paris/articles/362445-storm-eric-what-to-expect-in-paris-and-the-ile-de-france-region-on-january-1-2027",
+          "Sortir à Paris, 30 décembre 2026, d'après Météo-France"
+        ],
+        [
+          "La tempête Éric va-t-elle menacer Paris et l'Île-de-France le 1er janvier ?",
+          "https://mesinfos.fr/ile-de-france/la-tempete-eric-va-t-elle-menacer-paris-et-l-ile-de-france-le-1er-janvier-346176.html",
+          "Affiches Parisiennes, 30 décembre 2026"
+        ],
+        [
+          "La Normandie pourrait commencer l'année 2027 avec une tempête",
+          "https://www.ouest-france.fr/meteo/tempete/des-rafales-de-vent-jusqua-140-km-h-la-normandie-pourrait-commencer-lannee-2027-avec-une-tempete-0d4b0e60-0379-11f2-9efb-48a3d252f214",
+          "Ouest-France, 29 décembre 2026"
+        ],
+        [
+          "Après la tempête Éric, un deuxième épisode de vents violents",
+          "https://www.meteo-paris.com/actualites/deux-tempetes-a-plus-de-150-km-h-en-moins-de-3-jours-pour-debuter-l-annee-2027-en-france",
+          "Meteo-Paris, 29 décembre 2026"
+        ],
+        [
+          "Tempête hivernale prévue au Nouvel An : annulations de bains de mer",
+          "https://fr.headtopics.com/news/temp-te-hivernale-prevue-au-nouvel-an-annulations-de-91123405",
+          "BFMTV, repris par HeadTopics, 29 décembre 2026"
+        ],
+        [
+          "Horaires des marées à Saint-Malo, janvier 2027",
+          "https://marine.meteoconsult.fr/meteo-marine/horaires-des-marees/saint-malo-62/janvier-2027",
+          "Météo Consult Marine"
+        ],
+        [
+          "Tempête du 1er janvier : le seuil de 100 km/h des assureurs",
+          "https://www.jechange.fr/assurance/habitation/news/tempete-1er-janvier-2027-100-km-h-seuil-assureurs-reconnaissent-tempete",
+          "JeChange, décembre 2026"
+        ],
+        [
+          "Tempête Éric le 1er janvier : quelles régions risquent la vigilance orange",
+          "https://memo.leocare.eu/fr/tempete-eric/",
+          "Leocare, 30 décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Marcus Woodbridge",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/photography-of-ocean-waves-crashing-on-wall-during-daytime-O9ERUNKoUsw",
+        "alt": "Une énorme vague se brise près d'une digue et de son petit phare blanc, sous un ciel gris",
+        "legende": "Même avec un faible coefficient, les vagues peuvent balayer une jetée. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "heure": "11:47",
+      "slug": "rappel-saumon-fume-intermarche-lot-34753b27-listeria",
+      "sujet": "Santé",
+      "titre": "Saumon fumé rappelé chez Intermarché : le lot est périmé depuis le 18 décembre, mais le risque court encore",
+      "seo": "Rappel de saumon fumé chez Intermarché : le lot à vérifier",
+      "desc": "Du saumon fumé Capitaine Cook vendu chez Intermarché est rappelé à cause de la listeria. Numéro de lot, dates, symptômes : la surveillance dure deux mois.",
+      "chapo": "Un lot de saumon fumé Capitaine Cook, vendu dans toute la France par Intermarché du 2 au 18 décembre, est rappelé après la découverte de la bactérie Listeria. L'alerte est arrivée onze jours après la date limite. Elle reste utile, car la maladie peut se déclarer jusqu'à huit semaines après le repas.",
+      "tendance": {
+        "recherche": "saumon",
+        "volume": "plus de 20 000 recherches",
+        "releve": "30 décembre 2026, 11 h 40"
+      },
+      "essentiel": [
+        "Le rappel vise le saumon atlantique fumé Label Rouge Capitaine Cook, en paquet de deux tranches, lot 34753B27.",
+        "Il a été vendu chez Intermarché dans toute la France, du 2 au 18 décembre 2026.",
+        "Il ne faut pas le manger, mais le rapporter en magasin pour être remboursé.",
+        "Fièvre ou maux de tête dans les deux mois qui suivent le repas : il faut consulter vite, en parlant du saumon."
+      ],
+      "corps": [
+        "Le paquet contenait deux tranches. Il devait être mangé au plus tard le 18 décembre, une semaine avant Noël. La fiche de rappel, elle, a été publiée le 29. Entre-temps, une bonne partie de ce saumon a probablement été servie, et c'est ce qui rend l'alerte importante.",
+        "Un contrôle microbiologique a mis en évidence Listeria monocytogenes, la bactérie responsable de la listériose, indique la [fiche officielle de RappelConso](https://rappel.conso.gouv.fr/fiche-rappel/24509/interne). Elle n'explique pas pourquoi le résultat n'est sorti qu'après la fin de la vente. Le rappel est volontaire, sans arrêté préfectoral.",
+        {
+          "table": [
+            [
+              "Ce qu'il faut vérifier",
+              "Le produit rappelé"
+            ],
+            [
+              "Nom",
+              "Saumon atlantique fumé Label Rouge"
+            ],
+            [
+              "Marque",
+              "Capitaine Cook"
+            ],
+            [
+              "Format",
+              "Deux tranches"
+            ],
+            [
+              "Lot",
+              "34753B27"
+            ],
+            [
+              "Code-barres",
+              "3250392269906"
+            ],
+            [
+              "Date limite",
+              "18 décembre 2026"
+            ]
+          ],
+          "legende": "Les éléments de la fiche RappelConso n° 2026-12-0276"
+        },
+        "## Le numéro de lot fait toute la différence",
+        "Seul le lot 34753B27 est concerné. Un autre saumon de la même marque, ou un paquet portant une autre date, n'entre pas dans ce rappel. La consigne vaut aussi pour les tranches mises au congélateur avant le 18 décembre : on ne les mange pas, on les rapporte au magasin contre un remboursement. Le service consommateurs répond au 02 98 16 12 00. En cas de refus de remboursement, ou si le produit se trouve encore en rayon, un signalement est possible sur SignalConso, la plateforme de la répression des fraudes.",
+        "Un autre rappel avait marqué la semaine de Noël. Le 24 décembre, [quatre rôtis de chapon, de pintade et de canard](nq:actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html) étaient retirés pour un risque de salmonelles. La différence tient au calendrier : une salmonellose se déclare en général en moins de trois jours, une listériose peut prendre des semaines.",
+        "## La listériose peut attendre huit semaines",
+        "La fiche officielle fixe à huit semaines le délai maximal avant les premiers signes. En partant des dates de vente, on peut calculer jusqu'à quand rester attentif.",
+        {
+          "table": [
+            [
+              "Saumon mangé le",
+              "Huit semaines plus tard"
+            ],
+            [
+              "2 décembre",
+              "27 janvier"
+            ],
+            [
+              "10 décembre",
+              "4 février"
+            ],
+            [
+              "18 décembre",
+              "12 février"
+            ],
+            [
+              "24 décembre, après la date limite",
+              "18 février"
+            ]
+          ],
+          "legende": "Calcul de la rédaction. Santé publique France conseille une surveillance de deux mois, soit quelques jours de plus."
+        },
+        "Les signes ressemblent à ceux d'une infection banale : de la fièvre, des courbatures, parfois des maux de tête. Une diarrhée peut les précéder. Or [la grippe circule dans tout l'Hexagone](nq:actus/grippe-epidemie-france-noel-urgences-pic.html) au même moment. Un médecin ne peut pas deviner qu'il y avait ce saumon au menu : il faut le lui dire.",
+        "Sans symptôme, [Santé publique France](https://www.santepubliquefrance.fr/listeriose/la-maladie) ne recommande ni analyse ni antibiotique. Il suffit de surveiller son état pendant deux mois. En cas de fièvre, avec ou sans maux de tête, il faut consulter sans tarder.",
+        "## Les femmes enceintes doivent être les plus prudentes",
+        "Chez une personne en bonne santé, la maladie est rare. Elle devient grave chez les personnes âgées, les femmes enceintes, les nouveau-nés et ceux dont les défenses sont affaiblies, par un cancer ou une greffe par exemple. Pendant la grossesse, elle peut provoquer une fausse couche ou un accouchement prématuré. Chez d'autres, elle peut aller jusqu'à la méningite.",
+        "Pour ces publics, l'Anses, l'agence de sécurité sanitaire, va plus loin que ce rappel. Elle leur déconseille les poissons fumés en général, au même titre que les fromages au lait cru. La bactérie a une particularité gênante : elle se multiplie aussi au froid. Santé publique France conseille de garder le réfrigérateur à 4 °C ou moins, de le nettoyer régulièrement et de le désinfecter. Le conseil prend tout son sens si le paquet rappelé y est resté ouvert.",
+        "## La France a compté 619 cas de listériose en 2024",
+        "La listériose reste peu fréquente, mais elle progresse. Santé publique France a recensé 619 cas en 2024. Entre 1999 et 2020, le total annuel n'avait jamais dépassé 414. La hausse, régulière depuis 2021, touche aussi beaucoup d'autres pays européens.",
+        "L'âge pèse lourd. On compte 57 cas par million d'habitants chez les 80 à 89 ans, contre 2,3 avant 60 ans. Près de neuf malades sur dix avaient déjà au moins un autre problème de santé.",
+        "Pour le lot 34753B27, le compte à rebours a commencé à table, pas le jour du rappel. Il s'achèvera à la mi-février pour ceux qui ont respecté la date limite. Cet article ne remplace pas un avis médical."
+      ],
+      "infographie": {
+        "type": "etiquette",
+        "gros": "LOT 34753B27",
+        "haut": "Saumon fumé Capitaine Cook",
+        "bas": "À rapporter, même congelé",
+        "alt": "Étiquette barrée portant le numéro de lot 34753B27, celui du saumon fumé Capitaine Cook rappelé",
+        "avant": "Le numéro de lot fait toute la différence"
+      },
+      "sources": [
+        [
+          "Saumon atlantique fumé : fiche de rappel n° 2026-12-0276",
+          "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
+          "RappelConso, 29 décembre 2026"
+        ],
+        [
+          "Rappel saumon atlantique fumé (Capitaine Cook)",
+          "https://alerte-conso.fr/rappels/50810-saumon-atlantique-fume-capitaine-cook/",
+          "Alerte-Conso, 29 décembre 2026"
+        ],
+        [
+          "Rappel Intermarché : pourquoi cette alerte arrive après sa date limite",
+          "https://www.economiematin.fr/rappel-intermarche-saumon-fume-capitaine-cook-34753b27",
+          "Économie Matin, 29 décembre 2026"
+        ],
+        [
+          "Listériose en France, période 1999-2024",
+          "https://www.santepubliquefrance.fr/listeriose/bulletin-national/listeriose-en-france-periode-1999-2024",
+          "Santé publique France"
+        ],
+        [
+          "Listériose : la maladie",
+          "https://www.santepubliquefrance.fr/listeriose/la-maladie",
+          "Santé publique France"
+        ],
+        [
+          "Qu'est-ce que la listériose et comment s'en prémunir ?",
+          "https://www.anses.fr/fr/content/quest-ce-que-la-listeriose-et-comment-sen-premunir",
+          "Anses"
+        ]
+      ],
+      "photo": {
+        "auteur": "Supradoc",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/smoked-salmon-and-dill-on-a-rectangular-serving-plate-0tcBufJZ-pE",
+        "alt": "Des tranches de saumon fumé parsemées d'aneth sur un plat rectangulaire",
+        "legende": "Du saumon fumé à l'aneth. Photo d'illustration : ce n'est pas le produit rappelé."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "heure": "11:47",
+      "slug": "interets-livret-a-2026-montant-versement-31-decembre",
+      "sujet": "Économie",
+      "titre": "Livret A : les intérêts de 2026 tombent ce jeudi, un livret plein rapporte 128 € de moins que l'an dernier",
+      "seo": "Intérêts du Livret A 2026 : combien allez-vous toucher ?",
+      "desc": "Les intérêts du Livret A sont calculés le 31 décembre. Pour 10 000 € placés toute l'année 2026, comptez 160 €, contre 216 € en 2025. Le calcul, somme par somme.",
+      "chapo": "Les intérêts du Livret A pour 2026 sont inscrits sur les comptes jeudi 31 décembre. Un livret resté plein toute l'année rapporte 367 €, contre 495 € un an plus tôt. Le taux est remonté cet été, mais trop tard pour rattraper le premier semestre.",
+      "tendance": {
+        "recherche": "épargne",
+        "volume": "plus de 1 000 recherches",
+        "releve": "30 décembre 2026, 11 h 40"
+      },
+      "essentiel": [
+        "Les intérêts de l'année 2026 sont acquis le 31 décembre, pour le Livret A, le LDDS et le LEP.",
+        "Le Livret A a rapporté 1,6 % en moyenne en 2026, contre 2,16 % en 2025.",
+        "Pour 10 000 € placés toute l'année, cela fait 160 € sur un Livret A et environ 252 € sur un LEP.",
+        "Retirer son argent le 1er janvier plutôt que le 31 décembre permet de garder la dernière quinzaine d'intérêts."
+      ],
+      "corps": [
+        "Sur l'application de la banque, une seule ligne résumera douze mois d'épargne. Pour un Livret A au plafond de 22 950 €, elle affichera 367,20 €. La même somme avait rapporté 495 € environ en 2025, et 688,50 € en 2024. En deux ans, la récompense a fondu de près de moitié.",
+        "Le taux affiché aujourd'hui, 1,7 %, ne suffit pas à faire le calcul. L'année 2026 en a connu trois périodes. Le livret a commencé à 1,7 % en janvier, est tombé à 1,5 % le 1er février, puis [est remonté à 1,7 % le 1er août](https://www.info.gouv.fr/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026). La moyenne s'établit à 1,6 %.",
+        "## Un Livret A de 10 000 euros rapporte 160 euros cette année",
+        "Le livret moyen contient 7 554 €, selon le courtier en ligne JeChange. Son propriétaire touche environ 121 €, soit une dizaine d'euros par mois. Il aurait reçu 163 € avec les taux de 2025.",
+        {
+          "table": [
+            [
+              "Somme placée toute l'année",
+              "Intérêts 2025",
+              "Intérêts 2026",
+              "Écart"
+            ],
+            [
+              "1 000 €",
+              "22 €",
+              "16 €",
+              "−6 €"
+            ],
+            [
+              "5 000 €",
+              "108 €",
+              "80 €",
+              "−28 €"
+            ],
+            [
+              "10 000 €",
+              "216 €",
+              "160 €",
+              "−56 €"
+            ],
+            [
+              "22 950 € (plafond)",
+              "495 €",
+              "367 €",
+              "−128 €"
+            ]
+          ],
+          "legende": "Livret A dont le solde n'a pas bougé de l'année, calculs de la rédaction d'après les taux officiels, arrondis à l'euro"
+        },
+        "Ces montants sont nets : le Livret A échappe à l'impôt sur le revenu et aux prélèvements sociaux. Ils supposent un solde immobile. Un versement fait en cours d'année n'a produit d'intérêts qu'à partir de la quinzaine suivante. Ainsi, 5 000 € déposés le 20 mars ont rapporté 60,42 €, d'après le comparateur Selectra.",
+        "Pour estimer ses propres intérêts, il suffit de multiplier son solde par 1,6 %, à condition de n'y avoir pas touché depuis janvier. Le livret de développement durable et solidaire, le LDDS, suit exactement le même taux. Plein, à 12 000 €, il rapporte 192 €. Un épargnant qui a rempli les deux livrets touche donc environ 559 €.",
+        "## Le LEP rapporte 92 euros de plus pour la même somme",
+        "Le livret d'épargne populaire garde l'avantage. Payé 2,7 % en janvier puis 2,5 % depuis février, il verse 251,67 € pour 10 000 €, son plafond. C'est 92 € de plus qu'un Livret A garni de la même somme.",
+        "Il doit ce niveau à une décision politique. Au 1er août, la formule de calcul aurait dû le ramener à 2,2 %. Le gouvernement a choisi de ne pas l'appliquer et a maintenu 2,5 %. Ce livret reste réservé aux foyers dont le revenu fiscal ne dépasse pas un plafond, et chacun ne peut en détenir qu'un.",
+        "## Les intérêts ne compensent pas la hausse des prix",
+        "Reste à savoir ce que vaut cette somme au moment de la dépenser. En novembre, les prix avaient augmenté de 2,8 % en un an, selon l'Insee. À ce rythme, il aurait fallu environ 280 € d'intérêts pour que 10 000 € gardent leur valeur. Le Livret A en donne 160.",
+        "L'écart se voit surtout sur certaines étiquettes. En novembre toujours, [les tomates et les courgettes coûtaient 24 % de plus qu'un an plus tôt](nq:chiffres/tomates-et-courgettes-24-en-un-an.html), quand la viande ne prenait que 1,5 %. L'épargnant qui n'a touché à rien a donc plus d'euros sur son livret, et un peu moins de pouvoir d'achat.",
+        "## Un retrait le 31 décembre coûte une quinzaine",
+        "Les intérêts se comptent par quinzaine entière, du 1er au 15 puis du 16 à la fin du mois. Retirer de l'argent ce jeudi efface donc la seconde moitié de décembre. Attendre le lendemain ne coûte rien. Pour 5 000 €, la différence est de 3,54 €. Pour un livret plein, elle atteint 16,26 €.",
+        "L'inverse vaut pour les dépôts. Une somme versée au plus tard le 31 décembre travaille dès le 1er janvier. Déposée le 2, elle attend le 16. Un détail rassure les livrets déjà pleins : les intérêts peuvent faire dépasser le plafond. Seuls les nouveaux versements sont bloqués.",
+        "Si la ligne n'apparaît pas jeudi, inutile de s'inquiéter. Selon les banques, l'affichage peut prendre quelques jours, sans rien changer à la somme due. Une fois ajoutés au livret, les intérêts en produisent à leur tour.",
+        "L'année 2027 débute au même tarif, 1,7 %. La suite se joue à la mi-janvier : [le taux pourrait remonter à environ 2,5 % le 1er février](nq:actus/livret-a-taux-fevrier-2027-hausse-inflation.html), selon le gouverneur de la Banque de France. Si cette hausse était confirmée et tenait jusqu'à la fin de l'année, 10 000 € rapporteraient environ 243 € en 2027. Rien n'est signé, et le taux sera de nouveau révisé le 1er août."
+      ],
+      "infographie": {
+        "type": "mot",
+        "gros": "−128 €",
+        "haut": "Les intérêts d'un Livret A plein",
+        "bas": "367 € en 2026, contre 495 € en 2025",
+        "alt": "Un Livret A plein rapporte 367 euros en 2026, contre 495 euros en 2025, soit 128 euros de moins",
+        "avant": "Un Livret A de 10 000 euros rapporte 160 euros cette année"
+      },
+      "sources": [
+        [
+          "Le taux du livret A augmente à compter du 1er août 2026",
+          "https://www.info.gouv.fr/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026",
+          "Gouvernement, 31 juillet 2026"
+        ],
+        [
+          "Épargne réglementée : les taux au 1er août 2026",
+          "https://www.service-public.gouv.fr/particuliers/actualites/A18000?lang=en",
+          "Service Public"
+        ],
+        [
+          "Livret A, LDDS et LEP : les intérêts tombent jeudi 31 décembre",
+          "https://selectra.info/finance/actualites/marche/livret-a-ldds-lep-interets-31-decembre-montant",
+          "Selectra, décembre 2026"
+        ],
+        [
+          "Combien d'intérêts allez-vous toucher au 1er janvier 2026 ?",
+          "https://www.moneyvox.fr/livret-a/actualites/106456/combien-interets-allez-vous-toucher-au-1er-janvier-2026-simulateur",
+          "MoneyVox, 26 décembre 2025"
+        ],
+        [
+          "Intérêts des livrets au 31 décembre : retrait et quinzaines",
+          "https://www.jechange.fr/banques/news/interets-livrets-31-decembre-retrait-decembre-une-ou-deux-quinzaines",
+          "JeChange, 7 décembre 2026"
+        ]
+      ],
+      "photo": {
+        "auteur": "Roman Wimmers",
+        "licence": "Unsplash",
+        "page": "https://unsplash.com/photos/gold-and-silver-round-coins-pIzasX6MfO8",
+        "alt": "Des pièces en euros et en centimes échappées d'un bocal en verre renversé",
+        "legende": "Un an d'épargne, une seule ligne d'intérêts. Photo d'illustration."
+      }
+    },
+    {
+      "date": "2026-12-30",
       "heure": "06:18",
       "slug": "indemnites-licenciement-impot-conseil-constitutionnel-budget-2027",
       "sujet": "Politique",
@@ -1182,6 +1571,7 @@
       "corps": [
         "Le 1er janvier 1997, Paris n'a pas dépassé 8 degrés sous zéro au meilleur de l'après-midi. Au large de Dunkerque et de Malo-les-Bains, la mer du Nord s'est couverte de glace, et des promeneurs ont marché dessus. Trente ans après, les images de cette « banquise » circulent de nouveau, au moment où beaucoup de Français cherchent « vague de froid » sur Google.",
         "Le réveillon qui vient n'aura pas grand-chose à voir. De l'air froid arrive bien, mais il restera surtout en altitude. Au sol, le thermomètre devrait afficher 2 à 4 °C sous les averses, d'après Meteored, l'éditeur du site Tameteo.",
+        "Mise à jour du 30 décembre : le vent est devenu la principale menace. Météo-France juge possibles des rafales de plus de 100 km/h dans le Nord-Ouest vendredi 1er janvier, et [une tempête qui s'appellerait Éric](nq:actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html) est à l'étude.",
         "## Des orages sont possibles sur la côte atlantique",
         "Le changement de temps commence mercredi 30 décembre, avec une perturbation venue de l'Atlantique. Dans la nuit du Nouvel An, il pourrait faire près de −35 °C à 5 500 mètres d'altitude, écrit [Guillaume Séchet, de Meteo-Paris](https://www.meteo-paris.com/actualites/orages-hivernaux-gresil-et-neige-changement-de-temps-pour-le-nouvel-an). Cet air glacial au-dessus d'un air bien plus doux rend l'atmosphère instable : les nuages gonflent, puis crèvent en averses brutales.",
         "Jeudi 31 décembre, des orages sont possibles de la Bretagne aux côtes aquitaines, avec du grésil et des rafales de 70 à 90 km/h sur la façade atlantique. Ailleurs dans la moitié nord, le vent pourrait souffler autour de 60 km/h. Le pourtour méditerranéen resterait à l'écart des averses.",
@@ -1245,7 +1635,8 @@
         "page": "https://unsplash.com/photos/a-gravel-path-with-scattered-snow-patches-vlIeNPyV0Ww",
         "alt": "Des paquets de neige épars sur un chemin de gravier, entre deux bandes de neige",
         "legende": "En plaine, la neige aurait du mal à tenir au sol. Photo d'illustration."
-      }
+      },
+      "maj": "2026-12-30 11:47"
     },
     {
       "date": "2026-12-27",

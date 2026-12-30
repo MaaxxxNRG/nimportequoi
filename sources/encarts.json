@@ -1,4 +1,26 @@
 {
+ "actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html": [
+  [
+   "savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html",
+   "S'il neige ce week-end, la forme des flocons dira quelle température règne dans le nuage."
+  ]
+ ],
+ "actus/rappel-saumon-fume-intermarche-lot-34753b27-listeria.html": [
+  [
+   "chiffres/grippe-43-des-seniors-pas-vaccines.html",
+   "La grippe donne aussi de la fièvre, et beaucoup de seniors ne sont pas vaccinés."
+  ]
+ ],
+ "actus/interets-livret-a-2026-montant-versement-31-decembre.html": [
+  [
+   "chiffres/prix-du-gaz-57-en-un-an.html",
+   "L'énergie explique une partie de cette hausse des prix, le gaz en tête."
+  ],
+  [
+   "guides/virement-bancaire-pendant-les-fetes.html",
+   "Un virement classique envoyé après le réveillon attendra le lundi 4 janvier."
+  ]
+ ],
  "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html": [
   [
    "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
@@ -121,14 +143,14 @@
    "Pourquoi on dérape sur une plaque de verglas : la réponse apprise à l'école ne tient pas."
   ],
   [
-   "objets/le-robinet-thermostatique.html",
-   "Quand le froid arrive, voici ce qui se passe dans la tête du radiateur."
+   "actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html",
+   "Vendredi 1er janvier, c'est surtout le vent qui inquiète la Bretagne et la Normandie."
   ]
  ],
  "actus/livret-a-taux-fevrier-2027-hausse-inflation.html": [
   [
-   "actus/melenchon-gouverneur-banque-de-france-revocation-loi.html",
-   "Le gouverneur qui évoque ce taux est aussi au cœur d'un débat politique."
+   "actus/interets-livret-a-2026-montant-versement-31-decembre.html",
+   "Avant ce nouveau taux, voici ce que rapporte l'année 2026, somme par somme."
   ],
   [
    "chiffres/prix-du-gaz-57-en-un-an.html",
@@ -869,7 +891,12 @@
    "Un autre animal a une drôle d'adaptation, au fond de l'œil."
   ]
  ],
- "actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html": [],
+ "actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html": [
+  [
+   "actus/rappel-saumon-fume-intermarche-lot-34753b27-listeria.html",
+   "Le 29 décembre, c'est un saumon fumé qui a été rappelé, à cause d'une autre bactérie."
+  ]
+ ],
  "chiffres/35-journalistes-tues-en-un-an.html": [],
  "chiffres/134-pour-0-contre-sur-l-esclavage.html": [],
  "chiffres/defense-6-7-milliards-au-projet-2027.html": [],
