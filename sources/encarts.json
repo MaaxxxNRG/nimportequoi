@@ -209,8 +209,8 @@
  ],
  "actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html": [
   [
-   "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html",
-   "Pourquoi on dérape sur une plaque de verglas : la réponse apprise à l'école ne tient pas."
+   "objets/le-parapluie.html",
+   "Vendredi, le vent mettra les parapluies à l'épreuve : voici ce qui lâche en premier."
   ],
   [
    "actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html",
@@ -735,6 +735,10 @@
   [
    "savoirs/si-l-oignon-fait-pleurer-c-est-a-cause-d-une-enzyme-decouverte.html",
    "Une autre molécule qui nous monte au nez, et aux yeux."
+  ],
+  [
+   "objets/le-parapluie.html",
+   "Quand le vent s'en mêle, la toile du parapluie se retourne d'un coup."
   ]
  ],
  "savoirs/les-arbres-s-entraident-ils-vraiment-par-un-internet.html": [
@@ -997,7 +1001,12 @@
  ],
  "chiffres/35-journalistes-tues-en-un-an.html": [],
  "chiffres/134-pour-0-contre-sur-l-esclavage.html": [],
- "chiffres/defense-6-7-milliards-au-projet-2027.html": [],
+ "chiffres/defense-6-7-milliards-au-projet-2027.html": [
+  [
+   "actus/indemnites-licenciement-impot-conseil-constitutionnel-budget-2027.html",
+   "Le Conseil constitutionnel a validé l'essentiel du budget 2027 le 30 décembre 2026."
+  ]
+ ],
  "actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html": [
   [
    "chiffres/urgences-55-minutes-en-dix-ans.html",
@@ -1240,6 +1249,22 @@
   [
    "savoirs/la-lune-s-eloigne-de-la-terre-de-3-8-centimetres-chaque-annee.html",
    "La Lune s'éloigne un peu chaque année, et c'est le même frein qui ralentit la Terre."
+  ]
+ ],
+ "objets/le-parapluie.html": [
+  [
+   "savoirs/l-odeur-de-la-pluie-doit-beaucoup-a-la-geosmine.html",
+   "Sous la toile, on sent la pluie avant de la voir : une bactérie du sol y est pour beaucoup."
+  ],
+  [
+   "actus/trains-supprimes-1er-janvier-2027-tempete-eric.html",
+   "Le 1er janvier 2027, le vent n'arrête pas que les parapluies : des trains restent à quai."
+  ]
+ ],
+ "savoirs/le-flamant-rose-dort-sur-une-patte-parce-que-son-propre-poids.html": [
+  [
+   "savoirs/le-poulpe-a-trois-coeurs.html",
+   "Chez le poulpe aussi, l'effort coûte cher : l'un de ses trois cœurs s'arrête quand il nage."
   ]
  ]
 }

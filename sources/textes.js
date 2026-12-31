@@ -1,6 +1,40 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'parapluie', date: '2026-12-31', nom: 'Le parapluie', couleur: '#ff8a80', duree: 16,
+  seo: "Comment marche un parapluie ? Le mécanisme en 3D",
+  question: "Pourquoi un parapluie se retourne-t-il quand le vent souffle fort ?",
+  court: "Parce que sa toile ne tient bien que dans un sens. Ouvert, un parapluie est un dôme tendu sur des baleines courbées vers le bas. Quand une rafale pousse par-dessous, le bout des baleines plie vers le haut et le dôme devient une coupe. Le mécanisme central, lui, n'a pas bougé.",
+  etapes: [
+    { t: 0, titre: "Tout est rangé le long du mât", txt: "Fermé, c'est un fagot de tiges. En bleu, l'anneau que ta main va pousser. Chaque fourchette le relie à une baleine, et la toile pend autour." },
+    { t: .24, titre: "L'anneau monte, tout s'écarte", txt: "Tu pousses l'anneau vers le haut. Les fourchettes, en orange, écartent les baleines toutes ensemble. Un seul geste ouvre huit bras.", vue: { c: [0, .9, 0], z: .72, d: [.3, -.1, 1] } },
+    { t: .55, titre: "Clic, le cran bloque l'anneau", txt: "Un petit cran à ressort sort du mât, juste sous l'anneau. Il ne peut plus redescendre. La toile tendue courbe le bout des baleines.", vue: { c: [0, .7, 0], z: .5, d: [.3, -.12, 1] } },
+    { t: .79, titre: "Le vent retourne le dôme", txt: "La rafale s'engouffre dessous et pousse. Le bout des baleines, que rien ne soutient, bascule vers le haut. L'anneau reste bloqué." },
+    { t: 1, titre: "Tu le remets à l'endroit", txt: "Dos au vent, tu appuies sur le cran et tu baisses l'anneau : les baleines repassent vers le bas. Si aucune n'est tordue, il se rouvre comme avant." },
+  ],
+  texte: [
+    ["Un triangle solide, un bout fragile", "Regarde une baleine de profil. Près du mât, elle forme un triangle avec la fourchette et l'anneau, et un triangle ne se déforme pas. Au-delà, la baleine continue toute seule, sans rien dessous. C'est là que ça plie. Certains modèles ajoutent une petite tige à côté de la fourchette pour mieux tenir dans le vent."],
+    ["Deux fois plus de vent, quatre fois plus de force", "La poussée grimpe avec le carré de la vitesse du vent. Un physicien de Nouvelle-Zélande a fait le calcul : à 36 km/h, un parapluie ordinaire reçoit une force d'environ 75 newtons, comme si tu portais 7 à 8 kilos. À 72 km/h, ce serait quatre fois plus. Un jour de [tempête à plus de 100 km/h](nq:actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html), laisse-le à la maison."],
+    ["Une ombrelle qui a mal tourné", "Le mot vient de l'italien et parle d'ombre, pas de pluie. Les Égyptiens et les Perses dessinaient déjà des ombrelles il y a des milliers d'années. Le parapluie léger et pliant prend sa forme moderne en France, au début du XVIIIe siècle. Notre modèle a des tiges grossies et un cran simplifié, pour que tu voies tout bouger."],
+  ],
+  pieces: {
+    toile: ["Toile", "Huit pans cousus. En se tendant, elle courbe les baleines et donne sa forme au dôme."],
+    baleines: ["Baleines", "Les bras qui portent la toile. Souples exprès : elles plient, et parfois un peu trop."],
+    fourchettes: ["Fourchettes", "Les petites tiges qui poussent les baleines. Elles les soutiennent à mi-longueur, pas plus loin."],
+    coulisseau: ["Anneau", "Il coulisse sur le mât et commande tous les bras à la fois. On l'appelle aussi coulisseau."],
+    cran: ["Cran à ressort", "Il rentre quand l'anneau passe, puis ressort dessous. Appuie dessus pour refermer."],
+    noix: ["Noix", "La pièce du sommet, fixée au mât. Toutes les baleines pivotent autour d'elle."],
+    mat: ["Mât", "Le tube central. Il guide l'anneau tout droit."],
+    poignee: ["Poignée", "Une crosse, pour l'accrocher au bras quand le ciel se calme."],
+    vent: ["Rafale", "L'air qui pousse par-dessous. Il fait plier le bout des baleines."],
+  },
+  sources: [
+    ["University of Houston, Engines of Our Ingenuity : Umbrella", "https://engines.egr.uh.edu/episode/3250"],
+    ["Brevet US 10743627 B2, Umbrella having an anti-inversion mechanism", "https://patents.google.com/patent/US10743627"],
+    ["University of Waikato, Physics Stop : Force, momentum and umbrellas (2011)", "https://blog.waikato.ac.nz/physicsstop/?p=424"],
+  ],
+},
+{
   id: 'sablier', date: '2026-12-30', nom: 'Le sablier', couleur: '#8fd6c4', duree: 16,
   seo: "Comment marche un sablier ? Le mécanisme en 3D",
   question: "Pourquoi un sablier presque vide coule-t-il aussi vite qu'un sablier plein ?",
