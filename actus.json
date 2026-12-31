@@ -2,6 +2,401 @@
  "actus": [
   {
    "date": "2026-12-31",
+   "heure": "16:45",
+   "slug": "permis-b-4-25-tonnes-utilitaire-electrique-regles",
+   "sujet": "Transports",
+   "titre": "Permis B : après deux ans de permis, on peut conduire un utilitaire électrique de 4,25 tonnes",
+   "seo": "Permis B 4,25 tonnes : qui peut conduire quel véhicule",
+   "desc": "Depuis le 30 décembre 2026, le permis B permet de conduire un utilitaire électrique jusqu'à 4,25 tonnes, sans examen. Les camping-cars restent exclus.",
+   "chapo": "Depuis mercredi 30 décembre, le permis B ne s'arrête plus toujours à 3,5 tonnes. Un décret paru la veille au Journal officiel autorise ses titulaires à conduire des véhicules électriques, ou roulant avec un autre carburant de substitution, jusqu'à 4,25 tonnes. Il faut avoir obtenu ce permis depuis au moins deux ans, et les camping-cars restent exclus.",
+   "tendance": {
+    "recherche": "permis b",
+    "volume": "plus de 50 000 recherches",
+    "releve": "31 décembre 2026, 16 h 39"
+   },
+   "essentiel": [
+    "Le permis B permet de conduire, depuis le 30 décembre 2026, certains véhicules pesant jusqu'à 4,25 tonnes en charge.",
+    "Le véhicule doit rouler, au moins en partie, à l'électricité ou avec un autre carburant de substitution.",
+    "Il faut deux ans de permis B ; aucun examen ni aucune formation ne figure dans le décret.",
+    "Les camping-cars de plus de 3,5 tonnes ne sont pas concernés, et un fourgon diesel reste limité à 3,5 tonnes."
+   ],
+   "corps": [
+    "Sept cent cinquante kilos : c'est la marge que l'État vient d'accorder aux conducteurs d'utilitaires électriques. Leur fourgon pourra peser 4 250 kilos en charge, contre 3 500 jusqu'à mardi. Au-delà de cette limite, il fallait un permis poids lourd.",
+    "Le changement tient dans un texte court, le décret du 26 décembre 2026, publié trois jours plus tard au Journal officiel. Il modifie deux articles du Code de la route. [Le texte du décret](https://saneer-sr.org/wp-content/uploads/2026/12/joe_20261229_0303_0004.pdf), mis en ligne par un syndicat d'enseignants de la conduite, ne prévoit ni épreuve ni stage.",
+    "## La batterie pesait sur le chargement des artisans",
+    "La mesure répond à un problème de balance. Les batteries sont lourdes. À poids total égal, un fourgon électrique emporte donc moins d'outils ou de marchandises que son équivalent diesel. Relever le plafond compense cette perte.",
+    "L'effet se mesure sur un modèle précis. Le site Economie Matin a comparé les deux versions d'un même Fiat E-Ducato, d'après le tarif du constructeur. À vide, les deux pèsent 2 365 kilos. La première peut charger 1 135 kilos, la seconde 1 885. L'écart de prix est de 1 150 euros hors taxes.",
+    {
+     "table": [
+      [
+       "Fiat E-Ducato, fourgon de 11,5 m³",
+       "Version 3,5 t",
+       "Version 4,25 t"
+      ],
+      [
+       "Poids à vide",
+       "2 365 kg",
+       "2 365 kg"
+      ],
+      [
+       "Charge utile",
+       "1 135 kg",
+       "1 885 kg"
+      ],
+      [
+       "Charge restante avec un conducteur de 80 kg",
+       "1 055 kg",
+       "1 805 kg"
+      ],
+      [
+       "Sacs de ciment de 25 kg",
+       "42",
+       "72"
+      ],
+      [
+       "Prix hors taxes",
+       "56 850 €",
+       "58 000 €"
+      ]
+     ],
+     "legende": "Poids et prix : Economie Matin, d'après le tarif Fiat. Charge restante et nombre de sacs : calculs de la rédaction"
+    },
+    "Pour un maçon, cela représente trente sacs de ciment de plus par trajet. Encore faut-il que le véhicule soit homologué à ce poids. Le décret change le permis, pas la carte grise : charger 4 tonnes dans un fourgon prévu pour 3,5 reste une surcharge.",
+    "## Le permis B doit avoir au moins deux ans",
+    "La première condition concerne le conducteur. Le délai court à partir de la délivrance de la catégorie B. Un permis obtenu le 15 janvier 2025 ouvrira ce droit le 15 janvier 2027, illustre le site spécialisé Juriguide. Les jeunes conducteurs devront donc patienter.",
+    "La seconde concerne l'énergie. Le véhicule doit fonctionner, en tout ou partie, avec un carburant de substitution, dont l'électricité. Un fourgon diesel ou essence de 4 tonnes demande toujours un autre permis. L'avantage va à ceux qui se passent de la pompe, où [le plein de gazole coûtait 18 euros de plus en décembre qu'un an plus tôt](nq:chiffres/plein-de-gazole-18.html).",
+    "## Le camping-car attendra un autre texte",
+    "Le décret exclut noir sur blanc les « autocaravanes ». Leurs propriétaires avaient pourtant des raisons d'espérer. La directive européenne d'octobre 2025, dont la France transpose ici une partie, prévoit aussi d'ouvrir le permis B aux camping-cars jusqu'à 4,25 tonnes. Elle y met une condition : une formation, une épreuve pratique ou les deux.",
+    "Le magazine professionnel Permis Mag évoque un futur stage de sept heures, sans date. En attendant, un camping-car de plus de 3,5 tonnes reste interdit avec un permis B récent. Seuls les titulaires d'un permis délivré avant le 20 janvier 1975 y ont droit, rappelle Service-Public.",
+    "## La remorque laisse les auto-écoles dans le doute",
+    "Le même véhicule peut tirer une remorque, tant que le total autorisé des deux ne dépasse pas 5 tonnes. Un fourgon de 4 tonnes et une remorque de 1,1 tonne sortent déjà du cadre, pour cent kilos. Avec un permis BE de deux ans, la remorque peut atteindre 3,5 tonnes et l'ensemble 7,75 tonnes.",
+    "C'est là que la règle se brouille. Avec une voiture ordinaire et une remorque de plus de 750 kilos, un ensemble qui dépasse 3,5 tonnes exige sept heures de formation, la mention B96. Le décret n'en dit rien pour les nouveaux véhicules. La directive, elle, prévoit une formation ou une épreuve dans certaines configurations, et « ces exigences ne sont pas expressément reprises », [relève le syndicat Saneer](https://saneer-sr.org/actualites/29-decembre-2026-dsr-permis-b-et-be-une-extension-des-droits-a-conduire-a-compter-du-30-decembre-2026/), qui demande des précisions à l'administration.",
+    "## Le fourgon garde certaines contraintes d'un petit camion",
+    "Le permis change, la catégorie du véhicule non. Au-dessus de 3,5 tonnes, un utilitaire neuf relève en Europe d'une autre famille, appelée N2, où un limiteur bloque la vitesse à 90 km/h. Bruxelles propose d'en dispenser les modèles électriques jusqu'à 4,25 tonnes. Les États en discutaient encore le 17 décembre, selon le site L'Automobiliste, et rien n'est adopté.",
+    "Avant de prendre le volant, deux vérifications suffisent : la date inscrite en face de la catégorie B sur le permis, et le poids total autorisé, à la ligne F.2 de la carte grise. Le décret ne parle d'aucun nouveau titre à demander. Cela tombe bien : [le service qui traite les demandes de permis est suspendu](nq:actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres.html) depuis mercredi soir, le jour même où la règle est entrée en vigueur."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "Le nouveau plafond du permis B",
+    "gros": "4 250 KG",
+    "bas": "Pour un utilitaire électrique, après 2 ans",
+    "alt": "Le permis B permet de conduire un utilitaire électrique jusqu'à 4 250 kilos après deux ans de permis",
+    "avant": "Le permis B doit avoir au moins deux ans"
+   },
+   "sources": [
+    [
+     "Décret n° 2026-1261 du 26 décembre 2026 (fac-similé du Journal officiel)",
+     "https://saneer-sr.org/wp-content/uploads/2026/12/joe_20261229_0303_0004.pdf",
+     "Journal officiel du 29 décembre 2026, copie du Saneer"
+    ],
+    [
+     "Permis B et BE : une extension des droits à conduire",
+     "https://saneer-sr.org/actualites/29-decembre-2026-dsr-permis-b-et-be-une-extension-des-droits-a-conduire-a-compter-du-30-decembre-2026/",
+     "Saneer & SR, 29 décembre 2026"
+    ],
+    [
+     "Permis B à 4,25 tonnes : ce qui change au 30 décembre 2026",
+     "https://www.permismag.com/permis-b-conduire-certains-vehicules-4-25-tonnes/",
+     "Permis Mag, décembre 2026"
+    ],
+    [
+     "Le permis B passe à 4,25 tonnes pour certains véhicules. Et avec une remorque ?",
+     "https://www.juriguide.com/2026/12/31/permis-b-425-tonnes-remorque-formation-b96/",
+     "Juriguide, 31 décembre 2026"
+    ],
+    [
+     "Permis B à 4,25 tonnes, que valent les 750 kg de plus pour un artisan ?",
+     "https://www.economiematin.fr/permis-b-utilitaires-electriques-charge-utile-artisans",
+     "Economie Matin, 31 décembre 2026"
+    ],
+    [
+     "Directive (UE) 2025/2205 relative au permis de conduire",
+     "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202502205",
+     "EUR-Lex, 22 octobre 2025"
+    ],
+    [
+     "Permis B : voiture ou camionnette",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828?lang=en",
+     "Service-Public"
+    ],
+    [
+     "Utilitaires électriques : l'exemption de limiteur revient à l'agenda européen",
+     "https://lautomobiliste.fr/16/12/2026/utilitaires-electriques-n2-limiteur-vitesse-coreper-decembre-2026/",
+     "L'Automobiliste, 16 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Markus Winkler",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/white-vans-parked-in-mossingen-3vlGNkDep4E",
+    "alt": "Une rangée de fourgons blancs garés sur un parking bordé d'arbres",
+    "legende": "Des fourgons sur un parking en Allemagne. Seuls les modèles roulant avec un carburant de substitution profitent du nouveau plafond. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "16:45",
+   "slug": "cyberattaque-caisse-epargne-iban-professionnels-ipaidthat",
+   "sujet": "Économie",
+   "titre": "Caisse d'Épargne : une cyberattaque chez un prestataire a exposé des IBAN de clients professionnels",
+   "seo": "Cyberattaque Caisse d'Épargne : des IBAN de pros exposés",
+   "desc": "Une attaque contre iPaidThat, filiale du groupe BPCE, a exposé le nom et l'IBAN de clients professionnels de la Caisse d'Épargne. Leur nombre reste inconnu.",
+   "chapo": "La Caisse d'Épargne prévient une partie de ses clients professionnels : le nom de leur entreprise et leur IBAN ont pu être vus par des tiers. L'incident s'est produit le jour de Noël chez iPaidThat, la filiale du groupe BPCE qui gère leurs factures électroniques. La banque assure que ni l'argent ni les mots de passe ne sont touchés.",
+   "tendance": {
+    "recherche": "cyberattaque caisse d'épargne",
+    "volume": "plus de 50 000 recherches",
+    "releve": "31 décembre 2026, 16 h 39"
+   },
+   "essentiel": [
+    "Une attaque informatique a visé le 25 décembre 2026 iPaidThat, le prestataire de facturation électronique de la Caisse d'Épargne.",
+    "La raison sociale et l'IBAN de clients professionnels ont été exposés, selon le groupe BPCE ; leur nombre n'est pas communiqué.",
+    "La banque exclut les mots de passe, les cartes, les soldes et les factures, et n'avait constaté aucune fraude lors de son message.",
+    "Un IBAN seul ne permet pas de vider un compte, mais il peut servir à un faux conseiller ou à un faux prélèvement."
+   ],
+   "corps": [
+    "Le courriel est arrivé entre Noël et le Nouvel An. Son objet : « Incident de sécurité sur le service de facturation électronique ». La Caisse d'Épargne y explique à des clients professionnels qu'une faille technique a pu ouvrir l'accès à certaines de leurs données.",
+    "L'affaire a été révélée mercredi par des sites spécialisés, dont Cyberattaque.org, qui dit avoir obtenu ce message. Le groupe BPCE, maison mère de la banque, l'a ensuite reconnue auprès de [Tom's Guide](https://www.tomsguide.fr/des-iban-exposes-apres-une-cyberattaque-la-caisse-depargne-alerte-ses-clients/) : « certaines données de clients ont été exposées ». Il s'agit de la raison sociale, c'est-à-dire du nom de l'entreprise, et de l'IBAN.",
+    "## La faille se trouvait chez une filiale du groupe",
+    "Les pirates ne sont pas passés par la banque elle-même. Ils ont visé iPaidThat, une jeune société française rachetée par BPCE en septembre 2024. Elle fournit aux indépendants et aux petites entreprises un outil pour envoyer, recevoir et classer leurs factures.",
+    "iPaidThat dit avoir suspendu les accès concernés, corrigé la faille et renforcé sa surveillance. Une plainte a été déposée. BPCE a aussi prévenu la Commission nationale de l'informatique et des libertés, la Cnil, comme le règlement européen sur les données l'impose en cas de risque pour les personnes.",
+    "## Les particuliers ne sont pas cités par la banque",
+    "Le message ne vise que des comptes professionnels. Identifiants, mots de passe, cartes bancaires, soldes, factures et documents comptables sont hors de cause, selon la Caisse d'Épargne. Aucune opération frauduleuse n'avait été repérée au moment de l'envoi.",
+    "Deux questions restent sans réponse. On ignore combien d'entreprises sont touchées. Et la banque ne dit pas si les données ont été copiées, ou seulement rendues accessibles. iPaidThat travaille aussi avec les Banques Populaires, l'autre grand réseau du groupe. Une porte-parole de la Caisse d'Épargne affirme que la faille « ne touche pas les autres entités », tout en précisant que cela vaut « à l'instant T ».",
+    "## Toutes les entreprises doivent désormais passer par ces plateformes",
+    "Le hasard du calendrier rend l'incident sensible. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir ses factures sous forme électronique, rappelle Service-Public. Les grandes sociétés doivent déjà les émettre ainsi. Les petites et moyennes entreprises et les micro-entreprises suivront le 1er septembre 2027.",
+    "Artisans et commerçants confient donc à des intermédiaires leurs clients, leurs montants et leurs coordonnées bancaires. Ces plateformes deviennent des cibles. Macompta.fr, un logiciel de comptabilité en ligne, a été attaqué au début du mois, et 1,2 million de factures auraient été touchées, selon TPE Actu. L'État n'est pas épargné : [les demandes de permis de conduire sont suspendues](nq:actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres.html) depuis mercredi, après une intrusion.",
+    "## Un IBAN volé sert surtout à tromper son propriétaire",
+    "Un IBAN figure sur chaque facture. Avec ce seul numéro, personne ne peut ordonner un virement depuis le compte. La Banque de France écarte aussi le scénario du prélèvement automatique, sauf si le pirate [usurpe en plus l'identité de la victime](https://www.banque-france.fr/fr/actualites/vous-avez-ete-victime-du-vol-de-vos-donnees-personnelles-la-banque-de-france-vous-aide).",
+    "Le danger vient plutôt du téléphone. Un escroc qui connaît le nom de l'entreprise, sa banque et son IBAN fait un faux conseiller très crédible. Il annonce un prélèvement suspect et demande de valider une notification pour l'annuler. C'est cette validation qui fait partir l'argent. Une autre ruse consiste à écrire à un client de l'entreprise pour lui annoncer un changement de coordonnées bancaires.",
+    "## Un professionnel peut avoir moins de temps pour contester",
+    "Un prélèvement que l'on n'a pas autorisé peut être contesté pendant treize mois après le débit. Ce délai connu des particuliers est un maximum pour les entreprises : leur convention de compte peut en prévoir un plus court, souligne TPE Actu. Il vaut donc la peine de relire ce contrat avant d'avoir un problème.",
+    {
+     "table": [
+      [
+       "Situation",
+       "Délai pour réagir"
+      ],
+      [
+       "Prélèvement non autorisé, compte de particulier",
+       "13 mois au plus après le débit"
+      ],
+      [
+       "Prélèvement non autorisé, banque du bénéficiaire hors d'Europe",
+       "70 jours"
+      ],
+      [
+       "Prélèvement non autorisé, compte professionnel",
+       "13 mois au plus, parfois moins selon le contrat"
+      ]
+     ],
+     "legende": "D'après la Banque de France et, pour les comptes professionnels, TPE Actu. « Hors d'Europe » : hors de l'Espace économique européen"
+    },
+    "Le plus efficace reste de surveiller ses relevés depuis le 25 décembre. La banque peut aussi établir une liste blanche : seuls les créanciers choisis par le client ont alors le droit de prélever. En cas d'appel, il faut raccrocher et composer soi-même le numéro habituel de son conseiller.",
+    "La prudence vaut surtout ces jours-ci. [Les virements classiques entre banques s'arrêtent](nq:guides/virement-bancaire-pendant-les-fetes.html) du 1er au 3 janvier, et un faux conseiller aura beau jeu d'invoquer l'urgence."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "Pour contester un prélèvement non autorisé",
+    "gros": "13 MOIS",
+    "bas": "Un compte professionnel peut avoir moins",
+    "alt": "Un prélèvement non autorisé se conteste dans un délai maximal de 13 mois, qui peut être plus court pour un compte professionnel",
+    "avant": "Un professionnel peut avoir moins de temps pour contester"
+   },
+   "sources": [
+    [
+     "Des IBAN exposés après une cyberattaque : la Caisse d'Épargne alerte ses clients",
+     "https://www.tomsguide.fr/des-iban-exposes-apres-une-cyberattaque-la-caisse-depargne-alerte-ses-clients/",
+     "Tom's Guide, 31 décembre 2026"
+    ],
+    [
+     "Caisse d'Épargne : les IBAN de clients professionnels menacés",
+     "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
+     "Cyberattaque.org, 30 décembre 2026"
+    ],
+    [
+     "La Caisse d'Épargne alerte ses clients professionnels après une possible fuite de leurs IBAN",
+     "https://tpeactu.fr/2026/12/31/caisse-epargne-fuite-iban-facturation-electronique-ipaidthat/",
+     "TPE Actu, 31 décembre 2026"
+    ],
+    [
+     "IBAN et raisons sociales potentiellement exposés chez iPaidThat",
+     "https://www.dpo-partage.fr/caisse-epargne-iban-potentiellement-exposes-ipaidthat-decembre-2026/",
+     "DPO Partage, 30 décembre 2026"
+    ],
+    [
+     "Facturation électronique : le calendrier",
+     "https://entreprendre.service-public.gouv.fr/actualites/A15683?lang=",
+     "Service-Public Entreprendre, février 2026"
+    ],
+    [
+     "Vol de données personnelles : la Banque de France vous aide",
+     "https://www.banque-france.fr/fr/actualites/vous-avez-ete-victime-du-vol-de-vos-donnees-personnelles-la-banque-de-france-vous-aide",
+     "Banque de France"
+    ],
+    [
+     "Foire aux questions : le prélèvement SEPA",
+     "https://www.banque-france.fr/fr/foire-aux-questions-le-prelevement-sepa",
+     "Banque de France"
+    ]
+   ],
+   "photo": {
+    "auteur": "SumUp",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-laptop-and-papers-YDe0nOZyLHI",
+    "alt": "Une personne de dos tient des factures en papier devant un ordinateur ouvert sur un logiciel de facturation",
+    "legende": "Une facture papier et un logiciel de facturation. Les plateformes en ligne gèrent aussi les coordonnées bancaires. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "heure": "16:45",
+   "slug": "medicaments-moins-rembourses-1er-janvier-2027-franchise",
+   "sujet": "Santé",
+   "titre": "Médicaments moins remboursés : dès vendredi, la franchise d'un euro effacera davantage de remboursements",
+   "seo": "Remboursement des médicaments 2027 : 15 % et 5 %, le calcul",
+   "desc": "Le 1er janvier 2027, des centaines de médicaments passent à 15 ou 5 % de remboursement. À 15 %, la franchise d'un euro efface tout sous 6,67 euros la boîte.",
+   "chapo": "Le remboursement de près de 1 300 boîtes de médicaments baisse vendredi 1er janvier 2027. L'Assurance maladie paiera 15 % au lieu de 30 % quand l'effet est jugé modéré, et 5 % au lieu de 15 % quand il est jugé faible. Avec la franchise d'un euro par boîte, le patient ne touchera plus rien sur les boîtes les moins chères.",
+   "tendance": {
+    "recherche": "remboursement médicaments 2027",
+    "volume": null,
+    "releve": null
+   },
+   "essentiel": [
+    "Le 1er janvier 2027, le taux de remboursement passe de 30 à 15 % pour les médicaments à service médical rendu modéré.",
+    "Il passe de 15 à 5 % pour ceux dont le service médical rendu est jugé faible, comme le Spasfon.",
+    "Après la franchise d'un euro, une boîte à 15 % ne rapporte rien en dessous de 6,67 euros ; à 5 %, rien en dessous de 20 euros.",
+    "Les médicaments remboursés à 65 ou 100 % ne changent pas de taux, et aucun traitement ne doit être arrêté sans avis médical."
+   ],
+   "corps": [
+    "Prenons une boîte à 10 euros, prescrite par un médecin et remboursée à 30 %. Jeudi, l'Assurance maladie en rembourse 3 euros, puis garde un euro au titre de la franchise médicale. Il reste 2 euros pour le patient. Vendredi, la même boîte sera remboursée à 15 %. Une fois la franchise retirée, il touchera 50 centimes.",
+    "Les nouveaux taux figurent déjà dans [le tableau officiel d'ameli](https://www.ameli.fr/assure/remboursements/rembourse/tableau-recapitulatif-taux-remboursement), daté du 1er janvier 2027. Ils ont été fixés par un arrêté du 18 décembre, paru le lendemain au Journal officiel.",
+    "## La Sécu classe les médicaments selon leur utilité",
+    "Tout dépend d'une note, le service médical rendu, attribuée d'après l'avis de la Haute Autorité de santé. Elle mesure l'intérêt d'un médicament : son efficacité, ses effets indésirables, la gravité de la maladie. Un service important ouvre droit à 65 % de remboursement. Ce taux ne bouge pas, pas plus que celui des produits irremplaçables et coûteux, pris en charge à 100 %. Près de 4 000 références gardent ainsi leur taux.",
+    "Les deux échelons du bas, eux, perdent la moitié ou les deux tiers de leur remboursement. Le Tiorfan, le Duphalac ou le Nasonex passent à 15 %. Le Spasfon, le Debridat ou le Stilnox tombent à 5 %. Les listes parues le 22 décembre comptent 987 boîtes encore vendues dans le premier groupe et 311 dans le second, d'après le site spécialisé Pharmactu.",
+    "## La franchise d'un euro efface les petits remboursements",
+    "Le taux ne dit pas tout. Sur chaque boîte, l'Assurance maladie retient un euro. Cette franchise ne peut pas dépasser le remboursement : si celui-ci est plus faible, elle se limite à ce montant, précise ameli, et le patient ne reçoit rien. Le calcul donne alors deux seuils. À 15 %, il faut une boîte à plus de 6,67 euros pour toucher quelque chose. À 5 %, il en faut une à plus de 20 euros.",
+    {
+     "table": [
+      [
+       "Prix de la boîte",
+       "Utilité modérée, 2026",
+       "Utilité modérée, 2027",
+       "Utilité faible, 2026",
+       "Utilité faible, 2027"
+      ],
+      [
+       "5 €",
+       "0,50 €",
+       "0 €",
+       "0 €",
+       "0 €"
+      ],
+      [
+       "10 €",
+       "2 €",
+       "0,50 €",
+       "0,50 €",
+       "0 €"
+      ],
+      [
+       "20 €",
+       "5 €",
+       "2 €",
+       "2 €",
+       "0 €"
+      ],
+      [
+       "30 €",
+       "8 €",
+       "3,50 €",
+       "3,50 €",
+       "0,50 €"
+      ]
+     ],
+     "legende": "Ce que l'Assurance maladie verse à un adulte après la franchise d'un euro, avant l'intervention de la mutuelle. Calculs de la rédaction, tant que le plafond annuel de franchise n'est pas atteint"
+    },
+    "Le cas du Spasfon est frappant. La boîte de trente comprimés coûte 3,16 euros. À 15 %, le remboursement théorique est de 47 centimes, déjà avalés par la franchise. À 5 %, il descend à 16 centimes, avalés eux aussi. Pour un adulte soumis à la franchise, rien ne change donc en pratique. Le Tiorfan, relevé à 6,42 euros par le journaliste Stéphane Larue, bascule en revanche : il rapportait 93 centimes, il n'en rapportera plus un seul.",
+    "## Les gros consommateurs de médicaments perdront davantage",
+    "La franchise est plafonnée à 70 euros par an et par personne. Une fois cette somme atteinte, elle ne s'applique plus et la baisse du taux se voit en entier. Sur une boîte à 10 euros, l'assuré recevait alors 3 euros. Il en recevra 1,50.",
+    "Les mineurs ne paient pas de franchise. Pour eux, la perte se calcule directement sur le taux. Les bénéficiaires de la complémentaire santé solidaire en sont dispensés aussi et gardent une prise en charge complète, selon la notice du décret citée par Pharmactu.",
+    "## Rien n'oblige la mutuelle à compenser",
+    "C'est la grande différence avec [les soins dentaires, remboursés à 50 % à partir du même jour](nq:actus/remboursement-soins-dentaires-50-pour-cent-1er-janvier-2027.html). Pour le dentiste, un contrat dit responsable doit couvrir la part laissée par la Sécu. Pour les médicaments d'utilité modérée ou faible, le Code de la sécurité sociale prévoit une exception : chaque contrat décide. Quant à la franchise, les contrats responsables ne la remboursent jamais.",
+    "Les personnes suivies pour une affection de longue durée ont, elles, un régime à part. Leurs médicaments d'utilité modérée restent pris en charge à 100 % quand ils sont liés à la maladie. Ceux d'utilité faible ont perdu cet avantage le 1er octobre 2026, [indique l'Assurance maladie aux pharmaciens](https://www.ameli.fr/pharmacien/actualites/medicaments-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur). Ils sont depuis remboursés à 15 %, un taux qui tombe à 5 % vendredi.",
+    "## L'État veut financer les traitements les plus récents",
+    "Le gouvernement présente la mesure comme un transfert. L'intitulé du décret du 21 août, qui a ouvert la voie, annonce vouloir financer « l'accès aux médicaments les plus innovants » en tirant les conséquences de l'évaluation des moins efficaces. Ce texte fixait seulement des fourchettes. Les ministres ont choisi eux-mêmes les taux, l'Union nationale des caisses d'assurance maladie n'ayant pas tranché dans les délais, selon Le Moniteur des pharmacies, cité par Stéphane Larue.",
+    "Le mouvement dépasse la pharmacie. Le même arrêté abaisse le remboursement des pansements et de l'appareillage courant à 50 %. Et vendredi, [les ordonnances des médecins non conventionnés](nq:actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html) cesseront d'être remboursées.",
+    "Le prix ne doit pas conduire à arrêter seul un traitement. Le médecin ou le pharmacien peut dire s'il existe une solution mieux remboursée. Faire des réserves n'a guère d'intérêt non plus : l'économie est de quelques euros, et les boîtes se périment. Pour connaître le taux d'un médicament, il suffit de demander au comptoir. Sur le contrat de mutuelle, la ligne à lire porte un nom peu engageant : « service médical rendu modéré ou faible »."
+   ],
+   "infographie": {
+    "type": "barres",
+    "haut": "Ce que la Sécu rembourse, avant et après",
+    "lignes": [
+     [
+      "Utilité modérée",
+      30,
+      15
+     ],
+     [
+      "Utilité faible",
+      15,
+      5
+     ]
+    ],
+    "alt": "Le taux de remboursement passe de 30 à 15 % pour les médicaments d'utilité modérée et de 15 à 5 % pour ceux d'utilité faible au 1er janvier 2027",
+    "avant": "La franchise d'un euro efface les petits remboursements"
+   },
+   "sources": [
+    [
+     "Tableaux récapitulatifs des taux de remboursement",
+     "https://www.ameli.fr/assure/remboursements/rembourse/tableau-recapitulatif-taux-remboursement",
+     "Assurance maladie, ameli.fr, 1er janvier 2027"
+    ],
+    [
+     "Remboursement des médicaments et tiers payant",
+     "https://www.ameli.fr/assure/remboursements/rembourse/medicaments-vaccins-dispositifs-medicaux/remboursement-medicaments-tiers-payant",
+     "Assurance maladie, ameli.fr, 1er janvier 2027"
+    ],
+    [
+     "La franchise médicale",
+     "https://www.ameli.fr/assure/remboursements/reste-charge/franchise-medicale",
+     "Assurance maladie, ameli.fr, 22 décembre 2026"
+    ],
+    [
+     "Médicaments à SMR faible prescrits pour une ALD : fin d'exonération du ticket modérateur",
+     "https://www.ameli.fr/pharmacien/actualites/medicaments-smr-faible-prescrits-pour-une-ald-fin-d-exoneration-du-ticket-moderateur",
+     "Assurance maladie, ameli.fr, 30 septembre 2026"
+    ],
+    [
+     "Passage à 2027 : ce qui change pour l'officine",
+     "https://pharmactu.fr/articles/ce-qui-change-1er-janvier-2027-officine-pharmacien",
+     "Pharmactu, décembre 2026"
+    ],
+    [
+     "Médicaments moins remboursés : près de 1 150 traitements passent à 15 % ou 5 %",
+     "https://stephanelarue.com/medicaments-moins-rembourses-pres-de-1-150-traitements-passent-a-15-ou-5-en-janvier/",
+     "Stéphane Larue, 20 décembre 2026"
+    ],
+    [
+     "Spasfon, Vogalène : moins remboursés au 1er janvier",
+     "https://www.docteur-factures.fr/remboursement-medicaments-2027-mutuelle/",
+     "Docteur Factures, décembre 2026"
+    ],
+    [
+     "Spasfon, Stilnox, Duphalac : ce que la Sécu remboursera encore",
+     "https://www.leconseilpatrimoine.fr/actualites/investissement/banque-assurance/medicaments-moins-rembourses-liste-1er-janvier-2027/",
+     "Le Conseil Patrimoine, 29 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Árpád Czapp",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-room-filled-with-lots-of-shelves-filled-with-boxes-and-boxes-tvP6pCnq9iI",
+    "alt": "Des étagères métalliques remplies de boîtes de médicaments dans une réserve",
+    "legende": "Une réserve de médicaments. Près de 1 300 boîtes seront moins remboursées dès vendredi. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2026-12-31",
    "heure": "11:55",
    "slug": "demandes-permis-de-conduire-suspendues-intrusion-france-titres",
    "sujet": "Technologie",

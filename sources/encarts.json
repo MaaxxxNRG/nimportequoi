@@ -301,12 +301,12 @@
  ],
  "actus/cyberattaque-ministere-interieur-hesperis-messagerie.html": [
   [
-   "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html",
-   "Bien avant les attaques, un papillon de nuit s'était coincé dans un ordinateur."
-  ],
-  [
    "actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres.html",
    "Une semaine plus tard, les demandes de permis de conduire ont été coupées à leur tour."
+  ],
+  [
+   "actus/cyberattaque-caisse-epargne-iban-professionnels-ipaidthat.html",
+   "Le lendemain, une autre attaque exposait des IBAN de clients de la Caisse d'Épargne."
   ]
  ],
  "actus/intermarche-danone-magnum-kronenbourg-lu-produits-rayons.html": [
@@ -451,6 +451,10 @@
   [
    "chiffres/prix-du-gaz-57-en-un-an.html",
    "À la maison aussi, l'énergie a augmenté, et bien plus vite."
+  ],
+  [
+   "actus/permis-b-4-25-tonnes-utilitaire-electrique-regles.html",
+   "Depuis le 30 décembre 2026, le permis B permet de conduire des fourgons électriques plus lourds."
   ]
  ],
  "chiffres/quitter-ses-parents-23-8-ans-en-france.html": [
@@ -1113,8 +1117,8 @@
    "Votre épargne, elle, pourrait rapporter un peu plus dès le mois de février."
   ],
   [
-   "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
-   "Trois jours sans virement, ce n'est rien : un jour, le calendrier en a perdu dix."
+   "actus/cyberattaque-caisse-epargne-iban-professionnels-ipaidthat.html",
+   "Pendant ces mêmes fêtes, des IBAN d'entreprises ont été exposés par une cyberattaque."
   ]
  ],
  "guides/ticket-restaurant-dimanche.html": [
@@ -1279,6 +1283,10 @@
   [
    "actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html",
    "Le site des amendes remarche, et une nouvelle règle de stationnement entre en vigueur vendredi."
+  ],
+  [
+   "actus/permis-b-4-25-tonnes-utilitaire-electrique-regles.html",
+   "Le jour de la coupure, le permis B s'est ouvert à des utilitaires électriques plus lourds."
   ]
  ],
  "actus/abattement-retraites-plafond-1000-euros-impot-2027.html": [
@@ -1295,6 +1303,32 @@
   [
    "actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html",
    "Vendredi, une autre règle change : certaines ordonnances ne seront plus remboursées du tout."
+  ],
+  [
+   "actus/medicaments-moins-rembourses-1er-janvier-2027-franchise.html",
+   "Pour certains médicaments, la baisse va plus loin, et la mutuelle n'est pas obligée de compenser."
+  ]
+ ],
+ "actus/permis-b-4-25-tonnes-utilitaire-electrique-regles.html": [
+  [
+   "actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html",
+   "Vendredi, une autre règle change pour les conducteurs : le stationnement avant un passage piéton."
+  ]
+ ],
+ "actus/cyberattaque-caisse-epargne-iban-professionnels-ipaidthat.html": [
+  [
+   "actus/cyberattaque-ministere-interieur-hesperis-messagerie.html",
+   "La veille de Noël, c'est le ministère de l'Intérieur qui avait dû couper un système attaqué."
+  ]
+ ],
+ "actus/medicaments-moins-rembourses-1er-janvier-2027-franchise.html": [
+  [
+   "actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html",
+   "À l'hôpital aussi, la part payée par les patients pourrait augmenter dès le 1er février."
+  ],
+  [
+   "savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html",
+   "Une pilule peut soulager sans contenir de principe actif, même quand le patient le sait."
   ]
  ]
 }
