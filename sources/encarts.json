@@ -127,8 +127,8 @@
    "Un départ de l'entreprise pose aussi la question du chômage : les règles viennent de changer."
   ],
   [
-   "actus/taxe-lapin-2027-censure-conseil-constitutionnel.html",
-   "Le même jour, les Sages ont écarté la pénalité pour rendez-vous médical manqué."
+   "actus/abattement-retraites-plafond-1000-euros-impot-2027.html",
+   "Le même budget réduit aussi l'abattement fiscal des retraités."
   ]
  ],
  "actus/paracetamol-fabrique-en-france-roussillon-prix-boite-2027.html": [
@@ -303,6 +303,10 @@
   [
    "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html",
    "Bien avant les attaques, un papillon de nuit s'était coincé dans un ordinateur."
+  ],
+  [
+   "actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres.html",
+   "Une semaine plus tard, les demandes de permis de conduire ont été coupées à leur tour."
   ]
  ],
  "actus/intermarche-danone-magnum-kronenbourg-lu-produits-rayons.html": [
@@ -1011,6 +1015,10 @@
   [
    "chiffres/urgences-55-minutes-en-dix-ans.html",
    "Avant même la question du remboursement, l'attente s'est allongée aux urgences."
+  ],
+  [
+   "actus/remboursement-soins-dentaires-50-pour-cent-1er-janvier-2027.html",
+   "Le même jour, le remboursement des soins dentaires tombe à 50 %."
   ]
  ],
  "actus/conseil-de-discipline-dasen-directeur-academique-decret-lycee.html": [
@@ -1265,6 +1273,28 @@
   [
    "savoirs/le-poulpe-a-trois-coeurs.html",
    "Chez le poulpe aussi, l'effort coûte cher : l'un de ses trois cœurs s'arrête quand il nage."
+  ]
+ ],
+ "actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres.html": [
+  [
+   "actus/stationnement-passage-pieton-5-metres-1er-janvier-2027.html",
+   "Le site des amendes remarche, et une nouvelle règle de stationnement entre en vigueur vendredi."
+  ]
+ ],
+ "actus/abattement-retraites-plafond-1000-euros-impot-2027.html": [
+  [
+   "chiffres/defense-6-7-milliards-au-projet-2027.html",
+   "Le projet de budget 2027 prévoyait aussi où iraient les milliards de l'État."
+  ],
+  [
+   "actus/livret-a-taux-fevrier-2027-hausse-inflation.html",
+   "Pour les épargnants aussi, une date compte : le taux du Livret A doit être revu en février."
+  ]
+ ],
+ "actus/remboursement-soins-dentaires-50-pour-cent-1er-janvier-2027.html": [
+  [
+   "actus/ordonnance-medecin-secteur-3-non-remboursee-1er-janvier-2027.html",
+   "Vendredi, une autre règle change : certaines ordonnances ne seront plus remboursées du tout."
   ]
  ]
 }
