@@ -302,9 +302,10 @@
        "−10,40 €"
       ]
      ],
-     "legende": "Remboursement de l'Assurance maladie, adulte, hors dépassements. Tarifs de base repris d'ameli par le site Moicombien, calculs vérifiés par la rédaction"
+     "legende": "Remboursement de l'Assurance maladie pour un adulte, hors dépassements. Tarifs et montants 2027 : ameli ; montants 2026 calculés par la rédaction au taux de 60 %"
     },
-    "Prenons un patient sans mutuelle qui a besoin d'un détartrage et d'une molaire dévitalisée, au tarif de base. Il gardait 53,17 euros à sa charge en 2026. Il en paiera 66,46 en 2027, soit 13,29 euros de plus. La baisse concerne la prévention, les soins, la chirurgie et la prothèse, précise le syndicat Les Chirurgiens-Dentistes de France.",
+    "Les jeunes ont leur propre barème. Jusqu'à 26 ans, [la page d'ameli sur les soins dentaires](https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/consultations-soins-dentaires) fixe la dévitalisation d'une molaire à 135,20 euros. La Sécu en remboursera 67,60 euros en 2027, contre 81,12 euros au taux de 60 %. Les dents définitives des moins de 13 ans suivent un troisième tarif, plus élevé encore.",
+    "Prenons un adulte sans mutuelle qui a besoin d'un détartrage et d'une molaire dévitalisée, au tarif de base. Il gardait 53,17 euros à sa charge en 2026. Il en paiera 66,46 en 2027, soit 13,29 euros de plus. La baisse concerne la prévention, les soins, la chirurgie et la prothèse, précise le syndicat Les Chirurgiens-Dentistes de France.",
     "## Les mutuelles paieront à la place de la Sécu",
     "La plupart des patients ne devraient pas voir la différence en sortant du cabinet. Les contrats dits responsables, les plus répandus, prennent en principe en charge le ticket modérateur. Mais la dépense ne s'évapore pas. Les dentistes estiment qu'elle reviendra vers les assurés par la hausse des cotisations.",
     "Ceux qui n'ont pas de complémentaire sont en première ligne. Ils étaient 3,4 % en 2023, un chiffre déjà cité dans notre article sur [la hausse prévue des forfaits à l'hôpital](nq:actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html). Pour eux, rien ne vient amortir la baisse.",
@@ -312,7 +313,7 @@
     "La notice du décret, reprise par plusieurs sites spécialisés, maintient plusieurs protections. Les soins liés à une affection de longue durée restent couverts à 100 %. Les couronnes et les prothèses du panier 100 % Santé aussi, avec un contrat responsable. Les bénéficiaires de la complémentaire santé solidaire n'auront rien de plus à payer.",
     "Les rendez-vous de prévention M'T dents demeurent gratuits. Ils sont proposés chaque année aux enfants et aux jeunes, de 3 à 24 ans.",
     "## Les dentistes demandent au Conseil d'État d'annuler la baisse",
-    "Le gouvernement a procédé en deux temps. Un décret du 21 août a fixé une fourchette : entre 50 et 60 % à la charge de l'assuré. L'arrêté du 18 décembre a retenu le bas de cette fourchette. Les ministres de la Santé et des Comptes publics l'ont signé eux-mêmes, faute d'avis de l'Union nationale des caisses d'assurance maladie dans le délai prévu, [explique Caducee.net](https://www.caducee.net/actualite-medicale/17034/deremboursements-au-1er-janvier-2027-les-nouveaux-taux-par-acte-et-par-medicament.html).",
+    "Le gouvernement a procédé en deux temps. Un décret du 21 août a fixé une fourchette : entre 50 et 60 % à la charge de l'assuré. L'arrêté du 18 décembre a retenu le bas de cette fourchette. Les ministres de la Santé et des Comptes publics l'ont signé eux-mêmes, faute d'avis de l'Union nationale des caisses d'assurance maladie dans le délai prévu, explique Caducee.net.",
     "Les Chirurgiens-Dentistes de France racontent une autre histoire. Le syndicat dénonce un « passage en force » et assure que l'Assurance maladie, ses caisses, les complémentaires et les professionnels de santé ont rendu deux fois un avis défavorable. Son slogan : « Pas de santé sans santé orale », [rapporte Concours pluripro](https://www.concourspluripro.fr/parcours-de-soin/patients/pas-de-sante-sans-sante-orale-les-chirurgiens-dentistes-denoncent-la).",
     "Une pétition a réuni plusieurs dizaines de milliers de signatures. Un autre syndicat, l'Union dentaire, a saisi le Conseil d'État le 19 octobre. Nous n'avons trouvé aucune décision à ce jour. Le nouveau taux s'appliquera donc vendredi, en même temps que d'autres baisses de remboursement sur des médicaments et des transports.",
     "## Les soins faits avant le 1er janvier gardent l'ancien taux",
@@ -328,6 +329,11 @@
     "avant": "Les mutuelles paieront à la place de la Sécu"
    },
    "sources": [
+    [
+     "Consultations et soins dentaires : tarifs et remboursements",
+     "https://www.ameli.fr/assure/remboursements/rembourse/soins-protheses-dentaires-optique-audition/consultations-soins-protheses-dentaires/consultations-soins-dentaires",
+     "Assurance maladie, ameli.fr, tarifs au 1er janvier 2027"
+    ],
     [
      "Déremboursements au 1er janvier 2027 : les nouveaux taux",
      "https://www.caducee.net/actualite-medicale/17034/deremboursements-au-1er-janvier-2027-les-nouveaux-taux-par-acte-et-par-medicament.html",
@@ -360,7 +366,8 @@
     "page": "https://unsplash.com/photos/a-dental-room-with-a-blue-chair-and-dental-equipment-AQG6C_xYEpA",
     "alt": "Un fauteuil de dentiste bleu et ses instruments dans un cabinet au sol clair",
     "legende": "Un cabinet dentaire. La Sécu paiera la moitié du tarif de base dès vendredi. Photo d'illustration."
-   }
+   },
+   "maj": "2026-12-31 13:22"
   },
   {
    "date": "2026-12-31",
