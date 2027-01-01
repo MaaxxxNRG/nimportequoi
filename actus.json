@@ -2,6 +2,318 @@
  "actus": [
   {
    "date": "2027-01-01",
+   "heure": "11:47",
+   "slug": "taux-usure-1er-janvier-2027-credit-immobilier",
+   "sujet": "Logement",
+   "titre": "Crédit immobilier : le taux d'usure monte à 5,53 %, des dossiers refusés en décembre peuvent repasser",
+   "seo": "Taux d'usure au 1er janvier 2027 : 5,53 % sur 20 ans et plus",
+   "desc": "Le taux d'usure des prêts immobiliers de 20 ans et plus passe de 5,40 à 5,53 % au 1er janvier 2027. Tous les plafonds, et qui peut en profiter.",
+   "chapo": "Depuis ce vendredi 1er janvier 2027, une banque peut prêter jusqu'à 5,53 %, tous frais compris, pour un achat immobilier sur 20 ans ou plus. Ce plafond, le taux d'usure, était de 5,40 % en décembre. Le coup de pouce est mince, et il profite surtout à ceux dont l'assurance coûte cher.",
+   "tendance": {
+    "recherche": "taux",
+    "volume": "plus de 10 000 recherches",
+    "releve": "1er janvier 2027, 11 h 38"
+   },
+   "essentiel": [
+    "Le taux d'usure des prêts immobiliers à taux fixe de 20 ans et plus passe de 5,40 à 5,53 % du 1er janvier au 31 mars 2027.",
+    "Il se compare au coût total du crédit, avec l'assurance et les frais, et non au seul taux affiché par la banque.",
+    "Selon nos calculs, la hausse libère environ 0,13 point de taux, de quoi débloquer des dossiers refusés de justesse.",
+    "Changer d'assurance peut peser près de cinq fois plus lourd que ce relèvement."
+   ],
+   "corps": [
+    "Un couple emprunte 200 000 euros sur 25 ans à 4,10 %. Son assurance est chère : 0,75 % du capital chaque année. Avec 3 000 euros de frais, le coût total de son crédit atteint 5,48 % par an. Jeudi, aucune banque n'avait le droit de lui prêter à ce prix. Ce vendredi, c'est permis.",
+    "Cet exemple est un calcul de la rédaction, mais la règle est bien réelle. Le taux d'usure est le maximum légal qu'une banque peut appliquer. La Banque de France le recalcule chaque trimestre, et [les seuils mis en ligne le 31 décembre](https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1) valent jusqu'à la fin du mois de mars.",
+    "## Tous les plafonds des prêts immobiliers augmentent",
+    {
+     "table": [
+      [
+       "Type de prêt immobilier",
+       "Fin 2026",
+       "Depuis le 1er janvier 2027"
+      ],
+      [
+       "Taux fixe, moins de 10 ans",
+       "4,09 %",
+       "4,13 %"
+      ],
+      [
+       "Taux fixe, de 10 à moins de 20 ans",
+       "4,68 %",
+       "4,73 %"
+      ],
+      [
+       "Taux fixe, 20 ans et plus",
+       "5,40 %",
+       "5,53 %"
+      ],
+      [
+       "Taux variable",
+       "5,52 %",
+       "5,76 %"
+      ],
+      [
+       "Prêt relais",
+       "6,49 %",
+       "6,64 %"
+      ]
+     ],
+     "legende": "Seuils de l'usure. Source : Banque de France, avis paru au Journal officiel du 27 décembre 2026"
+    },
+    "La hausse est plus nette pour les prêts longs que pour les prêts courts : 0,13 point au-delà de 20 ans, contre 0,04 point sous les 10 ans. Sur un an, le mouvement se voit davantage. Le plafond des prêts de 20 ans et plus était à 5,13 % en janvier 2026. Il a depuis été relevé à chaque trimestre.",
+    "La formule explique cette montée par paliers. La Banque de France relève le coût moyen des crédits accordés au trimestre précédent, puis l'augmente d'un tiers. Pour les prêts de 20 ans et plus, cette moyenne était de 4,15 % au dernier trimestre de 2026. Un tiers de plus, et l'on arrive à 5,53 %.",
+    "## L'assurance décide souvent du sort du dossier",
+    "Le taux d'usure ne se compare pas au taux écrit en gros sur la proposition de la banque. Il se compare au taux annuel effectif global, le TAEG. Celui-ci additionne les intérêts, les frais de dossier, la commission du courtier, la garantie et l'assurance, dès lors qu'ils sont exigés pour obtenir le prêt.",
+    "Or l'assurance varie beaucoup d'une personne à l'autre, selon l'âge et l'état de santé. Nous avons donc cherché, pour un même prêt, le taux maximal qu'une banque peut proposer sans dépasser le plafond.",
+    {
+     "table": [
+      [
+       "Coût annuel de l'assurance",
+       "Taux maximal en décembre",
+       "Taux maximal depuis le 1er janvier"
+      ],
+      [
+       "0,10 % du capital",
+       "4,98 %",
+       "5,10 %"
+      ],
+      [
+       "0,34 %",
+       "4,63 %",
+       "4,75 %"
+      ],
+      [
+       "0,60 %",
+       "4,25 %",
+       "4,37 %"
+      ],
+      [
+       "0,75 %",
+       "4,02 %",
+       "4,15 %"
+      ],
+      [
+       "0,90 %",
+       "3,79 %",
+       "3,93 %"
+      ]
+     ],
+     "legende": "Calculs de la rédaction pour 200 000 euros sur 25 ans, 3 000 euros de frais, assurance calculée sur le capital de départ"
+    },
+    "Le tableau montre qui est concerné. Le courtier Cafpi affiche en décembre un taux moyen de 3,88 % sur 25 ans. Avec une assurance à 0,34 %, l'emprunteur restait loin du plafond, avant comme après. Avec une assurance à 0,90 %, il était refusé en décembre, et il passe en janvier, de justesse. Le site spécialisé MySweetImmo arrive à la même conclusion avec un autre exemple, un prêt de 250 000 euros dont le coût total ressort à 5,47 %.",
+    "## Les taux des banques montent eux aussi",
+    "Ce répit peut être court. Le taux moyen des crédits immobiliers, hors assurance, est passé de 3,31 % en août à 3,66 % en novembre, selon l'Observatoire Crédit Logement/CSA, cité par Actual Immo. Le 17 décembre, la Banque centrale européenne a relevé ses taux pour la troisième fois de l'année. C'est aussi ce qui pourrait [faire remonter le Livret A en février](nq:actus/livret-a-taux-fevrier-2027-hausse-inflation.html).",
+    "Le plafond, lui, regarde toujours dans le rétroviseur : il dépend des crédits du trimestre écoulé. Quand les taux grimpent vite, les banques s'en rapprochent avant qu'il ne bouge. Entre février et décembre 2023, il avait fallu le réviser chaque mois. La révision est ensuite redevenue trimestrielle.",
+    "Côté acheteurs, une donnée joue dans l'autre sens. [Les prix des logements reculaient de 0,8 % sur un an](nq:chiffres/les-prix-des-logements-reculent-en-france.html) en France au deuxième trimestre 2026, d'après Eurostat.",
+    "## Les découverts et les petits crédits ont aussi leur limite",
+    "L'usure ne concerne pas que la pierre. Le plafond est désormais de 19,24 % pour un découvert bancaire. Il est de 23,84 % pour un crédit à la consommation jusqu'à 3 000 euros, et de 8,63 % au-delà de 6 000 euros. Entre les deux, il recule un peu, à 15,73 %. La plus forte hausse touche la location avec option d'achat, souvent utilisée pour une voiture : 11,68 %, contre 10,99 % auparavant.",
+    "Pour un dossier immobilier refusé en décembre, la première chose à faire est de demander à la banque quel était le TAEG. Entre 5,40 et 5,53 %, il peut être représenté tel quel. Encore faut-il respecter l'autre verrou, fixé par le Haut Conseil de stabilité financière : sauf dérogation, les mensualités ne doivent pas dépasser 35 % des revenus.",
+    "La [Banque de France](https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure) conseille, elle, de comparer les banques et de chercher une assurance moins chère chez un autre assureur, sans garantie de succès. Le calcul lui donne raison. Si notre couple trouve un contrat à 0,34 % au lieu de 0,75 %, son coût total tombe de 5,48 à 4,86 %. C'est près de cinq fois ce que vient d'offrir le nouveau plafond. Le prochain sera fixé pour le 1er avril."
+   ],
+   "sources": [
+    [
+     "Taux d'usure, premier trimestre 2027",
+     "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-dusure-2027-q1",
+     "Banque de France, 31 décembre 2026"
+    ],
+    [
+     "Taux de l'usure",
+     "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+     "Banque de France"
+    ],
+    [
+     "Taux de l'usure au 1er janvier 2027 : nouvelle hausse pour les crédits immobiliers",
+     "https://www.francetransactions.com/actus/news-taux/taux-usure-1er-janvier-2027.html",
+     "FranceTransactions, décembre 2026"
+    ],
+    [
+     "Crédit immobilier : le taux d'usure passe à 5,53 %",
+     "https://www.mysweetimmo.com/2026/12/28/credit-immobilier-taux-usure-janvier-2027/",
+     "MySweetImmo, 28 décembre 2026"
+    ],
+    [
+     "Les taux de crédit immobilier en décembre 2026",
+     "https://www.cafpi.fr/credit-immobilier/barometre-taux/actualites-taux/analyse-taux-credit-immobilier-decembre-2026",
+     "Cafpi, 31 décembre 2026"
+    ],
+    [
+     "Crédit immobilier : le taux moyen à 3,66 %",
+     "https://www.actual-immo.fr/taux-credit-immobilier/",
+     "Actual Immo, décembre 2026"
+    ],
+    [
+     "Prêt immobilier refusé alors qu'il passait au printemps ?",
+     "https://selectra.info/finance/actualites/marche/credit-immobilier-refus-taux-hausse-leviers",
+     "Selectra, 9 novembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Jakub Żerdzicki",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/real-estate-investment-shown-with-houses-and-money-TDe_01_NrTo",
+    "alt": "Une main pose une petite maison rose parmi des maisons noires, entre des billets en euros et une calculatrice",
+    "legende": "Le taux d'usure plafonne le coût total d'un prêt, assurance et frais compris. Photo d'illustration."
+   },
+   "infographie": {
+    "type": "mot",
+    "gros": "+ 1/3",
+    "haut": "Le taux d'usure, c'est le coût moyen des prêts",
+    "bas": "Sur 20 ans et plus : 4,15 % en moyenne, donc 5,53 %",
+    "alt": "Le taux d'usure est le coût moyen des prêts augmenté d'un tiers : 4,15 % en moyenne sur 20 ans et plus, donc un plafond de 5,53 %",
+    "avant": "L'assurance décide souvent du sort du dossier"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "heure": "11:47",
+   "slug": "rappel-thon-compagnie-bretonne-pfos-polluants-eternels",
+   "sujet": "Santé",
+   "titre": "Rappel de thon : cinq conserves de La Compagnie bretonne dépassent la limite pour un polluant éternel",
+   "seo": "Rappel de thon en boîte : les 5 conserves à rapporter",
+   "desc": "Cinq conserves de thon germon La Compagnie bretonne sont rappelées : trop de PFOS, un polluant éternel. Références, dates à vérifier et risque réel.",
+   "chapo": "Cinq conserves de thon germon de La Compagnie bretonne sont rappelées dans toute la France depuis le 29 décembre, car elles contiennent un peu trop de PFOS, un polluant éternel. Elles ont été vendues pendant onze mois et certaines se gardent jusqu'en 2030. C'est donc dans les placards qu'il faut regarder.",
+   "tendance": {
+    "recherche": "rappel de thon",
+    "volume": "plus de 5 000 recherches",
+    "releve": "1er janvier 2027, 11 h 38"
+   },
+   "essentiel": [
+    "Le rappel vise cinq conserves de thon germon de La Compagnie bretonne, en boîtes de 115 et 135 grammes.",
+    "Elles ont été vendues dans toute la France, de la fin janvier au 28 décembre 2026.",
+    "Il ne faut plus les manger, mais les rapporter au magasin pour être remboursé.",
+    "Le PFOS agit sur la durée : c'est l'accumulation qui inquiète les autorités sanitaires, plus qu'une boîte isolée."
+   ],
+   "corps": [
+    "La première boîte est arrivée en rayon le 21 janvier 2026. La dernière a pu être vendue le 28 décembre. Entre les deux, 341 jours ont passé, et le lendemain, cinq fiches sont apparues sur RappelConso, le site officiel des rappels de produits.",
+    "Le motif tient en une ligne. Les analyses ont trouvé une teneur en PFOS « légèrement supérieure » à la limite réglementaire, indique la [fiche du thon au naturel](https://rappel.conso.gouv.fr/fiche-rappel/24514/interne). Elle ne donne ni le chiffre mesuré, ni la date de l'analyse. Le rappel est volontaire : aucun arrêté préfectoral ne l'a imposé.",
+    "## Il faut comparer la référence et la date de la boîte",
+    {
+     "table": [
+      [
+       "Conserve La Compagnie bretonne",
+       "Référence",
+       "À consommer de préférence avant le"
+      ],
+      [
+       "Filets à l'huile d'olive bio, 115 g",
+       "FTBO",
+       "20 ou 22 janvier 2030"
+      ],
+      [
+       "Miettes à l'huile d'olive bio, 135 g",
+       "MTBO",
+       "20 ou 22 janvier 2030"
+      ],
+      [
+       "Miettes à la sauce tomate, 135 g",
+       "MTO",
+       "23 janvier 2028"
+      ],
+      [
+       "Thon au naturel, 135 g",
+       "TBGN",
+       "19 ou 21 janvier 2029"
+      ],
+      [
+       "Thon au naturel, sodium réduit, 135 g",
+       "HS TBGN",
+       "21 janvier 2029"
+      ]
+     ],
+     "legende": "D'après les fiches RappelConso 24510 à 24514, publiées le 29 décembre 2026, et Ouest-France"
+    },
+    "Les boîtes ont été vendues dans les magasins de la marque et chez des revendeurs, dont la liste n'est pas donnée. Une conserve de la même marque qui porte une autre date n'entre pas dans ce rappel. Pour les autres, la consigne est simple : on ne les mange plus et on les rapporte au point de vente, qui rembourse. Un numéro répond aux questions, le 02 98 58 52 62. En cas de refus de remboursement, un signalement est possible sur SignalConso, la plateforme de la répression des fraudes. Dans les articles que nous avons lus, l'entreprise ne s'est pas exprimée.",
+    "## Le PFOS s'accumule au fil des repas",
+    "Le PFOS appartient à la famille des PFAS, ces composés surnommés « polluants éternels » parce qu'ils persistent très longtemps dans l'environnement. Son usage est restreint depuis 2009 par la convention de Stockholm. On le retrouve pourtant encore souvent dans la nature, [rappelle l'Anses](https://www.anses.fr/fr/content/pfas-substances-chimiques-persistantes), l'agence de sécurité sanitaire. Les produits de la mer, les œufs et les viandes sont les aliments qui y exposent le plus.",
+    "L'agence cite, pour certains PFAS, une hausse du cholestérol, des cancers et des effets sur la fertilité, le développement du fœtus, le foie et les reins. Le PFOS lui-même est classé « peut-être cancérogène » depuis décembre 2023 par le Centre international de recherche sur le cancer. C'est un degré en dessous de « probablement », et deux en dessous du PFOA, un autre PFAS, dont l'effet cancérogène est établi.",
+    "Ce risque n'a pas le même visage que celui des rappels de Noël. Avec [le saumon fumé retiré le même jour chez Intermarché](nq:actus/rappel-saumon-fume-intermarche-lot-34753b27-listeria.html), un seul repas contaminé par la listeria peut rendre malade en quelques semaines. Avec le PFOS, c'est l'exposition répétée, pendant des années, qui préoccupe les scientifiques.",
+    "## Une boîte à la limite pèserait déjà lourd dans la semaine",
+    "Depuis le 1er janvier 2023, l'Union européenne plafonne quatre PFAS dans le poisson. Pour le PFOS, la limite générale est de 2 microgrammes par kilo de chair. Près de trente espèces, comme la sardine ou le bar, ont droit à davantage. Le thon ne figure pas dans ces listes, d'après le texte diffusé par le ministère belge de la Santé.",
+    "Que représente cette limite dans une assiette ? L'Autorité européenne de sécurité des aliments a fixé en 2020 une dose à ne pas dépasser sur la durée : 4,4 milliardièmes de gramme par semaine et par kilo de poids, pour quatre PFAS réunis. Nous avons comparé les deux.",
+    {
+     "table": [
+      [
+       "Poids de la personne",
+       "Boîte de 115 g",
+       "Boîte de 135 g"
+      ],
+      [
+       "50 kg",
+       "105 %",
+       "123 %"
+      ],
+      [
+       "60 kg",
+       "87 %",
+       "102 %"
+      ],
+      [
+       "70 kg",
+       "75 %",
+       "88 %"
+      ],
+      [
+       "80 kg",
+       "65 %",
+       "77 %"
+      ]
+     ],
+     "legende": "Part de la dose hebdomadaire tolérable atteinte avec une boîte exactement à la limite de 2 microgrammes par kilo. Calcul de la rédaction, qui compte tout le poids de la boîte comme du poisson et surestime donc un peu"
+    },
+    "Une boîte pile à la limite, donc légale, suffirait ainsi à remplir la semaine d'un adulte de 60 kilos. Cela ne veut pas dire qu'elle le rendrait malade. Cette dose est un repère de prudence, calculé pour une consommation régulière. Elle a été fixée à partir d'un effet précis, une moins bonne réponse du système immunitaire aux vaccins. Les jeunes enfants sont les plus exposés, selon l'agence européenne.",
+    "## Ceux qui en mangent souvent sont les plus concernés",
+    "Pour quelqu'un qui a ouvert une de ces boîtes cet été, le calcul invite plutôt au calme. Pour un amateur qui en a fait une réserve, le rappel prend plus de sens : mieux vaut ne pas les finir. Une question pendant une grossesse, ou pour un enfant qui en mange souvent, se pose à un médecin ou à un pharmacien. Cet article ne remplace pas leur avis.",
+    "Reste un chiffre que personne n'a donné : la teneur mesurée dans ces cinq conserves. Sans elle, « légèrement » est le seul mot dont disposent les clients. Et les dernières boîtes, si elles restent au fond d'un placard, porteront encore une date valable en janvier 2030."
+   ],
+   "sources": [
+    [
+     "Thon germon au naturel 135 g : fiche de rappel n° 2026-12-0281",
+     "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne",
+     "RappelConso, 29 décembre 2026"
+    ],
+    [
+     "Filets de thon germon à l'huile d'olive vierge extra bio 115 g : affichette",
+     "https://rappel.conso.gouv.fr/affichettePDF/24510/Interne",
+     "RappelConso, 29 décembre 2026"
+    ],
+    [
+     "Des polluants éternels détectés dans des boîtes de thon vendues depuis près d'un an en France",
+     "https://www.ouest-france.fr/economie/consommation/rappel-produit/des-polluants-eternels-detectes-dans-des-boites-de-thon-vendues-depuis-pres-dun-an-en-france-2a620d70-043f-11f2-afe2-cc6bee96f170",
+     "Ouest-France, décembre 2026"
+    ],
+    [
+     "PFAS : des substances chimiques persistantes",
+     "https://www.anses.fr/fr/content/pfas-substances-chimiques-persistantes",
+     "Anses"
+    ],
+    [
+     "PFAS in food: EFSA assesses risks and sets tolerable intake",
+     "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+     "EFSA, 2020"
+    ],
+    [
+     "Des limites maximales européennes pour la contamination des PFAS dans les denrées alimentaires",
+     "https://www.health.belgium.be/sites/default/files/uploads/fields/fpshealth_theme_file/des_limites_maximales_europeennes_pour_la_contamination_des_pfas_dans_les_denrees_alimentaires.pdf",
+     "SPF Santé publique, Belgique"
+    ]
+   ],
+   "photo": {
+    "auteur": "Alfonso Scarpa",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/gloved-hand-removes-tuna-from-a-delfino-battista-can-k6bpQ_C0i7s",
+    "alt": "Un morceau de thon à l'huile sorti d'une grande boîte de conserve avec une pince",
+    "legende": "Du thon à l'huile en conserve. Photo d'illustration : ce n'est pas le produit rappelé."
+   },
+   "infographie": {
+    "type": "etiquette",
+    "gros": "5 CONSERVES",
+    "haut": "Thon germon La Compagnie bretonne",
+    "bas": "À rapporter, même si la date est bonne",
+    "alt": "Étiquette barrée portant la mention 5 conserves : ce sont celles de thon germon La Compagnie bretonne, à rapporter même si la date est bonne",
+    "avant": "Il faut comparer la référence et la date de la boîte"
+   }
+  },
+  {
+   "date": "2027-01-01",
    "heure": "05:26",
    "slug": "tempete-eric-63-departements-vigilance-orange-horaires",
    "sujet": "Environnement",

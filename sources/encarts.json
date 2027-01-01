@@ -79,6 +79,10 @@
   [
    "chiffres/grippe-43-des-seniors-pas-vaccines.html",
    "La grippe donne aussi de la fièvre, et beaucoup de seniors ne sont pas vaccinés."
+  ],
+  [
+   "actus/rappel-thon-compagnie-bretonne-pfos-polluants-eternels.html",
+   "Le même jour, du thon en boîte a été rappelé à cause d'un polluant éternel."
   ]
  ],
  "actus/interets-livret-a-2026-montant-versement-31-decembre.html": [
@@ -515,8 +519,8 @@
    "Même quand les prix d'achat reculent, se loger reste une grosse dépense."
   ],
   [
-   "actus/taxe-logement-vacant-residence-secondaire-1er-janvier-2027.html",
-   "Garder un logement vide en attendant de meilleurs prix peut coûter cher en 2027."
+   "actus/taux-usure-1er-janvier-2027-credit-immobilier.html",
+   "Pour acheter, il faut aussi que le coût du crédit reste sous un plafond légal."
   ]
  ],
  "chiffres/record-de-cas-de-virus-du-nil.html": [
@@ -1397,6 +1401,22 @@
   [
    "savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html",
    "Encore un petit mystère du quotidien, résolu par une caméra ultra-rapide."
+  ]
+ ],
+ "actus/taux-usure-1er-janvier-2027-credit-immobilier.html": [
+  [
+   "chiffres/le-logement-28-du-budget-des-menages.html",
+   "Avec ou sans crédit, se loger absorbe plus d'un quart du budget des ménages."
+  ],
+  [
+   "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html",
+   "Avant d'acheter, vérifiez aussi l'étiquette énergie : son calcul change le même jour."
+  ]
+ ],
+ "actus/rappel-thon-compagnie-bretonne-pfos-polluants-eternels.html": [
+  [
+   "actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html",
+   "Le 24 décembre, des rôtis de fête avaient été rappelés pour un risque de salmonelles."
   ]
  ]
 }
