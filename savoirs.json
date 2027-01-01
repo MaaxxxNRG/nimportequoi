@@ -3151,6 +3151,67 @@
           "url": "https://www.livescience.com/5732-flamingos-stand-leg.html"
         }
       ]
+    },
+    {
+      "n": 54,
+      "date": "2027-01-07",
+      "domaine": "Physique",
+      "titre": "Les lacets se défont seuls parce que chaque pas les secoue et les fouette",
+      "slug": "pourquoi-les-lacets-se-defont-tout-seuls",
+      "seo": "Pourquoi les lacets se défont-ils tout seuls ?",
+      "chapo": "On les noue le matin, ils tiennent des heures, puis ils lâchent d'un coup, sans prévenir. Des ingénieurs de Berkeley ont filmé un lacet au ralenti pour comprendre pourquoi. Il faut deux mouvements à la fois, et la marche les réunit.",
+      "desc": "Un lacet se défait parce que le choc du pied desserre le nœud pendant que ses bouts le tirent. Un nœud croisé dans le bon sens résiste bien mieux.",
+      "chiffre": {
+        "valeur": "7 g",
+        "legende": "l'accélération mesurée sur le nœud quand le pied frappe le sol, soit environ sept fois la pesanteur (Daily-Diamond et al., 2017)"
+      },
+      "court": "Un lacet ne se défait pas parce qu'on l'a mal serré. Il se défait parce qu'on marche. En 2017, trois ingénieurs de l'université de Californie à Berkeley ont filmé les chaussures d'une coureuse à 900 images par seconde. À chaque pas, le pied frappe le sol et le nœud encaisse un choc d'environ sept fois la pesanteur. Ce choc le desserre un peu. Au même moment, les bouts libres et les boucles fouettent l'air et tirent sur le lacet. Le nœud résiste longtemps, puis tout s'accélère : il cède en une ou deux foulées. Les chercheurs ont vérifié que les deux mouvements sont nécessaires. Balancer la jambe assis sur une table ne suffit pas, taper du pied sur place non plus. La façon de nouer compte aussi. Un nœud dont les deux croisements vont dans le même sens a toujours fini par lâcher pendant leurs essais. Si le second croisement va dans l'autre sens, il tient bien mieux. En 2020, une équipe du MIT a proposé une explication : dans ce nœud-là, les brins se tordent en sens opposés et se bloquent l'un l'autre.",
+      "detaille": [
+        "Le matin, le nœud est impeccable. À midi, il l'est encore. Puis, entre deux rues, un lacet traîne par terre. Rien ne l'annonçait, et personne n'a tiré dessus. Cette petite énigme du quotidien a occupé trois ingénieurs en mécanique de l'université de Californie à Berkeley : Christopher Daily-Diamond, Christine Gregg et Oliver O'Reilly. Leur étude est parue en 2017 dans les Proceedings of the Royal Society A.",
+        "Une coureuse a d'abord servi de cobaye. Elle a couru sur un tapis roulant, devant une caméra qui prend 900 images par seconde. Au ralenti, on voit deux choses. Quand le pied touche le sol, tout le nœud s'écrase et se détend, comme si on le pinçait. Quand la jambe repart, les boucles et les bouts libres fouettent l'air, vers l'avant puis vers l'arrière.",
+        "Un capteur placé sur la chaussure a mesuré la violence du premier mouvement : environ sept fois la pesanteur au moment du choc. À chaque pas, ce coup desserre un peu le centre du nœud. Le second mouvement fait le reste. Les bouts libres, lancés par la jambe, tirent sur le lacet comme le feraient deux mains invisibles. Ils le font glisser d'un rien.",
+        "Pourquoi tient-il si longtemps, alors ? Parce que ce glissement est d'abord minuscule. Mais plus un bout s'allonge, plus il tire fort au pas suivant, et plus il s'allonge. Le phénomène s'emballe. Une fois lancé, il ne faut qu'une ou deux foulées pour que tout se défasse. Voilà pourquoi on ne le voit presque jamais venir.",
+        "Les chercheurs ont voulu savoir si un seul des deux mouvements suffisait. Assis sur une table, ils ont balancé la jambe sans toucher le sol : le nœud n'a pas bougé. Ils ont ensuite tapé du pied sur place, sans balancer : même résultat. Il faut le choc et le fouet, ensemble. La marche a le mauvais goût de les offrir tous les deux.",
+        "Tous les nœuds ne sont pas égaux pour autant. Nouer ses lacets revient à faire deux croisements, l'un après l'autre. S'ils vont dans le même sens, on obtient ce que les marins appellent un nœud de vache. Il se tord de travers et finit mal : dans les essais, il a lâché à chaque fois. Si le second croisement va dans l'autre sens, on obtient un nœud plat, beaucoup plus sûr. Il n'est pas invincible. Avec trois grammes ajoutés à chaque bout, un peu plus de la moitié des nœuds plats ont cédé.",
+        "Restait à comprendre d'où vient cette différence. En 2020, des chercheurs du MIT ont noué des fibres qui changent de couleur quand on les étire. Leur réponse, parue dans Science, tient à la torsion. Dans un nœud plat, les brins voisins tournent en sens contraires et se freinent. Dans un nœud de vache, ils tournent dans le même sens et roulent l'un sur l'autre. Le frottement est décisif, comme [sur la glace, où il disparaît presque](nq:savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html).",
+        "Si vos lacets lâchent souvent, essayez donc d'inverser le premier croisement et gardez le second. Le geste paraît maladroit quelques jours, puis il devient automatique. L'étude a ses limites : une seule coureuse, peu de types de lacets, et aucune mesure de l'usure ou de la pluie. Ses auteurs pensent pourtant qu'elle dépasse la chaussure. Le même raisonnement peut servir à tout ce qui est noué et secoué, du fil d'un chirurgien à la corde d'un grimpeur."
+      ],
+      "analyse": [
+        "## Une énigme que tout le monde porte aux pieds",
+        "Un nœud de chaussure est l'un des premiers gestes techniques que l'on apprend, vers cinq ou six ans. On le répète ensuite des milliers de fois sans y penser. Les mathématiciens étudient les nœuds depuis le dix-neuvième siècle, mais leurs nœuds sont des objets abstraits, faits d'un fil sans épaisseur, fermé sur lui-même et parfaitement glissant. Un vrai lacet frotte, s'écrase, s'étire et pend. Christopher Daily-Diamond, Christine Gregg et Oliver O'Reilly, à Berkeley, ont posé la question autrement. Ils ne cherchaient pas à savoir quelle forme a le nœud, mais ce qui lui arrive quand la chaussure marche. Leur article, publié en 2017 dans les Proceedings of the Royal Society A, parle d'une défaillance soudaine, un mot que les ingénieurs réservent d'ordinaire aux ponts et aux machines.",
+        "## Le ralenti montre deux mouvements",
+        "La première étape a été de regarder. Une caméra rapide, à 900 images par seconde, a suivi les lacets d'une coureuse sur un tapis roulant. Les images montrent une suite d'événements toujours semblable. Le talon frappe le sol. Le nœud se déforme sous le choc, puis reprend sa place, un peu moins serré qu'avant. La jambe part ensuite vers l'avant, s'arrête, repart en arrière. Les boucles et les bouts libres suivent avec retard et claquent comme un fouet. Des capteurs d'accélération fixés près du nœud ont donné un ordre de grandeur : de six à huit fois la pesanteur à l'impact, même à allure modérée. Les chercheurs ont retenu sept pour la suite de leurs essais. Sept fois la pesanteur, c'est beaucoup pour une personne. Pour un nœud de quelques grammes, le choc est très bref, mais il revient à chaque pas, des milliers de fois par jour.",
+        "## Le nœud résiste, puis tout s'emballe",
+        "Pour que le lacet glisse, il faut que la traction l'emporte sur le frottement au cœur du nœud. Le choc affaiblit ce frottement en desserrant le centre. L'inertie des bouts fournit la traction. Au début, les deux s'équilibrent à peu près, et le nœud peut tenir des heures. Puis un bout s'allonge de quelques millimètres. Il devient plus lourd et décrit un arc plus large, donc il tire davantage. La boucle, de son côté, raccourcit et retient moins. Chaque pas aggrave le suivant. Les auteurs décrivent un glissement qui s'emballe : presque tout le déplacement se produit pendant les derniers chocs. Christine Gregg le résume en expliquant que des lacets peuvent rester bien noués très longtemps, jusqu'au petit mouvement qui déclenche tout. Ce scénario explique une expérience que chacun a faite : on regarde ses pieds, tout va bien, et dix pas plus loin le lacet traîne.",
+        "## Un pendule a remplacé la coureuse",
+        "Une personne ne court jamais deux fois de la même façon. Pour comparer des nœuds dans des conditions égales, l'équipe a construit un pendule d'une vingtaine de centimètres, qui lâche le nœud contre une surface et reproduit un choc d'environ sept fois la pesanteur. Les boucles et les bouts avaient tous la même longueur, un peu plus de huit centimètres. Les chercheurs ont ensuite alourdi les bouts libres, gramme par gramme. Dans une première position, le nœud plat n'a cédé complètement qu'avec trois grammes : huit essais sur quinze, soit 53 %. Quand le choc arrivait de côté, deux grammes suffisaient pour défaire 40 % des nœuds. Le nœud de vache, lui, a lâché à tous les coups, et bien plus vite. Le sens du choc compte donc, sans que les auteurs sachent encore dire pourquoi. Ils reconnaissent aussi que leurs essais sur une vraie jambe ne reposent que sur une personne, et qu'ils n'ont pas comparé les matières. Un lacet rond et lisse ne se comporte sans doute pas comme un lacet plat en coton.",
+        "## Les couleurs ont livré le rôle de la torsion",
+        "L'équipe de Berkeley constatait la supériorité du nœud plat sans pouvoir la démontrer. La réponse est venue de l'autre côté du pays. Au MIT, Mathias Kolle avait mis au point des fibres souples qui changent de teinte quand on les étire ou qu'on les presse. Avec le mathématicien Jörn Dunkel et les doctorants Vishal Patil et Joseph Sandt, il en a fait des nœuds, puis a comparé les couleurs à celles d'une simulation sur ordinateur. Les deux concordaient. Le groupe en a tiré trois règles simples, publiées en 2020 dans Science. Un nœud est d'autant plus stable qu'il compte de nombreux croisements, que la torsion du brin change de sens d'un croisement à l'autre, et que des portions voisines circulent en sens opposés. Le nœud plat et le nœud de vache ont le même nombre de croisements et se ressemblent à s'y méprendre. C'est la deuxième règle qui les sépare. Dans le premier, les torsions se contrarient et le frottement bloque le glissement. Dans le second, elles s'accordent, et le brin peut rouler.",
+        "## Ce qu'il faut retenir",
+        "Un lacet se défait parce que la marche combine deux actions qui, séparées, restent sans effet : un choc qui desserre le nœud et un coup de fouet qui tire sur ses extrémités. Le glissement commence très lentement, puis s'emballe en une ou deux foulées. Le sens des croisements change beaucoup de choses : deux croisements opposés forment un nœud plat, plus solide que le nœud de vache obtenu en répétant le même geste. Des bouts plus courts et plus légers devraient aussi aider, puisque ce sont eux qui tirent, même si l'étude ne l'a pas testé sur des marcheurs. Ces travaux intéressent au-delà des chaussures, des fils des chirurgiens aux cordes des grimpeurs. Il reste à mesurer le rôle de la matière, de l'usure et de l'humidité, et à répéter les essais sur plus d'une paire de jambes."
+      ],
+      "sources": [
+        {
+          "titre": "The roles of impact and inertia in the failure of a shoelace knot",
+          "media": "Daily-Diamond C. A., Gregg C. E., O'Reilly O. M., 2017, Proceedings of the Royal Society A",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684"
+        },
+        {
+          "titre": "Topological mechanics of knots and tangles",
+          "media": "Patil V. P., Sandt J. D., Kolle M., Dunkel J., 2020, Science",
+          "url": "https://math.mit.edu/~dunkel/Papers/2020PaEtAl_Science.pdf"
+        },
+        {
+          "titre": "How strong is your knot?",
+          "media": "MIT News, 2 janvier 2020",
+          "url": "https://news.mit.edu/2020/model-how-strong-knot-0102"
+        },
+        {
+          "titre": "Shoe-string theory: Science shows why shoelaces come untied",
+          "media": "UC Berkeley via ScienceDaily, 12 avril 2017",
+          "url": "https://www.sciencedaily.com/releases/2017/04/170412091125.htm"
+        }
+      ]
     }
   ]
 }

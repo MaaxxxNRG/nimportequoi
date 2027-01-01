@@ -132,12 +132,14 @@
   "2026-12-08": {
    "titre": "Les cas de virus du Nil ont atteint un record en 2026",
    "slug": "record-de-cas-de-virus-du-nil",
-   "seo": "Virus du Nil occidental en France : 237 cas en 2026"
+   "seo": "Virus du Nil occidental en France : 237 cas en 2026",
+   "desc": "Santé publique France a recensé 237 cas de virus du Nil contractés dans l'Hexagone en 2026, contre 62 en 2025. Le bilan par région et ses limites."
   },
   "2026-12-07": {
    "titre": "Maths : les élèves français perdent 16 points au test PISA",
    "slug": "maths-les-eleves-perdent-16-points",
-   "seo": "PISA 2025 : la France perd 16 points en maths"
+   "seo": "PISA 2025 : la France perd 16 points en maths",
+   "desc": "La France obtient 458 points en maths au test PISA 2025, contre 474 en 2022. La lecture recule aussi, les sciences résistent. Les chiffres et leurs limites."
   },
   "2026-12-05": {
    "titre": "Cinéma : 2026 a déjà dépassé 2025",
@@ -148,7 +150,7 @@
    "titre": "La Défense recevrait 6,7 milliards de plus en 2027",
    "slug": "defense-6-7-milliards-au-projet-2027",
    "seo": "Budget de la Défense 2027 : 73,2 milliards d'euros prévus",
-   "desc": "Le projet de budget 2027 prévoit 73,2 milliards d'euros pour la Défense, contre 66,5 milliards en 2026. C'est 10 % de plus en un an."
+   "desc": "Le projet de budget 2027 prévoyait 73,2 milliards d'euros pour la Défense, contre 66,5 milliards en 2026. C'est 10 % de plus en un an."
   },
   "2026-12-02": {
    "titre": "La France compte plus de décès que de naissances",
@@ -158,7 +160,8 @@
   "2026-12-01": {
    "titre": "Saint-Lazare est la première porte d'entrée du métro",
    "slug": "saint-lazare-premiere-porte-du-metro",
-   "seo": "Station de métro la plus fréquentée de Paris : Saint-Lazare"
+   "seo": "Station de métro la plus fréquentée de Paris : Saint-Lazare",
+   "desc": "Avec 48,6 millions d'entrées en 2025, Gare Saint-Lazare est la station de métro la plus fréquentée de Paris. Le classement des dix premières."
   },
   "2026-11-30": {
    "titre": "En France, on travaille en moyenne 1 498 heures par an",
@@ -172,7 +175,8 @@
   },
   "2026-12-06": {
    "slug": "le-chomage-remonte-dans-la-zone-euro",
-   "seo": "Taux de chômage en zone euro : 6,6 % en octobre 2026"
+   "seo": "Taux de chômage en zone euro : 6,6 % en octobre 2026",
+   "desc": "Le taux de chômage de la zone euro atteint 6,6 % en octobre 2026, contre 6,3 % un an plus tôt. La France est à 8,3 %, l'Espagne à 10,3 %."
   },
   "2026-12-04": {
    "slug": "la-france-exporte-un-record-d-electricite",
