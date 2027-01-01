@@ -2,7 +2,7 @@
  "actus/trains-supprimes-1er-janvier-2027-tempete-eric.html": [
   [
    "actus/tempete-eric-63-departements-vigilance-orange-horaires.html",
-   "Voici à quelle heure le vent doit souffler le plus fort, région par région."
+   "Le vent a privé 400 000 foyers d'électricité le 1er janvier, selon Enedis."
   ],
   [
    "actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html",
@@ -25,8 +25,8 @@
    "Un président ne peut pas tout décider : l'exemple du gouverneur de la Banque de France."
   ],
   [
-   "savoirs/la-terre-tourne-de-travers.html",
-   "Le 31 décembre a parfois duré une seconde de plus, et cela ne devrait plus arriver."
+   "actus/raul-castro-message-cuba-frappe-americaine-la-havane.html",
+   "Trois jours avant ces vœux, une frappe américaine à La Havane avait obligé Paris à réagir."
   ]
  ],
  "chiffres/mauvaises-nouvelles-de-2026-huit-chiffres.html": [
@@ -68,7 +68,7 @@
  "actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html": [
   [
    "actus/tempete-eric-63-departements-vigilance-orange-horaires.html",
-   "Météo-France a fini par placer 63 départements en vigilance orange le 1er janvier."
+   "La Gironde et les Landes sont passées en vigilance rouge le 1er janvier au soir."
   ],
   [
    "savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage.html",
@@ -415,6 +415,10 @@
   [
    "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html",
    "Les dates de naissance réservent une autre surprise, dans n'importe quelle classe."
+  ],
+  [
+   "actus/premier-bebe-2027-naissances-france-baisse-insee.html",
+   "Le 1er janvier est lui aussi un jour creux, et l'année 2026 a vu naître moins d'enfants."
   ]
  ],
  "chiffres/prix-du-timbre-146-depuis-2015.html": [
@@ -579,8 +583,8 @@
    "Les naissances ne se répartissent pas au hasard dans l'année."
   ],
   [
-   "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html",
-   "L'espérance de vie, elle, a encore un peu progressé en 2025."
+   "actus/premier-bebe-2027-naissances-france-baisse-insee.html",
+   "En 2026, les naissances ont continué de reculer, mais moins vite que l'année précédente."
   ]
  ],
  "chiffres/saint-lazare-premiere-porte-du-metro.html": [
@@ -1417,6 +1421,18 @@
   [
    "actus/rappel-rotis-noel-chapon-pintade-lot-26349-salmonelle.html",
    "Le 24 décembre, des rôtis de fête avaient été rappelés pour un risque de salmonelles."
+  ]
+ ],
+ "actus/premier-bebe-2027-naissances-france-baisse-insee.html": [
+  [
+   "savoirs/a-23-personnes-il-y-a-plus-d-une-chance-sur-deux-que-deux.html",
+   "Il suffit de 23 personnes pour que deux anniversaires aient une chance sur deux de tomber ensemble."
+  ]
+ ],
+ "actus/raul-castro-message-cuba-frappe-americaine-la-havane.html": [
+  [
+   "chiffres/defense-6-7-milliards-au-projet-2027.html",
+   "En France, le projet de budget pour 2027 prévoyait 6,7 milliards d'euros de plus pour la Défense."
   ]
  ]
 }
