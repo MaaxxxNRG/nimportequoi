@@ -1,6 +1,42 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'tampon-dateur', date: '2027-01-01', nom: 'Le tampon dateur', couleur: '#ff8a80', duree: 14,
+  seo: "Comment marche un tampon dateur ? Le mécanisme en 3D",
+  question: "Comment un tampon dateur s'encre-t-il tout seul entre deux coups ?",
+  court: "Au repos, la date est à l'envers, collée à une éponge pleine d'encre. Quand tu appuies, elle descend, fait un demi-tour et frappe le papier. Un ressort la ramène ensuite contre l'encre, prête pour la page suivante.",
+  etapes: [
+    { t: 0, titre: "La date attend la tête en l'air", txt: "Les chiffres en relief touchent l'encreur bleu, caché sous le capuchon. Le ressort les y maintient : à chaque pause, ils se rechargent." },
+    { t: .17, titre: "La date se décolle tout droit", txt: "Tu appuies. Les bras du capuchon poussent l'axe vers le bas. La rainure du levier est droite à cet endroit : la date s'écarte de l'encre sans frotter." },
+    { t: .25, titre: "Le téton force le demi-tour", txt: "La rainure fait un coude. La fourche de la date est coincée sur un petit téton rouge : pour passer de l'autre côté, elle n'a pas le choix, elle pivote.", vue: { c: [0, 2, .6], z: .5, d: [.2, .1, 1] } },
+    { t: .5, titre: "La date frappe le papier", txt: "La rainure redevient droite. La date finit sa course bien à plat, face en bas, et laisse son encre. Un tampon qui arriverait de travers baverait." },
+    { t: 1, titre: "Le ressort remet tout en place", txt: "Tu relâches. Le ressort remonte le capuchon, la date refait son demi-tour et retourne à l'encre. La feuille est datée.", vue: { c: [1.2, 2.2, 0], z: 1, d: [.95, .7, .6] } },
+  ],
+  texte: [
+    ["Les chiffres sont gravés à l'envers", "Un tampon imprime une image en miroir. Pour que « 2027 » se lise dans le bon sens sur la feuille, il faut le graver à l'envers. C'est vrai de tous les tampons, comme des anciens caractères d'imprimerie en plomb."],
+    ["Chaque chiffre a son petit tapis roulant", "La date n'est pas gravée d'un bloc. Le jour, le mois et l'année sont moulés sur des bandes de caoutchouc en boucle, tendues autour de petites molettes. Tu tournes une molette, la bande avance d'un cran. Au 1er janvier, toutes bougent à la fois. Savoir [pourquoi l'année commence ce jour-là](nq:podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html) est une autre histoire."],
+    ["Le demi-tour a été breveté en 1937", "En 1911, un brevet américain décrit déjà des bandes de dates à fixer sur un tampon qui s'encre tout seul. Celui de Louis Melind, délivré en 1937, détaille le demi-tour avec sa rainure droite, courbe, puis droite. C'est ce mécanisme que tu vois ici. Les modèles actuels en plastique ont d'autres formes de came, mais leur date fait toujours la même pirouette."],
+  ],
+  pieces: {
+    capuchon: ["Capuchon", "La partie sur laquelle on appuie. Ses deux bras entraînent l'axe vers le bas."],
+    ressort: ["Ressort", "Il s'écrase quand tu appuies et remonte tout quand tu relâches."],
+    boitier: ["Boîtier", "Il se pose sur la feuille et ne bouge plus. Ses fonds sont percés d'une rainure verticale pour l'axe."],
+    encreur: ["Encreur", "Une éponge imbibée d'encre, tournée vers le bas. Quand elle sèche, on remplace la cassette."],
+    platine: ["Platine et fourche", "La platine porte la date. La fourche, au bout du même axe, glisse sur le téton."],
+    axe: ["Axe", "Il monte, il descend, et il tourne avec la platine et sa fourche."],
+    bandes: ["Bandes de caoutchouc", "Le jour, le mois et l'année, chacun sur sa boucle. Les molettes bleues les font avancer."],
+    levier: ["Levier à rainure", "Sa rainure est droite, courbe, puis droite. Il s'incline un peu quand l'axe passe le coude."],
+    teton: ["Téton", "Un petit carré fixé au levier. La fourche est obligée de tourner autour de lui."],
+    papier: ["Papier", "La date s'y imprime à l'endroit."],
+  },
+  sources: [
+    ["Google Patents, US2079080A : Self-inking stamp, Louis Melind (1937)", "https://patents.google.com/patent/US2079080A/en"],
+    ["Google Patents, US1005632 : bandes de dates pour tampon auto-encreur (1911)", "https://patents.google.com/patent/US1005632"],
+    ["Google Patents, US4246841A : Band stamp, tampon à bandes réglables (1981)", "https://patents.google.com/patent/US4246841"],
+    ["Google Patents, US20120067233 : tampon auto-encreur Colop (2012)", "https://patents.google.com/patent/US20120067233"],
+  ],
+},
+{
   id: 'parapluie', date: '2026-12-31', nom: 'Le parapluie', couleur: '#ff8a80', duree: 16,
   seo: "Comment marche un parapluie ? Le mécanisme en 3D",
   question: "Pourquoi un parapluie se retourne-t-il quand le vent souffle fort ?",

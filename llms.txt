@@ -133,6 +133,7 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Explained
 
+- [Comment marche un tampon dateur ? Le mécanisme en 3D](https://nimporte-quoi.fr/objets/le-tampon-dateur): Au repos, la date est à l'envers, collée à une éponge pleine d'encre. Quand tu appuies, elle descend, fait un demi-tour et frappe le papier.
 - [Comment marche un parapluie ? Le mécanisme en 3D](https://nimporte-quoi.fr/objets/le-parapluie): Parce que sa toile ne tient bien que dans un sens. Ouvert, un parapluie est un dôme tendu sur des baleines courbées vers le bas.
 - [Comment marche un sablier ? Le mécanisme en 3D](https://nimporte-quoi.fr/objets/le-sablier): Parce que le sable n'est pas de l'eau. Dans un tonneau percé, plus il reste d'eau, plus elle jaillit vite.
 - [Comment marche un bouchon de champagne ? Vue en 3D](https://nimporte-quoi.fr/objets/le-bouchon-de-champagne): Parce qu'il a grossi. Au départ, c'est un cylindre de 31 millimètres, écrasé de force dans un col de 18.

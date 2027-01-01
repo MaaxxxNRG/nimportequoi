@@ -631,6 +631,10 @@
  ],
  "objets/le-stylo-a-clic.html": [
   [
+   "objets/le-tampon-dateur.html",
+   "Autre objet de bureau, autre pièce qui tourne quand on appuie dessus."
+  ],
+  [
    "savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html",
    "Écrire à la machine a aussi sa légende."
   ]
@@ -1373,6 +1377,16 @@
   [
    "savoirs/le-premier-bug-informatique-etait-un-vrai-insecte.html",
    "Bien avant les pirates, un papillon de nuit a bloqué un calculateur américain."
+  ]
+ ],
+ "objets/le-tampon-dateur.html": [
+  [
+   "savoirs/en-1582-dix-jours-ont-disparu-du-calendrier.html",
+   "Aucun tampon n'aurait pu dater ces jours-là : ils n'ont jamais existé dans le calendrier."
+  ],
+  [
+   "objets/le-stylo-a-clic.html",
+   "Une autre petite came de bureau, qui tourne à chaque pression du pouce."
   ]
  ]
 }
