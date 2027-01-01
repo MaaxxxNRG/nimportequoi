@@ -6,6 +6,9 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Actualité
 
+- [Tempête Éric : vigilance orange et horaires par région](https://nimporte-quoi.fr/actus/tempete-eric-63-departements-vigilance-orange-horaires): Météo-France a placé 63 départements en vigilance orange pour la tempête Éric, vendredi 1er janvier 2027.
+- [Cyberattaque de Woolworths : un milliard de ventes perdues](https://nimporte-quoi.fr/actus/cyberattaque-woolworths-milliard-dollars-ventes-perdues): Le géant australien des supermarchés Woolworths a perdu un milliard de dollars australiens de ventes en décembre, après deux intrusions informatiques.
+- [Fortune d'Elon Musk : 953 milliards de dollars fin 2026](https://nimporte-quoi.fr/actus/fortune-elon-musk-fin-2026-milliards): Forbes estime la fortune d'Elon Musk à 953,2 milliards de dollars fin 2026.
 - [Permis B 4,25 tonnes : qui peut conduire quel véhicule](https://nimporte-quoi.fr/actus/permis-b-4-25-tonnes-utilitaire-electrique-regles): Depuis le 30 décembre 2026, le permis B permet de conduire un utilitaire électrique jusqu'à 4,25 tonnes, sans examen. Les camping-cars restent exclus.
 - [Cyberattaque Caisse d'Épargne : des IBAN de pros exposés](https://nimporte-quoi.fr/actus/cyberattaque-caisse-epargne-iban-professionnels-ipaidthat): Une attaque contre iPaidThat, filiale du groupe BPCE, a exposé le nom et l'IBAN de clients professionnels de la Caisse d'Épargne.
 - [Remboursement des médicaments 2027 : 15 % et 5 %, le calcul](https://nimporte-quoi.fr/actus/medicaments-moins-rembourses-1er-janvier-2027-franchise): Le 1er janvier 2027, des centaines de médicaments passent à 15 ou 5 % de remboursement.
@@ -14,10 +17,7 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 - [Remboursement dentaire 2027 : ce que la Sécu paiera](https://nimporte-quoi.fr/actus/remboursement-soins-dentaires-50-pour-cent-1er-janvier-2027): Le remboursement des soins dentaires passe de 60 à 50 % le 1er janvier 2027.
 - [Tempête Éric : trains supprimés le 1er janvier et reprise](https://nimporte-quoi.fr/actus/trains-supprimes-1er-janvier-2027-tempete-eric): La SNCF arrête tous les trains en Normandie et tous les TER des Pays de la Loire vendredi 1er janvier 2027. Reprise, échanges et remboursements.
 - [Taxe lapin 2027 : pourquoi la pénalité est censurée](https://nimporte-quoi.fr/actus/taxe-lapin-2027-censure-conseil-constitutionnel): Le Conseil constitutionnel a censuré la taxe lapin le 30 décembre 2026.
-- [Vœux de Macron 2027 : heure et enjeux du dernier discours](https://nimporte-quoi.fr/actus/voeux-macron-31-decembre-2026-dernier-discours): Emmanuel Macron présente ses vœux jeudi 31 décembre 2026 à 20 heures, pour la dernière fois comme président.
-- [Fréquentation des cinémas en 2026 : 190 millions d'entrées](https://nimporte-quoi.fr/actus/frequentation-cinema-2026-190-millions-entrees): Les cinémas français ont réuni 189,8 millions d'entrées en 2026, 18,9 % de plus qu'en 2025.
-- [Résidence secondaire ou logement vacant : la taxe en 2027](https://nimporte-quoi.fr/actus/taxe-logement-vacant-residence-secondaire-1er-janvier-2027): Une taxe unique sur les logements vacants entre en vigueur le 1er janvier 2027.
-- [Lamberet : Prive Holding repreneur, 650 emplois conservés](https://nimporte-quoi.fr/actus/lamberet-repreneur-prive-holding-650-emplois-ain): Le tribunal de Lyon a choisi Prive Holding pour reprendre Lamberet, spécialiste du camion frigorifique dans l'Ain.
+- [Derniers vœux de Macron : ce que le président a dit](https://nimporte-quoi.fr/actus/voeux-macron-31-decembre-2026-dernier-discours): Pour ses derniers vœux, jeudi 31 décembre 2026, Emmanuel Macron a défendu son bilan et reconnu ne pas avoir « tout réussi ».
 
 ## Datactu
 

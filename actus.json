@@ -1,6 +1,286 @@
 {
  "actus": [
   {
+   "date": "2027-01-01",
+   "heure": "05:26",
+   "slug": "tempete-eric-63-departements-vigilance-orange-horaires",
+   "sujet": "Environnement",
+   "titre": "Tempête Éric : 63 départements sont en vigilance orange ce 1er janvier, et les premiers toits ont souffert",
+   "seo": "Tempête Éric : vigilance orange et horaires par région",
+   "desc": "Météo-France a placé 63 départements en vigilance orange pour la tempête Éric, vendredi 1er janvier 2027. Les horaires par région, les rafales et la neige.",
+   "chapo": "La tempête Éric traverse la France vendredi 1er janvier 2027. Météo-France a placé 63 départements en vigilance orange, dont 52 pour le vent, avec des rafales attendues jusqu'à 130 km/h sur les côtes de Bretagne et de Normandie. Dès jeudi, des bourrasques ont abîmé trois maisons dans le Gers.",
+   "tendance": {
+    "recherche": "toujouse, vent tempête Éric",
+    "volume": "plus de 500 000 recherches",
+    "releve": "1er janvier 2027, 5 h 16"
+   },
+   "essentiel": [
+    "Météo-France a placé 63 départements en vigilance orange pour vendredi 1er janvier : 52 pour le vent, 6 pour la pluie et les inondations, 5 pour la neige et le verglas.",
+    "Le vent le plus fort est attendu de 6 à 16 heures dans l'Ouest, de 10 à 18 heures autour de Paris et jusqu'à minuit en Alsace et en Lorraine.",
+    "Trois maisons ont eu leur toit en partie détruit à Toujouse, dans le Gers, jeudi 31 décembre. Personne n'a été blessé.",
+    "Le gouvernement demande de limiter les trajets et conseille de les reporter à dimanche."
+   ],
+   "corps": [
+    "À Toujouse, un village de l'ouest du Gers, le réveillon a commencé à la salle des fêtes pour les habitants de deux maisons. Jeudi 31 décembre, le vent avait arraché une partie des toits de trois logements. Une douzaine de pompiers les ont bâchés, raconte [la radio locale Hit FM](https://www.hitfmradio.fr/news/tempete-eric-premiers-degats-dans-le-gers-des-maisons-endommagees-et-le-trafic-ferroviaire-perturbe-6356). Personne n'a été blessé. Le nom du village est devenu l'une des recherches les plus tapées de la soirée en France, selon Google Trends.",
+    "Le gros de la tempête n'était pourtant pas encore là. Éric doit toucher la Bretagne vendredi matin, puis balayer le pays jusqu'à l'Alsace dans la soirée. Météo-France avait retenu 56 départements en orange jeudi à la mi-journée. À 16 heures, il y en avait 63, soit près des deux tiers des départements de l'Hexagone.",
+    "## Le vent balaie le pays d'ouest en est",
+    "La vigilance ne commence pas partout à la même heure. Dans le Finistère, elle court de 6 heures à 14 heures. Dans les cinq départements des Pays de la Loire, elle va de 8 heures à 16 heures. Paris est concerné de midi à 18 heures, l'Alsace et la Moselle de 16 heures à minuit.",
+    {
+     "table": [
+      [
+       "Où",
+       "Vigilance orange pour le vent, vendredi"
+      ],
+      [
+       "Finistère",
+       "De 6 h à 14 h"
+      ],
+      [
+       "Côtes-d'Armor, Morbihan, Manche",
+       "De 6 h à 16 h"
+      ],
+      [
+       "Ille-et-Vilaine, Pays de la Loire, Calvados, Orne",
+       "De 8 h à 16 h"
+      ],
+      [
+       "Centre-Val de Loire, Essonne, Yvelines",
+       "De 10 h à 18 h (Cher : dès 12 h)"
+      ],
+      [
+       "Paris, Eure, Seine-Maritime",
+       "De 12 h à 18 h"
+      ],
+      [
+       "Oise, Somme, Aisne, Val-d'Oise, Seine-et-Marne",
+       "De 12 h à 20 h"
+      ],
+      [
+       "Alsace, Moselle, Meurthe-et-Moselle",
+       "De 16 h à minuit"
+      ]
+     ],
+     "legende": "Horaires de la carte de Météo-France publiée jeudi 31 décembre à la mi-journée, relevés par le journaliste Stéphane Larue et Ouest-France. Ils peuvent changer : la carte officielle fait foi."
+    },
+    "Sur les côtes bretonnes et normandes, les rafales peuvent atteindre 130 km/h. Dans les terres, les prévisions vont de 90 à 110 km/h. Météo-France parle d'une « tempête hivernale classique », sans commune mesure avec celles de décembre 1999. Lothar et Martin avaient alors soufflé à près de 200 km/h et tué 92 personnes, rappelle [l'AFP](https://actu.orange.fr/economie/la-tempete-eric-va-traverser-la-france-le-1er-janvier-63-departements-en-vigilance-orange-CNT000002uk0OQ.html).",
+    "## La pluie et la neige inquiètent autant que le vent",
+    "Six départements sont en orange pour la pluie et les inondations. La Gironde, les Landes, la Dordogne et la Corrèze étaient les premiers sur la liste. L'AFP évoque 70 à 100 millimètres d'eau par endroits.",
+    "Dans les Alpes, cinq départements sont en alerte pour la neige et le verglas. En Savoie, la préfète, Vanina Nicoli, déconseille de prendre la route vendredi après-midi et samedi. Ouest-France y annonce 60 à 80 centimètres de neige au-dessus de 1 500 mètres entre vendredi et samedi midi. Le risque d'avalanche est jugé élevé. C'est aussi le week-end où beaucoup de vacanciers quittent les stations.",
+    "## Les routes, les ponts et les parcs ferment par précaution",
+    "Le Premier ministre, Sébastien Lecornu, a demandé jeudi « la plus grande prudence », en pensant aux retours de réveillon. Bison Futé et le ministre des Transports, Philippe Tabarot, conseillent d'attendre dimanche pour prendre la route. La veille au soir, dans les Pyrénées-Atlantiques, un accident a impliqué de nombreux véhicules sur l'A64, pendant un violent épisode de grêle. Deux personnes ont été gravement blessées, sept plus légèrement, selon la préfecture. Dans les Hauts-de-France, la vitesse est abaissée de 20 km/h sur les autoroutes de 11 heures à 21 heures.",
+    "En Seine-Maritime, le pont de Normandie est interdit aux deux-roues et aux piétons jusqu'à 20 heures. À Nantes, à Bordeaux et à Périgueux, les parcs et jardins restent fermés. Les bains du Nouvel An sont annulés à Biarritz, à Anglet et au Portel. Air France a supprimé plusieurs vols au départ de Roissy, notamment vers Brest et Nantes.",
+    "Sur les rails, l'arrêt est parfois total. [Aucun train ne roule en Normandie ce vendredi](nq:actus/trains-supprimes-1er-janvier-2027-tempete-eric.html), et la Bretagne s'est ajoutée à la liste. En Île-de-France, les RER C et D sont interrompus une partie de la journée. La reprise doit être progressive samedi.",
+    "## Enedis a mobilisé 1 500 techniciens avant les premières pannes",
+    "Le gestionnaire du réseau électrique a placé plus de 1 500 techniciens et sous-traitants en alerte et envoyé des renforts vers l'Ouest. Au moment où nous publions, aucun bilan national des coupures n'est disponible. Devant un fil tombé au sol, il ne faut ni s'approcher ni y toucher, même s'il paraît inerte.",
+    "D'ici la fin de l'alerte, mieux vaut rester chez soi, loin des arbres et du bord de mer, et rentrer ce qui peut s'envoler. Pour les dégâts, le délai de déclaration à l'assurance est de cinq jours ouvrés : nous l'avons détaillé [dans notre article sur les prévisions](nq:actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html). La prochaine carte de Météo-France dira si l'Est garde sa couleur orange jusqu'à minuit."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "Départements en vigilance orange",
+    "gros": "63",
+    "bas": "Dont 52 pour le vent violent",
+    "alt": "63 départements sont en vigilance orange vendredi 1er janvier 2027, dont 52 pour le vent violent",
+    "avant": "La pluie et la neige inquiètent autant que le vent"
+   },
+   "sources": [
+    [
+     "La tempête Éric va traverser la France le 1er janvier, 63 départements en vigilance orange",
+     "https://actu.orange.fr/economie/la-tempete-eric-va-traverser-la-france-le-1er-janvier-63-departements-en-vigilance-orange-CNT000002uk0OQ.html",
+     "AFP via Orange, 31 décembre 2026"
+    ],
+    [
+     "Tempête Éric : la vigilance orange étendue à 63 départements",
+     "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-forts-vents-pluies-intenses-plus-de-la-moitie-de-lhexagone-placee-en-vigilance-orange-demain-37d1f7ed-a603-4ef2-8cbf-b91c2cd6cb4d",
+     "Ouest-France, 31 décembre 2026"
+    ],
+    [
+     "Tempête Éric : premiers dégâts dans le Gers",
+     "https://www.hitfmradio.fr/news/tempete-eric-premiers-degats-dans-le-gers-des-maisons-endommagees-et-le-trafic-ferroviaire-perturbe-6356",
+     "Hit FM, 31 décembre 2026"
+    ],
+    [
+     "Tempête Éric : 63 départements en orange, voici les horaires",
+     "https://stephanelarue.com/direct-tempete-eric-56-departements-passent-en-orange-voici-les-horaires/",
+     "Stéphane Larue, 31 décembre 2026"
+    ],
+    [
+     "Tempête Éric : les cinq départements des Pays de la Loire placés en vigilance orange",
+     "https://www.ouest-france.fr/meteo/tempete/tempete-eric-les-cinq-departements-des-pays-de-la-loire-places-en-vigilance-orange-des-rafales-jusqua-130-km-h-sur-les-cotes-95158be6-04fe-11f2-9efb-48a3d252f214",
+     "Ouest-France, 31 décembre 2026"
+    ],
+    [
+     "Tempête Éric : 63 départements en vigilance orange vendredi",
+     "https://fr.finance.yahoo.com/actualites/temp%C3%AAte-eric-56-d%C3%A9partements-vigilance-113734339.html",
+     "AFP via Yahoo, 31 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Benji da Vinci",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-large-wave-crashing-into-a-rocky-shore-vDodo79bv0s",
+    "alt": "Une grande vague éclate en gerbe d'écume contre des rochers sombres, sous un ciel gris",
+    "legende": "Une vague sur la côte bretonne. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "heure": "05:26",
+   "slug": "cyberattaque-woolworths-milliard-dollars-ventes-perdues",
+   "sujet": "Technologie",
+   "titre": "Cyberattaque : Woolworths chiffre ses ventes perdues à un milliard de dollars australiens",
+   "seo": "Cyberattaque de Woolworths : un milliard de ventes perdues",
+   "desc": "Le géant australien des supermarchés Woolworths a perdu un milliard de dollars australiens de ventes en décembre, après deux intrusions informatiques.",
+   "chapo": "Woolworths, l'un des plus grands groupes de supermarchés d'Australie, a perdu environ un milliard de dollars australiens de ventes entre le 8 et le 30 décembre 2026, soit près de 647 millions de dollars américains. Le groupe l'a annoncé jeudi 31 décembre. Ses courses en ligne sont toujours à l'arrêt, trois semaines après une cyberattaque.",
+   "tendance": {
+    "recherche": "woolworths group",
+    "volume": "plus de 50 000 recherches",
+    "releve": "1er janvier 2027, 5 h 16"
+   },
+   "essentiel": [
+    "Woolworths estime ses ventes perdues à environ un milliard de dollars australiens entre le 8 et le 30 décembre 2026.",
+    "Une base contenant 14 millions de fiches clients a été consultée par les pirates. Les cartes bancaires ne sont pas concernées, selon l'entreprise.",
+    "Les courses en ligne doivent revenir d'ici la fin janvier, le reste des systèmes avant la fin mars.",
+    "Les autorités australiennes n'avaient désigné publiquement aucun auteur à la mi-décembre."
+   ],
+   "corps": [
+    "Dans certains rayons, une pancarte remplaçait les produits. Elle parlait de « cyberattaques criminelles », rapporte l'AFP. À l'approche de Noël, en plein été austral, des cerises, des mangues et des fraises s'entassaient dans les entrepôts ou attendaient d'être cueillies, faute de camions pour les magasins.",
+    "La facture est tombée le dernier jour de l'année. Dans [un communiqué à la Bourse de Sydney](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html), Woolworths évalue à environ un milliard de dollars australiens les ventes qu'il n'a pas faites. Les supermarchés d'Australie en supportent la plus grande part, 860 millions. La Nouvelle-Zélande compte pour 90 millions et Big W, l'enseigne de bazar et de vêtements, pour 80 millions.",
+    "## Les pertes se sont aggravées à l'approche de Noël",
+    "Un premier décompte, le 14 décembre, faisait état de 180 millions perdus en six jours, soit 30 millions par jour. Pour les dix-sept jours suivants, le rythme monte à environ 48 millions, selon notre calcul. Le groupe confirme que la semaine d'avant Noël a été la pire : la demande était au plus haut, et les rayons au plus bas.",
+    "Rapporté aux 71,5 milliards de dollars australiens de ventes de son dernier exercice, le manque représente un peu plus d'un cinquième de ce que Woolworths encaisse en temps normal sur une telle période. Ce n'est qu'un ordre de grandeur, car on achète davantage en décembre. L'effet sur les bénéfices, lui, ne sera connu qu'en février. Les investisseurs n'ont pas attendu : à la mi-décembre, l'action avait déjà perdu environ 14 %.",
+    "Les magasins, eux, sont restés ouverts. C'est l'arrière-boutique qui a lâché. Sans ses logiciels de gestion d'entrepôt, le distributeur a dû compter et répartir les marchandises à la main. Il réalise 38 % des ventes d'épicerie du pays, toujours selon l'AFP : quand ses camions ralentissent, les agriculteurs le sentent aussitôt.",
+    "## Les pirates ont d'abord visé le fichier des clients",
+    "L'affaire commence au début du mois. Le 4 décembre, l'entreprise révèle qu'un intrus a eu accès à une base de 14 millions de fiches clients. L'Australie compte moins de 30 millions d'habitants. Noms, adresses, dates de naissance, numéros de téléphone et de carte de fidélité ont été consultés. Les données de cartes de crédit n'en font pas partie, assure le groupe.",
+    "Le 8 décembre, une nouvelle intrusion est repérée dans d'autres systèmes. Cette fois, Woolworths débranche : la vente en ligne, le programme de fidélité, le site de Big W. Sa directrice générale, Amanda Bardwell, a présenté ses excuses aux clients. Le groupe a aussi obtenu en justice une ordonnance d'urgence pour empêcher l'usage des données volées. Un vendeur affirmait en proposer une partie en ligne, ce que l'entreprise disait ne pas avoir pu vérifier.",
+    "Qui a frappé ? À la mi-décembre, aucun nom n'avait été donné publiquement par les autorités. Le Premier ministre australien, Anthony Albanese, a parlé d'un problème mondial, facilité selon lui par l'intelligence artificielle. Le communiqué de jeudi n'apporte rien de neuf sur ce point.",
+    "## La France connaît aussi des coupures en série",
+    "Pour un lecteur français, le récit a un air familier. Depuis Noël, [les demandes de permis de conduire en ligne ont été suspendues](nq:actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres.html) après une intrusion, et [un prestataire de la Caisse d'Épargne](nq:actus/cyberattaque-caisse-epargne-iban-professionnels-ipaidthat.html) a laissé échapper des IBAN d'entreprises. Rien n'indique que ces affaires soient liées à celle de Woolworths.",
+    "Leur point commun tient à la réponse. Pour limiter les dégâts, on éteint, puis on rallume les machines une par une après contrôle. Cette prudence a un prix. Cotée en Bourse, Woolworths doit en informer ses actionnaires, et le chiffre devient public.",
+    "## Les courses en ligne reviendront par étapes",
+    "Depuis jeudi, le site permet de nouveau de consulter les produits et les prix, mais pas de commander. La livraison rapide a repris par l'application Milkrun, qui appartient au groupe, et par le service DoorDash. Les courses en ligne classiques doivent revenir d'ici la fin janvier. L'ensemble des systèmes serait rétabli au cours du premier trimestre de 2027.",
+    "Les 14 millions de clients, eux, n'ont pas de date de fin. On change un mot de passe ou une carte bancaire, pas une date de naissance. C'est avec ce genre de détail exact qu'un faux conseiller gagne la confiance de sa cible, parfois des mois plus tard."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "Ventes perdues par Woolworths",
+    "gros": "1 MILLIARD",
+    "bas": "En dollars australiens, du 8 au 30 décembre",
+    "alt": "Woolworths estime avoir perdu un milliard de dollars australiens de ventes du 8 au 30 décembre 2026",
+    "avant": "Les pirates ont d'abord visé le fichier des clients"
+   },
+   "sources": [
+    [
+     "Update on Woolworths Group cyber incidents",
+     "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+     "Woolworths Group, 31 décembre 2026"
+    ],
+    [
+     "Woolworths reveals $1 billion cost of cyber attack",
+     "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+     "ABC News, 31 décembre 2026"
+    ],
+    [
+     "Australia's largest supermarket chain says online shopping down until 2027 after hack",
+     "https://english.ahram.org.eg/News/586060.aspx",
+     "AFP via Ahram Online, 16 décembre 2026"
+    ],
+    [
+     "2026 Woolworths cyber attacks",
+     "https://en.wikipedia.org/wiki/2026_Woolworths_cyber_attacks",
+     "Wikipédia, d'après ABC News et The Guardian"
+    ],
+    [
+     "Cyberattaque chez Woolworths : un manque à gagner de 647 millions de dollars",
+     "https://infos-it.fr/nouvelles/12916/cyberattaque-chez-woolworths-le-geant-australien-subit-un-manque-a-gagner-historique-de-647-millions-de-dollars/",
+     "Infos-IT, 31 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Mick Haupt",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/empty-grocery-store-shelves-VE9DQ7zm22Y",
+    "alt": "Des rayons de supermarché presque vides, où il ne reste que quelques cartons de nouilles instantanées",
+    "legende": "Des rayons presque vides dans un supermarché de Floride, en 2020. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "heure": "05:26",
+   "slug": "fortune-elon-musk-fin-2026-milliards",
+   "sujet": "Économie",
+   "titre": "Elon Musk termine 2026 avec 953 milliards de dollars, après avoir brièvement dépassé les 1 000 milliards",
+   "seo": "Fortune d'Elon Musk : 953 milliards de dollars fin 2026",
+   "desc": "Forbes estime la fortune d'Elon Musk à 953,2 milliards de dollars fin 2026. L'entrée en Bourse de SpaceX l'a portée un temps au-dessus de 1 000 milliards.",
+   "chapo": "La fortune d'Elon Musk atteint 953,2 milliards de dollars au 31 décembre 2026, selon le magazine Forbes. C'est 227 milliards de plus qu'un an plus tôt. Le patron de SpaceX et de Tesla est devenu en juin la première personne estimée à plus de 1 000 milliards de dollars, avant de repasser sous ce seuil.",
+   "tendance": {
+    "recherche": "elon musk",
+    "volume": "plus de 20 000 recherches",
+    "releve": "1er janvier 2027, 5 h 16"
+   },
+   "essentiel": [
+    "Forbes évalue la fortune d'Elon Musk à 953,2 milliards de dollars au 31 décembre 2026, contre 726,3 milliards fin 2025.",
+    "Bloomberg, qui calcule autrement, arrive à 943,2 milliards de dollars.",
+    "L'entrée en Bourse de SpaceX, le 12 juin, explique l'essentiel de la hausse.",
+    "Le Français Bernard Arnault a perdu 86,7 milliards de dollars dans l'année, d'après Bloomberg."
+   ],
+   "corps": [
+    "Le dernier jour de l'année lui a encore rapporté près de 8 milliards de dollars, sur le papier. Jeudi 31 décembre, l'action SpaceX a gagné 0,89 %, et la fortune d'Elon Musk avec elle. [Forbes](https://www.forbes.com/sites/zacharyfolk/2026/12/31/elon-musk-ends-2026-with-9532-billion-worth-more-than-samsung-argentina-and-more/) l'arrête à 953,2 milliards de dollars. Le deuxième du classement, Jeff Bezos, le fondateur d'Amazon, en possède 387,3 milliards, soit moins de la moitié.",
+    "Bloomberg tient son propre classement et trouve un chiffre voisin : 943,2 milliards. Les deux médias ne s'accordent pas, en revanche, sur le chemin parcouru. Forbes voit une hausse de 227 milliards en un an. Bloomberg en compte 324. Ils n'évaluaient pas la même somme au départ, fin 2025, quand SpaceX n'était pas cotée et que sa valeur relevait de l'estimation.",
+    "## L'entrée en Bourse de SpaceX a tout changé en juin",
+    "Le 12 juin 2026, SpaceX fait ses débuts au Nasdaq, à New York. L'action, vendue 135 dollars, bondit de 19 % le premier jour. L'entreprise de fusées et de satellites lève 85 milliards de dollars, un record à cette date. Elon Musk en détient environ 38 %. Ce jour-là, sa fortune franchit les 1 000 milliards de dollars, ce qui n'était jamais arrivé dans ces classements.",
+    "La suite a été mouvementée. D'après Bloomberg, le compteur est monté jusqu'à 1 330 milliards le 16 juin. Il a ensuite reculé de plus de 600 milliards en 45 jours, la plus forte chute jamais mesurée par l'indice. Le seuil des 1 000 milliards a été repassé en octobre, puis reperdu.",
+    "Ces sommes ne dorment pas sur un compte en banque. Il s'agit de la valeur des actions qu'il possède, multipliée par leur cours du jour. Vendre un tel paquet d'un coup ferait baisser le prix. Une fortune de ce genre monte et descend donc avec l'humeur des investisseurs, sans qu'un dollar soit gagné ni dépensé.",
+    "## Un « trillion » américain vaut mille milliards en français",
+    "Les médias américains parlent de « trillionnaire ». Le mot prête à confusion de ce côté de l'Atlantique. En anglais, un « trillion » désigne mille milliards. En français, mille milliards font un billion, et un trillion est un million de fois plus grand. En toute logique, il faudrait donc dire « billionnaire », mais le mot ressemble trop à l'anglais « billionaire », qui veut dire milliardaire.",
+    "Pour donner une échelle, Forbes compare ce patrimoine à la production annuelle d'un pays. Le Fonds monétaire international estime le PIB de la Belgique à 772,7 milliards de dollars et celui de l'Argentine à 768,2 milliards. L'image frappe, mais elle a ses limites : un PIB mesure ce qu'un pays produit en un an, une fortune ce qu'une personne a accumulé. Autre repère, plus proche, [le Smic français](nq:chiffres/smic-476-de-moins-qu-en-allemagne.html) valait 1 867 euros brut par mois en juillet dernier.",
+    "## Bernard Arnault a cédé sa place de premier Européen",
+    "L'année n'a pas souri à tous les milliardaires. Larry Ellison, le fondateur d'Oracle, a perdu 90,1 milliards de dollars, selon les chiffres de Bloomberg repris par [Billionaires.Africa](https://www.billionaires.africa/2027/01/01/worlds-richest-man-elon-musk-added-324-billion-over-half-of-billionaires-gain/). Bernard Arnault, le patron de LVMH, en a perdu 86,7. L'action du groupe de luxe a chuté de plus de 40 %. Il finit à 121,2 milliards, derrière l'Espagnol Amancio Ortega, le fondateur de Zara, devenu l'homme le plus riche d'Europe.",
+    "Forbes est encore plus sévère avec le Français : 106,4 milliards, et la 17e place mondiale. Il occupait la première avant Elon Musk.",
+    "Ensemble, les 500 personnes les plus riches de la planète ont gagné 617 milliards de dollars en 2026, toujours selon Bloomberg. Plus de la moitié revient au seul Elon Musk. En 2025, elles avaient gagné plus de 2 000 milliards.",
+    "## Les dons et l'impôt alimentent le débat aux États-Unis",
+    "La concentration de ces fortunes divise. En Californie, rapporte Bloomberg, une proposition de taxe sur les plus riches a été rejetée par les électeurs en novembre, après une campagne contre le projet menée notamment par Sergey Brin, l'un des fondateurs de Google. La banque suisse UBS recensait cette année 3 302 milliardaires dans le monde, plus de 3 000 pour la première fois.",
+    "Elon Musk, longtemps critiqué pour donner peu, a commencé en décembre à céder des actions SpaceX à des comptes d'épargne pour enfants créés par l'administration Trump. Leur valeur pourrait atteindre 21,6 milliards de dollars, d'après Forbes. Cela ferait un peu plus de 2 % de sa fortune du 31 décembre.",
+    "Il manquait ce soir-là 47 milliards de dollars pour revenir à 1 000. À ce niveau, une hausse de 5 % suffit. Une baisse du même ordre l'en éloignerait d'autant."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "La fortune d'Elon Musk fin 2026",
+    "gros": "953 Md$",
+    "bas": "Elle était de 726 milliards fin 2025",
+    "alt": "La fortune d'Elon Musk est estimée à 953 milliards de dollars fin 2026 par Forbes, contre 726 milliards fin 2025",
+    "avant": "Un « trillion » américain vaut mille milliards en français"
+   },
+   "sources": [
+    [
+     "Elon Musk Ends 2026 With $953.2 Billion",
+     "https://www.forbes.com/sites/zacharyfolk/2026/12/31/elon-musk-ends-2026-with-9532-billion-worth-more-than-samsung-argentina-and-more/",
+     "Forbes, 31 décembre 2026"
+    ],
+    [
+     "Billionaire Musk made over half of top 500's $617bn gain",
+     "https://www.billionaires.africa/2027/01/01/worlds-richest-man-elon-musk-added-324-billion-over-half-of-billionaires-gain/",
+     "Billionaires.Africa d'après Bloomberg, 1er janvier 2027"
+    ],
+    [
+     "World's 500 Richest Add $617 Billion in 2026",
+     "https://leprivatebanker.com/2026/12/31/worlds-500-richest-add-617-billion-in-2026-a-fourth-straight-gain-but-a-fraction-of-2025s-record-haul/",
+     "The Private Banker d'après Bloomberg, 31 décembre 2026"
+    ],
+    [
+     "Elon Musk Gained $164 Billion as Larry Ellison Lost $95 Billion",
+     "https://www.ibtimes.co.uk/elon-musk-fortune-global-billionaire-wealth-ai-1839141",
+     "IBTimes UK d'après Forbes et UBS, 16 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "SpaceX",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/rocket-ship-launching-during-daytime-Ptd-iTdrCJM",
+    "alt": "Une fusée décolle dans un nuage de fumée, à côté d'un grand hangar blanc marqué SpaceX",
+    "legende": "Le décollage d'essai de la fusée Falcon Heavy de SpaceX, en 2018. Photo d'illustration."
+   }
+  },
+  {
    "date": "2026-12-31",
    "heure": "16:45",
    "slug": "permis-b-4-25-tonnes-utilitaire-electrique-regles",
@@ -960,48 +1240,59 @@
    "heure": "05:49",
    "slug": "voeux-macron-31-decembre-2026-dernier-discours",
    "sujet": "Politique",
-   "titre": "Vœux d'Emmanuel Macron : le président prononce ce jeudi à 20 heures son dernier discours du Nouvel An",
-   "seo": "Vœux de Macron 2027 : heure et enjeux du dernier discours",
-   "desc": "Emmanuel Macron présente ses vœux jeudi 31 décembre 2026 à 20 heures, pour la dernière fois comme président. Ce qui est attendu, et ce que dit l'histoire.",
-   "chapo": "Emmanuel Macron s'adresse aux Français jeudi 31 décembre 2026 à 20 heures, à la télévision, à la radio et en ligne. Ce sont ses dixièmes vœux de fin d'année et les derniers comme président : il quittera l'Élysée en mai 2027. Son entourage promet un discours tourné vers l'avenir, sans dire quel rôle il compte y jouer.",
+   "titre": "« Nous n'avons pas tout réussi » : Emmanuel Macron a présenté ses derniers vœux aux Français",
+   "seo": "Derniers vœux de Macron : ce que le président a dit",
+   "desc": "Pour ses derniers vœux, jeudi 31 décembre 2026, Emmanuel Macron a défendu son bilan et reconnu ne pas avoir « tout réussi ». Ses mots et les réactions.",
+   "chapo": "Emmanuel Macron a présenté ses vœux aux Français jeudi 31 décembre 2026 à 20 heures, pour la dixième et dernière fois comme président. Pendant onze minutes, il a défendu son bilan, reconnu des échecs et appelé à « choisir en conscience » son successeur, à une centaine de jours du premier tour.",
    "tendance": {
-    "recherche": "vœux Macron",
-    "volume": null,
-    "releve": null
+    "recherche": "jour de l'an, macron",
+    "volume": "plus de 50 000 recherches",
+    "releve": "1er janvier 2027, 5 h 16"
    },
    "essentiel": [
-    "Emmanuel Macron présente ses vœux jeudi 31 décembre 2026 à 20 heures.",
-    "La Constitution lui interdit de se présenter en 2027, après deux mandats consécutifs.",
-    "Le discours devrait durer une dizaine de minutes, comme en 2024 et en 2025.",
-    "Avant lui, seuls François Mitterrand et Jacques Chirac ont présenté des vœux au terme d'un second mandat."
+    "Emmanuel Macron a prononcé ses derniers vœux de président jeudi 31 décembre 2026, dans un discours de onze minutes.",
+    "« Nous n'avons pas tout réussi. J'en prends ma part », a-t-il déclaré.",
+    "Il a présenté le vote comme « un acte de résistance », sans citer de candidat.",
+    "La Constitution lui interdit de se présenter en 2027, après deux mandats consécutifs."
    ],
    "corps": [
-    "Il y a un an, à la même heure, Emmanuel Macron évoquait déjà la suite. La présidentielle de 2027 serait la première depuis dix ans à laquelle il ne participerait pas, disait-il, avant d'assurer qu'il resterait au travail [« jusqu'à la dernière seconde »](https://www.elysee.fr/emmanuel-macron/2025/12/31/voeux-aux-francais-pour-2026). Il en reste moins de cinq mois. Le premier tour est fixé au 11 avril.",
-    "L'exercice de ce soir a donc une double nature : souhaiter une bonne année et commencer à prendre congé. « Ce seront paradoxalement des vœux de projection », résume un proche du chef de l'État, cité par [l'AFP](https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268). Selon l'agence, il doit revenir sur la décennie écoulée et sur les chantiers qui ne sont pas terminés.",
+    "Il y a un an, à la même heure, Emmanuel Macron promettait de rester au travail [« jusqu'à la dernière seconde »](https://www.elysee.fr/emmanuel-macron/2025/12/31/voeux-aux-francais-pour-2026). Jeudi soir, il a commencé à prendre congé. « Nous n'avons pas tout réussi. J'en prends ma part », a dit le chef de l'État dans une allocution préparée au fort de Brégançon, rapporte [l'agence suisse ATS](https://www.bluewin.ch/fr/infos/suisse/emmanuel-macron-conc-de-n-avoir-pas-tout-r-ussi-li.3736210).",
+    "Il a aussitôt défendu le reste. L'Europe, l'emploi, la réindustrialisation, l'écologie, l'innovation : sur ces terrains, la France a selon lui « pris le bon virage ». Il a rappelé les crises traversées depuis 2017, de la pandémie de Covid-19 aux grands mouvements sociaux, et les guerres en Ukraine, à Gaza et en Iran. Pour le verdict, il s'en remet au temps : « L'histoire jugera. »",
+    "## Le président appelle à voter sans citer de candidat",
+    "Le premier tour de la présidentielle est fixé au 11 avril. Emmanuel Macron n'a nommé personne. Il a invité les Français à « choisir en conscience », a présenté le vote comme « un acte de résistance » et mis en garde contre le ressentiment et le renoncement.",
+    "Les réponses sont venues dans la soirée. « Dans trois mois on change d'histoire », a lancé Jean-Luc Mélenchon, pour La France insoumise. « Trop de mea-culpa », a écrit sur X le candidat communiste Fabien Roussel. Depuis la Guyane, le Premier ministre, Sébastien Lecornu, a jugé « possible que le pire quinquennat de la Ve République soit le prochain ». Ce sont les seules réactions que nous avons pu vérifier au moment de cette mise à jour.",
     "## Le président arrive au bout de ses deux mandats",
     "La règle tient en une ligne de la Constitution : nul ne peut exercer plus de deux mandats consécutifs. Élu en 2017, réélu en 2022, Emmanuel Macron ne peut pas se présenter en 2027. Rien ne l'empêche, en revanche, de briguer un nouveau mandat plus tard. Il aura 49 ans à son départ, et il en aurait 54 au printemps 2032.",
     "Lui entretient le doute. « Il est trop tôt pour savoir », a-t-il répondu au média Politico sur un éventuel retour. « Je n'exclus rien », a-t-il dit au magazine Variety. L'AFP rappelle que le président défend son bilan pendant qu'une partie de son propre camp prend ses distances, sur fond de forte impopularité.",
     "## Mitterrand et Chirac ont fait leurs adieux avant lui",
-    "Sous la Ve République, deux présidents seulement ont prononcé des vœux au terme d'un second mandat. Le 31 décembre 1994, François Mitterrand, malade, dit croire « aux forces de l'esprit ». Le 31 décembre 2006, Jacques Chirac s'exprime sans avoir encore annoncé qu'il ne se représenterait pas. Il le fera en mars 2007.",
-    "L'entourage d'Emmanuel Macron récuse la comparaison. Pour François Mitterrand, dit-il à l'AFP, c'était la fin de sa vie, et pour Jacques Chirac, celle de sa vie publique. L'actuel président « n'a pas le même âge ». Il sera le plus jeune des anciens présidents de la Ve République, relève Ouest-France.",
+    "Sous la Ve République, deux présidents seulement avaient prononcé des vœux au terme d'un second mandat. Le 31 décembre 1994, François Mitterrand, malade, dit croire « aux forces de l'esprit ». Le 31 décembre 2006, Jacques Chirac s'exprime sans avoir encore annoncé qu'il ne se représenterait pas. Il le fera en mars 2007.",
+    "L'entourage d'Emmanuel Macron récusait la comparaison avant le discours. Pour François Mitterrand, disait-il à l'AFP, c'était la fin de sa vie, et pour Jacques Chirac, celle de sa vie publique. L'actuel président « n'a pas le même âge ». Il sera le plus jeune des anciens présidents de la Ve République, relève Ouest-France.",
     "## Les vœux du 31 décembre sont nés avec la télévision",
-    "C'est Charles de Gaulle qui installe le rendez-vous, le 31 décembre 1959. Depuis, chaque président y a mis sa mesure. Georges Pompidou expédie ses premiers vœux en moins de quatre minutes. De Gaulle en avait pris jusqu'à dix-huit, une durée qu'Emmanuel Macron a égalée fin 2019. Ces dernières années, il a raccourci : près de vingt minutes en 2023, une dizaine en 2024 et en 2025. L'AFP s'attend au même format ce soir.",
-    "Le contenu suit souvent l'agenda du moment. L'an dernier, le chef de l'État avait énuméré ses chantiers pour 2026 : le budget, les frontières et la lutte contre les trafics de drogue, un service national pour les jeunes, la fin de vie, l'Ukraine et la défense de l'Europe. Une bonne partie de ces sujets sera encore sur la table de son successeur.",
+    "C'est Charles de Gaulle qui installe le rendez-vous, le 31 décembre 1959. Depuis, chaque président y a mis sa mesure. Georges Pompidou expédie ses premiers vœux en moins de quatre minutes. De Gaulle en avait pris jusqu'à dix-huit, une durée qu'Emmanuel Macron a égalée fin 2019. Avec onze minutes, son dernier discours reste proche de ceux de 2024 et de 2025.",
     "La date, elle, n'a rien d'évident. Le passage à la nouvelle année n'a pas toujours eu lieu cette nuit-là en France, comme le raconte [notre enquête sur le choix du 1er janvier](nq:podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html).",
     "## Deux chantiers restent ouverts jusqu'au printemps",
-    "En décembre 2025, le président promettait de protéger les enfants des réseaux sociaux et des écrans. Un an plus tard, l'interdiction aux moins de 15 ans n'est toujours pas en vigueur. Le gouvernement souhaite l'appliquer à partir du 1er avril 2027, soit dix jours avant le premier tour. L'autre dossier se joue à Bruxelles : Emmanuel Macron espère, selon l'AFP, conclure en janvier la négociation sur le budget européen.",
-    "Le reste appartient déjà à la campagne. Le Premier ministre, Sébastien Lecornu, a invité mercredi chaque candidat à dire ce qu'il changerait au budget 2027, que le Conseil constitutionnel venait de valider pour l'essentiel. Le chef de l'État a aussi réglé une formalité de fin de mandat : [sa déclaration de patrimoine](nq:chiffres/macron-son-patrimoine-en-trois-dates.html) a paru au Journal officiel le 19 décembre.",
-    "À la mi-mai, son successeur prendra ses fonctions. C'est à lui, ou à elle, qu'il reviendra de souhaiter la bonne année aux Français le 31 décembre 2027."
+    "Le chef de l'État veut encore boucler plusieurs dossiers. L'interdiction des réseaux sociaux aux moins de 15 ans, qu'il défendait déjà il y a un an, n'est toujours pas en vigueur. Il souhaite qu'elle s'applique au 1er avril 2027, soit dix jours avant le premier tour. L'autre dossier se joue à Bruxelles : il espère, selon l'AFP, conclure en janvier la négociation sur le budget européen.",
+    "Le reste appartient déjà à la campagne. Le chef de l'État a réglé une formalité de fin de mandat : [sa déclaration de patrimoine](nq:chiffres/macron-son-patrimoine-en-trois-dates.html) a paru au Journal officiel le 19 décembre. À la mi-mai, son successeur prendra ses fonctions. C'est à lui, ou à elle, qu'il reviendra de souhaiter la bonne année aux Français le 31 décembre 2027."
    ],
    "infographie": {
     "type": "mot",
-    "haut": "La durée attendue du discours",
-    "gros": "10 min",
+    "haut": "La durée du dernier discours",
+    "gros": "11 min",
     "bas": "De Gaulle est allé jusqu'à 18 minutes",
-    "alt": "Le dernier discours de vœux d'Emmanuel Macron devrait durer une dizaine de minutes, alors que Charles de Gaulle est allé jusqu'à 18 minutes",
+    "alt": "Le dernier discours de vœux d'Emmanuel Macron a duré onze minutes, alors que Charles de Gaulle est allé jusqu'à 18 minutes",
     "avant": "Les vœux du 31 décembre sont nés avec la télévision"
    },
    "sources": [
+    [
+     "Pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+     "https://fr.news.yahoo.com/direct-emmanuel-macron-adresse-derniers-182237304.html",
+     "Yahoo Actualités, 31 décembre 2026"
+    ],
+    [
+     "Emmanuel Macron concède n'avoir pas « tout réussi »",
+     "https://www.bluewin.ch/fr/infos/suisse/emmanuel-macron-conc-de-n-avoir-pas-tout-r-ussi-li.3736210",
+     "ATS via Bluewin, 31 décembre 2026"
+    ],
     [
      "Entre bilan et défis à venir, Macron prononce des derniers vœux du Nouvel An",
      "https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268",
@@ -1034,7 +1325,8 @@
     "page": "https://unsplash.com/photos/a-french-flag-flies-in-the-sky-A94zKnjwUu4",
     "alt": "Un drapeau français flotte au-dessus d'un bâtiment de pierre, sous un ciel sombre",
     "legende": "Un drapeau tricolore à Paris. Photo d'illustration."
-   }
+   },
+   "maj": "2027-01-01 05:26"
   },
   {
    "date": "2026-12-30",
