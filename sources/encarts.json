@@ -583,8 +583,8 @@
  ],
  "chiffres/1-498-heures-de-travail-par-an.html": [
   [
-   "chiffres/smic-476-de-moins-qu-en-allemagne.html",
-   "Et combien rapporte un mois au salaire minimum, de chaque côté du Rhin."
+   "chiffres/jours-feries-2027-en-semaine.html",
+   "Le calendrier de 2027 ajoute deux jours de travail pour ceux qui ont leur week-end."
   ],
   [
    "guides/jour-ferie-travaille-recuperer.html",
@@ -1159,8 +1159,8 @@
    "Combien d'heures travaille-t-on en France dans une année ? La comparaison avec les voisins."
   ],
   [
-   "guides/ticket-restaurant-dimanche.html",
-   "Un jour férié au travail, et la carte repas refusée : l'exception à connaître."
+   "chiffres/jours-feries-2027-en-semaine.html",
+   "En 2027, sept jours fériés sur onze tombent en semaine : voici lesquels."
   ]
  ],
  "guides/preavis-demission-cdi-moins-de-2-ans.html": [
@@ -1329,6 +1329,16 @@
   [
    "savoirs/un-placebo-peut-soulager-meme-quand-le-patient-sait.html",
    "Une pilule peut soulager sans contenir de principe actif, même quand le patient le sait."
+  ]
+ ],
+ "chiffres/jours-feries-2027-en-semaine.html": [
+  [
+   "guides/jour-ferie-travaille-recuperer.html",
+   "Et si vous travaillez un jour férié, la loi ne vous doit un repos que dans de rares cas."
+  ],
+  [
+   "podcast/pourquoi-fete-t-on-le-nouvel-an-le-1er-janvier.html",
+   "Le premier jour férié de l'année n'a pas toujours été fixé au 1er janvier."
   ]
  ]
 }
