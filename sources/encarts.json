@@ -663,8 +663,8 @@
    "Autre objet de bureau, autre pièce qui tourne quand on appuie dessus."
   ],
   [
-   "savoirs/le-clavier-qwerty-n-a-pas-ete-concu-pour-ralentir-les-dactylos.html",
-   "Écrire à la machine a aussi sa légende."
+   "objets/l-interrupteur.html",
+   "Le clic de la lumière vient lui aussi d'un ressort, mais il sert à autre chose."
   ]
  ],
  "objets/la-serrure.html": [
@@ -1243,8 +1243,8 @@
    "Si la panne vient du réseau et dure plus de cinq heures, une indemnité est due."
   ],
   [
-   "guides/combien-consomme-un-frigo-par-jour.html",
-   "Le frigo a perdu le courant quelques heures ? Voici ce qu'il consomme en une journée."
+   "objets/l-interrupteur.html",
+   "Avant le tableau, il y a le mur : voici ce qui se passe derrière le bouton."
   ]
  ],
  "guides/radiateur-chaud-en-haut-froid-en-bas.html": [
@@ -1483,14 +1483,34 @@
    "Deux départements du Sud-Ouest sont en vigilance rouge pour la pluie jusqu'à samedi matin."
   ],
   [
-   "guides/combien-consomme-un-frigo-par-jour.html",
-   "Un réfrigérateur tourne jour et nuit : voici ce qu'il consomme quand le courant est là."
+   "objets/l-interrupteur.html",
+   "En attendant le retour de la lumière, voici ce qui se passe derrière le bouton."
   ]
  ],
  "actus/voitures-brulees-nouvel-an-2027-bilan-821-vehicules.html": [
   [
    "actus/voeux-macron-31-decembre-2026-dernier-discours.html",
    "Quelques heures avant cette nuit, Emmanuel Macron présentait ses derniers vœux de président."
+  ]
+ ],
+ "objets/l-interrupteur.html": [
+  [
+   "chiffres/la-france-exporte-un-record-d-electricite.html",
+   "De l'autre côté du mur, la France n'a jamais autant vendu d'électricité à ses voisins."
+  ],
+  [
+   "objets/le-stylo-a-clic.html",
+   "Un autre clic très utile, et là encore un ressort fait le travail."
+  ]
+ ],
+ "savoirs/langues-parlees-vite-meme-debit-d-information.html": [
+  [
+   "savoirs/bouba-ou-kiki-meme-des-poussins-nes-la-veille-associent-sons.html",
+   "Les sons eux-mêmes semblent évoquer des formes, et pas seulement chez les humains."
+  ],
+  [
+   "savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html",
+   "L'oreille nourrit d'autres croyances, comme celle qui prête à Mozart le don de rendre intelligent."
   ]
  ]
 }

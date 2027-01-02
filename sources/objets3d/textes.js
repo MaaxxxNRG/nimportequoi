@@ -1,6 +1,41 @@
 // Un objet = une fiche. Pour en ajouter un : son modèle dans modeles/<id>.js, son texte ici, en premier dans la liste.
 export const FICHES = [
 {
+  id: 'interrupteur', date: '2027-01-02', nom: "L'interrupteur", couleur: '#a9d8ff', duree: 13,
+  seo: "Comment marche un interrupteur ? Le mécanisme en 3D",
+  question: "Pourquoi un interrupteur fait-il clic quand on allume la lumière ?",
+  court: "Parce qu'un ressort finit le geste à ta place. Ton doigt écrase le ressort, et dès que le milieu est dépassé, il se détend et jette une lame de cuivre contre son contact. Le clic, c'est ce choc. Il va si vite que l'étincelle n'a presque pas le temps d'exister.",
+  etapes: [
+    { t: 0, titre: "La lumière est éteinte", txt: "La lame de cuivre penche à gauche. À droite, elle ne touche rien : il y a un vide de quelques millimètres, et le courant ne sait pas sauter." },
+    { t: .25, titre: "Ton doigt écrase le ressort", txt: "Tu appuies à gauche. Le piston glisse vers le milieu de la lame et le ressort bleu se tasse. La lame, elle, n'a pas encore bougé.", vue: { c: [0, -.5, 0], z: .5, d: [.14, .12, 1] } },
+    { t: .36, titre: "Clic, la lame bascule d'un coup", txt: "Le piston a passé le milieu. Le ressort se détend et plaque la lame sur le contact de droite. Le circuit est fermé, la lampe s'allume." },
+    { t: .853, titre: "L'étincelle est coupée net", txt: "Tu éteins. Au moment où le cuivre se décolle, une petite étincelle bleue peut naître. Le ressort écarte la lame si vite qu'elle meurt aussitôt.", vue: { c: [.3, -.8, 0], z: .46, d: [.1, .1, 1] } },
+    { t: 1, titre: "Le calme revient", txt: "Le vide est revenu, le courant s'arrête. Le ressort garde la lame en place : elle ne peut pas rester coincée entre les deux." },
+  ],
+  texte: [
+    ["On ne peut pas allumer à moitié", "Essaie d'appuyer tout doucement. Rien, rien, puis clic. Ton doigt ne pousse jamais la lame : il charge le ressort, et c'est le ressort qui décide du moment. Que tu y ailles d'un grand coup ou du bout de l'ongle, la lame part à la même vitesse."],
+    ["L'étincelle a été vaincue par la vitesse", "Si les contacts s'écartent lentement, un arc électrique se forme entre eux. Il creuse un métal et laisse des dépôts sur l'autre. En 1884, l'Anglais John Henry Holmes invente une coupure rapide, qui ne dépend plus de la force de la main. Il existe aussi des interrupteurs à coupure lente, réservés au courant alternatif : comme ce courant passe par zéro cent fois par seconde, l'étincelle s'éteint d'elle-même."],
+    ["Parfois, le clic n'allume plus rien", "Si la lampe reste noire, le coupable est souvent ailleurs : une ampoule, [un disjoncteur qui a sauté](nq:guides/disjoncteur-qui-saute-et-ne-se-remet-pas.html) ou une panne de quartier. Après une tempête, [une longue coupure donne même droit à une indemnité](nq:actus/coupure-courant-tempete-eric-indemnite-enedis-5-heures.html). Et on n'ouvre jamais un interrupteur sans avoir coupé le courant au tableau. Notre modèle est simplifié, avec des pièces grossies : d'une marque à l'autre, la forme du ressort et de la lame change."],
+  ],
+  pieces: {
+    touche: ["Touche", "La partie que tu presses. Elle pivote en son milieu, comme une balançoire."],
+    plaque: ["Plaque", "Le cadre visible sur le mur. Il cache les bords du boîtier."],
+    boitier: ["Boîtier", "Un plastique isolant. Il garde le courant à l'intérieur et tes doigts à l'extérieur."],
+    ressort: ["Ressort", "Il se tasse, puis se détend d'un coup. C'est lui qui fait clic."],
+    piston: ["Piston", "Son bout rond glisse sur la lame. Selon le côté où il appuie, elle penche à gauche ou à droite."],
+    balancier: ["Lame de cuivre", "Le pont du circuit. Elle bascule sur l'arête du pied, sans jamais s'arrêter au milieu."],
+    pied: ["Pied central", "Le courant arrive par ici et monte dans la lame."],
+    contact: ["Contact", "Quand la lame le touche, le courant repart vers la lampe."],
+    fils: ["Fils", "Le rouge apporte le courant, l'orange l'emmène à la lampe, le bleu le ramène."],
+    lampe: ["Lampe", "Elle s'allume dès que le chemin est complet. Les points jaunes montrent ce chemin."],
+  },
+  sources: [
+    ["Wikipedia : Light switch (mécanisme à ressort, bruit, arc, invention de Holmes)", "https://en.wikipedia.org/wiki/Light_switch"],
+    ["Plant Engineering : Basics of electrical switches", "https://plantengineering.com/articles/basics-of-electrical-switches"],
+    ["Utmel : What Makes Rocker Switches Unique (touche, ressort et contact basculant)", "https://www.utmel.com/blog/categories/technology/what-makes-rocker-switches-unique&type=otherblog"],
+  ],
+},
+{
   id: 'tampon-dateur', date: '2027-01-01', nom: 'Le tampon dateur', couleur: '#ff8a80', duree: 14,
   seo: "Comment marche un tampon dateur ? Le mécanisme en 3D",
   question: "Comment un tampon dateur s'encre-t-il tout seul entre deux coups ?",
