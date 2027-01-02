@@ -183,8 +183,8 @@
  ],
  "actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html": [
   [
-   "actus/forfait-hospitalier-urgences-hausse-1er-fevrier-2027.html",
-   "Autre changement attendu début 2027 : ce que les patients paieront à l'hôpital."
+   "actus/prime-activite-2027-mutuelle-employeur-calcul-baisse.html",
+   "Le calcul de la prime d'activité et du RSA change aussi depuis le 1er janvier 2027."
   ],
   [
    "actus/allocation-chomage-suspendue-soupcon-fraude-france-travail-decret.html",
@@ -233,8 +233,8 @@
  ],
  "actus/meteo-nouvel-an-2027-neige-gresil-vague-de-froid.html": [
   [
-   "objets/le-parapluie.html",
-   "Vendredi, le vent mettra les parapluies à l'épreuve : voici ce qui lâche en premier."
+   "actus/neige-alpes-savoie-routes-avalanches-retours-2-janvier.html",
+   "Le 2 janvier, c'est dans les Alpes que la neige a piégé les retours de vacances."
   ],
   [
    "actus/tempete-eric-1er-janvier-2027-previsions-rafales-maree.html",
@@ -415,8 +415,8 @@
    "La pièce qui évite de chauffer pour rien, vue de l'intérieur."
   ],
   [
-   "chiffres/mauvaises-nouvelles-de-2026-huit-chiffres.html",
-   "La flambée du gaz figure parmi les huit mauvaises nouvelles de 2026."
+   "actus/cheque-energie-2027-date-envoi-14-janvier-montant.html",
+   "Pour aider les ménages modestes à payer, un chèque part dès le 14 janvier 2027."
   ]
  ],
  "chiffres/grippe-43-des-seniors-pas-vaccines.html": [
@@ -497,8 +497,8 @@
  ],
  "chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html": [
   [
-   "actus/dpe-1er-janvier-2027-nouveau-calcul-electricite.html",
-   "Le diagnostic énergétique change de calcul au 1er janvier."
+   "actus/cheque-energie-2027-date-envoi-14-janvier-montant.html",
+   "L'aide pour payer le chauffage arrive onze semaines plus tôt qu'en 2026."
   ],
   [
    "guides/radiateur-chaud-en-haut-froid-en-bas.html",
@@ -523,8 +523,8 @@
  ],
  "chiffres/smic-476-de-moins-qu-en-allemagne.html": [
   [
-   "actus/fortune-elon-musk-fin-2026-milliards.html",
-   "À l'autre extrémité, une seule fortune approchait 1 000 milliards de dollars fin 2026."
+   "actus/prime-activite-2027-mutuelle-employeur-calcul-baisse.html",
+   "Au Smic, la mutuelle payée par l'employeur fait baisser la prime d'activité depuis janvier 2027."
   ],
   [
    "chiffres/1-498-heures-de-travail-par-an.html",
@@ -1391,8 +1391,8 @@
    "Les trains supprimés ce vendredi peuvent être échangés ou remboursés, à une condition."
   ],
   [
-   "guides/disjoncteur-qui-saute-et-ne-se-remet-pas.html",
-   "Un disjoncteur qui refuse de remonter se dépanne sans jamais ouvrir le tableau."
+   "actus/neige-alpes-savoie-routes-avalanches-retours-2-janvier.html",
+   "Dans les Alpes, la neige a bloqué plus de 300 personnes en Savoie dans la nuit du 1er au 2 janvier."
   ]
  ],
  "actus/fortune-elon-musk-fin-2026-milliards.html": [
@@ -1511,6 +1511,36 @@
   [
    "savoirs/l-effet-mozart-ne-rend-pas-plus-intelligent.html",
    "L'oreille nourrit d'autres croyances, comme celle qui prête à Mozart le don de rendre intelligent."
+  ]
+ ],
+ "actus/prime-activite-2027-mutuelle-employeur-calcul-baisse.html": [
+  [
+   "actus/medicaments-moins-rembourses-1er-janvier-2027-franchise.html",
+   "Depuis le 1er janvier, les boîtes de médicaments sont aussi moins bien remboursées."
+  ],
+  [
+   "actus/aah-ass-fin-du-cumul-prolongation-2027-decret.html",
+   "Une autre aide change en 2027 : 8 000 allocataires handicapés attendaient encore leur décret fin décembre."
+  ]
+ ],
+ "actus/neige-alpes-savoie-routes-avalanches-retours-2-janvier.html": [
+  [
+   "actus/trains-supprimes-1er-janvier-2027-tempete-eric.html",
+   "La tempête Éric a aussi arrêté les trains le 1er janvier, avec des billets remboursables sous condition."
+  ],
+  [
+   "actus/coupure-courant-tempete-eric-indemnite-enedis-5-heures.html",
+   "Après cinq heures sans courant, la tempête ouvre droit à une indemnité."
+  ]
+ ],
+ "actus/cheque-energie-2027-date-envoi-14-janvier-montant.html": [
+  [
+   "objets/le-robinet-thermostatique.html",
+   "La pièce qui évite de chauffer pour rien, vue de l'intérieur."
+  ],
+  [
+   "guides/radiateur-chaud-en-haut-froid-en-bas.html",
+   "Un radiateur froid en bas gaspille de l'énergie : le test prend deux minutes."
   ]
  ]
 }

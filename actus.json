@@ -2,6 +2,325 @@
  "actus": [
   {
    "date": "2027-01-02",
+   "heure": "11:55",
+   "slug": "prime-activite-2027-mutuelle-employeur-calcul-baisse",
+   "sujet": "Emploi",
+   "titre": "Prime d'activité : la mutuelle payée par l'employeur compte désormais comme un revenu, et l'aide peut baisser",
+   "seo": "Prime d'activité 2027 : la mutuelle entre dans le calcul",
+   "desc": "Depuis le 1er janvier 2027, la part de mutuelle payée par l'employeur réduit la prime d'activité. Pour 40 euros, la perte va de 6 à 16 euros par mois.",
+   "chapo": "Depuis le 1er janvier 2027, la part de la mutuelle payée par l'employeur compte dans les revenus retenus par la Caf pour la prime d'activité et le RSA. Le salaire versé ne change pas d'un centime, mais l'aide peut baisser. Les premiers effets sont attendus avec les déclarations du mois de mars.",
+   "tendance": {
+    "recherche": "caf",
+    "volume": "plus de 5 000 recherches",
+    "releve": "2 janvier 2027, 11 h 39"
+   },
+   "essentiel": [
+    "Un décret du 2 décembre 2026 ajoute aux revenus du salarié ce que l'employeur paie pour sa mutuelle, sa prévoyance et sa retraite supplémentaire.",
+    "La règle vaut pour les revenus perçus depuis le 1er janvier 2027. Le salaire net ne change pas.",
+    "Pour 40 euros payés chaque mois par l'employeur, la prime d'activité baisse de 6 à 16 euros par mois selon le revenu, d'après nos calculs.",
+    "Les déclarations ouvertes le 1er mars seront les premières à contenir le nouveau montant."
+   ],
+   "corps": [
+    "Sur la fiche de paie de janvier, une ligne va grossir sans que le compte en banque le remarque. Elle s'appelle « montant net social ». C'est le chiffre que les allocataires recopient, ou retrouvent déjà rempli, quand ils déclarent leurs revenus à la Caf ou à la MSA, la sécurité sociale agricole.",
+    "Jusqu'au 31 décembre, ce montant laissait de côté ce que l'entreprise paie pour protéger ses salariés. Le décret du 2 décembre 2026 l'y ajoute : la part patronale de la mutuelle obligatoire, celle de la prévoyance, qui couvre l'invalidité ou le décès, et celle de la retraite supplémentaire. Le « chèque santé », versé à certains salariés en contrat court, est compté aussi. [Le site officiel des entreprises](https://entreprendre.service-public.gouv.fr/actualites/A19192) le confirme. Ce que le salarié paie lui-même reste déduit.",
+    "## La perte dépend surtout du niveau de salaire",
+    "Le chiffre qui circule est celui de l'Unsa. Pour 40 euros payés chaque mois par l'employeur, la prime peut reculer de 16 euros, soit environ 190 euros par an, calcule le syndicat. C'est exact, mais pas pour tout le monde. Nous avons refait le calcul avec la formule publiée par Service Public.",
+    "Elle fonctionne ainsi : chaque euro de revenu en plus retire environ 40 centimes de prime. Mais entre 738 et 1 726 euros de revenu mensuel, un bonus individuel augmente en même temps que le salaire et amortit la baisse. Dans cette tranche, un euro de plus ne coûte qu'environ 16 centimes.",
+    {
+     "table": [
+      [
+       "Payé par l'employeur chaque mois",
+       "Revenu entre 738 € et 1 726 €",
+       "Revenu au-dessus de 1 726 €"
+      ],
+      [
+       "20 €",
+       "3,16 €",
+       "8,03 €"
+      ],
+      [
+       "40 €",
+       "6,32 €",
+       "16,06 €"
+      ],
+      [
+       "60 €",
+       "9,48 €",
+       "24,09 €"
+      ],
+      [
+       "80 €",
+       "12,64 €",
+       "32,12 €"
+      ]
+     ],
+     "legende": "Baisse mensuelle de la prime d'activité, une fois trois mois complets déclarés. Calculs de la rédaction d'après la formule de Service Public vérifiée le 1er décembre 2026, pour une personne dont le revenu reste dans la même tranche"
+    },
+    "Un salarié à temps plein au Smic, [payé environ 1 478 euros net par mois](nq:chiffres/smic-476-de-moins-qu-en-allemagne.html), se trouve dans la colonne du milieu. Avec 40 euros de part patronale, il perdrait un peu plus de 6 euros par mois, soit 76 euros par an. Avec 250 euros de revenu en plus, la perte est deux fois et demie plus forte. Sous 738 euros de revenu, le bonus n'existe pas : la baisse est aussi forte que dans la colonne de droite.",
+    "## Certains salariés peuvent perdre toute la prime",
+    "La formule cache une marche. La prime n'est pas versée quand elle tombe sous 15 euros par mois. Prenons une personne seule, sans enfant ni autre ressource, qui déclare 2 130 euros. D'après notre calcul, elle touche près de 24 euros. Ajoutons 40 euros de part patronale : le résultat descend à moins de 8 euros, et plus rien n'est versé.",
+    "Cet exemple est simplifié. La Caf tient aussi compte des aides au logement, des enfants et des revenus du conjoint. Un salarié qui touche le RSA est concerné lui aussi, puisque le même montant sert à calculer cette allocation.",
+    "## L'Unsa dénonce un « coup de rabot déguisé »",
+    "Le syndicat demande l'abrogation du décret. Son argument tient en une phrase : mieux un accord d'entreprise protège les salariés, plus leur prime diminue. L'organisation rappelle que les garanties visées viennent de la négociation collective, et que la mutuelle des salariés du privé découle d'un accord national de 2013.",
+    "L'argument inverse existe. La part de l'employeur finance un avantage dont le salarié profite, et l'on peut donc y voir une forme de rémunération. Mais cet argent n'arrive jamais sur son compte, relève le site France Épargne, qui expose les deux points de vue.",
+    "Le décret ne dit pas combien de foyers vont y perdre, ni combien l'État va économiser. L'enjeu est large : 4,58 millions de foyers touchaient la prime d'activité au printemps 2026, selon les chiffres de la Caisse nationale des allocations familiales cités par France Épargne. Tous ne sont pas salariés d'une entreprise qui cotise à une mutuelle.",
+    "## La prévoyance était déjà sortie du calcul en 2024",
+    "L'administration revient en partie sur son propre choix. À la création du montant net social, en juillet 2023, la part patronale de prévoyance y figurait. Elle en est sortie le 1er janvier 2024, rappelle France Épargne. La voici de retour, avec la mutuelle en plus. Les documents que nous avons lus ne donnent pas la raison de ce changement.",
+    "## Les déclarations de mars seront les premières touchées",
+    "La baisse n'arrivera pas d'un coup. Les déclarations ouvertes le 1er mars porteront sur novembre, décembre et janvier, précise [l'instruction envoyée aux Caf](https://caf.fr/sites/default/files/medias/cnaf/Nous_connaitre/qui%20sommes%20nous/Textes%20de%20r%C3%A9f%C3%A9rence/Circulaires/2026/IT-2026-275.pdf) le 17 décembre. Un seul mois sur trois suivra donc la nouvelle règle, et la perte sera d'environ un tiers du montant du tableau. Ceux qui déclarent en mai auront, eux, trois mois complets.",
+    "D'ici là, mieux vaut comparer la fiche de paie de janvier avec celle de décembre. Si le montant net social monte alors que le salaire n'a pas bougé, l'explication est probablement là. Il ne faut pas corriger ce chiffre à la baisse dans sa déclaration : c'est bien le nouveau montant que la Caf attend. Et si le montant ne bouge pas alors que l'entreprise paie une mutuelle, il est utile de poser la question au service de paie. L'instruction prévoit le cas des employeurs qui ne seraient pas prêts en janvier : ils devront régulariser plus tard."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "Pour 40 € de mutuelle payés par l'employeur",
+    "gros": "16 €",
+    "bas": "de prime en moins par mois, au maximum",
+    "alt": "Pour 40 euros de mutuelle payés chaque mois par l'employeur, la prime d'activité baisse de 16 euros par mois au maximum",
+    "avant": "La perte dépend surtout du niveau de salaire"
+   },
+   "sources": [
+    [
+     "Bulletins de paie : changements à anticiper au 1er janvier 2027",
+     "https://entreprendre.service-public.gouv.fr/actualites/A19192",
+     "Service Public Entreprendre, 30 décembre 2026"
+    ],
+    [
+     "Instruction technique 2026-275 : révision du montant net social",
+     "https://caf.fr/sites/default/files/medias/cnaf/Nous_connaitre/qui%20sommes%20nous/Textes%20de%20r%C3%A9f%C3%A9rence/Circulaires/2026/IT-2026-275.pdf",
+     "Caisse nationale des allocations familiales, 17 décembre 2026"
+    ],
+    [
+     "Prime d'activité : salarié ou agent public",
+     "https://www.service-public.gouv.fr/particuliers/vosdroits/F2882?lang=en",
+     "Service Public, vérifié le 1er décembre 2026"
+    ],
+    [
+     "Calcul du montant net social : de nouvelles économies sur le dos des salariés",
+     "https://www.unsa.org/calcul-du-montant-net-social-de-nouvelles-economies-sur-le-dos-des-salaries/",
+     "Unsa, 10 décembre 2026"
+    ],
+    [
+     "Prime d'activité et RSA : la mutuelle payée par l'employeur comptera comme un revenu",
+     "https://www.france-epargne.fr/news/prime-dactivite-et-rsa-la-mutuelle-payee-par-lemployeur-comptera-comme-un-revenu-des-2027",
+     "France Épargne, 6 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Towfiqu barbhuiya",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-person-stacking-coins-on-top-of-a-table-jpqyfK7GB4w",
+    "alt": "Une personne en chemise bleue, dont on ne voit que les mains, empile des pièces dorées sur une table blanche",
+    "legende": "Des pièces empilées sur une table. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "11:55",
+   "slug": "neige-alpes-savoie-routes-avalanches-retours-2-janvier",
+   "sujet": "Transports",
+   "titre": "Neige dans les Alpes : la Savoie a hébergé plus de 300 personnes bloquées, et le trafic doit doubler samedi",
+   "seo": "Neige dans les Alpes : routes, avalanches et retours samedi",
+   "desc": "Plus de 300 personnes bloquées par la neige ont été hébergées en Savoie. Le trafic doit doubler samedi 2 janvier, avec un risque d'avalanche fort.",
+   "chapo": "La neige de la tempête Éric a piégé une partie des retours de vacances dans les Alpes. En Savoie, un peu plus de 300 personnes bloquées ont été hébergées dans la nuit du vendredi 1er au samedi 2 janvier 2027. Deux fois plus de voitures doivent redescendre des stations samedi, alors que la vigilance orange dure jusqu'à dimanche matin.",
+   "tendance": {
+    "recherche": "neige alpes",
+    "volume": "plus de 5 000 recherches",
+    "releve": "2 janvier 2027, 11 h 39"
+   },
+   "essentiel": [
+    "En Savoie, 187 personnes bloquées par la neige ont été hébergées à Bourg-Saint-Maurice et 142 à Aime-la-Plagne.",
+    "La préfecture a compté 16 000 véhicules descendus des stations vendredi et en attend le double samedi.",
+    "À Vaujany, en Isère, une avalanche a emporté une voiture samedi peu après 6 heures. La conductrice est blessée.",
+    "La vigilance orange pour la neige et le verglas court jusqu'à dimanche matin, et le risque d'avalanche est fort."
+   ],
+   "corps": [
+    "Il était un peu plus de 6 heures, samedi, quand une avalanche a emporté une voiture à Vaujany, dans l'Isère. La conductrice, une femme d'une vingtaine d'années, a été retrouvée dans son véhicule, blessée mais consciente. Les pompiers ont confirmé l'information du Dauphiné libéré, rapporte [l'agence Belga](https://www.lavenir.net/actu/monde/2027/01/02/tempete-eric-et-neige-en-france-petite-accalmie-sur-les-routes-des-alpes-samedi-matin-mais-vigilance-maintenue-UELQQW7XQNEHRP7RDFUE7MVULE/).",
+    "Au même moment, plusieurs centaines de personnes se réveillaient dans un hébergement de secours. La Savoie en a accueilli 187 à Bourg-Saint-Maurice et 142 à Aime-la-Plagne, selon la préfecture. À Chambéry, des voyageurs de la SNCF ont dormi dans l'internat d'un lycée. Plus au sud, dans les Hautes-Alpes, un Ehpad de Gap a ouvert ses portes à 176 personnes au plus fort de la nuit.",
+    "## Le plus gros des départs est attendu ce samedi",
+    "Vendredi, 16 000 véhicules sont redescendus des stations de Savoie. Les autorités en attendent le double ce samedi, soit environ 32 000. Le calendrier explique une partie de l'affluence : le pont du Nouvel An tombe en même temps que la fin des vacances de Noël.",
+    "La préfète de Savoie, Vanina Nicoli, avait vu venir le problème. Dès vendredi, elle conseillait aux vacanciers de quitter les stations le matin, avant l'arrivée de la tempête, et de renoncer à tout déplacement qui n'était pas indispensable. Beaucoup se sont quand même retrouvés coincés. Certains automobilistes ont mis de quatre à sept heures pour sortir de la Tarentaise, selon Jean-Luc Boch, le maire de La Plagne-Tarentaise, interrogé par l'AFP.",
+    "L'élu regrette que des conducteurs soient montés sans pneus hiver, malgré l'obligation. En Haute-Savoie, la directrice de cabinet de la préfecture, Hayat Slimani, assure que personne n'est resté coincé plusieurs heures dans sa voiture. Elle demande de rester vigilant, sur la route comme en montagne.",
+    "## Une seule route mène aux grandes stations de Tarentaise",
+    "La Plagne, Tignes, Val Thorens, Les Arcs : tous ces noms partagent la même sortie, la RN 90. La préfecture demande d'y rester même quand elle est saturée, car les voitures qui tentent les petites routes ralentissent aussi les secours et les chasse-neige.",
+    "Samedi à 10 heures, la circulation restait délicate en Maurienne et dans le Beaufortain, et fortement perturbée en Tarentaise, d'après le relevé du Journal de la météo de l'Ain. On roulait au ralenti sur la RD 117, vers Val Thorens, et sur la RD 902, vers Tignes et Val-d'Isère. Six sorties étaient fermées entre Albertville et Aigueblanche, dans le cadre d'une régulation du trafic prévue jusqu'à dimanche matin.",
+    "Le col des Aravis est fermé depuis vendredi 13 heures, et la route des gorges de l'Arly reste coupée. D'autres axes ferment par moments : les équipes y déclenchent des avalanches exprès, avant que la neige ne parte toute seule. Entre Chambéry, Albertville et Ugine, en revanche, la circulation était fluide.",
+    "## Le risque d'avalanche atteint le niveau 4 sur 5",
+    "Pour la seule période de vendredi midi à samedi midi, la préfecture de Savoie prévoyait 60 à 80 centimètres de neige au-dessus de 1 500 mètres, avec des pointes à 10 centimètres par heure. En Isère, le risque annoncé est de 4 sur 5 dans Belledonne, l'Oisans et les Grandes Rousses, le massif qui domine Vaujany. La préfète du département, Catherine Séguin, déconseille fortement le hors-piste.",
+    "Les avalanches tuent près de 30 personnes par an en France. Le [ministère de la Transition écologique](https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/28-avalanches.php) a compté 1 482 morts en cinquante hivers, de 1971 à 2021, d'après les relevés de l'Association nationale pour l'étude de la neige et des avalanches. Le bilan ne baisse pas vraiment avec le temps. Les victimes sont surtout des pratiquants de la montagne : ski de randonnée, hors-piste, alpinisme.",
+    "Les villages aussi vivent avec ce risque. L'Isère, la Haute-Savoie et la Savoie rassemblent à elles trois la moitié des communes françaises concernées par un plan de prévention des avalanches. Ces plans disent où l'on peut construire, et à quelles conditions.",
+    "## Le gel peut prendre le relais dans la nuit",
+    "La neige n'est que la dernière étape d'un épisode qui avait d'abord [privé de courant 550 000 foyers](nq:actus/tempete-eric-63-departements-vigilance-orange-horaires.html) dans la moitié nord du pays. Météo-France prévoit encore de fortes chutes sur les Alpes, puis un regel généralisé dans la nuit de samedi à dimanche. Une chaussée mouillée à 18 heures peut être une patinoire à l'aube.",
+    "Avant de partir, il faut regarder l'état des routes sur Savoie Route ou Itinisère, et la carte de vigilance de Météo-France, qui change plusieurs fois par jour. L'équipement est obligatoire en Savoie du 1er novembre au 31 mars : quatre pneus hiver, ou des chaînes ou chaussettes à neige dans le coffre. L'oublier coûte 35 euros d'amende, et des contrôles sont prévus ce week-end. Une couverture, de l'eau et de quoi manger tiennent dans un sac.",
+    "Vendredi, la préfecture de Savoie espérait une amélioration pour dimanche, sans pouvoir la garantir. C'est aussi le jour que Bison Futé conseillait pour rentrer."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "En une nuit, la Savoie a hébergé",
+    "gros": "329",
+    "bas": "personnes bloquées par la neige",
+    "alt": "En une nuit, la Savoie a hébergé 329 personnes bloquées par la neige, à Bourg-Saint-Maurice et à Aime-la-Plagne",
+    "avant": "Le plus gros des départs est attendu ce samedi"
+   },
+   "sources": [
+    [
+     "Tempête Eric et neige en France : petite accalmie sur les routes des Alpes samedi matin",
+     "https://www.lavenir.net/actu/monde/2027/01/02/tempete-eric-et-neige-en-france-petite-accalmie-sur-les-routes-des-alpes-samedi-matin-mais-vigilance-maintenue-UELQQW7XQNEHRP7RDFUE7MVULE/",
+     "Belga, L'Avenir, 2 janvier 2027"
+    ],
+    [
+     "Savoie : les fortes chutes de neige perturbent les retours dans les vallées",
+     "https://www.lejma.fr/2027/01/02/savoie-les-fortes-chutes-de-neige-perturbent-les-retours-dans-les-vallees/",
+     "Journal de la météo de l'Ain, 2 janvier 2027"
+    ],
+    [
+     "Vigilance orange neige en Savoie : la préfecture appelle à anticiper vos déplacements",
+     "https://www.lejma.fr/2027/01/01/vigilance-orange-neige-en-savoie-la-prefecture-appelle-a-anticiper-vos-deplacements/",
+     "Journal de la météo de l'Ain, 1er janvier 2027"
+    ],
+    [
+     "Vigilance orange neige en Isère",
+     "https://www.actu-alt-plus.com/nature-science-planete/vigilance-orange-neige-isere-2-janvier-2027-avalanches/52225/",
+     "Actu Alt Plus, 1er janvier 2027"
+    ],
+    [
+     "Chiffres clés des risques naturels : les avalanches",
+     "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-risques-naturels/28-avalanches.php",
+     "Ministère de la Transition écologique, 2023"
+    ]
+   ],
+   "photo": {
+    "auteur": "Ali Kazal",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-car-driving-down-a-snowy-mountain-road-6oa709UW9TE",
+    "alt": "Une route mouillée longe une glissière de sécurité entre des sapins et des montagnes couvertes de neige",
+    "legende": "Une route de montagne en hiver, ici au Canada. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "11:55",
+   "slug": "cheque-energie-2027-date-envoi-14-janvier-montant",
+   "sujet": "Économie",
+   "titre": "Chèque énergie 2027 : les premiers envois partent le 14 janvier, mais le montant n'est pas encore annoncé",
+   "seo": "Chèque énergie 2027 : envoi le 14 janvier, montant à venir",
+   "desc": "Le chèque énergie 2027 part dès le 14 janvier, onze semaines plus tôt qu'en 2026. Son barème reste à publier, et celui de 2026 peut encore servir.",
+   "chapo": "Les premiers chèques énergie de 2027 partiront le jeudi 14 janvier, en plein hiver, alors qu'il fallait attendre le 1er avril l'an dernier. L'aide est envoyée sans démarche aux ménages modestes que l'administration a repérés. Le barème de 2027, lui, n'est pas encore officiel.",
+   "tendance": {
+    "recherche": "chèque énergie 2027",
+    "volume": "plus de 2 000 recherches",
+    "releve": "2 janvier 2027, 11 h 39"
+   },
+   "essentiel": [
+    "Les premiers chèques énergie de 2027 seront envoyés le 14 janvier. En 2026, les envois avaient commencé le 1er avril.",
+    "Les ménages repérés par l'administration le reçoivent sans rien demander. Les autres devront faire une demande.",
+    "Les sites officiels ne donnent pas encore le barème de 2027. En 2026, le chèque allait de 48 à 277 euros.",
+    "Un chèque de 2026 envoyé avant le 1er septembre reste utilisable jusqu'au 31 mars 2027."
+   ],
+   "corps": [
+    "Soixante-dix-sept jours : c'est l'avance que prend le chèque énergie cette année. En 2026, les premiers étaient partis le 1er avril, quand on commence à baisser le chauffage. Ceux de 2027 seront envoyés à partir du jeudi 14 janvier, au cœur de la saison de chauffe.",
+    "Le gouvernement l'a annoncé début décembre, et [Service Public](https://www.service-public.gouv.fr/particuliers/actualites/A17885) a confirmé la date. L'idée est que l'aide puisse servir pendant l'hiver. Le calendrier détaillé des envois reste à publier. Le 14 janvier marque donc un départ : tous les chèques n'arriveront pas ce jour-là. En 2026, la distribution avait pris trois semaines, département par département.",
+    "## Le montant de 2027 reste à confirmer",
+    "Combien touchera chaque foyer ? Aucune réponse officielle n'est encore disponible dans les pages que nous avons lues. Service Public écrivait le 7 décembre que la somme dépendait du budget de l'État. Le [médiateur national de l'énergie](https://www.energie-info.fr/fiche_pratique/cheque-energie/) conseille lui aussi d'attendre la publication du barème et des conditions de ressources.",
+    "Seul repère solide, le chèque de 2026 valait de 48 à 277 euros, pour une moyenne d'environ 150 euros. Des sites spécialisés présentent déjà ces sommes comme celles de 2027. L'avocat Reda Kohen, par exemple, estime que l'arrêté de juillet 2025, qui fixe le barème, s'applique toujours. C'est possible. Mais un autre arrêté peut le remplacer, et mieux vaut ne pas bâtir son budget dessus.",
+    "## Le revenu se divise par la taille du foyer",
+    "Pour savoir qui a droit au chèque, l'administration part du revenu fiscal de référence, qui figure sur l'avis d'impôt. Elle le divise par un nombre de parts propre à cette aide. La première personne compte pour 1, la deuxième pour 0,5, chacune des suivantes pour 0,3. En 2026, le résultat devait rester sous 11 000 euros.",
+    {
+     "table": [
+      [
+       "Foyer",
+       "Nombre de parts",
+       "Revenu fiscal à ne pas atteindre en 2026"
+      ],
+      [
+       "Une personne seule",
+       "1",
+       "11 000 €"
+      ],
+      [
+       "Un couple",
+       "1,5",
+       "16 500 €"
+      ],
+      [
+       "Un couple avec un enfant",
+       "1,8",
+       "19 800 €"
+      ],
+      [
+       "Un couple avec deux enfants",
+       "2,1",
+       "23 100 €"
+      ],
+      [
+       "Un couple avec trois enfants",
+       "2,4",
+       "26 400 €"
+      ]
+     ],
+     "legende": "Plafonds appliqués en 2026, selon MoneyVox. Nous avons vérifié la multiplication. Ceux de 2027 doivent encore être publiés"
+    },
+    "L'an dernier, environ 4,5 millions de foyers avaient été repérés automatiquement. Pour cela, l'Agence de services et de paiement croise les données des impôts avec le numéro du compteur électrique. Ceux que ce croisement ne repère pas doivent se signaler eux-mêmes.",
+    "## Deux chèques peuvent servir pendant le même hiver",
+    "Cette avance crée une situation inhabituelle. Un chèque émis avant le 1er septembre expire le 31 mars de l'année suivante. Ceux du printemps 2026 restent donc valables jusqu'au 31 mars 2027. Un foyer qui a laissé le sien dans un tiroir peut se retrouver, fin janvier, avec deux chèques utilisables en même temps.",
+    "Le nouveau chèque, lui, laisse du temps. Envoyé en janvier, il expirera le 31 mars 2028, soit plus de quatorze mois plus tard. Rien n'oblige à le dépenser tout de suite. En version papier, il ne s'utilise qu'une fois : autant le garder pour une facture qui l'absorbe en entier.",
+    "Les retardataires de 2026, eux, arrivent trop tard. La demande pour le chèque de l'an dernier devait être faite avant le 31 décembre.",
+    "## Un même chèque paie moins de gaz qu'il y a un an",
+    "Le chèque arrive dans un hiver cher. Le prix repère du gaz [a augmenté de 57 % en un an](nq:chiffres/prix-du-gaz-57-en-un-an.html) et atteint 214 euros le mégawattheure en janvier. À ce tarif, et sans compter l'abonnement, un chèque moyen de 150 euros paie environ 700 kilowattheures de gaz. Il en aurait payé près de 1 100 en janvier 2026.",
+    "Le besoin est réel. En 2025, [11,5 % des habitants](nq:chiffres/chauffage-deux-fois-pire-qu-en-allemagne.html) disaient ne pas avoir les moyens de bien chauffer leur logement, selon Eurostat. L'aide ne sert d'ailleurs pas qu'au gaz et à l'électricité : elle paie aussi le fioul, le bois ou les charges de chauffage d'un logement social.",
+    "## Aucune administration ne demande un numéro de carte",
+    "Le changement de date offre aussi une occasion aux escrocs. Le médiateur de l'énergie met en garde contre les courriels, les SMS et les appels qui imitent l'administration. Elle ne réclame jamais de coordonnées bancaires pour attribuer le chèque. Un message qui en demande est une arnaque.",
+    "Ceux qui pensent y avoir droit et ne reçoivent rien pourront faire une demande sur chequeenergie.gouv.fr ou par courrier, dès l'ouverture de la campagne de 2027. Un numéro gratuit répond aux questions, le 0 805 204 805. D'ici au 14 janvier, le geste le plus utile tient en deux minutes : chercher l'ancien chèque, et lire la date écrite dessus."
+   ],
+   "infographie": {
+    "type": "mot",
+    "haut": "Le chèque énergie 2027 part avec",
+    "gros": "77",
+    "bas": "jours d'avance sur celui de 2026",
+    "alt": "Le chèque énergie 2027 part le 14 janvier, avec 77 jours d'avance sur celui de 2026, envoyé à partir du 1er avril",
+    "avant": "Le montant de 2027 reste à confirmer"
+   },
+   "sources": [
+    [
+     "Comment bénéficier du chèque énergie en 2027 ?",
+     "https://www.service-public.gouv.fr/particuliers/actualites/A17885?lang=en",
+     "Service Public, 7 décembre 2026"
+    ],
+    [
+     "Chèque énergie 2027 : date de versement, montant et conditions",
+     "https://www.info.gouv.fr/actualite/cheque-energie-2027-date-de-versement-montant-et-conditions",
+     "Info.gouv.fr, 8 décembre 2026"
+    ],
+    [
+     "Chèque énergie 2027 : les premiers envois dès le 14 janvier",
+     "https://www.energie-info.fr/cheque-energie-2027-les-premiers-envois-des-le-14-janvier/",
+     "Médiateur national de l'énergie, 9 décembre 2026"
+    ],
+    [
+     "Chèque énergie 2027",
+     "https://www.energie-info.fr/fiche_pratique/cheque-energie/",
+     "Médiateur national de l'énergie, 17 décembre 2026"
+    ],
+    [
+     "Chèque énergie : montant, date de réception et date limite d'utilisation",
+     "https://www.moneyvox.fr/energie/cheque-energie.php",
+     "MoneyVox, 2026"
+    ],
+    [
+     "Chèque énergie 2027 : conditions, plafond et revenu fiscal de référence",
+     "https://kohenavocats.fr/2026/12/10/cheque-energie-2027-date-envoi-conditions-plafond-revenu-fiscal-reference/",
+     "Reda Kohen, avocat, 10 décembre 2026"
+    ]
+   ],
+   "photo": {
+    "auteur": "Arthur Lambillotte",
+    "licence": "Unsplash",
+    "page": "https://unsplash.com/photos/a-person-holding-a-device-YG19gb9jW0I",
+    "alt": "Deux mains tiennent un thermostat de chauffage dont l'écran affiche 19 degrés",
+    "legende": "Un thermostat réglé à 19 degrés. Photo d'illustration."
+   }
+  },
+  {
+   "date": "2027-01-02",
    "heure": "05:32",
    "slug": "iran-frappes-etats-unis-israel-mojtaba-khamenei-vise",
    "sujet": "Monde",
