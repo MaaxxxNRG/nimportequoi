@@ -1,4 +1,24 @@
 {
+ "chiffres/livret-a-combien-les-francais-ont-dessus.html": [
+  [
+   "actus/livret-a-taux-fevrier-2027-hausse-inflation.html",
+   "Le taux doit être revu le 1er février, et la hausse pourrait être nette."
+  ],
+  [
+   "chiffres/le-logement-28-du-budget-des-menages.html",
+   "Ce qui reste à épargner dépend d'abord de ce que coûte un toit."
+  ]
+ ],
+ "savoirs/comment-un-chat-lache-sur-le-dos-se-retourne.html": [
+  [
+   "savoirs/la-terre-tourne-de-travers.html",
+   "La Terre aussi change de rotation quand sa masse se déplace, comme une patineuse qui écarte les bras."
+  ],
+  [
+   "savoirs/pourquoi-un-spaghetti-sec-ne-se-casse-presque-jamais-en-deux.html",
+   "Des caméras rapides ont aussi résolu une vieille énigme de cuisine, celle des pâtes sèches."
+  ]
+ ],
  "actus/trains-supprimes-1er-janvier-2027-tempete-eric.html": [
   [
    "actus/tempete-eric-63-departements-vigilance-orange-horaires.html",
@@ -87,8 +107,8 @@
  ],
  "actus/interets-livret-a-2026-montant-versement-31-decembre.html": [
   [
-   "chiffres/prix-du-gaz-57-en-un-an.html",
-   "L'énergie explique une partie de cette hausse des prix, le gaz en tête."
+   "chiffres/livret-a-combien-les-francais-ont-dessus.html",
+   "La moyenne cache de grands écarts : un livret sur trois contient moins de 150 €."
   ],
   [
    "guides/virement-bancaire-pendant-les-fetes.html",
@@ -227,8 +247,8 @@
    "Avant ce nouveau taux, voici ce que rapporte l'année 2026, somme par somme."
   ],
   [
-   "chiffres/prix-du-gaz-57-en-un-an.html",
-   "L'énergie pèse sur les prix : la hausse du gaz en un graphique."
+   "chiffres/livret-a-combien-les-francais-ont-dessus.html",
+   "Un livret presque vide reste très courant : la répartition des comptes en un graphique."
   ]
  ],
  "actus/melenchon-gouverneur-banque-de-france-revocation-loi.html": [
@@ -727,6 +747,10 @@
   [
    "savoirs/le-poulpe-a-trois-coeurs.html",
    "Une autre anatomie qui paraît extravagante et répond à un vrai problème."
+  ],
+  [
+   "savoirs/comment-un-chat-lache-sur-le-dos-se-retourne.html",
+   "Chez le chat, c'est la colonne vertébrale qui réserve une surprise."
   ]
  ],
  "savoirs/pourquoi-on-comprend-un-peu-mieux-un-texte-imprime.html": [
@@ -937,6 +961,10 @@
   [
    "savoirs/si-la-glace-glisse-ce-n-est-pas-parce-que-le-poids-du-patineur.html",
    "Un autre phénomène quotidien que les physiciens discutent encore."
+  ],
+  [
+   "savoirs/comment-un-chat-lache-sur-le-dos-se-retourne.html",
+   "La chute d'un chat a demandé, elle aussi, des équations et des images au ralenti."
   ]
  ],
  "savoirs/le-frisson-musical-le-cerveau-libere-de-la-dopamine-avant.html": [

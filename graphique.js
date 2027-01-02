@@ -290,7 +290,7 @@ function vizPanels(day){
   setSeg(P.map(p=>p.label),pi,v=>{pi=v;hideTip();render()});
   setLegend([[css("--s2"),"Le plus gros poste"],[css("--s1"),"Les autres"]]);
   setTable(["",...P.map(p=>esc(p.label))],names.map(n=>[esc(n),...P.map(p=>{const v=val(p,n);return v==null?"–":fmtV(v)})]));
-  $("#hint").textContent="Changez de date : les barres bougent, même échelle partout. Survolez une ligne pour comparer.";
+  $("#hint").textContent=D.hint||"Changez de date : les barres bougent, même échelle partout. Survolez une ligne pour comparer.";
   if(reduce)render();
   return null;
 }

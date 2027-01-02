@@ -21,6 +21,7 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Datactu
 
+- [Livret A moyen : 7 554 €, mais 32 % ont moins de 150 €](https://nimporte-quoi.fr/chiffres/livret-a-combien-les-francais-ont-dessus): Combien y a-t-il sur un Livret A ? 7 554 € en moyenne, mais 32 % des livrets ne dépassent pas 150 €, selon la Banque de France.
 - [Jours fériés 2027 : 7 en semaine, 4 perdus le week-end](https://nimporte-quoi.fr/chiffres/jours-feries-2027-en-semaine): En 2027, sept jours fériés sur onze tombent en semaine, contre neuf en 2026. Les dates, les ponts possibles et la règle pour ceux du week-end.
 - [Mauvaises nouvelles de 2026 : les 8 chiffres de l'année](https://nimporte-quoi.fr/chiffres/mauvaises-nouvelles-de-2026-huit-chiffres): Incendies, canicules, gaz, chômage, PISA : les huit mauvaises nouvelles de 2026 en chiffres officiels, avec les périodes comparées et leurs limites.
 - [Bonnes nouvelles de 2026 : les 8 chiffres de l'année](https://nimporte-quoi.fr/chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles): Prix, santé, train : ces bonnes nouvelles reposent sur des chiffres officiels.
@@ -57,6 +58,7 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Un savoir par jour
 
+- [Pourquoi le chat retombe sur ses pattes sans aucun appui](https://nimporte-quoi.fr/savoirs/comment-un-chat-lache-sur-le-dos-se-retourne): Il tombe sur le dos, ne s'appuie sur rien et atterrit pourtant sur ses quatre pattes.
 - [Bonnes résolutions : est-ce que ça marche vraiment ?](https://nimporte-quoi.fr/savoirs/les-bonnes-resolutions-marchent-mieux-qu-on-ne-le-croit): Les bonnes résolutions tiennent mieux qu'on ne le croit, surtout quand elles sont formulées en positif. Ce que les études ont vraiment mesuré.
 - [Seconde intercalaire : pourquoi elle va disparaître](https://nimporte-quoi.fr/savoirs/la-terre-tourne-de-travers): Depuis 1972, on glisse parfois une seconde en plus un 30 juin ou un 31 décembre pour garder nos horloges atomiques en phase avec la rotation de la…
 - [Pourquoi les flocons de neige ont des formes différentes](https://nimporte-quoi.fr/savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage): Étoile, plaquette, aiguille ou colonne : la silhouette d'un cristal de neige dépend, à quelques degrés près, des conditions de sa naissance.

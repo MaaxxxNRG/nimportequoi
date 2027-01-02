@@ -2864,8 +2864,8 @@
       "n": 49,
       "date": "2027-01-02",
       "domaine": "Zoologie",
-      "titre": "Comment un chat lâché sur le dos se retourne sans appui : l'énigme intrigue les savants depuis 1894",
-      "seo": "Pourquoi le chat retombe sur ses pattes",
+      "titre": "Un chat lâché sur le dos se retourne sans aucun appui, et l'énigme intrigue les savants depuis 1894",
+      "seo": "Pourquoi le chat retombe sur ses pattes sans aucun appui",
       "chapo": "Il tombe sur le dos, ne s'appuie sur rien et atterrit pourtant sur ses quatre pattes. Photographiée en 1894, la pirouette du chat a longtemps semblé défier les lois de la physique. Une étude parue en 2026 regarde enfin du côté de sa colonne vertébrale.",
       "chiffre": {
         "valeur": "47°",
@@ -2916,7 +2916,8 @@
           "media": "The Public Domain Review",
           "url": "https://publicdomainreview.org/collection/photographs-of-a-falling-cat-1894"
         }
-      ]
+      ],
+      "slug": "comment-un-chat-lache-sur-le-dos-se-retourne"
     },
     {
       "n": 50,
