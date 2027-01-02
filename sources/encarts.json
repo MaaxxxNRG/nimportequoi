@@ -481,8 +481,8 @@
    "À la maison aussi, l'énergie a augmenté, et bien plus vite."
   ],
   [
-   "actus/permis-b-4-25-tonnes-utilitaire-electrique-regles.html",
-   "Depuis le 30 décembre 2026, le permis B permet de conduire des fourgons électriques plus lourds."
+   "actus/iran-frappes-etats-unis-israel-mojtaba-khamenei-vise.html",
+   "Le pétrole dépend aussi de la guerre en Iran, relancée dans la nuit du 1er au 2 janvier 2027."
   ]
  ],
  "chiffres/quitter-ses-parents-23-8-ans-en-france.html": [
@@ -517,8 +517,8 @@
    "La France produit tant d'électricité qu'elle en vend à ses voisins."
   ],
   [
-   "chiffres/l-annee-2026-a-apporte-huit-bonnes-nouvelles.html",
-   "La baisse du prix de l'électricité figure parmi huit bonnes nouvelles de 2026."
+   "actus/coupure-courant-tempete-eric-indemnite-enedis-5-heures.html",
+   "Quand le courant manque plus de cinq heures, le gestionnaire du réseau doit payer."
   ]
  ],
  "chiffres/smic-476-de-moins-qu-en-allemagne.html": [
@@ -1239,8 +1239,8 @@
  ],
  "guides/disjoncteur-qui-saute-et-ne-se-remet-pas.html": [
   [
-   "chiffres/la-france-exporte-un-record-d-electricite.html",
-   "Chez vous, le courant saute. Le pays, lui, en exporte comme jamais."
+   "actus/coupure-courant-tempete-eric-indemnite-enedis-5-heures.html",
+   "Si la panne vient du réseau et dure plus de cinq heures, une indemnité est due."
   ],
   [
    "guides/combien-consomme-un-frigo-par-jour.html",
@@ -1461,6 +1461,36 @@
   [
    "chiffres/defense-6-7-milliards-au-projet-2027.html",
    "En France, le projet de budget pour 2027 prévoyait 6,7 milliards d'euros de plus pour la Défense."
+  ],
+  [
+   "actus/iran-frappes-etats-unis-israel-mojtaba-khamenei-vise.html",
+   "Quelques jours après La Havane, les États-Unis ont de nouveau bombardé l'Iran."
+  ]
+ ],
+ "actus/iran-frappes-etats-unis-israel-mojtaba-khamenei-vise.html": [
+  [
+   "actus/raul-castro-message-cuba-frappe-americaine-la-havane.html",
+   "Cinq jours plus tôt, les États-Unis avaient déjà frappé La Havane, à Cuba."
+  ],
+  [
+   "chiffres/prix-du-gaz-57-en-un-an.html",
+   "Le gaz a lui aussi fortement augmenté en un an."
+  ]
+ ],
+ "actus/coupure-courant-tempete-eric-indemnite-enedis-5-heures.html": [
+  [
+   "actus/tempete-eric-63-departements-vigilance-orange-horaires.html",
+   "Deux départements du Sud-Ouest sont en vigilance rouge pour la pluie jusqu'à samedi matin."
+  ],
+  [
+   "guides/combien-consomme-un-frigo-par-jour.html",
+   "Un réfrigérateur tourne jour et nuit : voici ce qu'il consomme quand le courant est là."
+  ]
+ ],
+ "actus/voitures-brulees-nouvel-an-2027-bilan-821-vehicules.html": [
+  [
+   "actus/voeux-macron-31-decembre-2026-dernier-discours.html",
+   "Quelques heures avant cette nuit, Emmanuel Macron présentait ses derniers vœux de président."
   ]
  ]
 }

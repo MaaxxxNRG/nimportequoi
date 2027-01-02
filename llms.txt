@@ -6,18 +6,18 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Actualité
 
+- [Frappes sur l'Iran : le guide suprême aurait été visé](https://nimporte-quoi.fr/actus/iran-frappes-etats-unis-israel-mojtaba-khamenei-vise): Les États-Unis et Israël ont repris leurs frappes sur l'Iran dans la nuit du 1er au 2 janvier.
+- [Coupure de courant Enedis : l'indemnité après 5 heures](https://nimporte-quoi.fr/actus/coupure-courant-tempete-eric-indemnite-enedis-5-heures): Une coupure de courant de plus de cinq heures donne droit à une indemnité, même après une tempête. Montants selon le compteur, versement et recours.
+- [Voitures brûlées au Nouvel An 2027 : 821, soit 30 % de moins](https://nimporte-quoi.fr/actus/voitures-brulees-nouvel-an-2027-bilan-821-vehicules): La nuit du Nouvel An 2027 a fait 821 véhicules brûlés en France, contre 1 173 un an plus tôt.
 - [Premier bébé 2027 : où en sont les naissances en France](https://nimporte-quoi.fr/actus/premier-bebe-2027-naissances-france-baisse-insee): Les premiers bébés de 2027 sont nés. En France, les naissances ont reculé de 1,1 % sur les dix premiers mois de 2026, après une baisse de plus de 2 %…
 - [Raúl Castro : son message après la frappe sur Cuba](https://nimporte-quoi.fr/actus/raul-castro-message-cuba-frappe-americaine-la-havane): Quatre jours après la frappe américaine à La Havane, Raúl Castro a publié un message de Nouvel An.
 - [Taux d'usure au 1er janvier 2027 : 5,53 % sur 20 ans et plus](https://nimporte-quoi.fr/actus/taux-usure-1er-janvier-2027-credit-immobilier): Le taux d'usure des prêts immobiliers de 20 ans et plus passe de 5,40 à 5,53 % au 1er janvier 2027. Tous les plafonds, et qui peut en profiter.
 - [Rappel de thon en boîte : les 5 conserves à rapporter](https://nimporte-quoi.fr/actus/rappel-thon-compagnie-bretonne-pfos-polluants-eternels): Cinq conserves de thon germon La Compagnie bretonne sont rappelées : trop de PFOS, un polluant éternel. Références, dates à vérifier et risque réel.
-- [Tempête Éric : vigilance rouge en Gironde et Landes](https://nimporte-quoi.fr/actus/tempete-eric-63-departements-vigilance-orange-horaires): La Gironde et les Landes sont en vigilance rouge pluie-inondation dès 18 heures, ce 1er janvier. La tempête Éric prive 400 000 foyers d'électricité.
+- [Tempête Éric : vigilance rouge en Gironde et Landes](https://nimporte-quoi.fr/actus/tempete-eric-63-departements-vigilance-orange-horaires): La Gironde et les Landes sont en vigilance rouge pluie-inondation jusqu'à samedi 8 heures. La tempête Éric a coupé le courant à 550 000 foyers.
 - [Cyberattaque de Woolworths : un milliard de ventes perdues](https://nimporte-quoi.fr/actus/cyberattaque-woolworths-milliard-dollars-ventes-perdues): Le géant australien des supermarchés Woolworths a perdu un milliard de dollars australiens de ventes en décembre, après deux intrusions informatiques.
 - [Fortune d'Elon Musk : 953 milliards de dollars fin 2026](https://nimporte-quoi.fr/actus/fortune-elon-musk-fin-2026-milliards): Forbes estime la fortune d'Elon Musk à 953,2 milliards de dollars fin 2026.
 - [Permis B 4,25 tonnes : qui peut conduire quel véhicule](https://nimporte-quoi.fr/actus/permis-b-4-25-tonnes-utilitaire-electrique-regles): Depuis le 30 décembre 2026, le permis B permet de conduire un utilitaire électrique jusqu'à 4,25 tonnes, sans examen. Les camping-cars restent exclus.
 - [Cyberattaque Caisse d'Épargne : des IBAN de pros exposés](https://nimporte-quoi.fr/actus/cyberattaque-caisse-epargne-iban-professionnels-ipaidthat): Une attaque contre iPaidThat, filiale du groupe BPCE, a exposé le nom et l'IBAN de clients professionnels de la Caisse d'Épargne.
-- [Remboursement des médicaments 2027 : 15 % et 5 %, le calcul](https://nimporte-quoi.fr/actus/medicaments-moins-rembourses-1er-janvier-2027-franchise): Le 1er janvier 2027, des centaines de médicaments passent à 15 ou 5 % de remboursement.
-- [Permis de conduire : le site suspendu après une intrusion](https://nimporte-quoi.fr/actus/demandes-permis-de-conduire-suspendues-intrusion-france-titres): Le service qui traite les demandes de permis de conduire est coupé depuis mercredi soir.
-- [Abattement des retraités 2027 : qui paiera plus d'impôt ?](https://nimporte-quoi.fr/actus/abattement-retraites-plafond-1000-euros-impot-2027): L'abattement de 10 % sur les retraites est plafonné à 1 000 euros par foyer dès l'impôt 2027. Nos calculs montrent qui paiera davantage, et combien.
 
 ## Datactu
 
@@ -58,7 +58,7 @@ Auteur : Max, journaliste. À propos et contact : https://nimporte-quoi.fr/a-pro
 
 ## Un savoir par jour
 
-- [Pourquoi le chat retombe sur ses pattes sans aucun appui](https://nimporte-quoi.fr/savoirs/comment-un-chat-lache-sur-le-dos-se-retourne): Il tombe sur le dos, ne s'appuie sur rien et atterrit pourtant sur ses quatre pattes.
+- [Pourquoi le chat retombe sur ses pattes sans aucun appui](https://nimporte-quoi.fr/savoirs/comment-un-chat-lache-sur-le-dos-se-retourne): Un chat lâché sur le dos retombe sur ses pattes sans rien pour s'appuyer. Des photos de 1894 et une étude de 2026 montrent comment il s'y prend.
 - [Bonnes résolutions : est-ce que ça marche vraiment ?](https://nimporte-quoi.fr/savoirs/les-bonnes-resolutions-marchent-mieux-qu-on-ne-le-croit): Les bonnes résolutions tiennent mieux qu'on ne le croit, surtout quand elles sont formulées en positif. Ce que les études ont vraiment mesuré.
 - [Seconde intercalaire : pourquoi elle va disparaître](https://nimporte-quoi.fr/savoirs/la-terre-tourne-de-travers): Depuis 1972, on glisse parfois une seconde en plus un 30 juin ou un 31 décembre pour garder nos horloges atomiques en phase avec la rotation de la…
 - [Pourquoi les flocons de neige ont des formes différentes](https://nimporte-quoi.fr/savoirs/la-forme-d-un-flocon-de-neige-trahit-la-temperature-du-nuage): Étoile, plaquette, aiguille ou colonne : la silhouette d'un cristal de neige dépend, à quelques degrés près, des conditions de sa naissance.
